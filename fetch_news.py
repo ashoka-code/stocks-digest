@@ -23,8 +23,8 @@ SOURCES = {
     "Moneycontrol": {"domain": "moneycontrol.com",   "feeds": []},
     "Zee Business": {"domain": "zeebiz.com",         "feeds": []},
 }
-WATCH_RX = re.compile(r"stocks? to watch|stocks? in focus|shares? in focus|stocks? in (the )?news", re.I)
-TOPIC_RX = re.compile(r"F&O|F&amp;O|F and O|\bNSE\b|Nifty|open interest|\bOI\b|futures|options|derivative|"
+WATCH_RX = re.compile(r"^\s*(?:today'?s\s+|top\s+|key\s+|\d+\s+)?(?:stocks?|shares?)\s+(?:to\s+watch|in\s+focus|in\s+(?:the\s+)?news)\b", re.I)
+TOPIC_RX = re.compile(r"stocks? to watch|stocks? in focus|F&O|F&amp;O|F and O|\bNSE\b|Nifty|open interest|\bOI\b|futures|options|derivative|"
                       r"long build|short build|short cover|ban period|lot size|expiry|India VIX", re.I)
 MAX_NEWS_PER_SOURCE_PER_DAY = 25
 
@@ -38,6 +38,8 @@ ALIASES = {
     "M&M": ["Mahindra & Mahindra"], "ETERNAL": ["Zomato"], "BAJAJ-AUTO": ["Bajaj Auto"],
     "SUNPHARMA": ["Sun Pharma"], "TATASTEEL": ["Tata Steel"], "ONGC": ["ONGC"],
 }
+_CTX = r"(?:ltd|limited|shares?|stock|share price|q[1-4]|results?|rallies|surges|jumps|falls|slumps)(?![a-z0-9&])"
+CONTEXT_ONLY = {"BSE": r"(?<![a-z0-9&])bse " + _CTX, "MCX": r"(?<![a-z0-9&])mcx " + _CTX}
 INDEX_SYMBOLS = {"NIFTY", "BANKNIFTY", "FINNIFTY", "MIDCPNIFTY", "NIFTYNXT50"}
 
 
@@ -82,6 +84,8 @@ def build_matchers(fno):
             rx = re.compile("|".join(r"(?<![a-z0-9&])" + re.escape(p) + r"(?![a-z0-9&])"
                                      for p in sorted(pats, key=len, reverse=True)))
         sym_rx = re.compile(r"(?<![A-Za-z0-9&])" + re.escape(sym) + r"(?![A-Za-z0-9&])") if len(sym) >= 3 else None
+        if sym in CONTEXT_ONLY:
+            rx, sym_rx = re.compile(CONTEXT_ONLY[sym]), None
         out.append((sym, name, rx, sym_rx))
     return out
 
@@ -93,6 +97,15 @@ def find_fno(text, matchers):
         if (rx and rx.search(n)) or (sym_rx and sym_rx.search(text)):
             hits.append({"symbol": sym, "name": name.title()})
     return hits
+
+
+def clean(r):
+    """Re-apply the current rules to a saved record."""
+    r["kind"] = "watch" if WATCH_RX.search(r["title"]) else "news"
+    ctx_title = norm(r["title"])
+    r["fno"] = [f for f in r.get("fno", [])
+                if f["symbol"] not in CONTEXT_ONLY or re.search(CONTEXT_ONLY[f["symbol"]], ctx_title)]
+    return r
 
 
 def feed_urls(cfg):
@@ -162,11 +175,12 @@ def main():
               + ("  <-- check this source" if not (found['watch'] or found['news']) else ""))
 
     DATA.mkdir(parents=True, exist_ok=True)
-    for day, recs in by_date.items():
+    existing = {p.stem for p in DATA.glob("????-??-??.json")}
+    for day in set(by_date) | existing:
         f = DATA / f"{day}.json"
         old = json.loads(f.read_text()) if f.exists() else []
-        merged = {(r["source"], norm(r["title"])): r for r in old}
-        merged.update(recs)
+        merged = {(r["source"], norm(r["title"])): clean(r) for r in old}
+        merged.update(by_date.get(day, {}))
         rows = sorted(merged.values(), key=lambda r: r["published"], reverse=True)
         keep, news_count = [], {}
         for r in rows:
@@ -178,6 +192,7 @@ def main():
         f.write_text(json.dumps(keep, indent=1))
     days = sorted((p.stem for p in DATA.glob("????-??-??.json")), reverse=True)
     (ROOT / "docs" / "index.json").write_text(json.dumps(days))
+    (ROOT / "docs" / "meta.json").write_text(json.dumps({"updated": dt.datetime.now(IST).isoformat(timespec="minutes")}))
     print("Days available:", days[:5])
 
 
