@@ -32,7 +32,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 55
  },
  {
   "source": "CNBC-TV18",
@@ -62,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -72,7 +72,7 @@
   "published": "2026-12-22T21:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
@@ -131,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -141,7 +141,7 @@
   "published": "2026-12-22T19:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "CNBC-TV18",
@@ -177,6 +177,31 @@
   "fno": [],
   "read_body": false,
   "rank": 8
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms",
+  "published": "2026-12-22T18:07+05:30",
+  "fno": [
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 15
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; check full list",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-nse-trading-holidays-2027-markets-to-be-shut-on-10-weekdays-check-full-list/slideshow/136951804.cms",
+  "published": "2026-12-22T17:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -249,6 +274,21 @@
   "rank": 93
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms",
+  "published": "2026-12-22T16:41+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 17
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Vedanta Aluminium Announces Rs 3,400-Crore Buyback At 23% Premium. Check Record Date",
@@ -301,7 +341,7 @@
   "published": "2026-12-22T16:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -330,7 +370,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
  },
  {
   "source": "CNBC-TV18",
@@ -495,7 +535,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 68
  },
  {
   "source": "NDTV Profit",
@@ -592,7 +632,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -629,7 +669,22 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 13
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
+  "published": "2026-12-22T13:28+05:30",
+  "fno": [
+   {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -669,7 +724,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 72
  },
  {
   "source": "Business Standard",
@@ -679,7 +734,7 @@
   "published": "2026-12-22T12:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -759,7 +814,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 69
  },
  {
   "source": "Zee Business",
@@ -779,7 +834,7 @@
   "published": "2026-12-22T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 91
  },
  {
   "source": "Zee Business",
@@ -814,7 +869,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -829,7 +884,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -839,7 +894,7 @@
   "published": "2026-12-22T11:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 31
  },
  {
   "source": "Zee Business",
@@ -868,7 +923,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -903,7 +958,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 58
  },
  {
   "source": "Zee Business",
@@ -918,7 +973,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -943,7 +998,30 @@
   "published": "2026-12-22T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 31
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
+  "published": "2026-12-22T09:51+05:30",
+  "fno": [
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   },
+   {
+    "symbol": "LTM",
+    "name": "Ltm Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -978,7 +1056,7 @@
   "published": "2026-12-22T09:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "NDTV Profit",
@@ -1008,7 +1086,22 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
+  "published": "2026-12-22T08:58+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -1048,7 +1141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 76
  },
  {
   "source": "Business Standard",
@@ -1063,7 +1156,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 73
  },
  {
   "source": "Zee Business",
@@ -1092,7 +1185,7 @@
   "published": "2026-12-22T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
@@ -1102,7 +1195,7 @@
   "published": "2026-12-22T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1158,7 +1251,26 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 49
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
+  "published": "2026-12-22T07:01+05:30",
+  "fno": [
+   {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints Limited"
+   },
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 24
  },
  {
   "source": "NDTV Profit",
@@ -1173,7 +1285,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -1193,7 +1305,7 @@
   "published": "2026-12-22T06:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -1203,7 +1315,7 @@
   "published": "2026-12-22T05:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
