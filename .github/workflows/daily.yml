@@ -1,8 +1,8 @@
 name: Daily stocks digest
 on:
   schedule:
-    - cron: "20 * * * *"      # every hour, at 20 minutes past
-  workflow_dispatch:          # lets you run it by hand from the Actions tab
+    - cron: "47 * * * *"   # every hour, at 47 minutes past
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
