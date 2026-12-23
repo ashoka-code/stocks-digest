@@ -14,7 +14,7 @@ DATA = ROOT / "docs" / "data"
 FNO_CACHE = ROOT / "fno_cache.json"
 FNO_URL = "https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-DAYS_BACK = 8
+DAYS_BACK = 2
 
 # "feeds": add a site's own RSS URL here if you find one; it is tried before the Google News fallback.
 SOURCES = {
@@ -22,11 +22,15 @@ SOURCES = {
     "CNBC-TV18":    {"domain": "cnbctv18.com",       "feeds": []},
     "Moneycontrol": {"domain": "moneycontrol.com",   "feeds": []},
     "Zee Business": {"domain": "zeebiz.com",         "feeds": []},
+    "Business Standard": {"domain": "business-standard.com", "feeds": []},
+    "Economic Times": {"domain": "economictimes.indiatimes.com", "feeds": []},
 }
 WATCH_RX = re.compile(r"^\s*(?:today'?s\s+|top\s+|key\s+|\d+\s+)?(?:stocks?|shares?)\s+(?:to\s+watch|in\s+focus|in\s+(?:the\s+)?news)\b", re.I)
 TOPIC_RX = re.compile(r"stocks? to watch|stocks? in focus|F&O|F&amp;O|F and O|\bNSE\b|Nifty|open interest|\bOI\b|futures|options|derivative|"
                       r"long build|short build|short cover|ban period|lot size|expiry|India VIX", re.I)
 MAX_NEWS_PER_SOURCE_PER_DAY = 25
+# Stock-quote and price pages (not news) that happen to contain "F&O" or "NSE" in the title.
+JUNK_RX = re.compile(r"share price|stock price|live quotes?|forecast news|bids? offers?|buy/sell|stock quote|historical prices", re.I)
 
 # Short forms the articles use that don't match the official company name.
 ALIASES = {
@@ -109,16 +113,11 @@ def clean(r):
 
 
 def feed_urls(cfg):
-    d = cfg["domain"]
-    today = dt.datetime.now(IST).date()
-    urls = list(cfg["feeds"])
-    for i in range(DAYS_BACK + 1):
-        day = today - dt.timedelta(days=i)
-        w = f"after:{day - dt.timedelta(days=1)} before:{day + dt.timedelta(days=1)}"
-        for q in [f'"stocks to watch" site:{d} {w}',
-                  f'(F&O OR NSE OR Nifty OR "open interest" OR "F&O ban") site:{d} {w}']:
-            urls.append(f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-IN&gl=IN&ceid=IN:en")
-    return urls
+    d, w = cfg["domain"], f"when:{DAYS_BACK + 1}d"
+    queries = [f'"stocks to watch" site:{d} {w}',
+               f'(F&O OR NSE OR Nifty OR "open interest" OR "F&O ban") site:{d} {w}']
+    google = [f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-IN&gl=IN&ceid=IN:en" for q in queries]
+    return cfg["feeds"] + google
 
 
 def article_text(url):
@@ -156,7 +155,7 @@ def main():
                 print(f"[{source}] empty feed (status {feed.get('status', '?')}, {feed.get('bozo_exception', 'no error')})")
             for idx, e in enumerate(feed.entries):
                 title = re.sub(r"\s+-\s+[^-]+$", "", e.get("title", "")).strip()
-                if not title or not e.get("published_parsed"):
+                if not title or not e.get("published_parsed") or JUNK_RX.search(title):
                     continue
                 kind = "watch" if WATCH_RX.search(title) else "news"
                 title_hits = find_fno(title, matchers)
@@ -184,7 +183,7 @@ def main():
     for day in set(by_date) | existing:
         f = DATA / f"{day}.json"
         old = json.loads(f.read_text()) if f.exists() else []
-        merged = {(r["source"], norm(r["title"])): clean(r) for r in old}
+        merged = {(r["source"], norm(r["title"])): clean(r) for r in old if not JUNK_RX.search(r["title"])}
         merged.update(by_date.get(day, {}))
         rows = sorted(merged.values(), key=lambda r: r["published"], reverse=True)
         keep, news_count = [], {}
@@ -203,5 +202,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-          
