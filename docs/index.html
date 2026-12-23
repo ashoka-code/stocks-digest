@@ -5,64 +5,78 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>F&amp;O · NSE Daily Brief</title>
 <style>
-:root{--bg:#f3f5f9;--card:#fff;--text:#14181f;--muted:#667085;--line:#e4e7ec;--chip:#eaf1ff;--chipt:#1d4ed8;--hero1:#0f172a;--hero2:#1e3a8a;--watch:#d97706;--watchbg:#fff4e0}
-@media (prefers-color-scheme:dark){:root{--bg:#0b0e14;--card:#151a23;--text:#e7eaf0;--muted:#8b95a7;--line:#252c39;--chip:#1c2a4a;--chipt:#9db9ff;--hero1:#0b1020;--hero2:#14275e;--watch:#fbbf24;--watchbg:#3a2c0a}}
+:root{--bg:#f6f7f9;--card:#fff;--text:#161a22;--muted:#6b7280;--line:#eceef2;--chip:#eef3ff;--chipt:#2f55c4;--head:#111827;--accent:#2f55c4}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0f14;--card:#141922;--text:#e8ebf0;--muted:#8d97a8;--line:#222a37;--chip:#1b2742;--chipt:#a6bdff;--head:#0a0d12;--accent:#a6bdff}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:28px 16px 64px}
-.wrap{max-width:1080px;margin:0 auto}
-.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-h1{margin:0;font-size:1.6rem;letter-spacing:-.02em}
-.sub{opacity:.75;font-size:.9rem;margin-top:2px}
-select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);color:#fff}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+header{background:var(--head);color:#fff;padding:22px 0 20px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{margin:0;font-size:1.35rem;letter-spacing:-.01em}
+.sub{opacity:.65;font-size:.82rem;margin-top:2px}
+select{font:inherit;font-size:.9rem;padding:7px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff}
 select option{color:#000}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:8px 14px}
-.stat b{display:block;font-size:1.25rem}.stat span{font-size:.75rem;opacity:.75}
-main{margin-top:-40px;padding:0 16px 48px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 4px 14px rgba(0,0,0,.06);margin-bottom:16px}
-.panel h2{margin:0 0 10px;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{background:var(--chip);color:var(--chipt);border-radius:999px;padding:3px 10px;font-size:.8rem;font-weight:600}
-.chip i{font-style:normal;opacity:.65;margin-left:4px}
-.sec{margin:26px 0 12px;font-size:1.15rem}.note{color:var(--muted);font-size:.82rem;margin:-6px 0 12px}
-.num{font-weight:800;color:var(--muted);width:26px;flex:none}.row{display:flex;gap:10px;padding:11px 0;border-top:1px solid var(--line)}.row:first-child{border-top:0}.src{font-size:.7rem;font-weight:700;color:#fff;background:var(--c);border-radius:6px;padding:0 7px}
-.pills{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
-.pill{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
-.pill.on{background:var(--chipt);border-color:var(--chipt);color:#fff}
-@media (prefers-color-scheme:dark){.pill.on{color:#0b0e14}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:14px}
-.card h3{margin:0 0 4px;font-size:1.05rem}
-.count{color:var(--muted);font-size:.8rem;margin-bottom:6px}
-.art{padding:10px 0;border-top:1px solid var(--line)}
-.art a{color:var(--text);text-decoration:none;font-weight:600}
-.art a:hover{color:var(--chipt)}
-.meta{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.78rem;margin-top:3px}
-.tag{background:var(--watchbg);color:var(--watch);border-radius:6px;padding:0 6px;font-weight:700;font-size:.7rem}
-.art .chips{margin-top:6px}.art .chip{font-size:.72rem;padding:2px 8px}
-.none{color:var(--muted);font-size:.9rem;padding:8px 0}
-footer{text-align:center;color:var(--muted);font-size:.78rem;margin-top:24px}
+#stats{margin-top:12px;font-size:.85rem;opacity:.85}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start;padding:26px 0 48px}
+.side{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;order:2;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 6px}
+h2{margin:0;font-size:1.05rem}
+.main h2{margin-top:30px}.main h2:first-child{margin-top:0}
+.note{color:var(--muted);font-size:.8rem;margin:2px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.cardh{display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:2px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.empty{color:var(--muted);font-size:.85rem;padding:6px 0 2px}
+.art{padding:10px 0 2px;margin-top:8px;border-top:1px solid var(--line)}
+.art:first-of-type{border-top:0;margin-top:2px}
+.art a.t{font-weight:600;font-size:.92rem}.art a.t:hover,.row a.t:hover{color:var(--accent)}
+.meta{color:var(--muted);font-size:.76rem;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0 6px}
+.chip{background:var(--chip);color:var(--chipt);border-radius:6px;padding:1px 8px;font-size:.72rem;font-weight:600}
+.list{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 16px}
+.row{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.row:first-child{border-top:0}
+.num{color:var(--muted);font-weight:700;width:20px;flex:none}
+.row a.t{font-weight:600}
+.wl{padding:11px 0;border-top:1px solid var(--line)}.wl:first-of-type{border-top:0}
+.wlh{display:flex;align-items:center;gap:10px}
+.rk{width:22px;color:var(--muted);font-weight:700;flex:none}
+.nm{flex:1;min-width:0}.nm b{display:block;line-height:1.2}.nm small{display:block;color:var(--muted);font-size:.74rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cnt{background:var(--chip);color:var(--chipt);border-radius:999px;padding:1px 10px;font-weight:700;font-size:.78rem;flex:none}
+.sp{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0 0 32px}
+.sp a{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:.7rem;color:var(--muted)}
+.sp a:hover{border-color:var(--accent);color:var(--text)}
+.sp a::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+footer{color:var(--muted);font-size:.75rem;text-align:center;padding:0 0 30px}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:420px;order:-1}}
 </style>
 </head>
 <body>
-<div class="hero"><div class="wrap">
-  <div class="top"><div><h1>F&amp;O · NSE Daily Brief</h1><div class="sub">Morning stocks to watch and market news from four sites, in one place</div><div class="sub" id="upd"></div></div>
+<header><div class="wrap">
+  <div class="top"><div><h1>F&amp;O · NSE Daily Brief</h1><div class="sub">Stocks to watch and market news from six sites</div><div class="sub" id="upd"></div></div>
   <select id="day" aria-label="Date"></select></div>
-  <div class="stats" id="stats"></div>
-</div></div>
-<main><div class="wrap">
-  <div class="panel"><h2>Most mentioned F&amp;O stocks</h2><div class="chips" id="trend"></div></div>
-  <h2 class="sec">Stocks to watch today</h2>
-  <p class="note">Stock tags are picked up from headlines, so a card can show fewer stocks than the full article lists. Open the article for the complete list.</p>
-  <div class="grid" id="watch"></div>
-  <h2 class="sec">Daily popular news</h2>
-  <p class="note">Ranked by how many of the four sites cover the same F&amp;O stocks, and how prominently each story is placed.</p>
-  <div class="panel" id="pop"></div>
-  <footer>Headlines are collected automatically from NDTV Profit, CNBC-TV18, Moneycontrol and Zee Business and link to the original articles. F&amp;O tags are matched against NSE\u2019s F&amp;O stock list. This page is for information only and is not investment advice.</footer>
-</div></main>
+  <div id="stats"></div>
+</div></header>
+<div class="wrap">
+  <div class="layout">
+    <div class="main">
+      <h2>Stocks to watch today</h2>
+      <p class="note">Tags come from headlines, so a card may show fewer stocks than the full article. Open it for the complete list.</p>
+      <div class="grid" id="watch"></div>
+      <h2>Daily popular news</h2>
+      <p class="note">Ranked by how many sites cover the same F&amp;O stocks and how prominently the story is placed.</p>
+      <div class="list" id="pop"></div>
+    </div>
+    <aside class="side">
+      <h2>Watch list</h2>
+      <p class="note">F&amp;O stocks named today, most mentioned first. Tap a site to open its article.</p>
+      <div id="wl"></div>
+    </aside>
+  </div>
+  <footer>Headlines are collected automatically from NDTV Profit, CNBC-TV18, Moneycontrol, Zee Business, Business Standard and Economic Times and link to the original articles. F&amp;O tags are matched against NSE’s F&amp;O stock list. For information only, not investment advice.</footer>
+</div>
 <script>
-const SOURCES={"NDTV Profit":"#e11d48","CNBC-TV18":"#2563eb","Moneycontrol":"#16a34a","Zee Business":"#d97706"};
+const SOURCES={"NDTV Profit":"#e11d48","CNBC-TV18":"#2563eb","Moneycontrol":"#16a34a","Zee Business":"#d97706","Business Standard":"#0891b2","Economic Times":"#7c3aed"};
 let rows=[];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -70,23 +84,29 @@ const time=iso=>new Date(iso).toLocaleTimeString("en-IN",{hour:"2-digit",minute:
 const chips=r=>r.fno.length?`<div class="chips">${r.fno.map(f=>`<span class="chip" title="${esc(f.name)}">${esc(f.symbol)}</span>`).join("")}</div>`:"";
 function render(){
   const watch=rows.filter(r=>r.kind==="watch"), news=rows.filter(r=>r.kind!=="watch");
-  const counts={},srcs={};
-  rows.forEach(r=>r.fno.forEach(f=>{(counts[f.symbol]=counts[f.symbol]||{n:0,name:f.name}).n++;(srcs[f.symbol]=srcs[f.symbol]||new Set()).add(r.source)}));
-  const top=Object.entries(counts).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0])).slice(0,20);
-  $("trend").innerHTML=top.length?top.map(([s,v])=>`<span class="chip" title="${esc(v.name)}">${esc(s)}<i>×${v.n}</i></span>`).join(""):'<span class="none">None found yet.</span>';
-  $("stats").innerHTML=[[watch.length,"stocks-to-watch pieces"],[news.length,"news stories"],[Object.keys(counts).length,"F&O stocks named"]]
-    .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+  const counts={},srcs={},link={};
+  rows.forEach(r=>r.fno.forEach(f=>{
+    (counts[f.symbol]=counts[f.symbol]||{n:0,name:f.name}).n++;
+    (srcs[f.symbol]=srcs[f.symbol]||new Set()).add(r.source);
+    link[f.symbol]=link[f.symbol]||{};
+    if(!link[f.symbol][r.source]||(r.kind==="watch"&&link[f.symbol][r.source].kind!=="watch"))link[f.symbol][r.source]=r;
+  }));
+  const sorted=Object.entries(counts).sort((a,b)=>b[1].n-a[1].n||srcs[b[0]].size-srcs[a[0]].size||a[0].localeCompare(b[0]));
+  $("wl").innerHTML=sorted.length?sorted.map(([s,v],i)=>`<div class="wl"><div class="wlh"><span class="rk">${i+1}</span>
+    <span class="nm"><b>${esc(s)}</b><small>${esc(v.name)}</small></span><span class="cnt">${v.n}×</span></div>
+    <div class="sp">${Object.entries(SOURCES).filter(([n])=>srcs[s].has(n)).map(([n,c])=>`<a href="${esc(link[s][n].url)}" target="_blank" rel="noopener" style="--c:${c}">${n}</a>`).join("")}</div></div>`).join(""):'<div class="empty">No F&amp;O stocks named yet.</div>';
+  $("stats").textContent=`${watch.length} stocks-to-watch pieces · ${news.length} news stories · ${sorted.length} F&O stocks named`;
   $("watch").innerHTML=Object.entries(SOURCES).map(([src,color])=>{
     const items=watch.filter(r=>r.source===src);
-    return `<section class="card" style="--c:${color}"><h3>${src}</h3><div class="count">${items.length} article${items.length===1?"":"s"}</div>`+
-      (items.length?items.map(r=>`<div class="art"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>
-        <div class="meta"><span>${time(r.published)} IST</span></div>${chips(r)}</div>`).join(""):'<div class="none">No stocks-to-watch article found.</div>')+"</section>";
+    return `<section class="card"><div class="cardh"><span class="dot" style="--c:${color}"></span>${src}</div>`+
+      (items.length?items.map(r=>`<div class="art"><a class="t" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>
+        <div class="meta">${time(r.published)} IST</div>${chips(r)}</div>`).join(""):'<div class="empty">No stocks-to-watch article found.</div>')+"</section>";
   }).join("");
   const score=r=>3*r.fno.reduce((t,f)=>t+srcs[f.symbol].size,0)+Math.max(0,10-Math.floor((r.rank??30)/3));
   const ranked=news.map(r=>({r,s:score(r)})).sort((a,b)=>b.s-a.s||b.r.published.localeCompare(a.r.published)).slice(0,15);
   $("pop").innerHTML=ranked.length?ranked.map(({r},i)=>`<div class="row"><div class="num">${i+1}</div><div>
-    <a href="${esc(r.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;font-weight:600">${esc(r.title)}</a>
-    <div class="meta"><span class="src" style="--c:${SOURCES[r.source]||"#666"}">${esc(r.source)}</span><span>${time(r.published)} IST</span></div>${chips(r)}</div></div>`).join(""):'<div class="none">No news found for this day.</div>';
+    <a class="t" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>
+    <div class="meta"><span class="dot" style="--c:${SOURCES[r.source]||"#666"};display:inline-block;margin-right:5px"></span>${esc(r.source)} · ${time(r.published)} IST</div>${chips(r)}</div></div>`).join(""):'<div class="empty" style="padding:12px 0">No news found for this day.</div>';
 }
 async function load(day){try{rows=await (await fetch("data/"+day+".json?t="+Date.now())).json()}catch(e){rows=[]}render()}
 async function meta(){try{const m=await (await fetch("meta.json?t="+Date.now())).json();const d=new Date(m.updated),mins=Math.round((Date.now()-d)/60000);
@@ -95,7 +115,7 @@ async function meta(){try{const m=await (await fetch("meta.json?t="+Date.now()))
   meta();
   let days=[];
   try{days=await (await fetch("index.json?t="+Date.now())).json()}catch(e){}
-  if(!days.length){$("out").innerHTML='<div class="panel">No data yet. Run the workflow once from the Actions tab.</div>';return}
+  if(!days.length){$("pop").innerHTML='<div class="empty" style="padding:12px 0">No data yet. Run the workflow once from the Actions tab.</div>';return}
   $("day").innerHTML=days.map(d=>`<option value="${d}">${new Date(d+"T00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}</option>`).join("");
   $("day").onchange=e=>load(e.target.value);
   load(days[0]);
