@@ -14,7 +14,7 @@ DATA = ROOT / "docs" / "data"
 FNO_CACHE = ROOT / "fno_cache.json"
 FNO_URL = "https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-DAYS_BACK = 2
+DAYS_BACK = 8
 
 # "feeds": add a site's own RSS URL here if you find one; it is tried before the Google News fallback.
 SOURCES = {
@@ -109,11 +109,16 @@ def clean(r):
 
 
 def feed_urls(cfg):
-    d, w = cfg["domain"], f"when:{DAYS_BACK + 1}d"
-    queries = [f'"stocks to watch" site:{d} {w}',
-               f'(F&O OR NSE OR Nifty OR "open interest" OR "F&O ban") site:{d} {w}']
-    google = [f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-IN&gl=IN&ceid=IN:en" for q in queries]
-    return cfg["feeds"] + google
+    d = cfg["domain"]
+    today = dt.datetime.now(IST).date()
+    urls = list(cfg["feeds"])
+    for i in range(DAYS_BACK + 1):
+        day = today - dt.timedelta(days=i)
+        w = f"after:{day - dt.timedelta(days=1)} before:{day + dt.timedelta(days=1)}"
+        for q in [f'"stocks to watch" site:{d} {w}',
+                  f'(F&O OR NSE OR Nifty OR "open interest" OR "F&O ban") site:{d} {w}']:
+            urls.append(f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-IN&gl=IN&ceid=IN:en")
+    return urls
 
 
 def article_text(url):
@@ -198,3 +203,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+          
