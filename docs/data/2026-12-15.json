@@ -7,10 +7,6 @@
   "published": "2026-12-15T23:58+05:30",
   "fno": [
    {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   },
-   {
     "symbol": "NTPC",
     "name": "Ntpc Ltd"
    }
@@ -28,10 +24,6 @@
    {
     "symbol": "AUBANK",
     "name": "Au Small Finance Bank Ltd"
-   },
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
    }
   ],
   "read_body": false,
@@ -45,10 +37,6 @@
   "published": "2026-12-15T23:19+05:30",
   "fno": [
    {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   },
-   {
     "symbol": "INDIGO",
     "name": "Interglobe Aviation Ltd"
    }
@@ -57,16 +45,32 @@
   "rank": 72
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Trade Setup For Dec 16: Nifty Support Slips To 25,700; Are Bulls Ready For A Decisive Breakout?",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYzNLU0hJOXBzdXhURTBQNnZVWXcwSV9RSWJpLU9PZlVXcTJtM18ycTdaMUhWSjFmcUZid0dnOVlBTV9NR3diWDBZM1RyNG1mdEpmSFQ1cVdqdkdoQllnYXpLZ0hRc2Q3MlI0R0Y5d3E2Q2lpekpMZlVuaHd1ZDJyYjl3XzJ1NEI4WGYtVk51T3hBNE5fOGQ0VktKWWVBYXV1UlFQS1FyZ2JpcFpxNkF3eDZMSG9pek9oX05oZDhfVzFOeXMtQmFUN0J6T0ZYOWFneDVYa3JZRVpScW5kUDRwM2dmaURGd1YyaGfSAfIBQVVfeXFMUDk3MXd3YUZwN2E2cHhROEY4blVOUHc2VjN1ZkFSWGZnT0d3a1hCelNmTVdacjRmU0FRcWtaeFdBRjV6TWMyVXNBTC1sVDB1Wkt4R1V4ck52N3FJNjFvR203QVI1LURVQWVPWEtUUThUX1RZelowd1hTSV9FOTdlZmYta2VvTll2cHd3Z1ZpZVRWUnpjd1Y4TWhXT2Y3cjl3NHZzZEEzX0pMZU9zT1E3Y3k5WVNHa19xVjk0cDBQYU9DZE0tdmg5c3h5cTdPNlRfdGFLMENPaVhKVE1CYTI1ckI2TG93eVd0V3BDUkp0Ri1ycEE?oc=5",
+  "published": "2026-12-15T23:14+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 67
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "NSE",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzI1OHBRZ2o2bXozTUloN2ltYnNNTkN0ZzYwendhSFZVeldETWF2czhWTE9SRFN4OXN4eERleU5rTGtGWW9SX2gzRlFCT3BjZ3BsVlJFQlJwQWgzWTY0YkVxejItdWJNOHV3eThXRFktSkYzUzQ5M1J1enhVTVdXdW5lVEZveWRxSkpNOWNYSVFpZw?oc=5",
+  "published": "2026-12-15T22:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 58
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "SAIL Share Price, SAIL Stock Price, Steel Authority of India Ltd. Stock Price, Share Price, Live BSE/NSE, Steel Authority of India Ltd. Bids Offers. Buy/Sell Steel Authority of India Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGk0ajA3UGFhckF5bV80bkRubl92b2J0cGYxLTNlQzQ1aDY2RzBQLWhyc0xrRkMzYlVjX18wM3VTQlhpdkdJcFZJTUxPMGtITGIxLTVMS2YybER0Mm5UclRlTmRnVFU4eTNpU3Rob0FvMjR3SlZhVkNFcXp1UFZtQW9KRno4NFV2TXQwWUdqNA?oc=5",
   "published": "2026-12-15T21:31+05:30",
   "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   },
    {
     "symbol": "SAIL",
     "name": "Steel Authority Of India"
@@ -81,14 +85,24 @@
   "title": "Solar Ind Share Price, Solar Ind Stock Price, Solar Industries India Ltd. Stock Price, Share Price, Live BSE/NSE, Solar Industries India Ltd. Bids Offers. Buy/Sell Solar Industries India Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVBuSnJGVmtDVFZudURkdFNLX3JtWDk2bkhWVFRNbFE4cjFudkhBTXp4TWZoUjAtWUxxcWEyUE8yeXN2T0VlMlNVaF9QMTZ2NG5ubzFWbHFkTWZ5ZHYySm9ic2pEdks3Z0V6YVRnTDVoUlZuTHdGdl9oaUEyZnl5VkFySmcwSXF2dkkxZE5IM2c?oc=5",
   "published": "2026-12-15T21:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 70
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "HDFC Bank inducts former World Bank CFO Anshula Kant, two others as independent directors",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVFRN3YwcDdWNXJVRGxGNVp2SS1DUXpTbEt3TmZ2NjJoVm5lN0tXNGlybkFCbUdlNzRtU1dQMlFlc0hyZ0dsbWF5aHI4Ukdtd3BaR09KOTF5T21XdmJNX0xoNEk2TFRGMDJRSXZZalR6MzVCOWZIdUtPcEpXX2dWQ3lCUWhVUFYxUWM0ZW9qQ0dyVjZ5NlFValdBaERzNy00ODRBZlNiUjh2bjZTblBGY3FucG5XVG5NU3dDWXEtMVhWRUdXRHZaWkI2dDNnMk90bnNhUDFfaEhvTGdBd1pHRHh30gHnAUFVX3lxTE1XU2Mxd2NEZE9DSVU4ZFNrMTFmeEYxck5maEg1R2M4MmVreE5ONkVxSml6dlRiRUdSYW5KbHJRNTdMSFFXYnpkalo3Z05EZkRfVGNUQ1hXRUs2RUFVSjlGaVV6VkJpbVZzVjZjUlRpWlR5clQyOElvVTRwbkhLMFNsaVJTMUY3R0VYQ1l1TmZmeVpoSmt2ZWxXQmtvWWNxN0JTRjBlNDRnczE5anBhSUw5UjhzNzR1N0hqQnRxXy1ndGNyNEpITmdfTW1LQ0JDVlQ2bUhlMVhUdzd5eEc4NTdOZEVUb3hDYw?oc=5",
+  "published": "2026-12-15T20:31+05:30",
   "fno": [
    {
-    "symbol": "BSE",
-    "name": "Bse Limited"
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -96,12 +110,7 @@
   "title": "Gujarat Victory Share Price, Gujarat Victory Stock Price, Gujarat Victory Forgings Ltd. Stock Price, Share Price, Live BSE/NSE, Gujarat Victory Forgings Ltd. Bids Offers. Buy/Sell Gujarat Victory Forgings Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYVZkaVMwR1JiNVFKU0toell3VFJ3UUFZWjd0c3ZvY1dzMlpxbnF6dTRUWmZaTmJwVEtmXzdSZVpNMGVObWJkUEpsM3ItdExaMU9lX1ZQUl9SWEc2M0hCRW9mMDdjUkI5MndQcW9oT3FFRnJMME92QkZ5SE9mYm15OXZkM2ZNUmJ4Vi1rZjBVM0NZV1hzZGZDdjN4Uy1VZw?oc=5",
   "published": "2026-12-15T20:28+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 25
  },
@@ -111,12 +120,7 @@
   "title": "KPIL Share Price, KPIL Stock Price, Kalpataru Projects International Ltd. Stock Price, Share Price, Live BSE/NSE, Kalpataru Projects International Ltd. Bids Offers. Buy/Sell Kalpataru Projects International Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast Ne",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGFGTTJTNjdaN1JPRWprRmpXRnRfU2Y3ejVxQm1YdWYtcUtDaTdyN2lUZThwQVB3Y2FZbXBfYUhrZjlGQklmZ2lzR2hSUDZRZGhDbnY4R2pTbHo2ZG5za09KVnd2Z1pHMjgxZllsX3NhZm1vSFc3TkI1MWF0WXhxR0tPejgycDBFRlVab0ZGdk9ES01NNWhQLXAxeG9OOTBNS2tYdm9zVTVTQVdhV0RjaWJDVQ?oc=5",
   "published": "2026-12-15T20:12+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 61
  },
@@ -128,7 +132,7 @@
   "published": "2026-12-15T19:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -151,49 +155,29 @@
   "title": "Can Fin Homes Share Price, Can Fin Homes Stock Price, Can Fin Homes Ltd. Stock Price, Share Price, Live BSE/NSE, Can Fin Homes Ltd. Bids Offers. Buy/Sell Can Fin Homes Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmZIMU0xeXRiaS1NNzRXaDNfS1BndnRGblpBSmVzcHc5QUtHX2tHWTQzdllmSF9ibGF4dHdUMjI1S1lOWEFmSGpnYzhqY1lDTzhBY3NyMUZyb185V0taRHBnWkU4ZzEwdk9mRGw1VXVtSUdnLU5kQzlXYVphNUxvcTd1QTFuXzVYRnc?oc=5",
   "published": "2026-12-15T19:27+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 54
  },
  {
   "source": "NDTV Profit",
-  "kind": "watch",
+  "kind": "news",
   "title": "Budget 2027: Who Gains If The Fertiliser Subsidy Bill Keeps Swelling? Stocks To Watch",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMExfbFhNeTNwd0ZZangwV0xDR3AwV0cyQ1FKekhBU1otZktBY2FKa2JJU0x0RXNNenRkbDJ4b1l1UmhUVlctY3g0UTlKX21Id0xRUHp6dUQ2TmxsdGVUMFRVV3FuQ0lQWVRVdG1uNW5neGptZ1VoT3c1UXR6LTRuVkNLWm41Sl93MGtTb0d5LTdfVTB4YzRhZDVNM3pyd2dzdHBUaHg2c2ZjUWJkU3drYV8tN0t3TEg0ZlZWLVlncGR6VjNKcTZj0gHPAUFVX3lxTFB5Q25VY3dzd3ZWWHZuSU9nU1B3TzBWWGYwbVk5QURyWVRlNlVfbHBROHhlZXRxamZDU1V3VzFDTkY0VjZ2enZFRXQxZ1hyNTR4LS1aeTFYRnNLUDYteUN5aGZRdEloUk85RVpzTGR4OFVKa2kyN0FZQlZiZXpYUlhRR3NMakU2THVZM19Wdmt4THlDdk4xZ3JIVE0tUVItV3pRUE9HLXUzcFZzSXljQjhLUGZjZFlubnJfRDdmMFExVkdPTzMyTmcwTDdaTXcxVQ?oc=5",
   "published": "2026-12-15T19:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Kotak Neo expects Nifty-50 to gain 12% to 28,980 by Dec 2027",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaU5lck51bVY3RUhnQlpWUFktU3ZnMDU0LUE4cDdtSUxLV2NpUS1ydEpUdUU2UjFYODdHVkk2RlFVWU5RaEloS2dBU0hhRS04VGV2UFV0dXU0ZEY4ZmNZVWtTbUFaaVZQbUtYT1J6ekZlT0dEbFE1RTZKdm5wcnhvckhueGk1dXpUVjBBcXowVWJUU0g0NkZuaTZxczdkWG5TeDhXZ2ZuMUxtT0tFeklwdNIBsAFBVV95cUxNaU5lck51bVY3RUhnQlpWUFktU3ZnMDU0LUE4cDdtSUxLV2NpUS1ydEpUdUU2UjFYODdHVkk2RlFVWU5RaEloS2dBU0hhRS04VGV2UFV0dXU0ZEY4ZmNZVWtTbUFaaVZQbUtYT1J6ekZlT0dEbFE1RTZKdm5wcnhvckhueGk1dXpUVjBBcXowVWJUU0g0NkZuaTZxczdkWG5TeDhXZ2ZuMUxtT0tFeklwdA?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUphOGlVUC1jNUxpUmwxS0NSekpPclktSzF5T29VLVBneW9rZjgwLTIyYXhvTktJWWZpVlhSLWluV3VtdjZaQ0xhY3NPN2dYMjdXVWI3T0lrcEVack1fZzNNUHNQakswdTNwVkVlNGxVMVNkbkVzbGxvcTJ5YldDeGVCTG9tSDJMSVc5RnA3ZkU1Sy1wbmJyN2RWNnZhRlh0dXN1bEFaaXRIR2vSAbABQVVfeXFMTWlOZXJOdW1WN0VIZ0JaVlBZLVN2ZzA1NC1BOHA3bUlMS1djaVEtcnRKVHVFNlIxWDg3R1ZJNkZRVVlOUWhJaEtnQVNIYUUtOFRldlBVdHV1NGRGOGZjWVVrU21BWmlWUG1LWE9SenpGZU9HRGxRNUU2SnZucHJ4b3JIbnhpNXV6VFYwQXF6MFViVFNINDZGbmk2cXM3ZFhuU3g4V2dmbjFMbU9LRXpJcHQ?oc=5",
   "published": "2026-12-15T18:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
- },
- {
-  "source": "CNBC-TV18",
-  "kind": "watch",
-  "title": "Stocks to Watch for December 16: Maruti Suzuki, Groww, Grasim Industries, Craftsman Automation and more",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNnlOSWxSbEhFUjA4RC1PcDZOV2g5d3BKRXUtR2lkWTRfZ2d1MWpKXy00ckhzZFhoRXNCajdPZ3ItSURfM3J5QnJDS1lzT3dkQ181eU5rbEZDaWwyT0FpVkZES19Ia21nTkEzNHp6QUFsWVFmWi1rVG1UZ1F4bGl1ejhKZnRjWlpQTnpVMHdyTW1qbl9QYjBlLVVoQWZhMGlVVUtlZG1sMDV5Wmh6eW51SXJ5cFlmSlF6azg1SnpMVG5EWE85RUJDWkY5THpoRDhJZEJBOTU1ZUdiYU9Ib0E?oc=5",
-  "published": "2026-12-15T18:41+05:30",
-  "fno": [
-   {
-    "symbol": "GRASIM",
-    "name": "Grasim Industries Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 1
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -208,7 +192,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -216,12 +200,7 @@
   "title": "Encube Ethicals Share Price, Encube Ethicals Stock Price, Encube Ethicals Ltd. Stock Price, Share Price, Live BSE/NSE, Encube Ethicals Ltd. Bids Offers. Buy/Sell Encube Ethicals Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkFLVnFCMTEzRnFiM2lETmRnQTA1dVR5T1hCaklBczN0N2VybS16bW1PczBZUkw0Z3BPS2hNMEd4RzRGNlJEYjVCczN5OEVmdHRxX3NWQWQ2RGEzMGFmanV2WUhIa0QxMXoxR2RuTTMyd3VtRzRYRXBVd1gyNC14ZnV0ZjhPU1BNVkpCWTJ3X3g0MFU2SFRF?oc=5",
   "published": "2026-12-15T17:33+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 65
  },
@@ -233,7 +212,7 @@
   "published": "2026-12-15T17:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 17
  },
  {
   "source": "CNBC-TV18",
@@ -252,7 +231,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -272,7 +251,7 @@
   "published": "2026-12-15T16:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
@@ -282,16 +261,27 @@
   "published": "2026-12-15T16:55+05:30",
   "fno": [
    {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   },
-   {
     "symbol": "INDUSTOWER",
     "name": "Indus Towers Limited"
    }
   ],
   "read_body": false,
   "rank": 18
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Two Senior Exits In A Week At HDFC Bank: What's Changing In Its Top Team",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVBRUGtxWFV5TDF3VzdiOHhmYTdZa2tnU3RQVE5qTExwQTdhRzFiOFhMVlgzQUhNMnJPZXd6RW1xYkxaNFZUaTAyRVkwSklIMmF3Z3Ixak5JRjAzSTJWUUY4MVRKYlR3NklIMWtUQVVNNnhTRFBrT1ZvU0lGUXhhcUpSWHlqMUpGQVRkQTExZnBsTnlSOV9MX0hiWU9Fd21pVWs5SXo3blMxZ3RmWHRSNF93Vmp6QdIBvgFBVV95cUxPMWpVMEJxS2NLU1d3Tjd3Q0htbWxXLXpqTC1BWjdBLTR2SWl3a0FnR1kwWUg5eE1GUWZuOFVBOVJ0dEl3MEpFUzhNNTRiSExRLXFySXRvN2Z3NlV6dUM4a2FwRXNsU2hjMFhyclhvNEdRUnd0MEU3TVZadE9mMlRCMWhHTFl2emR2R0oydkhBM0Z3cTNTNmdCT0NxZVVDQ0pUWkRuWDZhQWU3cTFOYmM1ZFhHZHJRZmRfc0N1QUdR?oc=5",
+  "published": "2026-12-15T16:46+05:30",
+  "fno": [
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 56
  },
  {
   "source": "Moneycontrol",
@@ -301,7 +291,7 @@
   "published": "2026-12-15T16:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 65
  },
  {
   "source": "Zee Business",
@@ -346,10 +336,6 @@
   "published": "2026-12-15T15:58+05:30",
   "fno": [
    {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   },
-   {
     "symbol": "LT",
     "name": "Larsen & Toubro Ltd."
    },
@@ -360,6 +346,16 @@
   ],
   "read_body": false,
   "rank": 22
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Matangi Rubber Ltd. Share Price Today - Matangi Rubber Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHlDZUI1bjNOTk42UGp1U2EwVHh4ZERTbTJrQUV2SHJfRXpOeGJIMDBBMXE0UnRjRWoxbkhCV1lXLWpZNEViLUVoNzdYWVozbzE0cG5jNk8zX1cyeGxPOXU1bWZBWkNFM1RuUnotMmJpa1lva0VxTmRNNjlnQ1R3ZEVxaw?oc=5",
+  "published": "2026-12-15T15:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
  },
  {
   "source": "CNBC-TV18",
@@ -379,16 +375,26 @@
  {
   "source": "CNBC-TV18",
   "kind": "news",
+  "title": "IZMO Ltd. Share Price Today - IZMO Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaZnNOUXU1T1gxczRFVVRHT0VtWjJuVGlsdGpsSkhQMGJjb184MzNoYzR4UXdCMlFHRWxOMlZBYUNCRExINWY4STZfM2xra2RublgwQmhSMEhJVzhmbURPeXNoMTJDZE1iRkxYN1lxNTlsaXNk?oc=5",
+  "published": "2026-12-15T15:50+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
   "title": "Sensex, Nifty end lower on weekly expiry: Trade deal boosts auto, textile and jewellery stocks",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUliNzRnZllCUFp2M2s4cVdZVmlKMFBDR1gtVmNlLWlhbkhhRGdzRU5zNlJEWFZjdjB1Nk5WU2pCNV96eDNiTDNaSTFYUGxnaHNVY1NLSGpSc2VkMm9EY0lIS1RfVUZxZnlYUGU4cHcyTWFOYTA4U3RqT0Rib25sLTBvQ2VKRjV6MHRIZzVRUUl2blB0bVBXYnVKUDJRX3hEZ0k1LXNod2lkRExXTTlwMFg0SHFjWUtqeEFRc1Nha0ZMbVcxS2owYV9jbzZDUzJYdFHSAdcBQVVfeXFMT09zVGx6NWwxckJqeEx5MjJYTk0wUmtfQUU3SW4yU0N5ODR5WTJiaDFRbXoyell2NXM1cDRTMERiSjFyS3dCTDY3NmpQaHJPSFNLaEV2NFdUS21pcGR1T0ZZSkxZa0RXdHRsQzVrQkxvUGFYT0gtYnlaRl9IcXdSRkYwb0piX3NIYUthR2ZEOVFaT3N2alZpR2tITmNyTktpcjh6SWlpQ3k3d3RuSERXSnlxemVJelBLMzlQOGZoZW5sSGl3c0tKdVBFWmRXOHg3ZTh3RUg0X1k?oc=5",
   "published": "2026-12-15T15:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 3
  },
  {
   "source": "Zee Business",
-  "kind": "watch",
+  "kind": "news",
   "title": "BDL, BEL, Bharag Forge Among Defence Stocks To Watch: IAF plans Rs 9,000 crore indigenous weapons procurement",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSm81TkJ3bHFBVUhBaTBvQ1NZVWFQOERMZVhOSGtvVEVYd2x1TEN5RGNNVkhLNVkxQWVISzdUdUFWTnFxaGVvMkFkNFU5andvZ0poQ1k4T1J3V2Q4WGJ4TDVhdjg0Z3FPal9qczZqUkZGTHA1dEEzeUpHTk9lMzlWOHZLalhGcDhWSHhCLTR0WXozbEFYSF95WHpWVl9vLUJWQTF0dmxpRTdpSGh2N3RCaWNpOU9rUFBQcnR0VHQ5M0JnVWRHcHdOeHRmbE1fdXlYYzhVQURQUVEyVzIzTm5sUmtrMjZMYzQ?oc=5",
   "published": "2026-12-15T15:47+05:30",
@@ -403,7 +409,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -413,7 +419,17 @@
   "published": "2026-12-15T15:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 52
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Swastika Infra Ltd. Share Price Today - Swastika Infra Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzVxcVFDZHF0bjd0UmRXQnpwSlpEUkpZYUJNWjBCZVdvR1hqM1JTQkhvYzZqUEtqYzIta1g5Q2owY1RSblNxV2x3TUhObWNsWXNLd2hYdXRETUFNWHR6d1k1OElKdmR3MGJ3V0R0NFctZnB6ZFFndHU5RnNjUHl4TFZ6bw?oc=5",
+  "published": "2026-12-15T15:41+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 56
  },
  {
   "source": "CNBC-TV18",
@@ -421,12 +437,7 @@
   "title": "Tieramet Ltd. Share Price Today - Tieramet Ltd. Stock Price Live NSE/BSE",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kX2ZSd2RwREhjQ21mQ2ZMUEJMSFZuVnhtdGF4TGRjYncxSlQwbVhqMkxkR2RHdFktb2tSNjFKc3ozbW8xa0RSajl4RDNENVo2NDFwNUJTdFBNWlZ2YWxNTEpSNW1ENjFNYlQwSGk1QW9ySzN0eC1IMk1YZw?oc=5",
   "published": "2026-12-15T15:29+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 15
  },
@@ -446,34 +457,74 @@
   "rank": 73
  },
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Acme India Industries Ltd. Share Price Today - Acme India Industries Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVk5Mjg0QzNUR2tlYmhVU3dDRkNYdWkyREVudGFBaDh3NDR2WUthUG1pOXZVa1hnQVhGeFFoUllzQnJKdVMwVE03SGhYLTRnSVdEODF2dXJQa0c3eE5oOW1wSGN2QzNFNW1uWGZscC1XeWxub1ZaVk5aT2x4WFMyRURPQl9IWURSTTVQUA?oc=5",
+  "published": "2026-12-15T15:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 83
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHRSOUxIZThmcEVscUNkU09qVXlJYk1kQUdkNGpUUHRPaVdob0U5QXc0TVEyRXRYaFltTl9QVm5MNGtuaDN0M1JsTllYOVBpNnNLRDJ4SDRxVzdyR0ZQYUkxS1FxUTVsUVJ3dmhUcU80QWNHTGx5X2s3aWlwelg5dA?oc=5",
+  "published": "2026-12-15T15:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "SBI Nifty 10 yr",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTy15WXlpSDEyMnVBbTFSN0pzTHBVNC1mQWdjQkdiMjJtZjVuMmM3MnhXSm5GZF83czl4N0hRM2trUUJ2WDQzeDN4V0FsVGZmRUlVMTVOV1gwdGZ5bE5sNW1JS0lrLWlxX1pfQzBjbHNfZFNWV3cwVGpnUGw5MUJqVVRTNEdlWkNzelBXYVZOQ3o2UWEzZVFvWkNEMVZ0ZmxjMHJNZkpB?oc=5",
+  "published": "2026-12-15T15:21+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 3
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Exim Routes | AGM/EGM > Miscellaneous > Meetings of Exim Routes - BSE: , NSE: EXIMROUTES",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UZXc5OXBJWE83aUx0OXppVE82THI5bDIxV1ZMMFI5d2p3MFF3OEN3c05INVJIR2hsc3owSlhmeFhfMGFYWjVpZDlTZXNRUXo4YUhfaE5tRXhyU0FNWmNvMXZ0SXdpVTBNTzEyendPWVFsZkZC?oc=5",
   "published": "2026-12-15T15:11+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 49
  },
  {
-  "source": "Zee Business",
+  "source": "CNBC-TV18",
   "kind": "news",
-  "title": "TVS Motor enters IPL business with Rs 500 crore investment in RCB",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOEl3UDA2TVJLcUZPcnBfcWxKMHhJUjJveTA0NS00T1Q1UVhXcU5COTJVVDdLdmpQdGJhdVExbjVaMW9ZTXVoNnVqVjVud3dXSXVzeUhkdHdueUZhdGxyOVd3a0sxcVMxYUl0dlo1amZrZzh4Q1c1cWlTdzMxVEtIdWw0TmhGWW5tV0R6dXpub2hyZnJIVjhIeENIN0RGREJzM1ZnWXJqc0w5SVctandV?oc=5",
-  "published": "2026-12-15T15:10+05:30",
+  "title": "Roopa Screen Ltd. Share Price Today - Roopa Screen Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTUhOQkRLOE5tSk41RlZPOEFnQzdxWkRfZ1dUbFVBLWFIblFSNXp2aVhZcklvb2kzSU9hdFZXendKMUpWTmFGc0U1a01aa0ttWjJaVmFBOWNkYXJMVm54d2xYRmZsSFlJcFhQYU11OGVDN0ViSzBDaDFPSkNFU1JGOQ?oc=5",
+  "published": "2026-12-15T14:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 85
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "L&T Technology Services bags five-year $50 million cybersecurity contract",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRjczYmRLd2d3NDZBRHdhd2loWUFGVHFlcDFzbEU5MXhZV1Y4cHdEQ0tsQnVoTFVlTTUzUFRnb25PSGNSZkNSZ0ttclY2T2dqdXBVd0lNYTZFb1ZGdjlaZmQ0MFNyZ01ISmdfRnR2cy13TEVMdXNxUmgycjVZWmZralBDcmJ6UGlIM1FhV19KVTd2dmxoU1dpQ1h3ajE2RTRpQU85NV9ZMFBka1VVMUwxbndfanJTaURfc3I2btIBwgFBVV95cUxPYlJYQnRxakpkT3RBcFp6bnU2TUJNNmxJUVRUWjhNRVV2ZENkdUxHTmotbHdCc2NURms5cm5TV1lCY0tOUi1WaThWVE5KVXZMN3ZieW04NWpPUm50UVRNVWRMWlRVRVJlMDIxbGZ2UVcxWHJnWHd6bHFEWE4zVjRTeERONWUzR0Z4VWQ3RGhodTZBczRtcWZyUUQyWHJaZllMZEtoSDdocF95b3czemdyTUJtZUVfZTlpSzYzOEh3WnVaZw?oc=5",
+  "published": "2026-12-15T14:37+05:30",
   "fno": [
    {
-    "symbol": "TVSMOTOR",
-    "name": "Tvs Motor Company  Ltd"
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 30
  },
  {
   "source": "CNBC-TV18",
@@ -481,12 +532,7 @@
   "title": "Singlon Ltd. Share Price Today - Singlon Ltd. Stock Price Live NSE/BSE",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByN3J4TG0yQmpJcWV6TjFOVjc1UEVqYmwyZDRsODNYQWpYNVVUTTdnRVloU2dnQ3FaOV9IN2NkRXhZSEpndTlOM0JXRTZoWEhKRzYyNE1rdE9XeUQzYWQzQjlObFZqRXlWNXBSUWFadzRXdldPRTE5NmxR?oc=5",
   "published": "2026-12-15T14:32+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 14
  },
@@ -508,6 +554,16 @@
  {
   "source": "CNBC-TV18",
   "kind": "news",
+  "title": "Himalayan Solar Ltd. Share Price Today - Himalayan Solar Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYlo1VE1ER3BfZWFtaGVYSl9UUlA4RWg3Y0hOcEcwMWJBN2J4bUdIbW9QcEpGZE5Ham44V3hzWXJPaG55ZmtLY1BWN3RxQS1QTGZTVFgyRnc4ZVJJZTd0MWhybVZnNDFKc0RSRHE1ZVlPc25YUXZsOTQxNFByc19XbjhGVVM?oc=5",
+  "published": "2026-12-15T14:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 69
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
   "title": "SBI hikes MCLR by up to 15 basis points across tenures: Will your home loan EMI rise",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkQtSG9SamhDRUdhLUNNai1xMFB4WVpQVHJ1cENYNEg3Z1dfdVVvYmNPWUEyRnRXbFdQLXBWMmpHYlV0d3B4UTJiRFM0Snl5VGozUGxPUVFsZmVmVTRFRkxLMmVSVDVtSTdCcFpCb2tNZDFsLVlnOVFtNDJMZWtYbDVDZ0hXTGQ1Y1BacTRBYnMtdGU3cy00UmhBX0czS213WV9STHJaUDNoNFQ0NkpPNnpuSdIBuAFBVV95cUxNMElYOEFKTjVrZlZLSl9JeE93Ny1FSW1aeGxvRl90OThqaGs3RlctYU0xRWk3WXJFZ3pVZ0lkZHhGQ1NzXzJqR2pYWXdIXzdsSnZaY0pIUDJmLVRHX3FGU2dST3BsYzFDRVpqbVU5M1F2OTFwckFRbHhpSDNiVndHMXNwOVpDZjdhSFBEOE1OaGQ0MzNqQkF5X2xhT3FYRXAyRVE1RG5ocy1lNE1FU0dWYzA1c0Z1OVZt?oc=5",
   "published": "2026-12-15T14:15+05:30",
@@ -521,6 +577,21 @@
   "rank": 73
  },
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "UltraTech Cement's big FY31 target: Should you add the stock to your portfolio?",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWROeXhjNHM0V3JOc0FfSjRPQ2J5elNBODRaQndRdjFjWi04bmpJRmljbGhWS0ZoN1VBdFpfM1JKOW9mYzZXMEd3b29HSXhPZER1bVJjb0NMQnVjZnNyS1I0aktBNWxhdkFlMVppWi1vOUg4Wkp3Q2FZNlNtTzVXLVMxVXJsVExpWnJRTklyT19wa2pFZmU0SktMS2NSeW5MMkhBejJVSmJMd2txMkVwQVRYQTRyV2hVcDd6YkUxd3c?oc=5",
+  "published": "2026-12-15T14:05+05:30",
+  "fno": [
+   {
+    "symbol": "ULTRACEMCO",
+    "name": "Ultratech Cement Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 62
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Indian Bank launches two special FD schemes with rates of up to 7.75%",
@@ -530,6 +601,21 @@
    {
     "symbol": "INDIANB",
     "name": "Indian Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 80
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "GAIL shares plunge 6.5% as JPMorgan downgrades stock to Neutral; ICICI Securities retains Buy",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTlgzQWdPcUhvRlJ6RW0wZnVYbTdpNldXRkFZZEJUQjU4WEY5MV9zbnVSTll2THExT1k2YUhqM3ItNGdJMi1lckF4cG5WV2VtWmZCRENiWmJxWl8tejBjLTZleERmMnJBcGZvTnU1ZWpUT3g4Tm9WZjhJNjRyTTNpM1FsS2ZjTWNRcmprb1VTblRZRDFtbzNuVU5xRWVKZjZ4akZUMVdxNnlLNjNRamkyeW1UbjVKSXhaaUxHRXpUUnJmTWk4RGczLU9kdXRrZGpoSDNOWk01U2c4TzZoTk5tVENNcmlKR2tRTXV1V9IB8gFBVV95cUxNWlhELUQydk5wcVdJSE8zSlBwbFhGV0NiSWJ0cHc4bC0xay1odDFFb0pXYXFCNU1SdGlfelZ2Sk1tRXhVbTJGOEtzRWRhXzNyd24tY0dQTnhLVGpRYmU5bEQyLUJpRmMzbmRMZlVLMS1EZkpVNlJ3bEhYeklWbG1HOFVDQ2pROWdIa2hNN0Jabkk2UGhONm9YR0ptSTJEb05sVDNHUXVEcll2c3RrRjdIdG1ka0dVbU0xMVdicE1OZ3hqS2N1WENOSjdyRUZKOFhoY3ZWZlRHYzhaWUhpVGd5blkxQml3YUNnN1NZLVJMTzdCUQ?oc=5",
+  "published": "2026-12-15T13:54+05:30",
+  "fno": [
+   {
+    "symbol": "GAIL",
+    "name": "Gail (India) Ltd"
    }
   ],
   "read_body": false,
@@ -551,12 +637,7 @@
   "title": "Bajaj Electric Share Price, Bajaj Electric Stock Price, Bajaj Electricals Ltd. Stock Price, Share Price, Live BSE/NSE, Bajaj Electricals Ltd. Bids Offers. Buy/Sell Bajaj Electricals Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUd6WmprRVZMVzVDSDdPMUg1a3o4MkZsb1R6MmxoRVRZTGJVRzRHSFUzNldiWDNwby1ObWlZX1ptdXpvSFVJUUdtSXltUmZJT3JHaU1yc3dEM01XYjZEWXZHV1hEamc4eVJOZ09sc0tqek01UnFOSVU3aU56eUFneWZMeDI0dFllb1Jaa0Y2NUdsN2hX?oc=5",
   "published": "2026-12-15T13:43+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 97
  },
@@ -568,7 +649,204 @@
   "published": "2026-12-15T13:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 38
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "watch",
+  "title": "Stocks to Watch for December 16: Maruti Suzuki, Groww, Grasim Industries, Craftsman Automation and more",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNnlOSWxSbEhFUjA4RC1PcDZOV2g5d3BKRXUtR2lkWTRfZ2d1MWpKXy00ckhzZFhoRXNCajdPZ3ItSURfM3J5QnJDS1lzT3dkQ181eU5rbEZDaWwyT0FpVkZES19Ia21nTkEzNHp6QUFsWVFmWi1rVG1UZ1F4bGl1ejhKZnRjWlpQTnpVMHdyTW1qbl9QYjBlLVVoQWZhMGlVVUtlZG1sMDV5Wmh6eW51SXJ5cFlmSlF6azg1SnpMVG5EWE85RUJDWkY5THpoRDhJZEJBOTU1ZUdiYU9Ib0HSAeMBQVVfeXFMT0tGNHYtejZjSDB2dlRFM0JaNGhib29YM1dRTWJoMUlwM0xvMFZyUmxQNUp5eVBDRkY2cERQVEYzMTRIMFZXTGpLZHpmMTFPWnBtbVF6SFBuWWtHTkRFeGpQNXdmQkJrVVA0VkJOaXVxVkNlNklCWU5mTFRDZ0dQYlNzVGhHcU53alFJZ3lJeE9QSlRsOEhpbnVLbHdCRmY3Q3A3RWR4Uld2OXFjNXBMSl95OWwtTklLcERueEE3RFBVR0NPb1dEWTFEZnR0cGxCYTNtMFVmUWVpT21VWk04STV3cVk?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "TVS Motor enters IPL business with Rs 500 crore investment in RCB",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HeGpOamJ5R0ZYS1FhOXdhY200dXBtVXNSb0dqZndxRm5ldDVWOVUxNUNseDE4bzVpdVJVcEZ6YlRGRURWdjVob2g3NTF5RkRzY3lwcEsxQXFJRE50RXc?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "TVSMOTOR",
+    "name": "Tvs Motor Company  Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 55
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "JPMorgan sees Nifty at 29,000 by FY27-end as earnings growth, foreign inflows support markets",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWRDY3pwekZSMl82Z19kYUFuWEJkbl90SjQ2Yk0yWE9HSTFzbDNXRzhwZjNpMkNSV0VFVGtkb3VPRlljdjJSMWlFa2JRcjd3VzkwN3FHc1BaejgwdThKam9UbWI1MTJrbUNvQUdzOVdSUzlJRzZYd0hLSlRhenU2Vnc0UlhXY2k0eWtkR1F6S1U4VUM0M3RodlktMTktLVExREpBOWxsTlFsYndIdllfdmJHRVZOYnV3TmxpWjJrRmnSAcYBQVVfeXFMT3l5cG5BYW81RnktOTA1cXdFOW5nUDVEaGxQdnBxSTRreUZreDM1QUdjejJTV2Y0Y2FRRUY2dlYtTTR4bG5LdTZYejRYbUVaOFNfMF9XNG8zMnJLVTdscHc0UUN3M2tSd0dDMDhtNkxFMmFOQjg5dEkyQ0UwRFRaYW1vRXVMVEFLcjRZSW9uVGhjVHlWUUx6dVV2eGJqMVdoWGFwWFZLSFhIZFpNanpkQXBLOVgydzBnSHdqamlENm9kUGludkp3?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 10
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "watch",
+  "title": "Stocks to Watch Today: GMR Airports, Petronet LNG, Powerica, Mehta Hitech, Milestone Gears, Apollo...",
+  "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVlNWN3NnVXkyNm1QTHl4VmZJN0NpQ1AwWkZTMnhzWDk4T2N5WlctZXdXY3U0enNMdTlJbGJMcVVhLVhaNVlCS3JsaThTYjRqRmplWHZPdl9aTnY3WkluakdOMG13WnhEbjN3U2NXT21LNVBDWEpLaE5BTkdyZzIteG9LVTNVV0ZpMUV5MXFtR1JYWlZFaTF0dkVjYXA1dWpDTy1Ud2haQ1hNVFlVTnFDa0pPWXRqQ0JQQUFNcURRQ0hzdk80V1AzSE9Sb0JiUXBuREUtdkVZcVdzOFBnNW9uU1NhMVc5bFpxX1Q1NTVUektIMnNQSVdRN0xGSG5KTWY5V2ExSmNLWUFLczFGM1NxdkIxdjd2dXpZTWRWY2NjZkd6ODJXYmpVU0V4dzRiNzBtTVZNQTRQV3lQM3RSM29JM9IBxgJBVV95cUxNRnhGTkNYdGljUWhBMUJaU2ZROEhCand6MzIwMTR0TVNiUG5LQXJsSGlmbHUxRzFWdmFnWnpjUzl2VzN5cnBUTDB4eGtINnlfQmx5ZjN6d0gyZTVRbnZ6LWdTaWM0WUo0SkNWcnZSTmoyZmZudXM0b2FvbTdPdmtnS0N2WVlZYmhZcDVYLXVweXN6WTY4VlRrbk9xTXpQbTUwbUJoVGhDc21vSERSeHRBeGxQcVFtMFJoWlNWRjU2VDVFWGFMZ1dpUi1LR083aXVKR1gwbnNta2NpRmpDc2tqbDE1eE5RTGU2RTNCM1F4cEVwY1J5bU05ejZDR1hlVFoteEVrOUZzandBVVhKMXc4TXBqM0ltQ3Bvc29xWTZoSXhyZEZXMXNkMkFuZk52YzlvczRlbld1akVVWElTcDR4dUxUTDRjdw?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "GMRAIRPORT",
+    "name": "Gmr Airports Limited"
+   },
+   {
+    "symbol": "PETRONET",
+    "name": "Petronet Lng Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Jefferies Rejigs Portfolio: Turns Underweight On IT, Adds LG Electronics, Emmvee; Ups Bets On Kotak, Axis Bank, TVS, M&M",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS25ZalJRT1JMSDhFYVVMbnk1dUU3TEJhczIycEU1Uy1HdTNNVUVtZXNGUFlvTDR0RnJRbmhFR3dKeVA2N2dvY0NiWjk5cXhUSnFlb042d3FQS3kzNEFzMmhINFdRN0VjTG1VbEpZZjh6bC1MOHNVTE1FSjFRTC1zWDJCUlQxdkdyMWpwclV3U1dvRGtXOGVYaXR3bGtJZ2FsNlEweTI0dzFfdlViOGk1dzBOZTAxQnRpd2VyU29SQlRaTFB3cHVQcGNxZUpieE5XZl90eTh2U0d5elhvUThZeC1EekZrd3A3aElWM0530gH2AUFVX3lxTFBFeFFKUENlQmx6cWxuQklJSDJoR3hpSy1Qc2VjQ0QzM1BSNUk5VGk5MEFDY3FyLUFWdkVxTkhYaGQxV3A2TlM4RE51NTdHYVJvY3RydG01ejdPNVFkaUFrbV9mcnVBVlUwMGNvQTd1cHpoWnBYZldMblhDUVM4cHlmUVc5YllfWWFUWFh2TjJsNkRWS1lXNkRxNExHSnpOWkpiaW1Ma2tSUFVWWGNrVXVvOFR4RVhMRzlyMERvLWtxT3NsZlVOMEJpRXl6YmlrY2EteEFOSEFhUzNFQVd0WE9yZnNuXzJTZU5kQzg1LW1rWVdKMy03QQ?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd"
+   },
+   {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 22
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "GAIL Shares Rally 43%, But JPMorgan Downgrades To Neutral On March Quarter Margin Risk",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxObEVjMEVJVV9mN0hVYnFEUDBHRk9UMjU0a1BhOW9OcFYzZVZEeGFZX0QwYlU0YS02SDh5ZUtzYjBkLUx6a19STmZJQ1JWaS14bVF1aXVCTTRXRzBYSU9VSl92aTN1SHZCOTBWb3BicTZySmpwODh3SkNZbnRLV2Z6T3pjOV91YWdsbUtsZlhaY3pWWk1sdEEtVXMxMWZOWTJnNTI0c1BnTWc2NEJIVkRCSTdzM1V5eUc0eVFMOU1JUXAwRnF1VVJlMkV5SmM4dVZhZ1J5c1otQUdKRWJhV3lEMm9jRkM0LTNFUzFXajVRYTFIeXF1QzBUMWJTR2hNNllDcl8yMC1YZzFDTmZQVUZIV0MzS2J5Qkc4aFdJTHV3TdIBpwJBVV95cUxNcHRMakF2RVR0VU9VR0RPOVlqZmlWV01ITkpwMFlQYzdPMjhKQ1VwWk1EVkdtX2VrNHVoeWstcnlqNFlwMEw1T0ZkYlZCQThTUkZwaEZXYVlybUV5ZWJGQmMzaXBoWEExZjV6ek5Rc2ZDQ1lTMXVrbEVucXFvdDFkN1ZMdVVQLV8tRmFGV2Z3ajBCbmo5anFMcjhiYUZ5NkgzWFNqSUk0amdLNE9FUGNqYnl2anRBVS1DUGl6MnJKbnN0Y0MwUnY3bHdWNTRhSVZhQlUzODhPbndoa3B3M1dseFRIbXFOSHFfOWJScklYcmpibFNLRVNTOHVSWVpKWmtHc2JjSktnSHFPVHFJVXhJTWVFcGxkQVJ1OVZTakFhSE9tNm1kUTk0?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "GAIL",
+    "name": "Gail (India) Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 58
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "HEG Ltd | AGM/EGM > null > Meetings of HEG Ltd - BSE: 544896, NSE: null",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93STZjbW1ZbnoyZDhvTm1zOFBoeHh0RUVpZUJiaWwycXAwc1EtNnBfQURIRTRic0t4eGc3UDNCa3Z2ZEFCN204WjZiQjh0bmc2T2l3ak1xRGdaQzJaRjlkZl83TWhxWTlDdmJJZWJB?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "APPL Containers Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelpJNHNva0hvVF9xWi1RaG1peGlMc0JhZUNWWmhCakZibGFZTC1tQjA0ejRKT3RpUVpFeXZ0V1Q2aXAtWE5wNkJxLTlFV2M1cGdqRVFyYTdLOHRIU1I1V3dnenZRY2VwMXJaM1IzcmNFSTFvM3JPUUEyWDgtNE5xMUlFR0szR3BHOUltazUtU18yUUtpSnMzYUdB?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 18
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Trading Plan: Can Nifty 50 reclaim November swing high, Bank Nifty surpass 65,000 post US-India interim...",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaEtoQzViWDZIRVg3QzRjanp6QlJ1MnJDSjlPTmxTS1YtN0hYRnBPeEpxRkNBdnN1TFgtTUF3OFNSbkhtWEVBUHhJa0NyeWlLZVEzNnpsZEhBaGZ5LXJvdkFwbjZWYUE5dktoa196cUdEa1BDaG5QakJtTk9HVmNNVm9vOVFlUFc3SWlkWUZIWDAxSWlhTHdDRmFaTnhieXhiSm9ZSEY1bkVSNVVzc3dQZDJ1X3l1TV82clg0Mk5jMlJJSUpsUGdlVmV2bXVTbWJaOVZmUDVydEVsR3pjdGdGQUM2bDk2MEo3alkyYmgwaEg3M2Y0dmNDeFpxd1ZHWGJpME5ORjd4NmvSAY4CQVVfeXFMTWdPcjEzRUlUck13SVlnY1VCS3FYWnAzN0pfcmdPaUFMOUZXYjJTWXJXcXU3MkE1d0lqemVmQmxUbXdlVXJfVUFTZFZnM1ZMeW5yajNhWHJid3I2SFBFLTNZN29MZmtOOWFBY084QVhBZHVPQllDU295N2hnZGR4WUNCVHNMQ19uZXE2QzFaN1R3VjdpU1ZOcDlfbl9RUU84TGdMUUZJVE5xbGJnaTZkbXF3YmNGTU5WM2FOSTRLM3BGMHZMbVBlbms2c0FLNENVdUcxUk5veGFRSnhvallYMzRyM1JTeUN3UThYbTVpTEc0eTdxbkdnZmwzc3c2UWI4dXBzQUZEXzJpa18xWXVR?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 48
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma,...",
+  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNGhjelByYTBoaHROblhVc3FzMzZnOFVfdWQ2bXRGcU01WmlQcGZTYmtmdFJqbi05RFNuNk9jS0ZQSzNaaXloeW1VN3RiX0l5eHRXY3ZEdnF5MS04ZWdvMmYtbnJyYXlJWlY5NVd4Q0REazE1UklOXzFzQlFMVG9PckNmQ2kxdnlBajgxcDFRUWpIbkZqaDU1WmdXclh0NHJDZlR0NlFkenNDT0lNWV84aTgzMEU5Q3FqdUQ1U1Jrd281ZHUwN1J6cUVoU2xHN0lTaTlteXNWSENJSHp6Y081MFRveWRjOTgxUnVXQXBmT0lMcWFBVW1JMXE3a21OMlc0eWgzZzgzQjJ0SmtUUjQ0QUJabjlJNUdRdGVr0gGgAkFVX3lxTE9FbXlNbkhsNUFiVHNPb1REc084em5VQnl2dDJUci1MdEprUjlPSnBUMGVzUU9ZRUg1bWowemFXalU1TVdxN01YdlNyUVRqZ1FPX0NSamtUc0R1T2pNOXl1WWVyZkwzNE41YS1uWWlKMllpdzkzVk9udGFxQm1PdmtNQWhlU3k3NnR0Z3ZGZW1MbTQ5enVBSTMzdXpoLWQ1Rzl3UVprN3A4dkZBWmx0dTQ5eGpxWVJYM0NLdnBqWWRnQ2NnUVhvU3BXenNLY0h4YjU5NWpRSlFZQXJKLWJVa0J0cVd3QW9jWVBGUzZOVUNlSEg4MzlwUXA1aDJYdV9PRXY3VUtrWUVsOHk1U3RBd0VEVHo2dHZNeS1rN3M2dVBIbw?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "HDFCAMC",
+    "name": "Hdfc Amc Limited"
+   },
+   {
+    "symbol": "KFINTECH",
+    "name": "Kfin Technologies Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 72
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Siemens Ltd",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUUl3Vl9HdXBHSGpHQlVkTDRMVThoZVpaVmo0VDZOR0dxaXNkNDFIbkwwaUhGR2VueWduOHNGTXRvMXhuUG1iWWN4cTRtT3A5RVFwa3haVzQ1Y2huSy1VRGRRaGlaVHBFRzBldjRoQjQ1eEtCOHc?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "SIEMENS",
+    "name": "Siemens Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 64
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "InCred Holdings lists flat on BSE, NSE; what should investors do?",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tN1pZZDJpNEk2cEtRUmRTSnZuYl9ZcDNJR1EyeGxTT1VRa0tldjgyZThsOHpCWTV4X3V2NHl5WEFYYVg1R1RKZFZMZTQxLWZMYVZOM0NPcjc?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 85
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "HINDUNILVR",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTlsQ0c0WERhVFp1c3UtUWprVTZPSURkXzB2Qm42YV9iOHlpSGZqbFZJVjlGbXozMmJ0M1d5Qk9hNi1ZOXdnUVJKZktYSjFxTmNTTFRocDBXYmt0a3NWcW5Rdnd2UkEyZ3Yzblh0RTh5VGVwSG4xVmQ0am9vVkhtOURSMVlKczk0?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 86
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "TITAN",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FRWhCcmMzd3EtWFpkR2tRYU9HYXRtZkMyTEIyYXd0OW94ZU9SY1RVX0dNVzBPSmcwdzJ6dEt0WGFwZGRHeGNBdExGT1VraE16UDdzZDJpWGJCUVMtLVhpNVNIc1RYWExBdkVhQy1XN0ZoZUtOeC14Q1R0TQ?oc=5",
+  "published": "2026-12-15T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "TITAN",
+    "name": "Titan Company Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 87
  },
  {
   "source": "Moneycontrol",
@@ -576,12 +854,7 @@
   "title": "Brigade Ent Share Price, Brigade Ent Stock Price, Brigade Enterprises Ltd. Stock Price, Share Price, Live BSE/NSE, Brigade Enterprises Ltd. Bids Offers. Buy/Sell Brigade Enterprises Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEdZbkl3dVBqMVc3MGJLSXh5Y2dibDZZMEZmdi1TR0V1bnBEQWJBLXRXMzhjN3M0NjBELWQ4ZFZvV1pvemZMcDI0b2p3THgycTdkd3FJN1FGNm8tOXc3MXIwREs0Z3h4Q2xXUExjaVR5WnM0RDZOVVVvN1A0VnNnOUZMUTA1Wnhwa0FNeGpDNVNYY0pUWktzbVJJT0hRNmNSdk5td2ZhMlAxVno4bXk0?oc=5",
   "published": "2026-12-15T13:15+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 87
  },
@@ -606,14 +879,24 @@
   "title": "Thomas Cook Share Price, Thomas Cook Stock Price, Thomas Cook (India) Ltd. Stock Price, Share Price, Live BSE/NSE, Thomas Cook (India) Ltd. Bids Offers. Buy/Sell Thomas Cook (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Q",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm5Cc0JlLXJVN0JtaWNGTnROdDg5Yi1UN3RTSmxYRVpsQ3FFNms1WThoblNxVnEwel9ydWlYZDZ2NXlHdXZSOFRaRy1ROWpHcTJqN2RHQTl6QXpDaFVGakFmQXJOWEFCRGYtb1g5S09SSlNXMHV5Y0xwZzJ4a0ljRllBd0pkU1cybXRtMg?oc=5",
   "published": "2026-12-15T13:10+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 23
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "LIC MF Nifty Midcap 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE5hRWJ3a2xmRHNmOGhKX3E4U3hRY1M4UWgwZFEtVmNrNFktSWdEQm11SEljODN4ZTQtcmZnX3RSTF9laUJNMmhQWUJXbkIxNzFCUGl3NHVSUjNzWmRzQm5ReEFEOURaOHBsU0pfVnFWZ2VUdV9HdUVodzl4dVRBYkMzZzI?oc=5",
+  "published": "2026-12-15T12:28+05:30",
   "fno": [
    {
-    "symbol": "BSE",
-    "name": "Bse Limited"
+    "symbol": "LICI",
+    "name": "Life Insura Corp Of India"
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -658,42 +941,41 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 33
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Sensex Rejig: Shriram Finance To See Rs 1,900 Crore Buying, Trent Rs 1,000 Crore Selling. How To Trade?",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVJQQkt4SGtOM0s0TkFBTHZmcmVieWpJSG42LS0xb3RYOHN4Vmg2aFhnXzVfaXFkb2NNaFczc1VKYzNBaHE1V3hWU295UWpXckxDUzY4TEF0cDhCc283dUxjX0hfX05ZbmdCVVVkQzVKajRZRTcwVmEyeWtidDFjQVBsSENhdUdtdEk2Tl9qaEV0aXVLaFd1elREUWs5MnRSX3QzQXAtWDN4d2EtMTBlcGVfc1hYMHI3NThaSlVOWngwUWFkeUk3d2xtb2VuZktxR1RuYXlILWZtcGfSAeMBQVVfeXFMT3NXa3lwZ0tQeDJwQ2pLN2xGaG5rVjAwNGIydW1ELVZzLUhWVmpWalIzRXYwN0RXWGlHSGFqNTJSR3pZX3JxUDk5aUFnOENKSWxQRjFCNk9yam9JWTVfejl1Uk5hTE1ZcnhRZDU1YkFxekZ5bFNtSnhCNS1sTG1JQXprcl9qTTBoRWlBRlNVVjQ0RUpnaTZ2U1AxTGxoLV9VNFVwMVNrWEQ5WTc2bWxNbFN6alhXNDJwbEhLcEl2aTdpLWlhVWZEcnB0ampoSjBCeEpmREFKRFNQX2VDYmVnRll0bWc?oc=5",
+  "published": "2026-12-15T11:56+05:30",
+  "fno": [
+   {
+    "symbol": "SHRIRAMFIN",
+    "name": "Shriram Finance Limited"
+   },
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 89
  },
  {
   "source": "CNBC-TV18",
   "kind": "news",
-  "title": "JPMorgan sees Nifty at 29,000 by FY27-end as earnings growth, foreign inflows support markets",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWRDY3pwekZSMl82Z19kYUFuWEJkbl90SjQ2Yk0yWE9HSTFzbDNXRzhwZjNpMkNSV0VFVGtkb3VPRlljdjJSMWlFa2JRcjd3VzkwN3FHc1BaejgwdThKam9UbWI1MTJrbUNvQUdzOVdSUzlJRzZYd0hLSlRhenU2Vnc0UlhXY2k0eWtkR1F6S1U4VUM0M3RodlktMTktLVExREpBOWxsTlFsYndIdllfdmJHRVZOYnV3TmxpWjJrRmnSAcYBQVVfeXFMT3l5cG5BYW81RnktOTA1cXdFOW5nUDVEaGxQdnBxSTRreUZreDM1QUdjejJTV2Y0Y2FRRUY2dlYtTTR4bG5LdTZYejRYbUVaOFNfMF9XNG8zMnJLVTdscHc0UUN3M2tSd0dDMDhtNkxFMmFOQjg5dEkyQ0UwRFRaYW1vRXVMVEFLcjRZSW9uVGhjVHlWUUx6dVV2eGJqMVdoWGFwWFZLSFhIZFpNanpkQXBLOVgydzBnSHdqamlENm9kUGludkp3?oc=5",
-  "published": "2026-12-15T12:16+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 0
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "UltraTech Cement shares gain as Jefferies sees up to 18% upside on expansion plan; check price target",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOEtuUGRjRHE2eU9MQnFmaWFuWXZxNzV1MVZaQ2lsZXlIZFN3VG92RGhxdFZZZENKNlQ2Qi11blZfdzhsUUJ3d3pUSm1LeXg3QW9FOXRIdmt5RW9kblUtaFplSjZlcmJsY3UxSE1YZ3pFRVk0QWpzUDVVQ0psM3FfbGNIUE44TG9KOVNiemgxQU1TQ2hGODVtbGRvOVplWGVZY3lVaFBfRTFRVHZ1MGJ4ZmlFZWxqR3lpU25WaURaVUdYaXdTWE5VTlBCRG4wMm9kSHdkWTZnSHRRcUtnTVNvcjVLR2VvTWhFMzlyY3owTC1Ea3Z6cVpj0gH8AUFVX3lxTE5OcWgzaXdEUGZGMVVTUjd3YjV3UTNUOF9yR203YnRuY085aHNlMEFlQXhiWmRzOFYzRklMTWJXRWhtMG9sTlZuRlphUTVNaWNEc1VfT0o1ZVBrOXA5czBEYnJvcmN0aHRQeGdYUG1xQ18zQjlqanlhSGRlNlhiaWZIRDFXamxKY0Z1dWFYOC05UlU3UDZCalF0MkhIX2pDbnlNUDc0SVhuUVVZZUVpTDB0SVhmTTZId01KVjROOU5qZC1wUk91UGRJcWllbXl0WC15b0k4bktHZE9sa0FtdE1FRlhvci0zUW5WN2EzcU83eDVENE1lbFZBaUUwaw?oc=5",
-  "published": "2026-12-15T11:41+05:30",
+  "title": "Biocon sees better market access for biosimilars after US Senate move",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2tFeVFEZExiUjU0aHpycm82ei11LTRTRzFGRzRQUEc3QTJqbFEtVTNQTlRfS2tWTkVwOV9mN190NTRXSWNwRnRVUFhVTVZ6TGVrQ0ZNTkh3djh2WFZVWlMtWi1qemtvcG8xV1FfZXFRd3JkNWdBbUdEUldVbXYtTS1qVmJicjNhYllUVGdtRW1teE1ncVNUSlhNUTJVTVd0Wm80SFJsTmN6U0pnNWFpSkFzUnJfNHFTZXE3YVJlelZQUG1oUGszOGp2VE51QdIB0wFBVV95cUxOMllES1BHVTFYSEx0c1ZMQTE2WE9IMnRMalgzY0lDWk00WG1Ocmh2OS10bmhvY3VseHl4ejM2SjhpLWIxaUJBYnRReE0wSmJoaXo0Q3Z2dnVNcXRSbEMweHdtRnV0M21nUUlFZmltWnl4WVlJdEJUV01UUjVFbTE0LTFtS2c2VE5mcUQtTkJhell2d053N2tsMFFfU1E5ZEh1M3VWbzNSSTlTM2JvclJNeUk1NnBOWHBlZFlqNUpaQk5MUFFYeF8yZTgwVC1qbTAxQ1k0?oc=5",
+  "published": "2026-12-15T11:49+05:30",
   "fno": [
    {
-    "symbol": "ULTRACEMCO",
-    "name": "Ultratech Cement Limited"
+    "symbol": "BIOCON",
+    "name": "Biocon Limited."
    }
   ],
   "read_body": false,
-  "rank": 96
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex rises 500 pts from day\u2019s low, Nifty near 26,000: India-US trade deal among key factors behind...",
-  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRGNCSEdlZHFGLXBCQ2FlNEp4S3gxUHNkYTd5OGNsdW9JcVg4cU94eU1SMEdzUHQ5QnVqTkg0dVBzUXh0emNmMEVGSFJOeGtHNGRvYWtqLU00dndvNFNoNkFVVi1SYmVJdC1NYTQ4d2JwUE01WDNZQlByT0FFcl9rMWZQWnZzekJkdWxKNER3dFdnbVdHWGhoTEZrYTlEd3lFNjctU2phRVlTb2tQVWVSbkZyYUVxYnZUajFGbXFjUXpIOTRqTFBoNUZQMlVPWlMxaHNTSWdrakxVSkxFaEVsSlZ3WThyejdCQVRzemoxMERxMTJsa09tT3ktVW1hTkdxdWdiUjg2aUU0V3BDSDdkeURqTVpRd2vSAZwCQVVfeXFMUDN2Ujhob0F3Z2Y0Zm9vc0dBZXBzakFSdkZEcVVCbmM2al96SU9xUFAtVHp3WV9IWkoyenJuMkJvU3hPSjNkdjl3MnJWSVFzTF9XUElpRlNkM3I2X2c5NG1LcHQzcFg3WFF5MlNuSjQ0cjRRSXFmYVpzNGx2aVVzTk55ZlBMVm1DcF92cGp1Z0t6cUZ1dWdqM0JwUTZPekhnUllxZjR5TFJVZTh1SzB5REtOLTQtd2RER09HRWpNOTV2QXpaUFd6OTlGNUl1TlB1WUVtYS03VDl4dDhLOEM5cHoyaDV2RXpDeUhaNWhDbzZNMGZNYU5DdXRnYmp3dGp6V3BjNVc5ekZzS0pmVmRMcHo3MUg0Q0JFOVpnVDg?oc=5",
-  "published": "2026-12-15T11:36+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 0
+  "rank": 86
  },
  {
   "source": "CNBC-TV18",
@@ -701,12 +983,7 @@
   "title": "S P Apparels Ltd. Share Price Today - S P Apparels Ltd. Stock Price Live NSE/BSE",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbS1sbnJTUDFQeXZOeElVWDYzdnpMcmFHVTR5S282VHVTR1JJeS0wSW5MMG9aU0k0UlU3alNOWUFvajduUnM3ckw2YXdBRHN6YmFzRTZDdGdzbEF1WmJyclZxVkpxS1ZjUEkzV1A4MGNRcDFpajVHNUdJeThVeDk1dg?oc=5",
   "published": "2026-12-15T11:29+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
+  "fno": [],
   "read_body": false,
   "rank": 29
  },
@@ -726,119 +1003,14 @@
   "rank": 71
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Groww Nifty India Defence ETF",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2F1ajlPM2lMd2Vsck5zaEU0SmpUbEQ5ZV9ybHAzM1RfSU9sOWVjeEdrMUFzRVVDWFprenZta2tRclhwUmcwendUVWtGQ2I4V212ZXZzZW1tTGpZbFgtelVpX09NaERWY0k3ODQtbExTeEpkQXo0elo5LWpSdklyVWJOY0tQQnI4QVBPcHZCSmdzZmM?oc=5",
-  "published": "2026-12-15T10:54+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 48
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Petronet LNG shares fall 4% as QatarEnergy cuts contracted LNG supplies for 2027 by a third",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQVF2YmFtMWttSHRLdGJCbTdjVmtCaHRrRmNfVS03WEZDYUNGYWk2RHc3NzFQS2xKcFVPREFPX0pWMHRVSHNERldEVjctaWxXcThwSnFENFoxTXM2RGY3enRBWmdhclFFdy03cC00RjVFeks0OW1xZjNMZ0lfTW9USDI2TEhmZmVjNWRfcjZaUmRodkZvMjRScnpGWFFmWUdLWnJiZnVhZVZSREJ2QjVkaE43aE5KVF9LMFR4czNmQ2NRaVpWQnY1czE2Slo2OHQ2S0t5dW80NVlQTWFUXzVLRTVUYUhkSTdIU1lN0gHwAUFVX3lxTE9jc1pHeV9aWWp3Znc2S29rMXc2bmlnYWtXUUhmVTdTQzNHX0w4ZUJsc3lpTjFpUFlKU1dTY09GTGp1eENISF9mZ0VtajZFaUluTkFXVldGdEk0REZkY09nSU1GMGVpdmVJV2xOMHhDSjBVRGM4NXl3WkdwUGlPTVpmMEVPZjlrVFV5d1FRQ2M1STdSdlJPTmJYM0lIbmstRUdzaGtUb0EwQ1EtSmVvSUY4TmxqYjNVbmd3MHY2ZTg0UXRTMzl3WnNIb18xbTBjMlBQVnJWSTRrQkJoYkRUX2puQUJVOElDM1UwRlBPRkdJbw?oc=5",
-  "published": "2026-12-15T10:31+05:30",
-  "fno": [
-   {
-    "symbol": "PETRONET",
-    "name": "Petronet Lng Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 91
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Lalbaba Engineering IPO allotment today; check status on BSE, NSE and registrar",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeWE4OXkzQ3FPWEwtMXM4akQyZWJxZ1drMV9QZmxwQ2c1Z0psal9GenV4Q0RqNGhwTVhTUDk5aFY3WlpTSkgzYmVXNElnYUJGMnFlQ2otdGNodkRHSm9jTFhMdlhvUW1MRlRqbEQzVElobEtuSnJKOUIyS1Fjd2FSSXhsWDVwcmFZemZqN0hEOGhLOGdIaXEzUnpQLWpiVDdDLXVmcnNmY05DZncxRnlOUG1fZkN1OVlMV3F0akxTMVFMenRnckdiYmRNN2hoYXU0cjhrQtIB2gFBVV95cUxQWVhOTzE3Q0lYdTg1Z2ZsZjZpclVjaURrRFJrMlR2bnR1OTh3bVc0WDczajJEYXd5b1d2emtQQUFMOWFQMElHY2xtZ2N5d19CY2FaYzVFSGlLdjU4VktadVNqdi1ZVFlSSWJLUV94MXF3TTBvOVBtWFEzU21mQVBuZzd4WmhPTFZiZGdYN1pqNXM0SXBQaHR5Qml3SUFBVElmQlBZZXB6ZlZCVXREcE9jLXpMUnVNTWlkbHVNNkU5TVNwWnp5VGYtQmt0UkUyeDk3WDJuS0ZUd2JLZw?oc=5",
-  "published": "2026-12-15T10:28+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 17
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Cupid shares fall 6%, extend three-day fall to 13%, ahead of F&O inclusion from Dec 30",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaTJTWllUTmk0TklqUzN5NkVwM1N5di10bjdBZUNjMG1tQ2lpWXB3Q2Q2eTAzTXdCdlJQU1R1cGt0Q3ZpbzhsUlNVTnFNVVFQclFWWE9pbUUzbzZOVXllX0VmSlM2YjlIUXN5a21KVC0xZDRaM3FmLURFWmh6aW9adXBqeWdjZDhZSnBLeUlxOWU2U3pUeHd2aGZpWTBIc1Ytcl9IbUkxVGVMZWI5MFVXUzl1RGVscnBFQmY4SzZmTXE5MlNqbUEtNU5oNHlCSXJodzY2UlM4YjlOQ25pdzJnedIB5gFBVV95cUxNLW80RW03bXRBS1pwel9qQnhoTjIzU1d1d1FzWVRKTXBPSmcxWWRGaEtuNVJWTTYtZUlvY24zSE1FSzI2OU5vemstSTVuTW5RZ1I2a0VELWNUTTF1cWVXV3pEeGg3aGFldDVDSlZXd2lTWGZ0LUM0SWRhLXZXZzMtcUhEdE50SGlFR2dCVnpOVGRuN2loN2JfcHhIQkMxanc4QmtkWi11aEppQUx0TUYwNHhLQXhCdS1tX2V2YTZSR0UwR0dwV1VmQk9wS2d0WDgwa3IxTEJ3Zl8xejhqbjQwSFNBNEJiUQ?oc=5",
-  "published": "2026-12-15T10:27+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 14
- },
- {
-  "source": "CNBC-TV18",
-  "kind": "news",
-  "title": "City Union Bank FD interest rates changed: What depositors can earn now",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnI3T0ZxRkdQSzVtSWxTLUVIVnl0TGNDa1M2YTRLdVhNS0RHaGZkekxoUnFSZkhpNDhGLUI1NHdVZ1pxSkRRQ3JvZHhWenM2X0hrUXNiTnVKbm04ZGc2NGEyYWVEYmoteWJiaGVSWjFoMzc3aHk5Sy0xOTBtQlhSU0cwWVZrcEZRSzdQd0d0ZC1vcWUxVkh5eVZSNXJCQ0JtWkstR1ZyWF9sc2pBdXdsLVJNRGd6SmhDc1hvalpCY2ZiZ9IBxwFBVV95cUxOOFp0THdnSXdQOVhoQzQ3Z2FtRnREWjg4VmZXVmZHazdkWWRHQzhSTjJGVUVnMXJJV0xBTEZrNzl0aWw5RGxudTdsZVNkeWZsNk9sc3ZvLW9rQXZvaU5PZzRqMDk3bkF2c2VranFXb3lITzRxWExPVDRRck9HYy1qRXdKUElXMEtrMnlMUkdCektXb05IRTlOdXdCaHdWWXJPekIzMzV1eEgwakg2eThQNjhucWhCVFFJMzQ0dkxwdXRPcEpsTEUw?oc=5",
-  "published": "2026-12-15T10:24+05:30",
-  "fno": [
-   {
-    "symbol": "CUB",
-    "name": "City Union Bank Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 92
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Location Details > > Location Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nRTMzVU1KR2dBb0ZSam9HZDVrVWZTTmhQTjNPUGNscjExcmRMWXB4dmFWdW5yVDVlLWx0ZDRZbGJCT2NRUzhFODJETlZmd09Ma3N2NUwzXzNKV3B3R1lad1FGSUV4M1hqTEtGMzlUVnpZT2x3cHBJV0NrWHkzWjg?oc=5",
-  "published": "2026-12-15T10:11+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 39
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Mehta Hitech Industries lists at 12.5% premium on BSE, NSE",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObVR2TExXVk0tYkF5ZHp4MFA2dWtzd3dkT0QxRldwTHhBZUxMUm9oMGI5MDV5aktqMjBiaGRUdzJyNHpYNV9qejBRS2d5dURnTWVTTlJhSk1HX0lxN3djMlMtRjlZVG5ESHltTTkwbVZvSWhpS1hJYk9GV1lMX000dm9wSEI4cHpUSDFUbmJ0UTk5empwRDEwc3ZSWkR1TTk5cVpEMw?oc=5",
   "published": "2026-12-15T10:10+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 16
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex settles 500 pts lower from day\u2019s high, Nifty ends at 25,900: Key factors behind market decline",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLXdUWjJVb19SMHo5VWNhRGxiSHBrUHFzWW9yeTNmZnFUWGcwQUktRjRoc2NRMnJoLWN2c0wxbDVlQWdJZkh3S0djY09ZRGpFTEFqejZXSF9nOXp0WEQtYXFtaEpyYVVEanNwcTdYZ2RvaGYwMUhpeXl2b1BYbkJqMldHaHBiVjRvdmJOOElzOHdmRFBralpFb1N4Ym5wbWdOMlVwd2MxTndwcGhLQW11Ukd2SVJsU1FBbmdqeHBrVnNEcW9TSnJYNTk5SjNtaFcweHpiUmRFcGxZUlpiTkljdDJMbHZtVUtnY0FnTDhmMW10ZW_SAfgBQVVfeXFMTkdxYTdUMEM3V1cwUU83c3JFZUgyVmlveDBGTTdxSDF4TmlldmllR3JTU3NkZ1ZsV3N6RVhtdjNoUVVQMU5MdEtqOXVaaTQ0ajFybFVNMWtkdS1TS2o3Y3UyY1YtSExFUUFmdm9ha0pRS1pKZFFPUjJ3R3dXOHdndlZabUxwWTUwX2gyeXIwZDhhajlhRllFSy1ZRnR3WjZ3UE91ZVRjYUpfZTFpZkR0c25LOGdyS1J2NzVjWmloZ2tzdXBidEZzQUgyendEbFo3U2NOZHhhWllHR0tmaWZqbDJTVDFLdFhmanZHcHFNUzhRM09WdWR1X2c?oc=5",
-  "published": "2026-12-15T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
- },
- {
-  "source": "CNBC-TV18",
-  "kind": "watch",
-  "title": "Mayuresh Joshi on the sectors and stocks to watch after the trade agreement",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWsxclE0bS16bFlJdGxtdmdkV3dxc3lYQXVhMGdLblU2RzJOZXdKU3kxSzNOaDhYcGJNMVVPZGNVU0NiTnE3TlBERUZsUVlOOTFaeGVZcDNkZFRPZUpyNEVKTWEwakw3aGlMQWFobUMyblpBVy1lV0NWa3VBLTJOQVJ1c3R6Sk5sd0ZLTktXRDMyVFdleEJjVlJvQ29qWFhQdWZBQ1FlTjJnNE1p?oc=5",
-  "published": "2026-12-15T10:02+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 0
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -848,7 +1020,7 @@
   "published": "2026-12-15T09:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 47
  },
  {
   "source": "Zee Business",
@@ -858,7 +1030,7 @@
   "published": "2026-12-15T09:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 70
  },
  {
   "source": "Zee Business",
@@ -868,7 +1040,7 @@
   "published": "2026-12-15T08:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 71
  },
  {
   "source": "NDTV Profit",
@@ -887,37 +1059,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
- },
- {
-  "source": "CNBC-TV18",
-  "kind": "news",
-  "title": "ICICI Bank to discontinue insurance, INOX benefits on select credit cards from today",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNVB4Z1VsWVJieUVoNlJxMDBoR3R3eVR1LTk3M1RiVXNlUjlmMW0xbjl2NllqMkEtc1hIS2t1RmkzRnhfb1ltWUs0NHEtSUc5c3I4MG50MWZFeFpHa0p6a0RWNk9CdVd6UzhvUDJub1hxb1ZlWlNZRXVoUXZEQnYxejhJQ1J4M1NtWlZqRE53dFFfN0pIaEV0d1RWWVhSTlhTNldMcnRnd2JlUWJYaDVHcDJ1b1dBOGdYaG5WT1pjM0NjT2h4MnRXRWRkTEtfbkdS0gHWAUFVX3lxTE93azZ2STFjSjlsdkdlS3lKVmZVanQ2QXl0cGtYVG9CQ3c1OVRfOV9hQ0t1ZmpQZXB1TFQwT285aEpocTBOamEyN3JxU1RaT1ZhWUdhbWZJMGNNWWFGamZ0dlpUelR4R1pMakdIQ2duRzdZQWVwZWFIOVNNX2VtSkMxWFdMNUlvTmxySHlhLXNxVUNybXltTGI3UmxScU9TU1U0alowTVRCMHpFYjlaalA4dkJOMkdBekdaaDZKd2RYOXJGaldvRlNlNXUxSGktcFN4OWVaUHc?oc=5",
-  "published": "2026-12-15T08:01+05:30",
-  "fno": [
-   {
-    "symbol": "ICICIBANK",
-    "name": "Icici Bank Ltd."
-   }
-  ],
-  "read_body": false,
-  "rank": 68
- },
- {
-  "source": "CNBC-TV18",
-  "kind": "news",
-  "title": "IDFC FIRST Bank revises fixed deposit interest rates: Check tenure-wise returns",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbnNjVWdjLVVId1ZKZTdTY1FIeFRrYzVXMmthWWZXVzlqQXBoblpvSFN2T1BNXzVObHl3aVhka3hOM25zTmgwM0FUNWJvdlg5NjVnTnRoeThabDJUTER5NG5zNUxYZ3JiVmdVbGhoa3l6dUNqUlA3aV9uRzA5d2NOSi1sUTZSZ0xLczBQNl9XblA4dHNoRWJwV0k4M3A5NmZWaFhhbUxpNnNfdjNBS3prT0tqalVRRkY5ZDhXN2xMaVpEa0FRZlJ6RkE0Zk9FQdIB0wFBVV95cUxOcy0wTDNTcjUyV1ZuM3VUMGhCVy1oX2d2UVI1ZW8ySEIwV0t1SmU4MERubkI2ZXl2aExJRjFkNk1WUUFUQm1LcmUtYmJTNnVPSHRmRTZhNFprM3JkRXR4LTI1T1lsNzZhZWtLbHlmalpnMTdIbDAzZnlQakVUdE1XcS1HSVQwNHkzTXVja0Uwd3JlS2E3cEROaGtOUkZRNVdsR3k2aXdrQ3E1TGt4RTVKaHhPbUVrenJpWFRONXFyRDRDUFVoUmpFbjFvMGd5d1RwMkFZ?oc=5",
-  "published": "2026-12-15T07:43+05:30",
-  "fno": [
-   {
-    "symbol": "IDFCFIRSTB",
-    "name": "Idfc First Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 58
+  "rank": 52
  },
  {
   "source": "Zee Business",
@@ -944,7 +1086,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -954,26 +1096,7 @@
   "published": "2026-12-15T06:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
- },
- {
-  "source": "Moneycontrol",
-  "kind": "watch",
-  "title": "Stocks to Watch Today: GMR Airports, Petronet LNG, Powerica, Mehta Hitech, Milestone Gears, Apollo...",
-  "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVlNWN3NnVXkyNm1QTHl4VmZJN0NpQ1AwWkZTMnhzWDk4T2N5WlctZXdXY3U0enNMdTlJbGJMcVVhLVhaNVlCS3JsaThTYjRqRmplWHZPdl9aTnY3WkluakdOMG13WnhEbjN3U2NXT21LNVBDWEpLaE5BTkdyZzIteG9LVTNVV0ZpMUV5MXFtR1JYWlZFaTF0dkVjYXA1dWpDTy1Ud2haQ1hNVFlVTnFDa0pPWXRqQ0JQQUFNcURRQ0hzdk80V1AzSE9Sb0JiUXBuREUtdkVZcVdzOFBnNW9uU1NhMVc5bFpxX1Q1NTVUektIMnNQSVdRN0xGSG5KTWY5V2ExSmNLWUFLczFGM1NxdkIxdjd2dXpZTWRWY2NjZkd6ODJXYmpVU0V4dzRiNzBtTVZNQTRQV3lQM3RSM29JM9IBxgJBVV95cUxNRnhGTkNYdGljUWhBMUJaU2ZROEhCand6MzIwMTR0TVNiUG5LQXJsSGlmbHUxRzFWdmFnWnpjUzl2VzN5cnBUTDB4eGtINnlfQmx5ZjN6d0gyZTVRbnZ6LWdTaWM0WUo0SkNWcnZSTmoyZmZudXM0b2FvbTdPdmtnS0N2WVlZYmhZcDVYLXVweXN6WTY4VlRrbk9xTXpQbTUwbUJoVGhDc21vSERSeHRBeGxQcVFtMFJoWlNWRjU2VDVFWGFMZ1dpUi1LR083aXVKR1gwbnNta2NpRmpDc2tqbDE1eE5RTGU2RTNCM1F4cEVwY1J5bU05ejZDR1hlVFoteEVrOUZzandBVVhKMXc4TXBqM0ltQ3Bvc29xWTZoSXhyZEZXMXNkMkFuZk52YzlvczRlbld1akVVWElTcDR4dUxUTDRjdw?oc=5",
-  "published": "2026-12-15T06:47+05:30",
-  "fno": [
-   {
-    "symbol": "GMRAIRPORT",
-    "name": "Gmr Airports Limited"
-   },
-   {
-    "symbol": "PETRONET",
-    "name": "Petronet Lng Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 63
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -996,28 +1119,13 @@
  },
  {
   "source": "NDTV Profit",
-  "kind": "watch",
+  "kind": "news",
   "title": "India-US Trade Deal: The Sectors That Benefit And The Stocks To Watch",
   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdGEwTWtmX1BXa0hUNjJLSlJwYmlxY0hOdWhhU3dWZ0hlNFJkTnhhRDhaMGZKWjZhU0YyYk9lVzV6VUJ1SkFiUE52UVhKWmZjX3F1ZHVCRENZUEhNQVNkWGc3TE5kOGNjR0N6STJqNHVVaHRhX0xrVnNVaHZKYUYtVXhqWFJZZy01SjFKMEZCVTNkRDYzbnVIcDZyc25sdDA4QUV4R0d6am9pSGFaYmFUdUp1TDZXWGl1S1YtaF83OG9TdTNndG5yei1ONkFHRGpYMEhzMFpacVptdXV1V2R6alQySFBlQktMOEVXZ1ZZTTYtajlxaVk00gH_AUFVX3lxTE9OMm05Ulh0V3pkeFRyUGZIbDY0SmVuTWJGOEgxRmxDZ0JzeUZQYWNCbUZVRmFnQkc4eXd6bm8xT0Uyd1JoSnJwbGlrcWloN2luamFuYkRJdG1RSmVRVXhIaWY0WnNpUlJlTElMZVZUQTFaR3hzU3hTaENiQml0WEhjeFJZeUVnc1ZPUC0yaUh1ZHNic05SY3RuN0g2STJLYzV1ZHV5cUZzNTRyTzVfbkhjQ1pfZGZ3Q053YXlLOWNIZGwzWmY4a1RCYzQtUXgwM1lnWXhmajcyaE02Q3hVZTJ0Z1R3aUJVNFRIdngtZEw0d21UTmJGSXBxSGFBWVVIQQ?oc=5",
   "published": "2026-12-15T04:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
- },
- {
-  "source": "CNBC-TV18",
-  "kind": "news",
-  "title": "Milestone Gears Ltd. Share Price Today - Milestone Gears Ltd. Stock Price Live NSE/BSE",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNm43aldCdTI5bnV5VktKbmkxNW9DRm5Kd3RicVp4TS1GVGVsejdkYUd4eHZZSVR0SGtNelBBWG1NaFlfNjgzVndXcGJIcjJ1bGxSTE5jSjVFLWVQY0VpaEpxWnBiR0dxTG5IZjNYZHVwa2hJcDJBRWtFTkhDQk4zYmVud2Y?oc=5",
-  "published": "2026-12-15T01:30+05:30",
-  "fno": [
-   {
-    "symbol": "BSE",
-    "name": "Bse Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 18
+  "rank": 45
  },
  {
   "source": "NDTV Profit",
@@ -1052,6 +1160,6 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  }
 ]
