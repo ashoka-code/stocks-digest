@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 17
  },
  {
   "source": "NDTV Profit",
@@ -31,7 +31,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -41,7 +41,7 @@
   "published": "2026-12-19T21:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 71
  },
  {
   "source": "NDTV Profit",
@@ -51,7 +51,7 @@
   "published": "2026-12-19T19:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -66,7 +66,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 30
  },
  {
   "source": "Zee Business",
@@ -76,7 +76,7 @@
   "published": "2026-12-19T16:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -95,7 +95,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 20
  },
  {
   "source": "NDTV Profit",
@@ -110,7 +110,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 36
  },
  {
   "source": "CNBC-TV18",
@@ -125,7 +125,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -140,7 +140,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -170,7 +170,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -220,7 +220,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 40
  },
  {
   "source": "Zee Business",
@@ -245,7 +245,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -260,7 +260,17 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Shukra Medtech Share Price, Stock Price Today - NSE/BSE Live",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90RlVRa2F5ejYzR0w0N1NhaDNDRFVrbkxUUGgxXy0xY3Z1dGtmNHhsbFZXTEpLZU1QcGNiMGZuYXRacTlEa3pxZ2NUSmVPX1FaZEZRdnRHUDhOcVVOS0thaGY2T0VNZHpWbFdBcXZvM1BQZTJ4NlVwT3JLZmJsR28?oc=5",
+  "published": "2026-12-19T11:35+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -270,7 +280,7 @@
   "published": "2026-12-19T11:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -285,7 +295,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 96
  },
  {
   "source": "NDTV Profit",
@@ -295,7 +305,7 @@
   "published": "2026-12-19T10:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -320,16 +330,16 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JSFZUbGJGaVpzZkJRSmdUY3VMSnZLMXZxRlA0ZTZyRUtIQXRTZ3FxMF8wWTRkbjdYQ3QwUURNaG1DOU81eHFRYXE3YWtqZzdzeGxRaXZSSHNyQUJxcGFlVFp0dmVxUGROdW9TTkhCVHM?oc=5",
-  "published": "2026-12-19T03:13+05:30",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1lFeHA1MnFmeG5EZ3FIeTRhN0N4WGxVMWxhWFJJYTN6UzlGX1ZoY0dJS3ByclhUSHo3R0tGei1Xa1Q3em9UUmNVRDFxYlBWeGFCRDYtS3FRb3AyelJvb05NMFBYc1hES3hHbVJNUXltaTZjcUJHRjloVEtuSV9aNG5adzZQeUVZR29BUWdHVnc3STh4N2syOVJZWFhZTVllX0xKR2NiSjF2WUVVYm1VU1ZWQUhfSENINUtYLW9DdnRpZ0dOQW40b2NQUWpWUVM2dlJsaXQtcnBqUEhaY2tKQg?oc=5",
+  "published": "2026-12-19T05:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 98
  }
 ]
