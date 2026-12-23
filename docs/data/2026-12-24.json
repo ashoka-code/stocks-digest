@@ -12,22 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
- },
- {
-  "source": "NDTV Profit",
-  "kind": "news",
-  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
-  "published": "2026-12-24T03:56+05:30",
-  "fno": [
-   {
-    "symbol": "INOXWIND",
-    "name": "Inox Wind Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 81
+  "rank": 68
  },
  {
   "source": "Economic Times",
@@ -68,7 +53,22 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 63
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
+  "published": "2026-12-24T02:57+05:30",
+  "fno": [
+   {
+    "symbol": "INOXWIND",
+    "name": "Inox Wind Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -128,7 +128,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 62
  },
  {
   "source": "NDTV Profit",
@@ -210,7 +210,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
