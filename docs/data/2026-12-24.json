@@ -1,5 +1,75 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Income tax deadlines in January 2027: Key dates for TDS, TCS deposits and filings",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2l0WXI2eFZpcGlqa1FfcDRYcE9oMmdvUndSY3BPMnJSRzQ1SnhuYTA2Mm51RWdCNE0yMTBKRTlTWGpLUnJFNVlpTTFlWTFlaE1jRWJXWmx4VE5kUk01eDdxMi1SY1Z2RmFFU1hSVDF4eEhyOTVXYkl5OU9PcVZIN0hTMUk5THJGNEVFdHBoZk15ZTVGcGNkS3FNTGZuOC1DcFZOTEJ1Y254QlhwQXNLZlpNaFpVTDFPTDRSYzBxZGNpMmcySXfSAcYBQVVfeXFMTWNpdFlyNnhWaXBpamtRX3A0WHBPaDJnb1J3UmNwTzJyUkc0NUp4bmEwNjJudUVnQjRNMjEwSkU5U1hqS1JyRTVZaU0xZVkxZWhNY0ViV1pseFROZFJNNXg3cTItUmNWdkZhRVNYUlQxeHhIcjk1V2JJeTlPT3FWSDdIUzFJOUxyRjRFRXRwaGZNeWU1RnBjZEtxTUxmbjgtQ3BWTkxCdWNueEJYcEFzS2ZaTWhaVUwxT0w0UmMwcWRjaTJnMkl3?oc=5",
+  "published": "2026-12-24T15:40+05:30",
+  "fno": [
+   {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Serv Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 12
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Closing Bell: Sensex, Nifty fall sharply ahead of Christmas break; What triggered selling in stock market?",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd1ZGMkkzdlV1Y0xJd1lVbXd6SjVnaEFMaFRmWE9zTWFkV2JtMW0yWnF2R0pyRFljcmhrZ29nRDJ2Q3Y4SW0wS1VsdTZuanFxREJKaVJ6SFZ1dGVPRlp3Z3hLYURvTm5aUTRJaF81Mm84ZVUwNlBuY2lTY2w1a2FvR0dtaUtCQkhuejN5NFlqUW5td01UNVpqeFlITUZIZW1JTkpFVlJxb1hLYTRLTXh4azd0emE2cDBrRmlrWWRldTdsTEt6VWpwU2E0TXNtM1NFNXhMR3B4ZV9Fd1k0bzBzbFVabw?oc=5",
+  "published": "2026-12-24T15:40+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "NBCC sells 71 apartments in Delhi's Sarojini Nagar for \u20b91,892 crore",
+  "url": "https://www.business-standard.com/companies/news/nbcc-sells-71-apartments-in-delhi-s-sarojini-nagar-for-1-892-crore-126122400495_1.html",
+  "published": "2026-12-24T15:19+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 4
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Ex-bureaucrat seeks disclosure of \u20b916,371 cr RIL gas migration settlement",
+  "url": "https://www.business-standard.com/industry/news/ex-bureaucrat-seeks-disclosure-of-16-371-cr-ril-gas-migration-settlement-126122400493_1.html",
+  "published": "2026-12-24T15:07+05:30",
+  "fno": [
+   {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 6
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "IndusInd Bank stock gains 4% in weak market, hits four-month high",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaERBVHZ2NlpzYm1pV2hCSnAwSVBfMFJ5S0J2eDdjc3JRWGoxaFRiZElTUWlsY2diY1A4SlpBVERWU29ySUc3Z0J2TUk0WXE1eUFzUmZkMVZuM2xGSi1oU2R2YjNjUEo5emhYVE1ST2VHY3Y5TzZJdlFkaGIyVUVRRW15UC0wNlBKUENOQkhSVHEzbUVRREd6aGJ1YTd3ZHRSckpEblR4T0VCMW5WelNCc1E2U1A1Q0pNNEtFVHNyMDc5bkhuZC1mSWRB0gHPAUFVX3lxTE96b3N6UXJlekszMVBnVDVhTWg1ZnJIQms2bVZjWFFiczNFOGQ4ZTNFMm84b19WT20tck1HY2dYLXh3Z2ZTX2VlbmpmT3dQOVBPVUI3M25NNGZJZTQtanZHR0wzR1RQY08tWUNQS3FoUGpMalZqOE9JVTVYLXpUQVhZMHJjQ1EtUi1mX1k4STY0Y0JtUmhLb0pZaENZRGtJdThSaG9aZnk2SGdHNjZHWXBLZUpaTWxPVGFRQWVuYTA3Y0FjZGxFcldyOG1adllkTQ?oc=5",
+  "published": "2026-12-24T15:06+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSINDBK",
+    "name": "Indusind Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 66
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say",
@@ -16,7 +86,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 71
  },
  {
   "source": "Zee Business",
@@ -26,7 +96,7 @@
   "published": "2026-12-24T13:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -51,7 +121,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "Zee Business",
@@ -94,7 +164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -109,7 +179,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -134,7 +204,30 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 93
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "FMCG Stocks Crash: Rs 36,600 crore mcap wiped out! Why are HUL, ITC, United Spirits & other shares falling?",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTU5iMXYxX2E1MHhySWtBSVZmY0p1Y0dEeGV6c09STjI0Q3JvSVRwczJZQnM1ODRUTVhoRzdzcldUdFRZVnRQc0xuTjlncTMtcTdpUzhNWXlpTFByaTVmbENkRnFSakpQS2NxYnFmS0Y0NU5EQ1dIemhpSlZKU3ZES1RIQkVuOVYzdU9CRFd0ZTgzLWFHeUw0QlRnZ3E3WXJUUVdueFdacUFHNENyRFFpRURoSjhMYzh2bXJVRzBSYjAwQWVyaDV4Y2J2V3JHOVI5cS1aangxVkF3TXVqdXg4?oc=5",
+  "published": "2026-12-24T12:36+05:30",
+  "fno": [
+   {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Ltd."
+   },
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   },
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -163,7 +256,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -178,7 +271,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -193,7 +286,26 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+  "published": "2026-12-24T12:10+05:30",
+  "fno": [
+   {
+    "symbol": "COFORGE",
+    "name": "Coforge Limited"
+   },
+   {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -203,7 +315,22 @@
   "published": "2026-12-24T12:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 53
+ },
+ {
+  "source": "Zee Business",
+  "kind": "watch",
+  "title": "stocks in news chalet hotels eicher motors bel dec 24 2026",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblBveWRjQXFnenhjeHZ4SGMxRW1uMHh3Um1jME5ITTlEaEhHSG0ySGM5UFp6cmFXNlAydnNyWUdFSHQzbjlvQS1GWTYzS29DdFZlT2NIYTU0ZWpabi1GU1JUdlhfY0NYN2Y2ZE9ieFplSjkwekMwRFZ4TGpONFV1VlJUTmllVV9yLXhiU0ExRTc5aTZBTWtKOV9rVUdqWXF1OVhoTXI2aExYNkVGT2pVeTRyRXo?oc=5",
+  "published": "2026-12-24T12:06+05:30",
+  "fno": [
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Zee Business",
@@ -213,7 +340,7 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -238,7 +365,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -253,7 +380,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -263,7 +390,7 @@
   "published": "2026-12-24T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -278,7 +405,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -293,7 +420,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -303,7 +430,7 @@
   "published": "2026-12-24T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "CNBC-TV18",
@@ -313,7 +440,7 @@
   "published": "2026-12-24T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 42
  },
  {
   "source": "Economic Times",
@@ -338,7 +465,7 @@
   "published": "2026-12-24T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -383,7 +510,7 @@
   "published": "2026-12-24T09:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -398,7 +525,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 91
  },
  {
   "source": "CNBC-TV18",
@@ -408,7 +535,7 @@
   "published": "2026-12-24T09:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -505,7 +632,17 @@
   "published": "2026-12-24T08:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 36
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "APPL Containers shares list at 6% premium over IPO price on BSE, NSE",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1teEVRNVRrVW9xUlFIN2pXcEhMcm5lM0IzaUlacnFmUXF6dXZZNVV0UUd2RWM1R0RWZXBHVDhOUlgwaXI4UVZOdVZ4TEJmTnRTMmJvTUdza3ZHLUM3a0tQcnFSUktNRGNycXBsRXpad2NVbE9lLUgyWVd3?oc=5",
+  "published": "2026-12-24T08:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 28
  },
  {
   "source": "Zee Business",
@@ -563,7 +700,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 45
  },
  {
   "source": "Zee Business",
@@ -596,7 +733,7 @@
   "published": "2026-12-24T08:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -619,7 +756,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -714,6 +851,16 @@
   "fno": [],
   "read_body": false,
   "rank": 81
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Stock Market Close: Sensex tanks 786 pts, Nifty at 25,280; IT, FMCG indices slump 2% each",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+  "published": "2026-12-24T07:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -849,6 +996,36 @@
   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
   "published": "2026-12-24T06:57+05:30",
   "fno": [],
+  "read_body": false,
+  "rank": 6
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates | Closing Bell: Sensex settles 842 pts lower, Nifty below 25,300; TechM, BEL drop 3% each",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+  "published": "2026-12-24T06:57+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 14
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Highlights: Sensex settles 842 pts lower, Nifty below 25,300; TechM, BEL drop 3% each",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+  "published": "2026-12-24T06:57+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
   "read_body": false,
   "rank": 6
  },
@@ -1005,7 +1182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -1025,7 +1202,7 @@
   "published": "2026-12-24T01:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 31
  },
  {
   "source": "Moneycontrol",
@@ -1048,25 +1225,6 @@
   "rank": 83
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "LIC Housing Finance Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUNlTjVzYi0yUUlvbUhYMGZmMldpQjJzR3VTX3VUWl9uVlVIUElwZW51dVNISWpUS05JTjNnQzJWalFLZXpjeWMxMUozZHNFbWFYV2VES2NfZkdybzJaanBsTV9EVVVEUGhoVzlLTktWYWdGVlMtMERuV2J2cVBFSFM4Z0RaTUFIODItMG5OVkRkdw?oc=5",
-  "published": "2026-12-24T00:44+05:30",
-  "fno": [
-   {
-    "symbol": "LICHSGFIN",
-    "name": "Lic Housing Finance Ltd"
-   },
-   {
-    "symbol": "LICI",
-    "name": "Life Insura Corp Of India"
-   }
-  ],
-  "read_body": false,
-  "rank": 86
- },
- {
   "source": "NDTV Profit",
   "kind": "watch",
   "title": "Stocks To Watch Today: Bharat Electronics, Great Eastern Shippping, Hyundai Motor India, NLC India, NHPC",
@@ -1087,6 +1245,6 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 73
  }
 ]

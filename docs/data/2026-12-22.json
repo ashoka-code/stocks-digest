@@ -32,7 +32,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 74
  },
  {
   "source": "CNBC-TV18",
@@ -47,7 +47,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 59
  },
  {
   "source": "Business Standard",
@@ -62,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -72,7 +72,7 @@
   "published": "2026-12-22T21:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "CNBC-TV18",
@@ -82,7 +82,7 @@
   "published": "2026-12-22T20:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -116,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -156,7 +156,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -166,7 +166,7 @@
   "published": "2026-12-22T18:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -231,7 +231,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 56
  },
  {
   "source": "CNBC-TV18",
@@ -256,7 +256,7 @@
   "published": "2026-12-22T17:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "NDTV Profit",
@@ -296,7 +296,7 @@
   "published": "2026-12-22T16:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -326,7 +326,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 94
  },
  {
   "source": "Business Standard",
@@ -366,7 +366,7 @@
   "published": "2026-12-22T16:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -376,7 +376,7 @@
   "published": "2026-12-22T15:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -395,7 +395,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 48
  },
  {
   "source": "CNBC-TV18",
@@ -410,7 +410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 81
  },
  {
   "source": "Business Standard",
@@ -425,7 +425,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 73
  },
  {
   "source": "CNBC-TV18",
@@ -435,7 +435,7 @@
   "published": "2026-12-22T15:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -445,7 +445,7 @@
   "published": "2026-12-22T15:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -500,7 +500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -510,7 +510,7 @@
   "published": "2026-12-22T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -540,7 +540,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -550,7 +550,7 @@
   "published": "2026-12-22T15:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 41
  },
  {
   "source": "Economic Times",
@@ -575,7 +575,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -627,7 +627,7 @@
   "published": "2026-12-22T13:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -642,13 +642,13 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 68
  },
  {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Inside The Bank Of Maharashtra Cyber Fraud: OTP Bypass, Over 60,000 Accounts; 92.54 Cr Returned, Six Detained",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1lRZG83NnRWMGVxSXZNdUNLVk5MekdsSHBCOHdZNXN0bHpZMlBPclRYWER3Y3Q1N3VwM2Y5ZWU4X3RwcnhQdUk4YUROUXVLdGltUmNnaXZvUG9HcU5FZlZXdG5nNTBibDhIbmNkNk5BU19mX3ROQ2tfZUVJQzJtN0xYcHUwbHVYRTRtamUzVkU4LTIyRzZNVW1CdXp5VDhfWWlSeDhJTWtfN0tyNEZiZmtQVXA5dlVUdUFFOWtYWDEzdG1rMWg5U1BHZjFlV1BiODFpeHRDaFM2dmtRYUpRaQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2ltaDN3U0VZeGxiQWZSMlIwTV9KdXA0TTQzSjFBWUFfNkM4ZFltREpHdmgzUmdNTEk3U0NCaXRzdm9yRnBrTmEta2xfcnFMWVNCNFdQOEgxTGQzNk1MLXF5UTlzazZRenFHR2tlVElfMUR0TnJJeFpXU2tGTUdoRXYtaHZkMTRDa0xvSkN3YXU1RDBOTzA2NC1jZXBkLWpzN3NSR3l0SDJweWNTWHhyYTExNEM2YlZCa1lSbUY5cVpLcDVDSWJVXy1oRUpBZTVZbjZpM1k4OVhnUFd1VFVzTzdjNVDSAewBQVVfeXFMT2hJdVBWelJuNzB2ZXlRNmxHX2RYQlRkd3Eybi0ycGZSWE5JRlJJUDFjODNMLWdJTW1XRi0zeW53SkhQWF9qVFRkQUhOZ0tqLWc0eFZXMkMtRmwyVlhzOUh1bDJWSUh1bUp4bzE4TnhOLUFwbVZVZHZyQi1XbnR0TnBBN2xOc1lBRkh3cUZrWmFpNkJlVldDUUxzR05iN2lLenhSLU1jT0M1RUZERHQ1UXh4UDBQakxaUEg2Q3M3WThRTnBibGYyRy00ckRWaFlaN0NVWllrZVBSUklsR2dIa1VMZ01WMjNOY3R6SHo?oc=5",
   "published": "2026-12-22T13:42+05:30",
   "fno": [
    {
@@ -657,7 +657,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 69
  },
  {
   "source": "Zee Business",
@@ -734,7 +734,7 @@
   "published": "2026-12-22T13:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -749,7 +749,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 39
  },
  {
   "source": "Business Standard",
@@ -774,7 +774,7 @@
   "published": "2026-12-22T12:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -809,7 +809,7 @@
   "published": "2026-12-22T12:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Zee Business",
@@ -839,7 +839,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -854,7 +854,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -864,7 +864,7 @@
   "published": "2026-12-22T12:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Zee Business",
@@ -874,7 +874,7 @@
   "published": "2026-12-22T11:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Zee Business",
@@ -884,7 +884,7 @@
   "published": "2026-12-22T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 84
  },
  {
   "source": "Zee Business",
@@ -904,7 +904,7 @@
   "published": "2026-12-22T11:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -934,7 +934,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -944,7 +944,7 @@
   "published": "2026-12-22T11:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "NDTV Profit",
@@ -978,7 +978,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -988,7 +988,7 @@
   "published": "2026-12-22T10:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -998,7 +998,7 @@
   "published": "2026-12-22T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "Business Standard",
@@ -1013,7 +1013,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 96
  },
  {
   "source": "Zee Business",
@@ -1028,7 +1028,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -1053,7 +1053,7 @@
   "published": "2026-12-22T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -1086,7 +1086,7 @@
   "published": "2026-12-22T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 43
  },
  {
   "source": "NDTV Profit",
@@ -1111,7 +1111,17 @@
   "published": "2026-12-22T09:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 49
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "undefined | Rights > undefined > Rights declared by undefined - BSE: undefined, NSE: undefined",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXIxb0VzTWplbzZlRUZ0Q09GSGVYeWFYYVlDUVpqWGxEQXZxNk84YmZyUlNjM2JHQTdzcEJQZlJLdFJwRlNuWThWSUMwbW1ERC1aUEY3OWdibk8zc2xRZXFHMXpQYWdDUDRKQ0RYT05RbjVoS2FCc1B3a0tKa2pwbzRobkJCb0p1TlE?oc=5",
+  "published": "2026-12-22T09:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 93
  },
  {
   "source": "NDTV Profit",
@@ -1131,7 +1141,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -1141,7 +1151,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "Economic Times",
@@ -1166,7 +1176,7 @@
   "published": "2026-12-22T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
@@ -1181,7 +1191,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -1211,7 +1221,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -1240,7 +1250,7 @@
   "published": "2026-12-22T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -1250,7 +1260,7 @@
   "published": "2026-12-22T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 46
  },
  {
   "source": "NDTV Profit",
@@ -1340,7 +1350,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 39
  },
  {
   "source": "NDTV Profit",
@@ -1360,7 +1370,7 @@
   "published": "2026-12-22T06:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 62
  },
  {
   "source": "Economic Times",
@@ -1371,16 +1381,6 @@
   "fno": [],
   "read_body": false,
   "rank": 29
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNREM5S2E1dTVsNm5vZWtvQklaVXFHWnhqYjI2QW5jNTRfSUZvSUhFclJtVHd3M2RSUDhveHhMWUd2TFZoWGlJYXRNMmR1X1IxQVlfTEF5LWZuWUdkWG9zMnNzRTNGY0x3NkswSVFJcC1maDVaRnJiM19UczFSbzhNcXJUSXNOZWRkdmVwMEd1MjRYWi1wRmpmWEVvZGRvdmFjZXNYUWtJWGY5MUhOZ2F1WGZxOFdSY3E4bFZB?oc=5",
-  "published": "2026-12-22T05:11+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 58
  },
  {
   "source": "NDTV Profit",
@@ -1399,7 +1399,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -1438,7 +1438,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 72
  },
  {
   "source": "Economic Times",
@@ -1453,7 +1453,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 55
  },
  {
   "source": "NDTV Profit",
