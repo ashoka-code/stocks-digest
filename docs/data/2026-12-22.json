@@ -32,7 +32,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 67
  },
  {
   "source": "CNBC-TV18",
@@ -47,7 +47,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -62,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -72,7 +72,7 @@
   "published": "2026-12-22T21:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -97,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -116,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -176,7 +176,7 @@
   "published": "2026-12-22T18:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -216,7 +216,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 54
  },
  {
   "source": "CNBC-TV18",
@@ -241,7 +241,7 @@
   "published": "2026-12-22T17:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -276,6 +276,16 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "Sensex tumbles 376 points, Nifty slips below 25,570 amid rising crude prices, PSU bank weakness",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWwzUmhtaWNXNV80VEZ3UC1uUDZHU2VOb2YzZnE0TXFlUTR2MzZGYnRtMGdoN3FhcEY2NDZKVGdETjgySm5VRFZOZGlxZ1gwQjBIMW5qNVRsZnFZektkWlJvdmNJem1vVEw1UlpPaHBGdzJjRVRlTjg2TFJiUTRSbVdoa1hvVzczMDRJSUo0MUFVQXozWFk2cnZaNGszeXpxMFJmeUM5ZjQzdk1pckRzS1JUZnFZM0pQV0t5QW9HbEtXQ0NFeWZsMWw4YXkxLXZJZlp5UVhPLXM0WEtrcTUzRnJB0gHnAUFVX3lxTE9GTW5YT0NSRW9tS2paZ2VyMnZNbEFJUmJCYXNqbjBYOWFfQUhDdWI1U2szcHhKVlhpeUhYYWpHZEI5ZmFIdU01b0Y2V1E4cnhRdW1tckZzT19fZkZxNXpVa0dVQkVWbENzLVFaQkNITzlwZmc5ZDJHMkxiYloydnpkWjViRW5YZ1MtMEJHYTJseUlCWk1tUEdtRVpwRTJCUENxaXpmaEl1UG9tdHZHZWdkQmx6ZXBhQTVYMXNUZ0ZiTEw1bW5oNHZ4N3FPdW5sc1VJY3h0OHl2alFvRVlGaHduWXdWUHRLYw?oc=5",
+  "published": "2026-12-22T16:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date",
   "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms",
   "published": "2026-12-22T16:41+05:30",
@@ -301,7 +311,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 93
  },
  {
   "source": "Business Standard",
@@ -351,7 +361,7 @@
   "published": "2026-12-22T15:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
@@ -370,7 +380,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 43
  },
  {
   "source": "CNBC-TV18",
@@ -385,7 +395,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "Business Standard",
@@ -400,7 +410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -420,7 +430,7 @@
   "published": "2026-12-22T15:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -475,7 +485,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "Moneycontrol",
@@ -485,7 +495,7 @@
   "published": "2026-12-22T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -505,12 +515,27 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "SBI 1D Rate",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmg5a3VrMm1mYUlGQ2hMQmw3WWxVM1ZpWkg2cGlFT3FydmNRSVJveUdBYzJ1cUJnU29fUnVPZ3pKV1RwSlBoM014VlRSVDNBaWVnd0E3czhzY3U5Y0hLNnFwZUJ6OXJUMHFGMmZ4dkZnSEpfSGdKRGJqb1VGQmNBakFDUTlXY01BdjdEcGIxdFQzUHdnVFhZS3ltM19KS2x2RmtlTXRaSlo4dw?oc=5",
+  "published": "2026-12-22T15:11+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 71
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Stock Market Holidays 2027: NSE, BSE to remain shut for 10 trading days next year; check full holiday...",
   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeGVlRldmU05qd3lHT1FOOVZpQ3hWMldMd3VSWWZ4d0ZYQ2ZxdnBOZXRjMzRfdW44UWYtVkQ5ZjFuTzBGbVJMa1V3S25mUndHSkVzc1luZF9TcFd3U3VtYUdKX2FpTmRCRkRhSnlMTVRjRE4xaWpJUmFfcm9yTmx3bEVwallaUWh6dmt4TTU0cTdjaWZWVmlObWt1aXctS0E3TWF5Si1hUnZ5bThzdnJFMGdMeWZibU9WSUdETk1hMFhkZk50NEJmNXV6ME1XeTJzSnF5aEFSMlhJbU1iS3VkYlhTQ2FmQU5UQUg5aGJRSHBxZFFKWmdRREtlS2VrQXZndXlNaEYtM0FoWkdtRW5Tck4wdW5jQjV3dHhtTExn0gGjAkFVX3lxTFA0N2REVTJvZVB1OWVSVXBuczhzeXZwYTFYTGt6V3h2b3FlLTFoVFE5TWVMRXRQbzRpeVNtVXZxOTZDbUxZSlc0TXBPU2pfVk5mZFNLaXZYSFd0UC10eWwtaW5oeWxSRDNyQ0VJMFhlOGYyNnFDRkxYOTA2VGYzY1JtLVp3YlJycmFZR0t4djZjTGtUakhNTXQxazdBUmFxWHhTVkhqLUJjXzBVNUdTc3RGZW4wWEhHUDgzWkxJRmN2d0RuWWFQOW1OTWUwcWRHSXM2YWZTU2F3dDBpM203NTY5emhSeW5rTVpZdEFfQVJjN0tUZXZyOElzN0NKS1c0VVVtUFVuVERwei1xaF81dFVJYmoyMjBnS25tcm9BMjhRdEctbw?oc=5",
   "published": "2026-12-22T15:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -535,7 +560,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -577,7 +602,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -587,7 +612,7 @@
   "published": "2026-12-22T13:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -617,7 +642,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 62
  },
  {
   "source": "Zee Business",
@@ -632,7 +657,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "Zee Business",
@@ -669,7 +694,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -694,7 +719,7 @@
   "published": "2026-12-22T13:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -709,7 +734,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -724,7 +749,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -734,7 +759,7 @@
   "published": "2026-12-22T12:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -755,11 +780,11 @@
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Why Markets Are Falling? Sensex Down 1,000 Points, Nifty Below 25,300; Three Reasons",
-  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeHJzdWhxTVNBY2lKOThaU0RTQTlwdHloTVRPeDJtM0ZhYzdOcFR2Rm5BRFcxQUNlcndXN3hhd0JnYjB3TkRDVDZRUzliVE5WalJFNVJFRVhWLXBWWUJWQ014Y0dpZE5lWS1OSWZNRFNUZTNZSzM3Ukp2UG92MTZteF95a1JQNWQ1b2V0dE03NG5WUjUzOUZUV2NkLTRXbXotMWxKb1gtSVFmb01tVWpzRXFyU2t1UTVYZlhabDVNNDJyVkgzU2RKOTlVc0haT3c3VEpFakV0blpyUVFmQXVBRHJVZ3NrWWk5LTB0OHI0UEJUUGNhYXhsUnZCS19KWnhNdG5Jc0dteUZPWngyN0gtY0x0TElyRjd1dkVvb0twWQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeHJzdWhxTVNBY2lKOThaU0RTQTlwdHloTVRPeDJtM0ZhYzdOcFR2Rm5BRFcxQUNlcndXN3hhd0JnYjB3TkRDVDZRUzliVE5WalJFNVJFRVhWLXBWWUJWQ014Y0dpZE5lWS1OSWZNRFNUZTNZSzM3Ukp2UG92MTZteF95a1JQNWQ1b2V0dE03NG5WUjUzOUZUV2NkLTRXbXotMWxKb1gtSVFmb01tVWpzRXFyU2t1UTVYZlhabDVNNDJyVkgzU2RKOTlVc0haT3c3VEpFakV0blpyUVFmQXVBRHJVZ3NrWWk5LTB0OHI0UEJUUGNhYXhsUnZCS19KWnhNdG5Jc0dteUZPWngyN0gtY0x0TElyRjd1dkVvb0twWdIBpwJBVV95cUxPTnp6cUdDa1dsTjJpY1RwMENJR21PVGZrckZoTkZyTjVCV3VXNWNHZUx5TUlLUjQ5bUxmb3NPUDFnSmx2WnY0QzZlUmF1T3M1cUJwZHMybnBQQThxU3FSVG84YU52UUYxSmd3WFpQc2VEOXp0XzFlOGxZYmR1MmVpUk9EWk9WYk1FTmpidUM3dFZQdUtyQXloUGRrNlBTM3otc1hXZjlaYkhhcUx3RDJrZ2NyNnpERGk3bkxuOFhSSDlFT2FKUXhrT2xtVURwd3JxbWF1b1EyMWpaRERHYmlpMmlKVlpkV2dCRHEyZV9LcHpveldDU1FzN0VUbldjeUJpYm5fZ2Y1YVY2dUZsVlhpQ2xYV29iQU5uUmljcW1pakZXeHFoa3lV?oc=5",
   "published": "2026-12-22T12:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -769,7 +794,7 @@
   "published": "2026-12-22T12:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -799,7 +824,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 40
  },
  {
   "source": "Business Standard",
@@ -814,7 +839,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -824,7 +849,7 @@
   "published": "2026-12-22T12:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "Zee Business",
@@ -834,7 +859,7 @@
   "published": "2026-12-22T11:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -844,7 +869,7 @@
   "published": "2026-12-22T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 86
  },
  {
   "source": "Zee Business",
@@ -854,7 +879,7 @@
   "published": "2026-12-22T11:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -864,7 +889,7 @@
   "published": "2026-12-22T11:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -894,17 +919,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Sensex tumbles 376 points, Nifty slips below 25,570 amid rising crude prices, PSU bank weakness",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRk1uWE9DUkVvbUtqWmdlcjJ2TWxBSVJiQmFzam4wWDlhX0FIQ3ViNVNrM3B4SlZYaXlIWGFqR2RCOWZhSHVNNW9GNldROHJ4UXVtbXJGc09fX2ZGcTV6VWtHVUJFVmxDcy1RWkJDSE85cGZnOWQyRzJMYmJaMnZ6ZFo1YkVuWGdTLTBCR2EybHlJQlpNbVBHbUVacEUyQlBDcWl6ZmhJdVBvbXR2R2VnZEJsemVwYUE1WDFzVGdGYkxMNW1uaDR2eDdxT3VubHNVSWN4dDh5dmpRb0VZRmh3bll3VlB0S2PSAecBQVVfeXFMT0ZNblhPQ1JFb21LalpnZXIydk1sQUlSYkJhc2puMFg5YV9BSEN1YjVTazNweEpWWGl5SFhhakdkQjlmYUh1TTVvRjZXUThyeFF1bW1yRnNPX19mRnE1elVrR1VCRVZsQ3MtUVpCQ0hPOXBmZzlkMkcyTGJiWjJ2emRaNWJFblhnUy0wQkdhMmx5SUJaTW1QR21FWnBFMkJQQ3FpemZoSXVQb210dkdlZ2RCbHplcGFBNVgxc1RnRmJMTDVtbmg0dng3cU91bmxzVUljeHQ4eXZqUW9FWUZod25Zd1ZQdEtj?oc=5",
-  "published": "2026-12-22T11:15+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 31
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -948,7 +963,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 59
  },
  {
   "source": "Moneycontrol",
@@ -958,7 +973,7 @@
   "published": "2026-12-22T10:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -968,7 +983,7 @@
   "published": "2026-12-22T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -983,7 +998,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 84
  },
  {
   "source": "Zee Business",
@@ -998,7 +1013,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -1023,7 +1038,7 @@
   "published": "2026-12-22T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 40
  },
  {
   "source": "Economic Times",
@@ -1056,7 +1071,7 @@
   "published": "2026-12-22T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "NDTV Profit",
@@ -1071,7 +1086,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -1081,7 +1096,7 @@
   "published": "2026-12-22T09:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 44
  },
  {
   "source": "NDTV Profit",
@@ -1091,7 +1106,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1101,7 +1116,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -1111,7 +1126,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Economic Times",
@@ -1136,7 +1151,7 @@
   "published": "2026-12-22T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -1151,7 +1166,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Business Standard",
@@ -1166,7 +1181,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -1181,7 +1196,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 81
  },
  {
   "source": "Zee Business",
@@ -1200,7 +1215,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -1210,7 +1225,7 @@
   "published": "2026-12-22T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -1220,7 +1235,7 @@
   "published": "2026-12-22T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -1247,7 +1262,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "NDTV Profit",
@@ -1257,7 +1272,7 @@
   "published": "2026-12-22T07:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -1276,7 +1291,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 53
  },
  {
   "source": "Economic Times",
@@ -1310,7 +1325,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -1330,7 +1345,7 @@
   "published": "2026-12-22T06:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 53
  },
  {
   "source": "Economic Times",
@@ -1340,7 +1355,7 @@
   "published": "2026-12-22T05:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -1359,7 +1374,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "NDTV Profit",
@@ -1398,7 +1413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 89
  },
  {
   "source": "Economic Times",
@@ -1413,7 +1428,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 51
  },
  {
   "source": "NDTV Profit",
@@ -1428,6 +1443,6 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  }
 ]

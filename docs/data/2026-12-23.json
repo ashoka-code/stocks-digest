@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -89,7 +89,7 @@
   "published": "2026-12-23T22:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -104,7 +104,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 32
  },
  {
   "source": "Zee Business",
@@ -167,6 +167,21 @@
   "rank": 84
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "United Spirits Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
+  "published": "2026-12-23T21:01+05:30",
+  "fno": [
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 40
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
@@ -175,21 +190,6 @@
   "fno": [],
   "read_body": false,
   "rank": 0
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "United Spirits Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
-  "published": "2026-12-23T20:41+05:30",
-  "fno": [
-   {
-    "symbol": "UNITDSPR",
-    "name": "United Spirits Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 43
  },
  {
   "source": "CNBC-TV18",
@@ -224,7 +224,7 @@
   "published": "2026-12-23T19:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 62
+  "rank": 63
  },
  {
   "source": "CNBC-TV18",
@@ -257,7 +257,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -267,7 +267,7 @@
   "published": "2026-12-23T19:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -302,7 +302,7 @@
   "published": "2026-12-23T18:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -317,7 +317,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 84
  },
  {
   "source": "Business Standard",
@@ -407,7 +407,22 @@
   "published": "2026-12-23T17:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 15
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NBCC (India) Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
+  "published": "2026-12-23T17:04+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -455,7 +470,7 @@
   "published": "2026-12-23T16:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -475,7 +490,7 @@
   "published": "2026-12-23T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Zee Business",
@@ -515,7 +530,7 @@
   "published": "2026-12-23T16:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -567,7 +582,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -587,7 +602,7 @@
   "published": "2026-12-23T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -606,7 +621,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -626,7 +641,7 @@
   "published": "2026-12-23T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -655,7 +670,7 @@
   "published": "2026-12-23T14:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -670,7 +685,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 49
  },
  {
   "source": "Business Standard",
@@ -685,7 +700,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 45
  },
  {
   "source": "NDTV Profit",
@@ -715,7 +730,7 @@
   "published": "2026-12-23T14:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "CNBC-TV18",
@@ -740,7 +755,7 @@
   "published": "2026-12-23T13:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Zee Business",
@@ -755,7 +770,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -765,7 +780,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -775,7 +790,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -785,7 +800,7 @@
   "published": "2026-12-23T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -844,7 +859,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 44
  },
  {
   "source": "NDTV Profit",
@@ -863,7 +878,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 42
  },
  {
   "source": "Economic Times",
@@ -873,7 +888,7 @@
   "published": "2026-12-23T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "CNBC-TV18",
@@ -898,7 +913,7 @@
   "published": "2026-12-23T12:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Zee Business",
@@ -908,7 +923,7 @@
   "published": "2026-12-23T12:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -957,7 +972,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 56
  },
  {
   "source": "Zee Business",
@@ -991,7 +1006,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -1010,7 +1025,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 95
  },
  {
   "source": "NDTV Profit",
@@ -1041,7 +1056,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 51
  },
  {
   "source": "Business Standard",
@@ -1056,7 +1071,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 72
  },
  {
   "source": "Zee Business",
@@ -1066,7 +1081,7 @@
   "published": "2026-12-23T11:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -1076,7 +1091,7 @@
   "published": "2026-12-23T11:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -1091,7 +1106,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -1125,7 +1140,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -1155,7 +1170,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "Zee Business",
@@ -1180,7 +1195,7 @@
   "published": "2026-12-23T10:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -1190,7 +1205,7 @@
   "published": "2026-12-23T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -1200,7 +1215,7 @@
   "published": "2026-12-23T10:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1240,7 +1255,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -1250,7 +1265,7 @@
   "published": "2026-12-23T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 18
  },
  {
   "source": "Business Standard",
@@ -1265,7 +1280,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -1295,7 +1310,7 @@
   "published": "2026-12-23T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -1315,7 +1330,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -1325,7 +1340,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -1335,7 +1350,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -1353,21 +1368,6 @@
   "rank": 16
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Vedanta Aluminium Metal stock outlook bullish; CLSA sees 53% upside, expects Rs 3,400-cr buyback to boost...",
-  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMDhmOHl0bk1GWm5wT2IwQmlrUWJvVVg1VnpDUkZYZ3FRWUNRQkc4VGUtWERpLV94al9wS3FPVnRqYzJmZC1fRWJmZ1A5WXUxWVlTc2JUMDhBYm5PemplY25SRnB3NGZOZjVrUk5aS0Jndkd4cHVIeWl6TjJ1dkFIZGU4NnJ2YXZrZmh3V3JGNWNOUEZrUElHNDhRQlZEV2NJSVpUOFMwTGwxaWxoM0lLV2U4eC1hakk0RVNpTGZRU3Y0T3liTENGR1dycjE0QjFaSVFNSVUyelJNZDBxcUxjcU1ZRmZSLTJCUVpiUXBTNHplOEoxeXJOV3VLVkhZV09R0gGGAkFVX3lxTE1mX1NsOFotc2s4V0doUVRoN2FyeXRLMUdfaEQyNHdpRjA5U3pLWEkxdXh2NFZYX1k4ZnlEVlVTSmw2ZmhmaUlvMkVQSXVBRnFsVk5uSmlpV1lxVV8wTm9kUC1KQ0FRQ3NNOVZ0RkdNa0ZpZkY3dmpyV0lCWUdGSzhqemRnbjFZRDM2cktqMHN2c2NSTEg0c1FQZ2Nsb1oxUVJ5UGNmM1lSQmNEZzZwWC1aa2hrT1ZwX25YRll0LU1DbnhmWDYtdU5HYTJBaU05dWJLQmNNS3h0X0NQMkhZR09UdWxRYzl4ZGpfU2pLNnRNWTlBQzdrNzlQTXoyZHp3QlJ6M1liWkE?oc=5",
-  "published": "2026-12-23T08:44+05:30",
-  "fno": [
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 96
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty near 26,000: Is a triple top taking shape? Anil Singhvi identifies key levels",
@@ -1375,7 +1375,7 @@
   "published": "2026-12-23T08:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1417,7 +1417,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 48
  },
  {
   "source": "Zee Business",
@@ -1454,7 +1454,7 @@
   "published": "2026-12-23T07:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -1474,7 +1474,7 @@
   "published": "2026-12-23T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -1493,7 +1493,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -1530,7 +1530,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -1587,7 +1587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -1647,7 +1647,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -1667,7 +1667,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -1677,7 +1677,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -1687,7 +1687,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -1697,7 +1697,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 18
  },
  {
   "source": "Economic Times",
@@ -1754,6 +1754,6 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  }
 ]
