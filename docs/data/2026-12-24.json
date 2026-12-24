@@ -1,5 +1,55 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Liquor stock United Spirits tanks 8%, trades near 52-week low; here's why",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmZNWUk2UHFJZC1jMXBNUFE3bnE4WVBfcGs4WTJYSHE0b01oMWJDNjFKUGdvcFl6eUNiRVdDVnJkQXhHdUNGdHhlS0ZRTk9EZmM5Ym52bS1WeUlOaURhRXlSMWZzMm1PM2Z4V0J6N2tDUGxUaUhGLXV3VHV2NzJydlNkV3NlSS1ZS3RXWXZia2p4VzN4QVp1RnNzVTBfRVROck4tNnI1SGJFTmczOV93N0l3VDNRTzNqbG9HX2JweWZsTmpxaEZWQUNyX3d2WFRuVDRN0gHYAUFVX3lxTFBEd2ZHZGg5cVBtcWc4Nl9MSEM2QnJRMjZQZ1JXMWVXdXlQckJnckt3UFM2S0pzSzVrOVc2Qm42ek1HY2FvdG41TXdsY2tralliSERpd0Q5T0d6ci0xblY4WkJCZVg5emNUc1lfeDY0ZFBvaHVFSlhwLUp4LVhwZXN6TzQ1UXI0N3dGWF9XSWNidEFHQWdGZ0tKcGZUcjIzTUZsZzdEVG5HNkNsYU1ndlIyYnlwd0h4dk5nWGgwYnVjS1hBNDktanp6Y0t0MThpVkNfN19BOWg5cg?oc=5",
+  "published": "2026-12-24T10:37+05:30",
+  "fno": [
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 18
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Ujin Pharma IPO Listing: Pharma stock debut at up to 8.5% premium on BSE, NSE; IPO subscribed 9.69 times",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN1ZaSmJZV3BIRWsxa3VWeThvM2l4SUZZajN1LXhqQ2J5RGhNT01NWlAwNWpHbkp0MVJKLURpVGVEdXF5SDBVZ1U4VXp0NUY3LWkzUWZTZUJHV19NcFNwbkhtc0N1STl5dVh6QldXRG5ZVndYV1FzV0VDRDM2X1Z0TDRPczdkNDdOZHJVeVBraFlWby0xZ0FRSU5hRlN3Ui0zVXpNeVZwRUU2MXBFd2xtWUFMdVVsejhKTUItU19MQUVQcnkyaGZXZVRDblV1elJlWUdfQ0NhMFhsdXZ1cEE?oc=5",
+  "published": "2026-12-24T10:14+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 17
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+  "published": "2026-12-24T09:59+05:30",
+  "fno": [
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Hotel Polo Towers shares list at 10% discount to issue price on NSE, BSE",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVdQSlhrNHktcTVBb1N1ZFJxNVRiR2JvemczVU1BNlZ1WWpqTzZUT1NMNGE0Vm1fUDV0ZkhLRUJyVE1aVXJyd1hkMnJPYmNwc05qOUt2YVVzcnFxeVBHRVBOdUlkTFZtbExCLUxKSHo0RjdjcjRDS29LQ05FblVweW1ZaXhEdnBEUkJpMWRrWWl6Wm9GdFB0NV9hQU5sTUNDR1pPYUtJMmx5Z0ltLWc3Z1ZXT0hCZ2Jy?oc=5",
+  "published": "2026-12-24T09:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 22
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Ujin Pharma shares list at 8.5% premium on NSE",
@@ -7,7 +57,22 @@
   "published": "2026-12-24T09:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
+  "published": "2026-12-24T09:50+05:30",
+  "fno": [
+   {
+    "symbol": "INOXWIND",
+    "name": "Inox Wind Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -17,7 +82,7 @@
   "published": "2026-12-24T09:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -42,7 +107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -57,7 +122,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -72,22 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
- },
- {
-  "source": "NDTV Profit",
-  "kind": "news",
-  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
-  "published": "2026-12-24T08:49+05:30",
-  "fno": [
-   {
-    "symbol": "INOXWIND",
-    "name": "Inox Wind Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 84
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -100,6 +150,29 @@
   "rank": 3
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Eicher Motors, Sansera, TMPV, Ashok Leyland: Goldman Sachs Revises Targets On 11 Auto Stocks, Six Get Hikes And Five Face Cuts",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNLUk1Y0xUWEZtYk1lM1lZeFR1MjFJSk1HX3YyMS1EQ0puQlZGMWxfYUlZa0FGZVFLeGF0a05pSndHZFlyWnlIaS13aFotX3A1Zl9OUVBEeThaNndXdnFPOVRyV3gtY0dJa3NJYm5qMmlkd183a1JpU3NBRVVEcVZVd2xleUFNbXJSZ21wMnRNNFc0d3ZqSGVSc0x6YTByUzV2aHFKVDZlQkdJQjFvQ0I0a2RwenQtT3pDcnl4enRoS1ZKV01LMmMyb0gwRHJYRlBlQjhXRENJWnpIUVFNRFpLQWRNOXZXZmdfUlNrdFpQWTVTeDk5UVdrMmFXeTBGeGp5RzVBRkV4dFVLMmdhNmpMajhpRGhkenZ0TnFpUGY2NNIBpwJBVV95cUxNRTFKbXJFRmRwaWotanZmdGthcUFPQU56ZWxZZVhyN0lyQnlxYTRqU1VHR1NEWEc2Y2FoR0IwX0prcE9vU0I5dlpQZ1ZwU1VKRm96U2k5WnRlMW5oNVZLXzc0MVJtcDVGNjVIMjdpZUNEY0F0SlJFaVRvUzhyTXlsMC1uVEJDdG43UGMxYkRLU1Q1X0JXVGlKVmNGaWZPQldMcDF1RDlRdXlKOWYxRHdtbkE2OGhFVkxDTG5LNVJybnNVcjQ5RFVuakhEa3g4dnlrb1FmTzltR1dMSGJ4eUNrQlhDTk9VVTRkUXltaDFCcDl4dURMTThldmxHYmNqSlppcl8tZUhpN1ZBQUJwRHJwWDBadkZoNTQ0eUNtbnRQQXkySThwMThr?oc=5",
+  "published": "2026-12-24T08:16+05:30",
+  "fno": [
+   {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland Ltd"
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   },
+   {
+    "symbol": "TMPV",
+    "name": "Tata Motors Pass Veh Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 24
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Trading Plan: Will Nifty 50, Bank Nifty extend recovery for another session?",
@@ -107,7 +180,7 @@
   "published": "2026-12-24T08:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -122,7 +195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -155,13 +228,13 @@
   "published": "2026-12-24T08:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
   "kind": "watch",
   "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdzlJcktDQ0x1a2xaZVhSLUxwSnJsU012OWt2QVJaeVU0WmFGaWEyMTEzZDVMcDFEbmp2SHN2Y1cxTngwOEw0b1k2RzR6M05FdDhvOWxXRmVabDlqakRaVjlyVkhBMXA4ZTZLbHB6Z0F6cjBjXzhEdkJwTHhmMUdkRExWdnhRcl9xSGVmTS1uUUdnd09RUTBXa2tlUnd2bGxfSmhILXFyNWd6NW4wVWk1OVNRTGtGSUJYQlE3dTZEam5FV2c2bHVlbdIBzgFBVV95cUxPTjZHR01HSkZjZ1Zic19HQl9GY1VQRTdaeFJvSVVWWkEyRWYtM1pCLVZPTHJlTEx1SG01cEhiSWlvaTZuelhEdms0NjkwcFlHR0s1ME1YdVdTVDZtWWRUZk43VFlsUjcwdnRYU0JHTWVJcEZUNlVjRGJrdHBVSTJzd0JWSUJmNlRzTzRHdms1aTY4RWlhX1ZxY1ZfemR6b2tuSlROWXZHZVkwUG93VVA2Wms2djlhTVFDMW1UTUdkYUx5RUE2dDZ2NjZOVnB1dw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdzlJcktDQ0x1a2xaZVhSLUxwSnJsU012OWt2QVJaeVU0WmFGaWEyMTEzZDVMcDFEbmp2SHN2Y1cxTngwOEw0b1k2RzR6M05FdDhvOWxXRmVabDlqakRaVjlyVkhBMXA4ZTZLbHB6Z0F6cjBjXzhEdkJwTHhmMUdkRExWdnhRcl9xSGVmTS1uUUdnd09RUTBXa2tlUnd2bGxfSmhILXFyNWd6NW4wVWk1OVNRTGtGSUJYQlE3dTZEam5FV2c2bHVlbQ?oc=5",
   "published": "2026-12-24T07:53+05:30",
   "fno": [
    {
@@ -178,7 +251,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -203,6 +276,16 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Stock Market LIVE: Sensex drops 600 pts, Nifty below 25,400; IT, FMCG, auto weigh",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+  "published": "2026-12-24T07:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 36
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "ITC, Exide Industries, HUL: Jatin Gedia sees upside in these 3 stocks",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORW1fZ3c2Q3ZoV2hOc0NWOG1kN3gyNGVyeHZONjUzME1OUk5rY3B1d1FDSTdFc3VlWTJyRVpYakJqaWdIbEduNEpXWmJ3R0lxanJLODZTaDJzVE1ibGs4Q0tXU2xWNExfR0ZJMlV3WjNrcHcxcW5KdFFVeFQ4NGNQQmE3d0RhaXU3R0xLQ3hrMkc0RVFZX1RvU2JNOWVSMXlQYUNWOTJJNHVfZzlzU3oxMGZfTHFMYnlRWTZLdTB4aGhJWmU0OVh1QU5rY0VLZ9IB0wFBVV95cUxOVVY1TkFRWlhLZkc1aF9KWE1OUGNXVjNtYkVjT1N6ZUNzYXpvc2oyd2MzTWhZc1g3QVZTZTFOVDlmQ1ZSaExWTEFGMnJpSjNON2VMZno5ZGRZS2FJelRIa1pHc3d5NGx4YjNfRHZrc2VSYjB5ZjhzZFBfR2IzbFVKOVZnanRLemtLZDVDTHlwZ0VDekxFSDVRVUJtWHppc0xicER2SmQ4TjJZOGd2RzdSem1FS2ZCNFM1VmIxWExoekFFUkJTS2d3UkpNZzJaQTc4OGtj?oc=5",
   "published": "2026-12-24T07:45+05:30",
@@ -217,7 +300,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -250,7 +333,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 66
  },
  {
   "source": "Economic Times",
@@ -280,12 +363,22 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "Stock Market Live Updates: Sensex slides 650 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+  "published": "2026-12-24T06:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 6
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
   "published": "2026-12-24T06:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 11
  },
  {
   "source": "NDTV Profit",
@@ -370,7 +463,22 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 51
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Page 3 - Punjab National Bank News",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHpacHZocnVXRmpzMHBHZkUwVjZlbmxaXy1Za080c3BPMTlIX0VlTEotX0JXeVlXUmhpMHFmRklEV2dKd3ZJNGZmUFZadFFQMUt0YVhUZTdJcXBqRGZvNTg5YU0tdHFqeWEySDAzRFdteVNodFNod0syYzlsV2ZmRl9SZl9jeERwbGxqUXdjajVDYzJ5dVE?oc=5",
+  "published": "2026-12-24T02:37+05:30",
+  "fno": [
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -430,7 +538,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -441,6 +549,16 @@
   "fno": [],
   "read_body": false,
   "rank": 19
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty Smallcap 100 ETF Profit & Loss Account | Income Statement | Zerodha CASE Nifty Smallcap 100 ETF Financial Statement & Accounts",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUE0RDJfWUJMU2J3cUlZeHZIQXEzOHR2M0wzSEVQNnZhQlFMdWFrdVNBUGN0ZVBjVWVNUE56bDdQSHBDSVVpSkE2R3QtYmJzZTNpNldya2VBbDdlWE1lTWFPQTBiWmxBN3ZrWnMzOVBNc25vMEdtUUlKemxoTFhqQWlHaEx4dmd4cWZnaWlRUGxuU1hNWDU5OU55SQ?oc=5",
+  "published": "2026-12-24T01:27+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -502,7 +620,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
