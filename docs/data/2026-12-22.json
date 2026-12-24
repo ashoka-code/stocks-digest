@@ -17,7 +17,7 @@
   "published": "2026-12-22T23:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -32,7 +32,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 73
  },
  {
   "source": "CNBC-TV18",
@@ -47,7 +47,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 72
  },
  {
   "source": "Business Standard",
@@ -62,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -72,7 +72,7 @@
   "published": "2026-12-22T21:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 11
  },
  {
   "source": "CNBC-TV18",
@@ -97,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "NDTV Profit",
@@ -116,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -166,7 +166,22 @@
   "published": "2026-12-22T18:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bandhan Bank reaches over 75,400 customers through financial inclusion drive",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUxPWXBjbTZTdXdvWmlBeXE0T2cxVy0zR3N6ZVR5cTA2QllTOUtQbEdYcDgwRWtndzhRaVpKdnNNWU10VFBOX3ZCcmR2UlNNcW4xYmpwYkxTS0ZiZkdzWEpvdTVmdVlOWlhwZEd0czg2T2d2bzRuai1QVXJvUWVCZ2R1cDRlM0hmMEg4OE5vT2lXWjJsVUJFeTh4QjVVczRyajlHVXFYWXVsVGQ1WHE2clhiUHJPSHZaVlpYRVhTUktHV0ZleWRTa0p1NzA5d3o4b3fSAdcBQVVfeXFMT0hyajFsRjVXOHpqT2c5OUQ5TTQxMVRBX2tsYkpZTVZWcW4wd3lqTUdmSnZKSGhIZzJsVmJ6ZlRwd2tpUXpqSDB3QmV6SUljSTFJd3hNUkZHVU10Nmg1WG5lZkoxTnFYNXJrTWZrUHhZTk5PLURmRDVPcXJqTnlZUUZZMEhRY0ZSRXl3U1pVSjVNUF96RmpETzJiaWh2RE05NC1iaG1rMjcwOHdodGVoSFQ0NU81Vi1OLUJBdkZEbXM2S3o0VUNXTldLS1JDblgtQmQ2WTR5NUE?oc=5",
+  "published": "2026-12-22T18:43+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 72
  },
  {
   "source": "NDTV Profit",
@@ -176,7 +191,7 @@
   "published": "2026-12-22T18:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -216,7 +231,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 58
  },
  {
   "source": "CNBC-TV18",
@@ -241,7 +256,7 @@
   "published": "2026-12-22T17:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -281,7 +296,7 @@
   "published": "2026-12-22T16:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -311,7 +326,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 99
  },
  {
   "source": "Business Standard",
@@ -351,7 +366,7 @@
   "published": "2026-12-22T16:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -361,7 +376,7 @@
   "published": "2026-12-22T15:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -380,7 +395,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "CNBC-TV18",
@@ -395,7 +410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 94
  },
  {
   "source": "Business Standard",
@@ -410,7 +425,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 72
  },
  {
   "source": "CNBC-TV18",
@@ -430,7 +445,7 @@
   "published": "2026-12-22T15:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -485,7 +500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -495,7 +510,7 @@
   "published": "2026-12-22T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -525,7 +540,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -535,7 +550,7 @@
   "published": "2026-12-22T15:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -560,7 +575,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 49
  },
  {
   "source": "NDTV Profit",
@@ -602,7 +617,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -612,7 +627,7 @@
   "published": "2026-12-22T13:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -627,7 +642,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 67
  },
  {
   "source": "NDTV Profit",
@@ -642,7 +657,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 66
  },
  {
   "source": "Zee Business",
@@ -719,7 +734,7 @@
   "published": "2026-12-22T13:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -734,7 +749,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -749,7 +764,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 98
  },
  {
   "source": "Business Standard",
@@ -784,7 +799,7 @@
   "published": "2026-12-22T12:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 14
  },
  {
   "source": "Zee Business",
@@ -794,7 +809,7 @@
   "published": "2026-12-22T12:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -824,7 +839,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -839,7 +854,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  },
  {
   "source": "Zee Business",
@@ -849,7 +864,7 @@
   "published": "2026-12-22T12:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 30
  },
  {
   "source": "Zee Business",
@@ -859,7 +874,7 @@
   "published": "2026-12-22T11:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 22
  },
  {
   "source": "Zee Business",
@@ -869,7 +884,7 @@
   "published": "2026-12-22T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 88
  },
  {
   "source": "Zee Business",
@@ -889,7 +904,7 @@
   "published": "2026-12-22T11:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 29
  },
  {
   "source": "Business Standard",
@@ -919,7 +934,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -929,7 +944,7 @@
   "published": "2026-12-22T11:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -973,7 +988,7 @@
   "published": "2026-12-22T10:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -983,7 +998,7 @@
   "published": "2026-12-22T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -998,7 +1013,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -1038,7 +1053,7 @@
   "published": "2026-12-22T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -1071,7 +1086,7 @@
   "published": "2026-12-22T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -1086,7 +1101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -1096,7 +1111,7 @@
   "published": "2026-12-22T09:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -1106,7 +1121,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1116,7 +1131,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 23
  },
  {
   "source": "Zee Business",
@@ -1126,7 +1141,7 @@
   "published": "2026-12-22T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 33
  },
  {
   "source": "Economic Times",
@@ -1151,7 +1166,7 @@
   "published": "2026-12-22T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -1166,7 +1181,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 80
  },
  {
   "source": "Business Standard",
@@ -1196,7 +1211,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -1225,7 +1240,7 @@
   "published": "2026-12-22T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -1235,7 +1250,7 @@
   "published": "2026-12-22T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "NDTV Profit",
@@ -1262,7 +1277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "NDTV Profit",
@@ -1272,7 +1287,7 @@
   "published": "2026-12-22T07:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -1291,7 +1306,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -1325,7 +1340,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -1345,7 +1360,7 @@
   "published": "2026-12-22T06:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -1365,7 +1380,7 @@
   "published": "2026-12-22T05:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "NDTV Profit",
@@ -1384,7 +1399,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 29
  },
  {
   "source": "NDTV Profit",
@@ -1423,7 +1438,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 77
  },
  {
   "source": "Economic Times",
@@ -1438,7 +1453,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -1453,6 +1468,6 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  }
 ]

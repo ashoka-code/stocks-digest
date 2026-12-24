@@ -1,5 +1,34 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "HPCL, IOC flag 'Golden Crossover', BPCL lags; here's what analysts say",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3UzX201WmZROEZLdXhrdE1vTE9RSXVvcGN0UDk4QWpyV3k4RGhRaS13SENTTGt4V2NINm94Z0trY2JlNUVJLW5lb2xVd3E2aVpnUUNXcENYLVFiZ1g5a2IxRmVDNGx1N2puYVEzZzdiRVAwNGhkRkhCZnRqS0I1enRsTkEyUUdVTDYtZ2tMeWxTV053UUpTWk5GbEk4MldtRjRrdUxQUG5DQlg5SzdhUzI0MnlnczUzUm5SUjg0OVAyVnBWaUpGRldqb2LSAdIBQVVfeXFMT2hYX0cya180MlUwazV2NjVlSWJONktqUUpSRkNGNEltUTdkWV9xSDRudWtEMDkwYlJCZ19Id2RKYWJoUkZXSjlhbC1mdjlwXy1DWG9DTkNXWDRkeGtvZHhZZzhWZl9EcDBDbWl2dVpNYkM1ZU1vOVhLOTZ3aDdJVXNJejJXZ2NMTmU0Yno3LTRMbm1OVEpONElJMFdRZ2NfNVBfSmZiVnhMWDN3VmpKWURDc3J3b2ZxWmxEUXEwUFh1eDhWX3BfNGFNRUpKZHlvOUtB?oc=5",
+  "published": "2026-12-24T14:21+05:30",
+  "fno": [
+   {
+    "symbol": "IOC",
+    "name": "Indian Oil Corp Ltd"
+   },
+   {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corp  Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 70
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "market mood before long weekend crude relief nifty levels",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUxjejZrczIyWmF2U3FkTEh6elg2ZkRjZmloQkE3bUplR1o5Y3FWWnRCQmF4TVBoel9QREVOZVRwT0dpbFB1X1luOTd3OUdrallCVHAtS0FvVzcyWTdjV0FkYUhtQmRPWmJHajFIWlk0YV9ndV9SYWpPbnA4eGJTMUJZY0h1OEZBbmVrVTYyMWc3QmJPX255SVNoQmZCSFVyYmgxWjJCQTRxY2hub3M0bUtWZw?oc=5",
+  "published": "2026-12-24T13:45+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market",
@@ -12,12 +41,37 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "AU Small Finance Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzk3MjFvajJxdTlCSFYyMVQyOV85VTg1SlVMTTZXRWxucTZFaDhTZUZnb0VuZzdHakpIMGd1Zm92eTkxYjZWb2pnY2NENUNUYk1TT1lrYmp6b2FQNlRmSDlsaElkUWZpYzVOVXluX01KTkU0cnRsaUlDOEQwZ3hNNTVrZk9CRzRlc014b3MtRVpHODhrQ21Od25MSjQ?oc=5",
+  "published": "2026-12-24T13:39+05:30",
+  "fno": [
+   {
+    "symbol": "AUBANK",
+    "name": "Au Small Finance Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 68
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Stock Market Today: Sensex falls over 600 points, Nifty below 25,350; IT stocks drag",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalBEVFRwdEkxOTRyMkhJeEhtZnZlc1ZHcEIxeGtQSG1QazZHanNQOVhPWUhvVHZ6MFhWUHcxakVwUEllQ3dxbjJQV3JHa2Y3ZUZwaU5JTTRKZlZlSXFoUEp5cXMxU19GM0pwSlF5ZXVoa2QteHFlSTBNQUxRM2tzX2FHcjlYOXNyTVFlRlIydEhnZVNNeEtRM0x3ODR4cGJ3YkNYMnBqQUJJU3Nvd3kySDlBNWl6RTdmRlBHZWZfT0hfRm5vZmc?oc=5",
+  "published": "2026-12-24T13:24+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "'Dad addicted to F&O trading, stopped talking to us': Son seeks help as father continues...",
   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORE5qVU5tTE5oTE9pV2JnTkFyeGpmbzVDOHBZX1pCMDlWcnRCRDRnVk0tejNkeTdudkF3Q0ZISTNXSjg4SUx1Vldad2E0dW9YbG9yNUg5TzJVN3oxVjkxSllETDk3NFZZUVVuY2sxNDM0VlhrUHhnSDBvYVNPVXlPbDhDdjJnajM4Z1FORXY5ZHdMYUtITTQ1cENoeVJtUDBjMy1nZVBiY01ybkVFSUJrcnM1REpvNU80UjRrWURCVUU0NXRQY0dIcDNiZVB4QzZYMlNwU3k0eFQ5Z0J6N1dCeFhBWEdLcTVCR2hyV1loX2RCY2ZQRHJYTVRKNnpKNG5iaGdrVXlxajhYSVNkRzQ00gGUAkFVX3lxTE9QR3BwUjR1VmQ0WG5nNHJ2dlg2R2ZRMmhOWmZWVjd3ZXJYZlVSeFFjY2lRM0MtamVTTGVObmFZSUhyU3o3TGZ1MTJJQnhjSC1VREl6ZXQtZnlha3FWNmZ4VGJXaWFnY3U5NkJsTHhEc0RXWFhscVdtZ2wxWTVyaFA2dDVROWVaaE92d1RvYzRBSkNYTlpSU251QzVvaENqLVhOeWptaEZvaENEN2dVN2d2RS1JdVU4MzNhbXRRUWFjYTdvVHd5M2dYNk9qdUR3WE1aTG82OUYtQ3RNSmV4ZHg3VnZPRW1EZU9yVmlCTHNJZ09ObHliOFRtSVJJVjktYnFKbW9xa0loR19xZjBDWGtRUGcwQQ?oc=5",
   "published": "2026-12-24T13:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -45,6 +99,31 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Trent Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSjZOdGNVRndKSTBTbzBuYUNmY2w4RTlXcW5LbnBmckh6RVNXZTRMbjhFRFNzM3ZrbHBqdlZTVkRWbElyNkxUenlDTkd1YWpNa1dqdVl1Q2xrdHNOa3JOdl84MnNTNU80UVRyd0dyZk1QeGx3QWc?oc=5",
+  "published": "2026-12-24T12:55+05:30",
+  "fno": [
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 53
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty Smallcap 100 ETF Balance Sheet Explained",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2lGQVVfUlZiemJxYWRGZ0tmSWI0ekFXOE5vZzh2TlBWWElHMkNreFVzSmYwbWxHNFRCOWNXMFNWY0RiQ0dWMWNTWVJzTmFyQmlxUm5nUGlLQmdxMkRJdWRZOGU5UzY5WWFRanFOR0pMMHB6endsU0NDekJDMUZybUkxOGtoZWJOM0RLcXVWR2Z0MUcyQXFMVUlKTVBNdw?oc=5",
+  "published": "2026-12-24T12:42+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 81
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "City Union Bank Ltd.",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzYtRXdXa211UmstMVhrb3U5MFBBRjVhY0ZHR1hIejhqZVhBamxLTkd3NlkwcUhKVTJVVG9VWUhWbkZ3VVktVWtrVmo4NHVUWWVxdFI5QkVtYlhOQ29GS3R3eVhZQlZ3MWUwSXhKZXhRTVZNS0hUMkw3RndDZEdVcGNKN0R4ZFFDM1lMdlRiYWlVQ3c?oc=5",
   "published": "2026-12-24T12:37+05:30",
@@ -55,7 +134,17 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 95
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+declines | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYUNrZkd3NmNZNWlsN0RxZTFad190c3dMNlhrSmQtTzAwTVhtYUdPWE93OTNabUNTSUtIQXZMTTJ3S3NybnY1YnZ2bnJrNmdyOF9aTlJmYnoxOGE1eGNTVVNIa0s3YXRYcWc0LQ?oc=5",
+  "published": "2026-12-24T12:31+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -74,7 +163,37 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "IndusInd Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
+  "published": "2026-12-24T12:25+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSINDBK",
+    "name": "Indusind Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 21
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock picks for December 24: Exide Industries, Tata Consumer Products and Fortis Healthcare",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZE1XVklpSjljeGNPVFhLcW94TGxMZE5adFZLZTMyYXNzQWNZRThjN0xkX2dTYmNmcm9SSTNvZ1NKZEVCbHJNa1NPdG55OW1ZU2dnenBRYVNVQzV5Y2gtbFdCSllFSG00OXNzMGZJVFVnc1FpZGRIN19OaFNTZFNUN1V2SXRYcWdqMW93bTMtNmwyckEwY3FOeDJXQ3lOekVmOWV6OTNpM2R4RjhhWUNnN3hTZV85bTIyOHNsWXBGWTlaZFVpM3RDbFZZb1dKSFVxMHJZNWotYjZwM0FkNzBIdWVlay1IZGE0OU9pdXpuc1bSAfYBQVVfeXFMT0tiVlFyc1hPZkRMZWExRW9MUmxaWUtBQUVEX2VMZXAtd1hwXzAydVpMQTB5dGxqNTBXX1RVUmtZTy1OeTMtaUlJeFo0TE8wRnROWUlYdGp5c0VEZE9sb1pMQjQxWkRhQmU1N1h1Qzl3QmJnQ2E3d2lRVmFYZDVIUHZQYWR4aHBqOHNYZlJYSWx5aFlmWjFFQXFVRy1qS1U4WnJ0Ymx3UHRJdmJWNUJSbVh1UzE0RXMzamU5UDZaN1I2ZXRSRUk1X0NMbl82UFZJZ0VReFNUMUVrb3Vra2Z1SmVGVlY1OGpQaE5ISWdLUXJUbHMxVmt3?oc=5",
+  "published": "2026-12-24T12:25+05:30",
+  "fno": [
+   {
+    "symbol": "FORTIS",
+    "name": "Fortis Healthcare Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -84,7 +203,17 @@
   "published": "2026-12-24T12:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 52
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Nifty Auto Falls 6% From Peak: From 14% hike to 14% cut! Goldman Sachs revises TPs on these 11 auto stocks",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbTJUaWU2UVQ4d3RTTEszTThaZF8ya3Z5a2JJNm53RnNaSHVnY2pvWmR5ekdJY0xOM09PMVJSb0JXNnFGeFFvYndUeFFDdm9NS2hVX3FQRm5fNFBac0FYQzJlLUI5SFJLNGJHVVRQdm54S1djS1hkbDNUb0c0UndrdkZxT0JSTldFUWp6UDBzcko1WkZXd3ZzRU5KdnZXcWl4ZUtMRUtyTi12ZW5HZl9KeGlXVkN4M3hsX0lnTGFfcTg2dW1HOWY2U2xGV0hlRXFwUVFFbVlZcnZZeVZzN2k0TGlB?oc=5",
+  "published": "2026-12-24T11:46+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -94,7 +223,7 @@
   "published": "2026-12-24T11:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -109,7 +238,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -124,7 +253,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 65
  },
  {
   "source": "Economic Times",
@@ -134,7 +263,7 @@
   "published": "2026-12-24T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -152,6 +281,21 @@
   "rank": 21
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "TVS Motor Company Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnM4M1VRenlBN2tDcS0yMTBSUXdZR1FmaUZ6NFljWG9hR3cxZEM5TmZlRHJ5LWotVWJhZjRINm5VOWU1T0dmZGlXS1VGdjNBXzdZZU5USWN2TENlQlZvY2VVMGNITEJtUnBNVDV2WTM5dkhxT0Y3UFhwS1dMTUNWekxRbzZ2WUJDUEZvM1BXdlY?oc=5",
+  "published": "2026-12-24T10:33+05:30",
+  "fno": [
+   {
+    "symbol": "TVSMOTOR",
+    "name": "Tvs Motor Company  Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 58
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Ujin Pharma IPO Listing: Pharma stock debut at up to 8.5% premium on BSE, NSE; IPO subscribed 9.69 times",
@@ -159,7 +303,7 @@
   "published": "2026-12-24T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 17
  },
  {
   "source": "CNBC-TV18",
@@ -169,7 +313,7 @@
   "published": "2026-12-24T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 56
  },
  {
   "source": "Economic Times",
@@ -194,7 +338,7 @@
   "published": "2026-12-24T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -204,7 +348,7 @@
   "published": "2026-12-24T09:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -254,7 +398,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 93
  },
  {
   "source": "CNBC-TV18",
@@ -302,7 +446,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -332,7 +476,26 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Today Live: Sensex Sheds 600 Points, Nifty Near 25,300; Bharti Airtel, HUL Biggest Losers",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1RCRDRVaENQRklWdDVzSUpVa1VYdV9vM2NzZDNxdkMtdEc1MU9iWld5N1NKNDI5SzVRb3dHTnN6UEQ3S0pLSWFDaWZvemx0T1NmVmVCVHBZaVR3ZXZzd3ZvOXQtZ2xEemt2TzBKSnR6SXgwR1oxZXJVNE9wSldyM2Nfa3lsY2duM0ZpTVRiNzZRZXRCM0tKQkpYSjVCSE5MZXhDR3ZQaV9GYVd1SGIw0gG3AUFVX3lxTE9PdjhjTzB6cUFhVVQwNFNvMFhKU25kdVdadHBPaDBrRWg5QWY4YV90UWtmRUs2dW0xWHN4MmctQjBUOU5fd21pUi1NQmZMSkdsOVdlSVNZU1BoRnRvU1o4aElXSmpUdWNSTUsxdzFnMmV2bzk5WFFWNzdmd3BLWjBfcm8yYTN5bUR4LTVQeEx6RzBhUVVOcFZSSUtoYkJJcC1NZGFSX2d3dlhxSk9QaDk4TEFoUTk4QQ?oc=5",
+  "published": "2026-12-24T09:19+05:30",
+  "fno": [
+   {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Ltd."
+   },
+   {
+    "symbol": "BHARTIARTL",
+    "name": "Bharti Airtel Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -352,7 +515,7 @@
   "published": "2026-12-24T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "NDTV Profit",
@@ -375,7 +538,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
@@ -385,7 +548,7 @@
   "published": "2026-12-24T08:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -400,7 +563,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -535,6 +698,26 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Stock Market Crash LIVE: Sensex slumps 700pts, Nifty below 25300; Astra Microwave jumps over 5%",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+  "published": "2026-12-24T07:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 24
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Stock Market Crash LIVE: Sensex slumps 700pts, Nifty below 25300; realty & auto indices fall 1% each",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+  "published": "2026-12-24T07:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 81
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "ITC, Exide Industries, HUL: Jatin Gedia sees upside in these 3 stocks",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORW1fZ3c2Q3ZoV2hOc0NWOG1kN3gyNGVyeHZONjUzME1OUk5rY3B1d1FDSTdFc3VlWTJyRVpYakJqaWdIbEduNEpXWmJ3R0lxanJLODZTaDJzVE1ibGs4Q0tXU2xWNExfR0ZJMlV3WjNrcHcxcW5KdFFVeFQ4NGNQQmE3d0RhaXU3R0xLQ3hrMkc0RVFZX1RvU2JNOWVSMXlQYUNWOTJJNHVfZzlzU3oxMGZfTHFMYnlRWTZLdTB4aGhJWmU0OVh1QU5rY0VLZ9IB0wFBVV95cUxOVVY1TkFRWlhLZkc1aF9KWE1OUGNXVjNtYkVjT1N6ZUNzYXpvc2oyd2MzTWhZc1g3QVZTZTFOVDlmQ1ZSaExWTEFGMnJpSjNON2VMZno5ZGRZS2FJelRIa1pHc3d5NGx4YjNfRHZrc2VSYjB5ZjhzZFBfR2IzbFVKOVZnanRLemtLZDVDTHlwZ0VDekxFSDVRVUJtWHppc0xicER2SmQ4TjJZOGd2RzdSem1FS2ZCNFM1VmIxWExoekFFUkJTS2d3UkpNZzJaQTc4OGtj?oc=5",
   "published": "2026-12-24T07:45+05:30",
@@ -549,7 +732,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -582,7 +765,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -662,6 +845,16 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "Stock Market Live Updates: Sensex slides over 750 pts, Nifty below 25,300; IT, FMCG &amp; auto stock struggle",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+  "published": "2026-12-24T06:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 6
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
   "published": "2026-12-24T06:49+05:30",
@@ -686,7 +879,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -712,16 +905,6 @@
   ],
   "read_body": false,
   "rank": 68
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty Smallcap 100 ETF Balance Sheet Explained",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVll5UmJQYkl1d0pjeWxRU2NIR19EaW1CQnNfUDdUQWJmRkl1cWRreGM3OFlPUldEa1hYaFJOcHpGWUdJWEE1RHhTV1BoaWwtOUpJRlctRk4ta2tweWxSdlYzTjBDVktHQmNGU1FCaXhuVHdNZHJENmwwWlQ2S3NqdnFpM21UZEFYWnFCbzI2SzRoZy04?oc=5",
-  "published": "2026-12-24T04:03+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -777,7 +960,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -822,7 +1005,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -904,46 +1087,6 @@
    }
   ],
   "read_body": false,
-  "rank": 71
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sagar Defence Engineering IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51b0UzSVB1bjAxZjY1MTRyR1dOVF90Z1J3NVF6LTU2SXVhdWkxY282YzVzY2Fwb2VhSl9UZjk4dkVfaExqd0p2Rmd5eThUV0tMdElDQ1N0UVRHbm43MkVVTVQyMzllMTJUQkZnVFRGT3FOV3hpNUNDY2FiODdtZw?oc=5",
-  "published": "2026-12-24T00:18+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 87
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zero Nifty 50",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFl5Z09rdlZsd2dvY2tXNEthZzNocUZPUHNmdjV5d1V3dndvbGhjUUZFZ2VYT1EwbFJ0eDdYNFI1bEV3V1FydFlSVGhDRkVfN1lSZ2FrMFV4WkgtNzRHdHZ5Njg3N2x2cDZ4cFZOU3NwbkRleVI4a2wzSWllcTRpc3dGNlEwa0xCVTZrWVVfR0N4Mzg?oc=5",
-  "published": "2026-12-24T00:17+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 81
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty Smallcap 100 ETF Quarterly Results, Zerodha CASE Nifty Smallcap 100 ETF Financial Statement & Accounts",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2U0eHNjSGdqWG9XVlN4Z2F1Y0JzNFdxSU5BbGd6WW9VRWphd2F1X3VRN1NfdG84NnQ4VnBuaUpEdlY4a1gxcVNsbWlMbzJEUmU4UWJicW1zMWZoNVJxSUZ5bUJGUlpHVS1kSHdoTFJFQklZNk9VSkN0bWVUUEhxd3dfMFNDV09HVjJBem9KQ3YwWXRVWERnSXhn?oc=5",
-  "published": "2026-12-24T00:16+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 14
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty Smallcap 100 ETF",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUZmTUtWOXBxUGt6UXBUNWRqMXFvVnJObjBkZzFuQmp0WXBNWVZqZ3hXRTZBbkROVTVnNEc0SEdmN01ZaWNDMmlhQXprdWRlRnJmU3ctQWhhcHpNZUota0xZTFpzbkloZVREYXJQZzRDci1pQkg0Rng4ZUxMWTFDcTNYSVljTnhKa1paa1ozMHBzQQ?oc=5",
-  "published": "2026-12-24T00:13+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 22
+  "rank": 74
  }
 ]
