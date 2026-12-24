@@ -36,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 61
  },
  {
   "source": "Moneycontrol",
@@ -76,7 +76,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -245,7 +245,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -360,7 +360,7 @@
   "published": "2026-12-24T17:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -589,7 +589,7 @@
   "published": "2026-12-24T15:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 47
  },
  {
   "source": "Business Standard",
@@ -648,7 +648,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -766,7 +766,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "NDTV Profit",
@@ -797,7 +797,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -893,7 +893,7 @@
   "published": "2026-12-24T12:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -963,7 +963,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 71
  },
  {
   "source": "NDTV Profit",
@@ -998,7 +998,7 @@
   "published": "2026-12-24T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 18
  },
  {
   "source": "CNBC-TV18",
@@ -1203,7 +1203,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -1445,7 +1445,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -1539,7 +1539,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1565,6 +1565,29 @@
   ],
   "read_body": false,
   "rank": 68
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: Berger Paints, Titan, ONGC, Ashok Leyland And More",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0Qzd2lHR2N1WnliRmdxVGtHeUNuN1c3czdxOFRleE1NYVFMZWFSbUFFUFcwMHlyanRjZVBhSG92cnFXWjlaSWtkT0I1bWlzcjJZbkZtOVdvajFjQVNFMHNOTG41eXhpQlJ1S3FkVW1xNUExTHJSWjl0b3g4N0poTUd1MlVFOUl0MENHemk3cGZIUWJ5V1BjQ0t1Xy01M2RFQ0lxQmxoRzJaSkU?oc=5",
+  "published": "2026-12-24T03:46+05:30",
+  "fno": [
+   {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland Ltd"
+   },
+   {
+    "symbol": "TITAN",
+    "name": "Titan Company Limited"
+   },
+   {
+    "symbol": "ONGC",
+    "name": "Oil And Natural Gas Corp."
+   }
+  ],
+  "read_body": false,
+  "rank": 60
  },
  {
   "source": "NDTV Profit",
@@ -1653,6 +1676,6 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  }
 ]
