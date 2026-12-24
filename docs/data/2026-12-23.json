@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  },
  {
   "source": "Business Standard",
@@ -92,6 +92,16 @@
   "rank": 14
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "NIFTY 500 Multicap 50:25:25 Index",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekpVNFFIVWpaQ1Q3bWJaaHR6VjJhRkZXLUVtN0RrTEhScGMwMThvdzNkb0pZX2Y0QWdYUmRvWWQtWWVIa0IzRldsMUxzUzJ5dHV3Y3MxRkU2T0NxdU1jVnd3ZmZHN1JTQjVpZEJZLVA0LWxBQm9zVTV4djItanBHelI1SDdYZmtuS3dfcA?oc=5",
+  "published": "2026-12-23T22:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Reliance consolidates Network18 holding through \u20b91,779 crore stake deal",
@@ -104,7 +114,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -224,7 +234,7 @@
   "published": "2026-12-23T19:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 49
  },
  {
   "source": "CNBC-TV18",
@@ -235,6 +245,16 @@
   "fno": [],
   "read_body": false,
   "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONXRfeXZlY2hDQnZyb3dsVjNhd19nY19ZekFEQWxqbmlsUzNKc2RIaDF5eW9BczdCc3E4WkROTXBrSVhwRE1MZUNXX1RxUTRqa1M3X3hGRlhEVnVPc182UldtRDE3QXNLSVBmcTU4NzNPTUd2aVZSTXNEbE1OQmpNVQ?oc=5",
+  "published": "2026-12-23T19:19+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 33
  },
  {
   "source": "CNBC-TV18",
@@ -257,7 +277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Economic Times",
@@ -267,7 +287,7 @@
   "published": "2026-12-23T19:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -372,7 +392,7 @@
   "published": "2026-12-23T17:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 53
  },
  {
   "source": "NDTV Profit",
@@ -490,7 +510,7 @@
   "published": "2026-12-23T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -592,7 +612,7 @@
   "published": "2026-12-23T15:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -621,7 +641,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -675,12 +695,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeGFxOWVNbXJqc01IMklMS1lMRHk1YUVycnhjYlhhRlNPeTRKVGF1S2REMmpkQjMtMTFjTS1LNjRidFBrVmIwTlM3OHczN3hrdncydDN1UnNibnJzSEZYYjVpemlNQXFQZEQ2elFHaWZFenltdG4zSk9mbFBUeXVHMQ?oc=5",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS3BXVDdOZ3pjaG5XTUR2eXRGTlEtX01CLTk5NHBxNm4yX2FadGtQYXg4cEpGODFYZm9vYTJSZ0lFLWw4RDBlOEdoLWsxOGNwelo4RzloMG1oSEJrNi1Fd2wxRC1SM3RQY1hsMWZqME9ZSGRMLUdxSkgzejZUSWNodmI2VQ?oc=5",
   "published": "2026-12-23T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 92
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUVMNzVZTUJsYkpzMXBuZXpYT0hUU01KSnk0WHQwOU9EUy1fQ0V0ZlFoeWVZU2h3VlJNWnpDOEdyV2tYT21mcmlTRG9lTTZUM1h2UG1tVktLNjFRNXhJR1U5ZENnd0ZQUlNOYmtzVG5PdnR0a3NKWTkyUktlTWZlbFdmRFVBSk1FX2tERld1eVMwU0tvWnpiUWxta0wtZnhYLXc?oc=5",
+  "published": "2026-12-23T15:11+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 62
  },
  {
   "source": "Economic Times",
@@ -690,17 +720,7 @@
   "published": "2026-12-23T14:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEtkZHRjV04zeU94VXNIR19panZESmx2RG1hbTNmVXN5VGk2eWg4bmpFcVUtdS1mbkg3Qk5odlktdnFiRUstWTZIRkpPUFk0anVmYW1NN2ptLUdERlhRaHRBNmJnQ3pONmkyYTdOcHcyOGNaMWxRTE5TajVnTHgyM1VUN3NLa290YUxpdXB2b0VnUXFEb24xZnJBWXB2ZjRReEE?oc=5",
-  "published": "2026-12-23T14:43+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 58
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -715,7 +735,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Business Standard",
@@ -760,7 +780,7 @@
   "published": "2026-12-23T14:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "CNBC-TV18",
@@ -775,7 +795,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -820,7 +840,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 63
  },
  {
   "source": "Zee Business",
@@ -840,7 +860,7 @@
   "published": "2026-12-23T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "CNBC-TV18",
@@ -865,7 +885,7 @@
   "published": "2026-12-23T12:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -918,7 +938,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -928,7 +948,7 @@
   "published": "2026-12-23T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -978,7 +998,7 @@
   "published": "2026-12-23T12:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -1027,7 +1047,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 59
  },
  {
   "source": "Zee Business",
@@ -1042,7 +1062,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -1061,7 +1081,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -1111,7 +1131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 56
  },
  {
   "source": "Business Standard",
@@ -1161,7 +1181,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 48
  },
  {
   "source": "Zee Business",
@@ -1195,7 +1215,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 48
  },
  {
   "source": "Moneycontrol",
@@ -1240,7 +1260,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -1250,7 +1270,7 @@
   "published": "2026-12-23T10:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -1260,7 +1280,7 @@
   "published": "2026-12-23T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -1270,7 +1290,7 @@
   "published": "2026-12-23T10:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Zee Business",
@@ -1310,7 +1330,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 43
  },
  {
   "source": "Moneycontrol",
@@ -1320,7 +1340,7 @@
   "published": "2026-12-23T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -1348,16 +1368,6 @@
   "rank": 6
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 100 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGplQnEyekxEdWZNOUk5TENlc1VkdXZoYjc3ZE1URkpiVFl6eDZIVTlUZnB3U1hmYnRuM2NrckgweHFobi1nOGVLR3YtVE5Dd1dYS1phX2E4bjZFLXFGVW5JdjRmcndkZHFQNVJwZmdvVTZsc1NLOHlFQTRQUXlmM3IzUGJIemZv?oc=5",
-  "published": "2026-12-23T09:19+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 18
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
@@ -1365,7 +1375,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -1375,7 +1385,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -1499,7 +1509,7 @@
   "published": "2026-12-23T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -1518,7 +1528,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 73
  },
  {
   "source": "NDTV Profit",
@@ -1672,7 +1682,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -1692,7 +1702,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -1702,7 +1712,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 23
  },
  {
   "source": "Economic Times",
@@ -1712,7 +1722,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -1722,7 +1732,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 28
  },
  {
   "source": "Economic Times",
@@ -1735,16 +1745,6 @@
   "rank": 20
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE Commodities Live | NSE BSE Commodities Index Today - S&P CNX BSE Commodities | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hYjdvQmNRdXFRZzNnUldrb2NlZFd4QTJfOTJlMXdnV0NZZ2F3WmJSVmJoeW1fS0laZFZKcy1xWVpHQTdOa1Y3bU9lT2tvcl96ZjdTaUlCRW9SM0FEakhDazg4aXFPTXo4N2xsb2h4Ni0xa0FXYTJz?oc=5",
-  "published": "2026-12-23T02:45+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 24
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 10",
@@ -1752,7 +1752,7 @@
   "published": "2026-12-23T00:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 71
  },
  {
   "source": "NDTV Profit",
