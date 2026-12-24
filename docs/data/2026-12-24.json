@@ -2,6 +2,21 @@
  {
   "source": "NDTV Profit",
   "kind": "news",
+  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
+  "published": "2026-12-24T06:53+05:30",
+  "fno": [
+   {
+    "symbol": "INOXWIND",
+    "name": "Inox Wind Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 95
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
   "title": "Six Stocks To Buy Today, Dec 24: Titan Company, Physicswallah, Siemens, And More",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2hmWGtOU3dGNGdrSGZsLTV5djFJYW9JTW85NDE0NHpYdi15d2UtRWJVV0V4cUN0cjlNOWhaVlRMeks5Z3RFVjZuQ2lhY3l4X1AwMjlaVUtEVm5YYjVXMk51TDBra0dxZHJocTlvUjRUQk80MmNtNDJOV1I3WDBpNnNKT0xYeUl1V0QzaFk2RnFDWGoyaUlieW85T0VhTHZXZHZBY0xISXhqLVlZclRYQXlyZHhrZ0gybjBR0gHDAUFVX3lxTE9sSmM4STYwZ29TOFBZajVJMFg1Qm41Wk5ncDJvbnpCSFRyaWtDS1BhaUpya0l4bnAtZkZKY05Ub2Fxa1dGTHJwdVJzVGdCbENKcnQ2RURhR3hWT1VOVTg2d2p4djY2bW95TThrZU5ILTFlVTZLSlVqY0pTVVVvWmFzMENaYnU0VDU1TUZSYWFkcVJzOVlfaDNXQ3ZOSmNpbHJGaDh0OGpUQVZIYlJOZlZJZEtMS2VwTklleTdUdjRQa1Y0TQ?oc=5",
   "published": "2026-12-24T05:00+05:30",
@@ -16,7 +31,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -82,22 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
- },
- {
-  "source": "NDTV Profit",
-  "kind": "news",
-  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
-  "published": "2026-12-24T02:57+05:30",
-  "fno": [
-   {
-    "symbol": "INOXWIND",
-    "name": "Inox Wind Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 93
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -157,7 +157,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -229,7 +229,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
