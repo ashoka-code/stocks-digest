@@ -224,7 +224,7 @@
   "published": "2026-12-23T19:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 50
  },
  {
   "source": "CNBC-TV18",
@@ -257,7 +257,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 83
  },
  {
   "source": "Economic Times",
@@ -302,7 +302,7 @@
   "published": "2026-12-23T18:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -317,7 +317,17 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 98
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUJ0UV9sdGJjTW5nOW5XaG1vYzFiZjlzUTV5bVlMT2hBRFBkX1JOUmt3STR5LU5abTVrTEs5TWhhaGhidjdReWlLOGxFSm9jV2FjTFZVM1hFNmFWODBqdUVsZUFPUnFkM3o2UWotcWZDY2FoajRqYUd0QnV6ZXZJcURpUkFXMEM1QzJRdm91UWI0aHFmVExjSDJrbTVFRWc?oc=5",
+  "published": "2026-12-23T18:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 54
  },
  {
   "source": "Business Standard",
@@ -362,7 +372,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -372,7 +382,7 @@
   "published": "2026-12-23T17:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 48
  },
  {
   "source": "NDTV Profit",
@@ -412,7 +422,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -490,7 +500,7 @@
   "published": "2026-12-23T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -530,7 +540,7 @@
   "published": "2026-12-23T16:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",
@@ -582,7 +592,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -602,7 +612,7 @@
   "published": "2026-12-23T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -660,7 +670,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -670,7 +680,7 @@
   "published": "2026-12-23T15:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 31
  },
  {
   "source": "Moneycontrol",
@@ -680,7 +690,7 @@
   "published": "2026-12-23T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 82
  },
  {
   "source": "Economic Times",
@@ -690,17 +700,7 @@
   "published": "2026-12-23T14:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEtkZHRjV04zeU94VXNIR19panZESmx2RG1hbTNmVXN5VGk2eWg4bmpFcVUtdS1mbkg3Qk5odlktdnFiRUstWTZIRkpPUFk0anVmYW1NN2ptLUdERlhRaHRBNmJnQ3pONmkyYTdOcHcyOGNaMWxRTE5TajVnTHgyM1VUN3NLa290YUxpdXB2b0VnUXFEb24xZnJBWXB2ZjRReEE?oc=5",
-  "published": "2026-12-23T14:43+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 58
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -715,7 +715,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 48
  },
  {
   "source": "Business Standard",
@@ -760,7 +760,7 @@
   "published": "2026-12-23T14:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "CNBC-TV18",
@@ -775,7 +775,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
@@ -785,7 +785,7 @@
   "published": "2026-12-23T13:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -820,7 +820,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 63
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -830,7 +830,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -840,7 +840,7 @@
   "published": "2026-12-23T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "CNBC-TV18",
@@ -918,7 +918,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
  },
  {
   "source": "Economic Times",
@@ -928,7 +928,22 @@
   "published": "2026-12-23T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 10
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Dividend Alert: Indian Oil Declares Rs 3/Share Payout For FY27; Check Record Date",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWxsRER3eWJoSHExOWFGTnBnOWJja0szOFlROVdsb2k2UkdqYzlCXzF3MkRCQ1VzRUFzQWtwc1FtbzdxWEUxaEdxdFM0VTloNXJMVWlUZkx1MVBvejhXUUxiQlBpNzViYnBEbU5BX0VLWWFzSzBnWnNfQk9DTUtXcy10N1pqcV81YlM4bUg1R011Z0VyajVnak1HRTVpclhBSF9fS0l6UXJoSXZpVnV6VFp2MDFaOHRpeHNpQzRiWk_SAcgBQVVfeXFMT0pwTGVlaWhvMHdPYUNjTUtMdGZvOHg1SVNBNEFwWDJ4cXNmU1VfMnlRRko1REYzRUVZTjNrdHpvV3k2MmdPb2g4QTBlT2hKV0hVNDI2T3pxZjlSUFFoeUJOT3FoVmpLQUpMWEMzLTN2OTIwVzc4dDh0ZXpSM09XRkhCWnh5eUwxQVpKNHc1NU1Xa1pWYmF5R28zS3BiTHlMbXhZQVQ5ZmNrNGZrZFNQUXRWcjItZEV3X0hlZ3l4enJtVG91N01CVUg?oc=5",
+  "published": "2026-12-23T12:30+05:30",
+  "fno": [
+   {
+    "symbol": "IOC",
+    "name": "Indian Oil Corp Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -953,7 +968,7 @@
   "published": "2026-12-23T12:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -963,7 +978,7 @@
   "published": "2026-12-23T12:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -1027,7 +1042,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1046,7 +1061,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -1065,7 +1080,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -1096,7 +1111,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 56
  },
  {
   "source": "Business Standard",
@@ -1111,7 +1126,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -1121,7 +1136,7 @@
   "published": "2026-12-23T11:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1146,7 +1161,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 40
  },
  {
   "source": "Zee Business",
@@ -1165,7 +1180,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 42
  },
  {
   "source": "Economic Times",
@@ -1180,7 +1195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -1225,7 +1240,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -1235,7 +1250,7 @@
   "published": "2026-12-23T10:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -1245,7 +1260,7 @@
   "published": "2026-12-23T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Zee Business",
@@ -1255,7 +1270,7 @@
   "published": "2026-12-23T10:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 27
  },
  {
   "source": "Zee Business",
@@ -1280,7 +1295,7 @@
   "published": "2026-12-23T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "NDTV Profit",
@@ -1295,7 +1310,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -1320,7 +1335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "NDTV Profit",
@@ -1360,7 +1375,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -1375,7 +1390,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1385,7 +1400,7 @@
   "published": "2026-12-23T08:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -1427,7 +1442,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  },
  {
   "source": "Zee Business",
@@ -1484,7 +1499,7 @@
   "published": "2026-12-23T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -1503,7 +1518,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 70
  },
  {
   "source": "NDTV Profit",
@@ -1559,7 +1574,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -1737,7 +1752,7 @@
   "published": "2026-12-23T00:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 69
  },
  {
   "source": "NDTV Profit",
