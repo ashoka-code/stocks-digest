@@ -1,5 +1,20 @@
 [
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock picks for December 24: Exide Industries, Tata Consumer Products and Fortis Healthcare",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZE1XVklpSjljeGNPVFhLcW94TGxMZE5adFZLZTMyYXNzQWNZRThjN0xkX2dTYmNmcm9SSTNvZ1NKZEVCbHJNa1NPdG55OW1ZU2dnenBRYVNVQzV5Y2gtbFdCSllFSG00OXNzMGZJVFVnc1FpZGRIN19OaFNTZFNUN1V2SXRYcWdqMW93bTMtNmwyckEwY3FOeDJXQ3lOekVmOWV6OTNpM2R4RjhhWUNnN3hTZV85bTIyOHNsWXBGWTlaZFVpM3RDbFZZb1dKSFVxMHJZNWotYjZwM0FkNzBIdWVlay1IZGE0OU9pdXpuc1bSAfYBQVVfeXFMT0tiVlFyc1hPZkRMZWExRW9MUmxaWUtBQUVEX2VMZXAtd1hwXzAydVpMQTB5dGxqNTBXX1RVUmtZTy1OeTMtaUlJeFo0TE8wRnROWUlYdGp5c0VEZE9sb1pMQjQxWkRhQmU1N1h1Qzl3QmJnQ2E3d2lRVmFYZDVIUHZQYWR4aHBqOHNYZlJYSWx5aFlmWjFFQXFVRy1qS1U4WnJ0Ymx3UHRJdmJWNUJSbVh1UzE0RXMzamU5UDZaN1I2ZXRSRUk1X0NMbl82UFZJZ0VReFNUMUVrb3Vra2Z1SmVGVlY1OGpQaE5ISWdLUXJUbHMxVmt3?oc=5",
+  "published": "2026-12-25T00:25+05:30",
+  "fno": [
+   {
+    "symbol": "FORTIS",
+    "name": "Fortis Healthcare Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 41
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Former bureaucrat seeks details of RIL's \u20b916,371 cr settlement with Centre",
@@ -12,6 +27,6 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  }
 ]

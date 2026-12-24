@@ -1,5 +1,44 @@
 [
  {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: BPCL, DHFL, DLF, Eicher Motors, GAIL, M&M, Mindtree, Nestle, Power Grid, Raymond, Sun Pharma, Wockhardt",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjNFaUJ6OENJTnMzb3MtX0xnejFyWld5RDVrQnIxd0FBRlFSSkx2eGZEVVdDb0xmdEV4ZkdNMXJNcWFyQjN3S2Q4M2tkR190a3VtQnd1MUZjV3doTEdFaVFZWVc0UnlLQnV5alJ4Y3VPMExWYUh3NE9YaEsyVERTNjN2UFVraW9USjc5cTFheUd6cks1T0dsdWtsVHg2THVxLWNMRl83RXN3VDlUamJHWDZsUzBzdEVmb3dzQm1CR2JTd1A3RzNmZjRsQ0lWWGJIcnNoTjJTOEZIX2NYUFp5aGllSEloZw?oc=5",
+  "published": "2026-12-24T23:43+05:30",
+  "fno": [
+   {
+    "symbol": "DLF",
+    "name": "Dlf Limited"
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   },
+   {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd"
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Ind L"
+   },
+   {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corp. Ltd."
+   },
+   {
+    "symbol": "GAIL",
+    "name": "Gail (India) Ltd"
+   },
+   {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corp  Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 62
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "IndusInd Bank Ltd.",
@@ -12,7 +51,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -37,7 +76,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -67,7 +106,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -77,7 +116,7 @@
   "published": "2026-12-24T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 29
  },
  {
   "source": "CNBC-TV18",
@@ -92,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -107,7 +146,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -122,7 +161,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -156,7 +195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 92
  },
  {
   "source": "Business Standard",
@@ -171,7 +210,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -186,7 +225,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  },
  {
   "source": "Business Standard",
@@ -206,7 +245,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 60
  },
  {
   "source": "Economic Times",
@@ -234,6 +273,16 @@
   "rank": 41
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TaWUzenpZeFM3bENQdnZRR0pkOXZBVGpGeWZsWFJuZWhKYW0ySXFlZW4xMm1MRmwxVGlQbDA5eFJaMVFKcV9RcFNOOVlqRjBJRVU2eVUyUHVIOS1CSXF5OHcwOHV0Z0RESTc1cUtKTW5YaUlvZmc5b0JtQTk?oc=5",
+  "published": "2026-12-24T18:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 25
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Bank of India 700-day Samriddhi FD: How much will \u20b910 lakh, \u20b920 lakh and \u20b930 lakh grow?",
@@ -246,7 +295,17 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 19
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+closes+at+25 | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40cWVPcUNYN2ZURGc1NFVlbVBhX0ZCN0RfNV9fTGlSY3BQNVRmTlc3UERIbFRMNDEzZ3hQZThscnlOOUdmWDF6bWZvYUV1ZXZkYmwxblk0aGtiV1dGeEN6b0hDZ1BhNVZWNVMtTi1VOE8?oc=5",
+  "published": "2026-12-24T18:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 47
  },
  {
   "source": "Business Standard",
@@ -261,7 +320,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -276,7 +335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -321,7 +380,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -336,7 +395,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 87
  },
  {
   "source": "CNBC-TV18",
@@ -351,7 +410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
@@ -361,7 +420,7 @@
   "published": "2026-12-24T16:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -376,7 +435,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -426,7 +485,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -550,7 +609,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 72
  },
  {
   "source": "Zee Business",
@@ -664,7 +723,7 @@
   "published": "2026-12-24T13:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -697,7 +756,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 83
  },
  {
   "source": "NDTV Profit",
@@ -795,7 +854,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -824,7 +883,7 @@
   "published": "2026-12-24T12:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 63
  },
  {
   "source": "Zee Business",
@@ -869,7 +928,7 @@
   "published": "2026-12-24T11:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -884,7 +943,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -982,16 +1041,6 @@
   "rank": 24
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Ujin Pharma shares list at 8.5% premium on NSE",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnBLVUY5dkNSRXBJbHlFb2dhRnEyUlBBd3p4QjBWNXJnQm9ZcVFtVjJWeU9qazEzZU9hTlRRVXBVT0IyZkZ4RWI1NjFvX3FrM3lFQzJKU3lfd2Frb3NsSURxQS1yY01KM0c1aTlMSHVnbTZZTkNtTUlRcXlBbEdDUVAzTDMxYUxEUjZlWXp3RDNyUUc0MzNacUZPeWREdEcwdE11dkFXRERWNEt6WVl3Nk1GcUpZZzlqSXdPb2QxQTZTR1MxcGVYMjJ4Uk9mZkHSAdQBQVVfeXFMUEZjb1AzRHpuTC1FLUZZcDh2TVZYLWxWVm12Umx3UGkxb2ZheWhGNzhScGJDbEpKT3dfcUxpeng4a3M4Z3EydFZ4S2FUcnpKWGJnbmhwdmlLcEJDSWpURERJcDlua2VvQTV6MUctYk1xLTE2RVBBQXJ3QkllX1ZPbzh3SjBfYktPMDFfeGlnRVJmV2ROX29XazVEUHh1MkljTFlZVnVSUVFOVUJ4bExwOHU3ZEIydUstNFR1RC1ic0dYdElJLURUSHc1NnJVa0haX3o0Yk8?oc=5",
-  "published": "2026-12-24T09:51+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 9
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
@@ -1029,7 +1078,7 @@
   "published": "2026-12-24T09:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -1067,7 +1116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 82
  },
  {
   "source": "Economic Times",
@@ -1126,7 +1175,7 @@
   "published": "2026-12-24T08:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 28
  },
  {
   "source": "Zee Business",
@@ -1159,7 +1208,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -1401,7 +1450,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 82
  },
  {
   "source": "Economic Times",
@@ -1479,16 +1528,6 @@
   "rank": 6
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Live Updates: Sensex slides over 750 pts, Nifty below 25,300; IT, FMCG &amp; auto stock struggle",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-  "published": "2026-12-24T06:57+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 6
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Six Stocks To Buy Today, Dec 24: Titan Company, Physicswallah, Siemens, And More",
@@ -1505,7 +1544,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "NDTV Profit",
@@ -1561,7 +1600,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 33
  },
  {
   "source": "NDTV Profit",
@@ -1596,7 +1635,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1619,6 +1658,6 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 67
  }
 ]
