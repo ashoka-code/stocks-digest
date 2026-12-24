@@ -1,5 +1,25 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Just 0.2% of investors drive over 80% of NSE cash market turnover",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDhUc3ZfQ0hZN1hUd2c0V3dmY3NJRWFPMVJnc3ZQQ0phSUo3VGZqbEJzTWxjeVRNLTlKaEJIQS1PZ1R6d196aEdlX1ZEOFAtRVhCMUpaeGhQOGhnQXhpdVBXQjQtNXdkdFNFSjFzdmxHeTZmLTJXaG4zaDJGU21MTEl5czhBMXJwcndpNVRySTRmY1hfUVNRUTJpRzlBWnVwb0Z4WEdEVE1zSDVVMHo3RV94dzMxNzNsRWxfT3NFejRlZ1V0eWFEMHRn0gHPAUFVX3lxTFBZR1ZZM0J2Yy1jaVBRSFcxTnBoWGZuOU9zaHY4QmZlR0VsdURPdDdITk1sSlZPWHRMX2tRekZLUVRJZFFiZTA5cnJBU0F2MV9GM3dzeEx2WFc5MWRuUm1lR040Z1RMc0lLdmlnNkVnVDZ4bnJ6WkVlV1Y1YWdMX2J0OThscG9EcnlGaWVQY043bV94OE5VQllzNmRiblZsYlpYSDktcWRibWt2VDNpdmpWVGRja1JiXzRBSWRQRk5faVN0YTg5RFdQcmtSWURGRQ?oc=5",
+  "published": "2026-12-24T19:32+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+  "published": "2026-12-24T19:10+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Bank of India 700-day Samriddhi FD: How much will \u20b910 lakh, \u20b920 lakh and \u20b930 lakh grow?",
@@ -27,7 +47,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -42,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +82,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -77,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 35
  },
  {
   "source": "CNBC-TV18",
@@ -92,7 +112,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Economic Times",
@@ -117,7 +137,7 @@
   "published": "2026-12-24T16:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -142,17 +162,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex settles 800 pts lower, Nifty ends below 25,300: US Fed rate hike concerns among key factors behind...",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXp0WmkzR3J0eFZHWnlQX0kzeFdQZzFaSVhrX3FMOEJITVBYaExTN2FLN1FiTFFLZFRLQnFVbXpKV0tVU2pzOHFZRlpkaGsyNWJlcnJUdW1DZUNjcm5mbmItMXNFdXFDbUE0RUs0aF9FdkEzMTdsck5GRVBCR0U0MHlKSmdYUHprQ0tERXZWa0JHdXdSRW5uQjNueUF6OTFRRl9VYkltbUR3LXBtZTlyZFF5cDNOMVJXVFZXM2xBTWxiNnFremdPR3pRQlVwQnh4U1VJamZNTWxBZVJpdHQzYllUU3hTa0lvRm1wbEdMSW56MlZW0gH6AUFVX3lxTE1wZWtjaUh0dmdlXzI3dVZZTFhEMDZibkZnLUhIaTdIM0gyM1JnZk1GWndvS2dleEo2VlRHdXVjUjRKdExIbVV3VElmOHVXaWVHbHJJMUxHb09Id2R4c1IxeGlnWVFRRVlRMjI3M1lTa2N4U2p5NGRXMFQwR1lrSzk1SFNaTEpLSXhfREN4SFZTbFd6WDhXT3FaaFNLd1piU2pmRkt5VnE5RFFQeWJtak82RGlSOXo2X0lpLXYzVExiYm11VXVFMUFCOVFqajhEejJnSHByaUh0VkRMVDUwYnRQQXNFZkVfclFlWVZtMHMxa1dBajZJdGJCQ1E?oc=5",
-  "published": "2026-12-24T15:45+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
+  "rank": 36
  },
  {
   "source": "CNBC-TV18",
@@ -177,7 +187,7 @@
   "published": "2026-12-24T15:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -192,7 +202,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -226,7 +236,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -241,7 +251,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -259,16 +269,6 @@
   "rank": 90
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPajJSczh0SkVlZFAzNnRyMG1jU2VPUHlWeERRc25FcDY5cUtRUEw5bnJ1ajczVHpxdmVlUUpmWlNVbHhrSjNWUXBjQWZfa1dCMjhKWkZEZDJldWVlODd6VUdpV1c5ZTVycWhBWWFjTmxJQy1FbTBHNFRHc0lQc1hDVnBsNkRjYkdwNTNDQ09xVlNvb1pVcGtfY214TmM5SkNobkFiaTk4WDdEcU1KdHc0ajk3Mm1mWE1lR2pOSXBUeTNZVTBVWWVfdFVBRUZyX0tTV2RCU0wtRjlFUdIB3wFBVV95cUxPa0t2VzczQ3NOUzRmb05OZVBiYzhSRHg4Wko5UDlVTmdmc2FvQS1pWkNnbkI5Wkc3YmpVNExNX0ZDemJZTWc2QXZzQnVTQ3huNnU5QUVtdDluVXR1WVlsSFJCRkNCSGdRSUFvTDU2WVRVelYwMjdZOEIxRUJEenRqTGtiR1dRUWxLcE5TSndmRnEwRWRrWjNxdDRCUDVpYnVyS19tS2Z3XzZiUDltOUo0YjB0REFsVmlRdURFbG5IeHlEN21SakhFUFRTVmgyUjhoMDJuN1dTQXBnYVMzU09n?oc=5",
-  "published": "2026-12-24T15:11+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "stock of the day sell paytm futures buy pvr inox cash",
@@ -276,7 +276,7 @@
   "published": "2026-12-24T15:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Business Standard",
@@ -291,7 +291,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 52
  },
  {
   "source": "Business Standard",
@@ -306,7 +306,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -321,7 +321,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Zee Business",
@@ -329,16 +329,6 @@
   "title": "Nifty Market Update",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEUkpia281VVNxVXZUZXpHX3lPeVR0cXRHc0d5WmpRYVRuOU5mdTBpTFhQOEp0YWZXNzFMTXpFb1JaUVo1eGxFNHZXTlNzdk53VHc0VUFMVHFwcHFWRHc?oc=5",
   "published": "2026-12-24T14:40+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
- },
- {
-  "source": "NDTV Profit",
-  "kind": "news",
-  "title": "Why Markets Are Falling Today? Sensex Slides Over 800 Points, Nifty Below 25,300; Three Reasons",
-  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQOENIN2Q1S2RKSm1FbmVBRHNBMXdtZUFCMWI2Wm5wV1l5U1MwVHY0cFAtUFAwMnFjYjF0OHBJaFdQcGJjTm1nN0V2b010Z3VoOWpxSWhQUExJb2FJay03bkVlcG5haUdqcTZpSW9mcWJHYVhJeklSN2hETXR6bmw5ZmJRV3p0cHdxb3NiZk9MT1Y5ajFqZkNvSzI2RGNZa0ptQVFEODhrM1F1U2w0OUtzQ2oybHJocEtuekxkcjlYajVpNGVlRmtjRnhkS3oydkJKVmg3QXJ4Yl9RNGdmT0gyQkxhS0NyZmpwMnJJdDkzM3FsR0tEQkJGbjdVQ2RqYVZGdEptS3lGbk5FVUNqVnpSWkpLS0xaZUZiX09uazRNONIBpwJBVV95cUxObFJsZGwzZjVlOFhUSkpmNVd0a044S2ZKb0pqa1ZqeHJQWWtLNnRScHBIcFZjWDRYVTBfUTExNnJiYjBUMkt6c1FrYjlRMHNuV2VnNDNLZHJYc25TWDAwSF94LWYtVjJBdjQzSGdNN2RPZzFLZ2VyWVdibWtGU3Z5LWdGX1dLdHoyWk56QTUzRHgzTFhTQ1V4NS1sc2JKOFplRWM4WHFJNlp6Z3Vya09XTjI3UkpxS1pEbFhQb0cyWEs1aFlObUZlb3RHV3g1c19WaHJpQkhaR0czTzdVaE9ObzI0MU95Z2lrX2xWZTNZSFAxb2s2b2lkQTJYZjdaNHhKWUFWNnlrSDg5V1ZURDZDWW1JOHFSWnJpUGNsMWVKY0hXbU1HdldZ?oc=5",
-  "published": "2026-12-24T14:28+05:30",
   "fno": [],
   "read_body": false,
   "rank": 1
@@ -360,7 +350,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -385,7 +375,17 @@
   "published": "2026-12-24T13:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market",
+  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOX0loZFM5TTZkRmlIMUtpS3YzdTU1RExkUkNYaWctSGR4Z0FGeDdMLWtXNVNDYkN3ZTBVQ3p5NVdETndXZ1FyQjgyQlFoQVotNE5oYkcteEx0cVlqQVN6cEZmaF9MRUdsOVFEdWZwUmhOWnB5RXdiZDU2MUhwU0loc2JvYkk2VEZUR19yc0JkWUN2M0NyeHhnUkxuQmI3RTNzcG04NDN3VDA4SmlHVW5NRU91TVF5bW5oUk11NDRCcXpFSDFCREpkWUg1bDFYYW1zNTQ5QUxUcVVvVTJYTHNlejJIUVNnX3hGckp2V05sOGl0dlM3YjhhLV9SalpNVzkzTWpVdnAwb0ZsQjhBT3B4UThMVUJzRjVzZk84a0pKeGZYQdIB3wFBVV95cUxPa0t2VzczQ3NOUzRmb05OZVBiYzhSRHg4Wko5UDlVTmdmc2FvQS1pWkNnbkI5Wkc3YmpVNExNX0ZDemJZTWc2QXZzQnVTQ3huNnU5QUVtdDluVXR1WVlsSFJCRkNCSGdRSUFvTDU2WVRVelYwMjdZOEIxRUJEenRqTGtiR1dRUWxLcE5TSndmRnEwRWRrWjNxdDRCUDVpYnVyS19tS2Z3XzZiUDltOUo0YjB0REFsVmlRdURFbG5IeHlEN21SakhFUFRTVmgyUjhoMDJuN1dTQXBnYVMzU09n?oc=5",
+  "published": "2026-12-24T13:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -410,7 +410,7 @@
   "published": "2026-12-24T13:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -443,7 +443,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -468,7 +468,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 72
  },
  {
   "source": "NDTV Profit",
@@ -499,7 +499,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
@@ -547,7 +547,7 @@
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -566,7 +566,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -596,7 +596,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -625,7 +625,7 @@
   "published": "2026-12-24T12:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 54
  },
  {
   "source": "Zee Business",
@@ -650,7 +650,7 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -660,7 +660,7 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -670,7 +670,7 @@
   "published": "2026-12-24T11:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -685,7 +685,17 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 72
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Why Markets Are Falling Today? Sensex Slides Over 800 Points, Nifty Below 25,300; Three Reasons",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQOENIN2Q1S2RKSm1FbmVBRHNBMXdtZUFCMWI2Wm5wV1l5U1MwVHY0cFAtUFAwMnFjYjF0OHBJaFdQcGJjTm1nN0V2b010Z3VoOWpxSWhQUExJb2FJay03bkVlcG5haUdqcTZpSW9mcWJHYVhJeklSN2hETXR6bmw5ZmJRV3p0cHdxb3NiZk9MT1Y5ajFqZkNvSzI2RGNZa0ptQVFEODhrM1F1U2w0OUtzQ2oybHJocEtuekxkcjlYajVpNGVlRmtjRnhkS3oydkJKVmg3QXJ4Yl9RNGdmT0gyQkxhS0NyZmpwMnJJdDkzM3FsR0tEQkJGbjdVQ2RqYVZGdEptS3lGbk5FVUNqVnpSWkpLS0xaZUZiX09uazRNONIBpwJBVV95cUxObFJsZGwzZjVlOFhUSkpmNVd0a044S2ZKb0pqa1ZqeHJQWWtLNnRScHBIcFZjWDRYVTBfUTExNnJiYjBUMkt6c1FrYjlRMHNuV2VnNDNLZHJYc25TWDAwSF94LWYtVjJBdjQzSGdNN2RPZzFLZ2VyWVdibWtGU3Z5LWdGX1dLdHoyWk56QTUzRHgzTFhTQ1V4NS1sc2JKOFplRWM4WHFJNlp6Z3Vya09XTjI3UkpxS1pEbFhQb0cyWEs1aFlObUZlb3RHV3g1c19WaHJpQkhaR0czTzdVaE9ObzI0MU95Z2lrX2xWZTNZSFAxb2s2b2lkQTJYZjdaNHhKWUFWNnlrSDg5V1ZURDZDWW1JOHFSWnJpUGNsMWVKY0hXbU1HdldZ?oc=5",
+  "published": "2026-12-24T11:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -715,7 +725,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -740,7 +750,7 @@
   "published": "2026-12-24T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "CNBC-TV18",
@@ -750,7 +760,7 @@
   "published": "2026-12-24T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -775,7 +785,7 @@
   "published": "2026-12-24T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -815,7 +825,17 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 68
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex settles 800 pts lower, Nifty ends below 25,300: US Fed rate hike concerns among key factors behind...",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXp0WmkzR3J0eFZHWnlQX0kzeFdQZzFaSVhrX3FMOEJITVBYaExTN2FLN1FiTFFLZFRLQnFVbXpKV0tVU2pzOHFZRlpkaGsyNWJlcnJUdW1DZUNjcm5mbmItMXNFdXFDbUE0RUs0aF9FdkEzMTdsck5GRVBCR0U0MHlKSmdYUHprQ0tERXZWa0JHdXdSRW5uQjNueUF6OTFRRl9VYkltbUR3LXBtZTlyZFF5cDNOMVJXVFZXM2xBTWxiNnFremdPR3pRQlVwQnh4U1VJamZNTWxBZVJpdHQzYllUU3hTa0lvRm1wbEdMSW56MlZW0gH6AUFVX3lxTE1wZWtjaUh0dmdlXzI3dVZZTFhEMDZibkZnLUhIaTdIM0gyM1JnZk1GWndvS2dleEo2VlRHdXVjUjRKdExIbVV3VElmOHVXaWVHbHJJMUxHb09Id2R4c1IxeGlnWVFRRVlRMjI3M1lTa2N4U2p5NGRXMFQwR1lrSzk1SFNaTEpLSXhfREN4SFZTbFd6WDhXT3FaaFNLd1piU2pmRkt5VnE5RFFQeWJtak82RGlSOXo2X0lpLXYzVExiYm11VXVFMUFCOVFqajhEejJnSHByaUh0VkRMVDUwYnRQQXNFZkVfclFlWVZtMHMxa1dBajZJdGJCQ1E?oc=5",
+  "published": "2026-12-24T09:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -845,7 +865,7 @@
   "published": "2026-12-24T09:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -883,7 +903,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 88
  },
  {
   "source": "Economic Times",
@@ -913,7 +933,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -952,7 +972,7 @@
   "published": "2026-12-24T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -975,7 +995,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -990,7 +1010,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Zee Business",
@@ -1023,7 +1043,7 @@
   "published": "2026-12-24T07:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -1150,7 +1170,7 @@
   "published": "2026-12-24T07:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 123
+  "rank": 137
  },
  {
   "source": "Business Standard",
@@ -1169,7 +1189,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1217,7 +1237,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -1350,16 +1370,6 @@
   "rank": 9
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
-  "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-  "published": "2026-12-24T06:49+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 22
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Six Stocks To Buy Today, Dec 24: Titan Company, Physicswallah, Siemens, And More",
@@ -1376,7 +1386,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1432,7 +1442,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -1447,7 +1457,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 79
  },
  {
   "source": "NDTV Profit",
@@ -1482,7 +1492,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -1505,6 +1515,6 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 72
  }
 ]
