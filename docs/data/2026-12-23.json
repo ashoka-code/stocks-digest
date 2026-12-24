@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 66
  },
  {
   "source": "NDTV Profit",
@@ -89,7 +89,7 @@
   "published": "2026-12-23T22:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -104,7 +104,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -177,6 +177,21 @@
   "rank": 0
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "United Spirits Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
+  "published": "2026-12-23T20:41+05:30",
+  "fno": [
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 43
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "VB Group secures \u20b9125 crore construction finance from AU Small Finance Bank",
@@ -209,7 +224,7 @@
   "published": "2026-12-23T19:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 62
  },
  {
   "source": "CNBC-TV18",
@@ -287,7 +302,7 @@
   "published": "2026-12-23T18:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -302,7 +317,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -357,7 +372,7 @@
   "published": "2026-12-23T17:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 53
  },
  {
   "source": "NDTV Profit",
@@ -392,7 +407,7 @@
   "published": "2026-12-23T17:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -440,7 +455,7 @@
   "published": "2026-12-23T16:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -460,7 +475,7 @@
   "published": "2026-12-23T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -552,7 +567,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 37
  },
  {
   "source": "Zee Business",
@@ -562,7 +577,17 @@
   "published": "2026-12-23T15:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjA2OWMtWU9LLXB1MnlEZDg1M0U0Sy1TbkZnaVhJekhScUJFVFRsMHFlT3F6NDU2Q3ZhYU5ObGFDT0hhd3A3Ymh2SEI5d3dDcGNFWDFkTHlUZUhIeHM4R2dsS3AzUERRNFh1OW1zZGFDY19pN0ZEZUw3OEhKeDdhcmU5VUc2YWtTdGhpUnV4X3BjVTZqXzRiakthZFFtLU9nQWUyOHgyV2VfRHBKbHU1eVpZVDhERFpyTUlnUFBMamhfRHVhd05YdkR3?oc=5",
+  "published": "2026-12-23T15:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -581,7 +606,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Zee Business",
@@ -601,7 +626,7 @@
   "published": "2026-12-23T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
@@ -645,7 +670,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -660,7 +685,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -680,7 +705,7 @@
   "published": "2026-12-23T14:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -690,7 +715,7 @@
   "published": "2026-12-23T14:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "CNBC-TV18",
@@ -730,7 +755,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -740,7 +765,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -760,7 +785,7 @@
   "published": "2026-12-23T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -819,21 +844,6 @@
    }
   ],
   "read_body": false,
-  "rank": 41
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "United Spirits Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
-  "published": "2026-12-23T12:40+05:30",
-  "fno": [
-   {
-    "symbol": "UNITDSPR",
-    "name": "United Spirits Limited"
-   }
-  ],
-  "read_body": false,
   "rank": 40
  },
  {
@@ -853,7 +863,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -863,7 +873,7 @@
   "published": "2026-12-23T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -888,7 +898,7 @@
   "published": "2026-12-23T12:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -898,7 +908,7 @@
   "published": "2026-12-23T12:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -947,7 +957,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Zee Business",
@@ -981,7 +991,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -1000,7 +1010,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -1031,7 +1041,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  },
  {
   "source": "Business Standard",
@@ -1056,7 +1066,7 @@
   "published": "2026-12-23T11:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -1066,7 +1076,7 @@
   "published": "2026-12-23T11:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -1081,7 +1091,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 36
  },
  {
   "source": "Zee Business",
@@ -1100,7 +1110,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -1115,7 +1125,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -1133,6 +1143,21 @@
   "rank": 97
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Why did Bosch crash 95% today? Here\u2019s how the auto ancillary stock adjusted for bonus and split",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaGpXMWpPMEFzVUZ4VWppLXZqNTVCYmZnY2ZBNnAweXJpLWc3T0Z1LUFaOUlseDI2QnphZGd6YXhUUW5aT0dhdHFJN3MyeXVqZWpRd09qd1NhVUVETkJXei1aQ0dLVVg1ZjZmSW1xa0JyR3pRc2ZUX204YzBGLUFueU1rS09jUUJ1bERoZlJ2blNEY2dfWktVYmdTZWs0OFhIQnJMUGFXX0plcHc1ZWMta3o5Z0ZBX0Q4YVhFZWtPUFZadGlmeDFFWFNiNWRZd3ZKWHVuN0RkODdMZk9nNzBvX2NjVmFCRS14cEFpV1AyNNIB9AFBVV95cUxNRHNNVTA0NnMtaEtibmNpd0VETlJZeGgzYXJYSXBhbnVCbHB4NzBTeFczQTBhLUlpaV9GaUhpcDlSOXNsaThULUlKMjlLU2NRS2xRUTFCbVJKc1VuNkdfQUR4Z3Ezb3h0MVhHRFRHTW5lWVRybGJNY0FNcFdIbkY5UVJCWllIa0t2Y3cyUlluNDdlZk4yRjFGSl9jcXE5SVROS2RtalNfd05zVFFleHQtTmJLX1M2S0RwQ0pzeUNBVU5HOWNzWVJPUHlrYXA4c09NaUt2cnFUM0ZTMHAzNVdZeVN6bUJQQm4yRktETGVqR2ZqZHZl?oc=5",
+  "published": "2026-12-23T10:34+05:30",
+  "fno": [
+   {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 14
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Vedanta Aluminium Share",
@@ -1145,7 +1170,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
@@ -1155,7 +1180,7 @@
   "published": "2026-12-23T10:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -1165,7 +1190,7 @@
   "published": "2026-12-23T10:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -1175,7 +1200,7 @@
   "published": "2026-12-23T10:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -1215,7 +1240,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -1225,7 +1250,7 @@
   "published": "2026-12-23T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -1240,7 +1265,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "NDTV Profit",
@@ -1270,7 +1295,7 @@
   "published": "2026-12-23T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -1280,7 +1305,7 @@
   "published": "2026-12-23T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Business Standard",
@@ -1300,7 +1325,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -1310,7 +1335,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -1340,36 +1365,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Global markets mixed; Can Nifty break 2-day losing streak | Opening Bell",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT19obldia1hHdW9mVEpHYmo0em5KcTZkb1BTaEZwZjNOZmthSVR3SVI4dUlFNTZpamE4clB2VzAxZWc0cG1rUDdfUnItYklhTHdoNUhWTHIyUWRFUGp3TElzUXdxZnU4SDNaaWpFRGdOSW0zaWxIUjNqQUlGUF9hbEsxYy1fNTd6U2g4RTVvb1FTWXZzcUxmOEtKZzRqNUdKa2hWV0RLelktWXp3WDlPWi1TTlhVMElVMUcwN01TQmRNb1BjbUtVeHJlSEFaVDV4ekxaZ3dkdknSAd4BQVVfeXFMUHJlWVgtanYtbE9leVJPdmVwNks1TjNkQmxrMkEwaTBtRzNwY256cnpJeTEwRUV5eWtpNzdWeUZ3bFkzUXNLaC1pNkpGcVc5dWlKS2p5R0JUWnQtbE55TnBNM1NidlR1YUZ0N21YbTNTSXo0VmZiYXlWczlTbGdDVi1YNTh2US1ZWFZzUUFIMHh1b1daUjNib1VnbzZYMU5JYXlvVlI3WktXUXdXdUhRWjI5OTlfMWt4X3VldVJhdl9haDY2Q0JXVUhfc0dObHdVWTBwY2ViSkdnZDR0R3BR?oc=5",
-  "published": "2026-12-23T08:42+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 5
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence,...",
-  "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNQ1Q3bGowb0NsT1BBNDV5VVFkQ2M1amNRQlp3Sl8zWEtrUUNEWE5ENDJHa1VFc3lKRE5GTWVMZ282ZEtrM3pfaU05TlRDczFVV3RGSG5QNzRJcXFvZUpWZm5UN0FuOTVFQjhubFA3LVJWckNRVlB6cXVBc2ExWk50bWJXa19IN2VvZTJMVkNIaE5zV3RTbnJ4Z2lTZjZSb3FxeWdQT2JETDVpc1VWZklvZ3lCRkVCcGZpaTllOHprYlJTZXVLdUZuVkdNbGRmQmVnRkxoTkFJSC1mVkMzbnJTQ1E0bnBvbElISnNsamNnR0JMM1hNdFlKRm5PRGl2ZS1IcXB4a2pvek9rRG03Q3RjV2I4bWU5NnhZdnJLWks0NTlEdUFxS0dkTk5ERlrSAbICQVVfeXFMTlJUVnNPWFREdmNTSVZycU9TZE4tSkdtTFV4UDhiMUJNUHN2VFFJYklfejBubUk4SzlpekdwdlhiUE4tLU9EUS1tNDRYSmNJbW53UDNnNkRISjRjZ1BnaUFpZDlCTGNIUnJpMUg1dDZzRDFzZlNHaDZVLUtuaDdGLUdRdWI3em0zOWZicV9GcERHY2hGT0NRcnFWcVdXMldOVFhfTWdWYnJxS2ZUbE1kYjdQd0s1SHNqSkJlR0pLNno4b3pSYkhtdFotQ3Q0eFdTZC1waGlRWndOTkY1aTdLZW9XTVFoejRocUF1SllHb0dQeHRQamhRSGZsdXhoaDN5YzR5X2tuVFNyTC1aTFl4MW9yV1luQ1FZTTVISGsyVUpOU1JpNTZzaEV5NG1yMDhwRFhR?oc=5",
-  "published": "2026-12-23T08:26+05:30",
-  "fno": [
-   {
-    "symbol": "ACUTAAS",
-    "name": "Acutaas Chemicals Limited"
-   },
-   {
-    "symbol": "TITAN",
-    "name": "Titan Company Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 54
+  "rank": 96
  },
  {
   "source": "Zee Business",
@@ -1379,7 +1375,7 @@
   "published": "2026-12-23T08:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1421,7 +1417,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 43
  },
  {
   "source": "Zee Business",
@@ -1469,6 +1465,16 @@
   "fno": [],
   "read_body": false,
   "rank": 34
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "CLSA becomes first foreign broker to execute single-stock futures trade on NSEIX",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdC1PendTdEE1YUpucC1IX1VCdUJvQWhkWVkwNExwalUyM3gtRWpNZ29vSHN6YXdXeHR5dGxIUTJrUDZPd0VPZXM2SjRydlBwRkVrZ09wOTdyeGZwOXZJTnA2c1BoT3Uzb01SWjJqVUJhVkNuYXMtck5VLVlETGZ1bTl2YXRjTmw3dHE2ZUxiV2lubFlDamNGNk9panVsXy1yc3ZMYWxkbDVXdEl6blZqUi0yNXJUUDhwOHBSUFZON0VCNmxHaUVxTmIxWDUzU25IOVHSAdcBQVVfeXFMTUNocGRXYTdIQ1NSRVd6M1V2Sk9jcnJSdm14Ymt4M0wwNEdQeHFDME14QlhsakJoXzdCbURNTk4wT0lNa2pKVFVWNEVmTXJLZEVnTW1xd2JUNDM0VnJ1QkNvUWZ6RzNrSDczckkweXowdmxDR3RSQnZMWDJoNGxmVkt0SUlFRENlSjh0VmxGSDZNcG5wdnFiWEQ0VXFHYnBldG16MnBBNlgxMnFOS3ExSlZIVXNxT2JtVzVZSHJ2Wkw5djZXc1Y1TkhkcVMyUW1qRUlic2U1ams?oc=5",
+  "published": "2026-12-23T07:47+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -1591,7 +1597,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1611,7 +1617,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -1621,7 +1627,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -1631,7 +1637,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -1641,7 +1647,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1651,7 +1657,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -1661,7 +1667,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1671,7 +1677,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -1681,7 +1687,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -1691,7 +1697,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -1701,7 +1707,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -1711,17 +1717,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nse+international+exchange+(nseix) | Tag | cfo",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYk1Pbnh1ajdrYmZoZDdYM2tHOGRxTEhOb0gwZ1FEWkNUOW1RNWNPMHNTR2dZeE5VcG1lRDVLODJJQ1plWmhVS2xnMnd5MzR2THNPVXlTcldGWTI2VHlHdXpvLXlIcGVUaFlGWkJsYlo4TEVYSXR2VHhRa0tFU1d0bTktd25pRVRSTzh3?oc=5",
-  "published": "2026-12-23T00:33+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 29
+  "rank": 24
  },
  {
   "source": "NDTV Profit",
@@ -1731,7 +1727,7 @@
   "published": "2026-12-23T00:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 93
  },
  {
   "source": "NDTV Profit",
