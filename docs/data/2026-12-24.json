@@ -2,6 +2,35 @@
  {
   "source": "NDTV Profit",
   "kind": "news",
+  "title": "Six Stocks To Buy Today, Dec 24: Titan Company, Physicswallah, Siemens, And More",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2hmWGtOU3dGNGdrSGZsLTV5djFJYW9JTW85NDE0NHpYdi15d2UtRWJVV0V4cUN0cjlNOWhaVlRMeks5Z3RFVjZuQ2lhY3l4X1AwMjlaVUtEVm5YYjVXMk51TDBra0dxZHJocTlvUjRUQk80MmNtNDJOV1I3WDBpNnNKT0xYeUl1V0QzaFk2RnFDWGoyaUlieW85T0VhTHZXZHZBY0xISXhqLVlZclRYQXlyZHhrZ0gybjBR0gHDAUFVX3lxTE9sSmM4STYwZ29TOFBZajVJMFg1Qm41Wk5ncDJvbnpCSFRyaWtDS1BhaUpya0l4bnAtZkZKY05Ub2Fxa1dGTHJwdVJzVGdCbENKcnQ2RURhR3hWT1VOVTg2d2p4djY2bW95TThrZU5ILTFlVTZLSlVqY0pTVVVvWmFzMENaYnU0VDU1TUZSYWFkcVJzOVlfaDNXQ3ZOSmNpbHJGaDh0OGpUQVZIYlJOZlZJZEtMS2VwTklleTdUdjRQa1Y0TQ?oc=5",
+  "published": "2026-12-24T05:00+05:30",
+  "fno": [
+   {
+    "symbol": "TITAN",
+    "name": "Titan Company Limited"
+   },
+   {
+    "symbol": "SIEMENS",
+    "name": "Siemens Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 63
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+  "published": "2026-12-24T04:38+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 9
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
   "title": "Acutaas Chemicals Futures: Live Acutaas Chemicals Futures Contract Prices",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sZDYySEpoSU1qSncyVWtaT0szV3dpM3pFREtzcGNDaWUtX05TQXFkWHBzeFcyVU1MYU42YXo3X2o0ZUVNYXhTaDcwMzNZU1EyOTV5MXRrTW51YjVBcTNmVGFCak4zYUQ4NnQ4?oc=5",
   "published": "2026-12-24T04:14+05:30",
@@ -53,7 +82,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 70
  },
  {
   "source": "NDTV Profit",
@@ -68,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -128,17 +157,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
- },
- {
-  "source": "NDTV Profit",
-  "kind": "news",
-  "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-  "published": "2026-12-24T01:41+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 9
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -210,7 +229,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
