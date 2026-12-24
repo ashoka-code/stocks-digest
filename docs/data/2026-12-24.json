@@ -2,6 +2,21 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Trent Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSjZOdGNVRndKSTBTbzBuYUNmY2w4RTlXcW5LbnBmckh6RVNXZTRMbjhFRFNzM3ZrbHBqdlZTVkRWbElyNkxUenlDTkd1YWpNa1dqdVl1Q2xrdHNOa3JOdl84MnNTNU80UVRyd0dyZk1QeGx3QWc?oc=5",
+  "published": "2026-12-24T21:55+05:30",
+  "fno": [
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 56
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Bank of India temporarily suspends digital banking services amid suspected cyber breach",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVdNYi15YzUtVzd5cVYzS0xyNEU0RzFzcGxmQXBCOFo2ZV9MQ1E1VjVKaVV4eUtybmYxWE9yRjZQU20xVXFUZVJlUUNpR1puWExqSWQ0TWFHMFVwRE95dU5Bbi1tc0RKSklZQ19KdzQ2UVlQTlFWTmtxbXlUNGU2em12Zy1BOXdiTjg0VmEwZTBuZGN1Y2RITGNpVlpnbFZUbWZQQmR4cmVvTF9XM2hQdHYzLW9KakFrY1RVTHhfRWg0MWloNjh0OXdRd3F5R0NjZkVWelZaUUI1WFg4U0JJM05vQ2LSAeoBQVVfeXFMUFh3eXFocEpOellCUXNIdlQ4S0xXSTd5TVR1dS1ZcXF6LXFJUzZKdmMxSWQ4QlBveVVVQ25PNWNabzJlVU9YdGVzZF9melFOT05MbFRLMjVTMHdiXy13NWxtR1d2QXl1LUkxVTI5b3Y1aUVacjc0MXJWZy1rTURnc0Z0LUVoc2U3a2FQdGtRV0NGZXZDc0VJTjJTLTA3SVM3RWprUzU0Nmp1X0dpRE1JVFJFY2g0N2JRSl9nSjBHZTlxWnlHT19OZms5TGZGMEF1RGxNODlsUGRET185Ql9lbFFyMzc2VmJKcWZR?oc=5",
   "published": "2026-12-24T21:52+05:30",
@@ -22,7 +37,7 @@
   "published": "2026-12-24T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 37
  },
  {
   "source": "CNBC-TV18",
@@ -34,6 +49,21 @@
    {
     "symbol": "BANKINDIA",
     "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 38
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Larsen and Toubro Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWFkdy0xU3BCcUQzNzdsWVhXRXV1YTJ1MkVzRHc3clVTYlBIQlh0bDM5NWxLV3p2Y1QwOU1McE5XZ3pJSm9tSXVjZDRPN09Ea1BtdWRmbDVwYTk1YU10VkFjSHdLWXFNOVFveFN6LW9ZMVJUQnNaX0VxOEdpOUVpN0NhMmJLdF9qRWc2YThKd3hLZEE?oc=5",
+  "published": "2026-12-24T20:58+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
    }
   ],
   "read_body": false,
@@ -52,7 +82,22 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 23
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Wipro Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2plQjktRWpyelIyWFBVWDdfOUZUdm5zbDRRTS1YYlNmaUhTSXdtLXd6Y2xFRktMYklaYVhoRXV0aW9ndXhzUFRwUVBvdUxPM0xwWUIzR0xHUDRub3NpOHRiVUZoZ1VpY0xuYUt0UVBEYmNFdWpuTlBGNWpmLTRiQ1FKNA?oc=5",
+  "published": "2026-12-24T20:43+05:30",
+  "fno": [
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 88
  },
  {
   "source": "Business Standard",
@@ -71,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -86,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -101,7 +146,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -121,7 +166,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 69
  },
  {
   "source": "Economic Times",
@@ -146,7 +191,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -161,7 +206,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -176,22 +221,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Wipro Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2plQjktRWpyelIyWFBVWDdfOUZUdm5zbDRRTS1YYlNmaUhTSXdtLXd6Y2xFRktMYklaYVhoRXV0aW9ndXhzUFRwUVBvdUxPM0xwWUIzR0xHUDRub3NpOHRiVUZoZ1VpY0xuYUt0UVBEYmNFdWpuTlBGNWpmLTRiQ1FKNA?oc=5",
-  "published": "2026-12-24T18:06+05:30",
-  "fno": [
-   {
-    "symbol": "WIPRO",
-    "name": "Wipro Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 85
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -206,7 +236,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -221,7 +251,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -236,7 +266,17 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 92
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaFJNUHdsSjZrdV93ZXdaU1FZRFdPSkVRZWl4NUh1ZUVwYzFaOUZMemludzNFczBLMmhwUVlRT0hlRjlmTlNTLWRFYlBYSTNRNHRYZHQtSnBkbm1pZ3RXdVNnRDRYc1hIMmprZEFIQnNianRHVGE2N0lhMURycDNvV3dTQnFhQ1NlZVVOWlRmUGVCeHV2bUhFWldtek5RU1dJMlZRQzNaMTg1Y0hjSmZQOGVVNjF3bllIdEttUw?oc=5",
+  "published": "2026-12-24T17:17+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 48
  },
  {
   "source": "Moneycontrol",
@@ -271,7 +311,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 73
  },
  {
   "source": "CNBC-TV18",
@@ -286,7 +326,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 34
  },
  {
   "source": "Economic Times",
@@ -301,7 +341,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -351,7 +391,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -361,7 +401,7 @@
   "published": "2026-12-24T15:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -376,7 +416,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -425,7 +465,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 88
  },
  {
   "source": "Zee Business",
@@ -450,7 +490,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -509,7 +549,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 50
  },
  {
   "source": "Economic Times",
@@ -544,7 +584,17 @@
   "published": "2026-12-24T13:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market",
+  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOX0loZFM5TTZkRmlIMUtpS3YzdTU1RExkUkNYaWctSGR4Z0FGeDdMLWtXNVNDYkN3ZTBVQ3p5NVdETndXZ1FyQjgyQlFoQVotNE5oYkcteEx0cVlqQVN6cEZmaF9MRUdsOVFEdWZwUmhOWnB5RXdiZDU2MUhwU0loc2JvYkk2VEZUR19yc0JkWUN2M0NyeHhnUkxuQmI3RTNzcG04NDN3VDA4SmlHVW5NRU91TVF5bW5oUk11NDRCcXpFSDFCREpkWUg1bDFYYW1zNTQ5QUxUcVVvVTJYTHNlejJIUVNnX3hGckp2V05sOGl0dlM3YjhhLV9SalpNVzkzTWpVdnAwb0ZsQjhBT3B4UThMVUJzRjVzZk84a0pKeGZYQdIB3wFBVV95cUxPa0t2VzczQ3NOUzRmb05OZVBiYzhSRHg4Wko5UDlVTmdmc2FvQS1pWkNnbkI5Wkc3YmpVNExNX0ZDemJZTWc2QXZzQnVTQ3huNnU5QUVtdDluVXR1WVlsSFJCRkNCSGdRSUFvTDU2WVRVelYwMjdZOEIxRUJEenRqTGtiR1dRUWxLcE5TSndmRnEwRWRrWjNxdDRCUDVpYnVyS19tS2Z3XzZiUDltOUo0YjB0REFsVmlRdURFbG5IeHlEN21SakhFUFRTVmgyUjhoMDJuN1dTQXBnYVMzU09n?oc=5",
+  "published": "2026-12-24T13:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -582,16 +632,6 @@
   "rank": 16
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0t2VzczQ3NOUzRmb05OZVBiYzhSRHg4Wko5UDlVTmdmc2FvQS1pWkNnbkI5Wkc3YmpVNExNX0ZDemJZTWc2QXZzQnVTQ3huNnU5QUVtdDluVXR1WVlsSFJCRkNCSGdRSUFvTDU2WVRVelYwMjdZOEIxRUJEenRqTGtiR1dRUWxLcE5TSndmRnEwRWRrWjNxdDRCUDVpYnVyS19tS2Z3XzZiUDltOUo0YjB0REFsVmlRdURFbG5IeHlEN21SakhFUFRTVmgyUjhoMDJuN1dTQXBnYVMzU09n0gHfAUFVX3lxTE9rS3ZXNzNDc05TNGZvTk5lUGJjOFJEeDhaSjlQOVVOZ2ZzYW9BLWlaQ2duQjlaRzdialU0TE1fRkN6YllNZzZBdnNCdVNDeG42dTlBRW10OW5VdHVZWWxIUkJGQ0JIZ1FJQW9MNTZZVFV6VjAyN1k4QjFFQkR6dGpMa2JHV1FRbEtwTlNKd2ZGcTBFZGtaM3F0NEJQNWlidXJLX21LZndfNmJQOW05SjRiMHREQWxWaVF1REVsbkh4eUQ3bVJqSEVQVFNWaDJSOGgwMm43V1NBcGdhUzNTT2c?oc=5",
-  "published": "2026-12-24T13:16+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 11
- },
- {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
@@ -617,27 +657,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Trent Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSjZOdGNVRndKSTBTbzBuYUNmY2w4RTlXcW5LbnBmckh6RVNXZTRMbjhFRFNzM3ZrbHBqdlZTVkRWbElyNkxUenlDTkd1YWpNa1dqdVl1Q2xrdHNOa3JOdl84MnNTNU80UVRyd0dyZk1QeGx3QWc?oc=5",
-  "published": "2026-12-24T12:55+05:30",
-  "fno": [
-   {
-    "symbol": "TRENT",
-    "name": "Trent Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 55
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Zerodha CASE Nifty Smallcap 100 ETF Balance Sheet Explained",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2lGQVVfUlZiemJxYWRGZ0tmSWI0ekFXOE5vZzh2TlBWWElHMkNreFVzSmYwbWxHNFRCOWNXMFNWY0RiQ0dWMWNTWVJzTmFyQmlxUm5nUGlLQmdxMkRJdWRZOGU5UzY5WWFRanFOR0pMMHB6endsU0NDekJDMUZybUkxOGtoZWJOM0RLcXVWR2Z0MUcyQXFMVUlKTVBNdw?oc=5",
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -716,7 +741,7 @@
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -735,7 +760,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -779,7 +804,7 @@
   "published": "2026-12-24T12:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -814,7 +839,17 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 9
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
+  "published": "2026-12-24T11:46+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -839,7 +874,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 74
  },
  {
   "source": "NDTV Profit",
@@ -850,16 +885,6 @@
   "fno": [],
   "read_body": false,
   "rank": 1
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOUlNSXFFczB0Zkhvd3VQZFliYzlBWHNtMkpPekxIWTNTOUwzVU1OclFvMWZtM2JRY2Jlc2RsQ1duUU8tdUI3b3FuYVdna1k1Vk45YXpkb1BlZzBtRzFvY083OGVxaUlKaE9NU2ZEWmg3SnlocHBKTngtbnk0eVdGNmhDdHlPV0VXNjVQNlo3bFhCQmFRRzVSTTVyM0VTQkc5dU5tVTlZZlVDcHBEcWd3Zm1kSzBXRHRWUDlDeWk2Mm5hT0NtWmZDcGNaMHRpTV9zaDBZZDVR0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
-  "published": "2026-12-24T10:55+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -874,7 +899,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -974,7 +999,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -987,16 +1012,6 @@
   "rank": 4
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex falls 400 pts, Nifty below 25,400: US Fed rate hike concerns among key factors behind market...",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXp0WmkzR3J0eFZHWnlQX0kzeFdQZzFaSVhrX3FMOEJITVBYaExTN2FLN1FiTFFLZFRLQnFVbXpKV0tVU2pzOHFZRlpkaGsyNWJlcnJUdW1DZUNjcm5mbmItMXNFdXFDbUE0RUs0aF9FdkEzMTdsck5GRVBCR0U0MHlKSmdYUHprQ0tERXZWa0JHdXdSRW5uQjNueUF6OTFRRl9VYkltbUR3LXBtZTlyZFF5cDNOMVJXVFZXM2xBTWxiNnFremdPR3pRQlVwQnh4U1VJamZNTWxBZVJpdHQzYllUU3hTa0lvRm1wbEdMSW56MlZW0gH6AUFVX3lxTE1wZWtjaUh0dmdlXzI3dVZZTFhEMDZibkZnLUhIaTdIM0gyM1JnZk1GWndvS2dleEo2VlRHdXVjUjRKdExIbVV3VElmOHVXaWVHbHJJMUxHb09Id2R4c1IxeGlnWVFRRVlRMjI3M1lTa2N4U2p5NGRXMFQwR1lrSzk1SFNaTEpLSXhfREN4SFZTbFd6WDhXT3FaaFNLd1piU2pmRkt5VnE5RFFQeWJtak82RGlSOXo2X0lpLXYzVExiYm11VXVFMUFCOVFqajhEejJnSHByaUh0VkRMVDUwYnRQQXNFZkVfclFlWVZtMHMxa1dBajZJdGJCQ1E?oc=5",
-  "published": "2026-12-24T09:48+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 3
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Dipan Mehta's 2027 stock strategy: Focus on winners as largecap growth options shrink",
@@ -1004,7 +1019,7 @@
   "published": "2026-12-24T09:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1072,7 +1087,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -1101,7 +1116,7 @@
   "published": "2026-12-24T08:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 29
  },
  {
   "source": "Zee Business",
@@ -1111,7 +1126,7 @@
   "published": "2026-12-24T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 15
  },
  {
   "source": "NDTV Profit",
@@ -1134,7 +1149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -1149,7 +1164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Zee Business",
@@ -1182,7 +1197,7 @@
   "published": "2026-12-24T07:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -1309,7 +1324,7 @@
   "published": "2026-12-24T07:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 173
+  "rank": 175
  },
  {
   "source": "Business Standard",
@@ -1328,7 +1343,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1376,7 +1391,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 74
  },
  {
   "source": "Economic Times",
@@ -1536,22 +1551,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Page 3 - Punjab National Bank News",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHpacHZocnVXRmpzMHBHZkUwVjZlbmxaXy1Za080c3BPMTlIX0VlTEotX0JXeVlXUmhpMHFmRklEV2dKd3ZJNGZmUFZadFFQMUt0YVhUZTdJcXBqRGZvNTg5YU0tdHFqeWEySDAzRFdteVNodFNod0syYzlsV2ZmRl9SZl9jeERwbGxqUXdjajVDYzJ5dVE?oc=5",
-  "published": "2026-12-24T02:37+05:30",
-  "fno": [
-   {
-    "symbol": "PNB",
-    "name": "Punjab National Bank"
-   }
-  ],
-  "read_body": false,
-  "rank": 82
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -1609,6 +1609,6 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 0
  }
 ]

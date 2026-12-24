@@ -17,7 +17,7 @@
   "published": "2026-12-22T23:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -32,7 +32,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 95
  },
  {
   "source": "CNBC-TV18",
@@ -62,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -97,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -131,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -141,7 +141,7 @@
   "published": "2026-12-22T19:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 33
  },
  {
   "source": "CNBC-TV18",
@@ -181,7 +181,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 76
  },
  {
   "source": "NDTV Profit",
@@ -231,7 +231,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 21
  },
  {
   "source": "CNBC-TV18",
@@ -256,7 +256,7 @@
   "published": "2026-12-22T17:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -286,7 +286,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 77
  },
  {
   "source": "Zee Business",
@@ -311,7 +311,7 @@
   "published": "2026-12-22T16:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -391,7 +391,7 @@
   "published": "2026-12-22T15:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -410,7 +410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 49
  },
  {
   "source": "CNBC-TV18",
@@ -440,7 +440,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 74
  },
  {
   "source": "CNBC-TV18",
@@ -450,7 +450,7 @@
   "published": "2026-12-22T15:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -535,7 +535,7 @@
   "published": "2026-12-22T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -565,7 +565,22 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 80
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "SBI Nifty 10 yr",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTV9JbzZwRWVnbzZ4RDUycnFhak5uUEE1N2JqYUp2a1B3TVpRVEc1NTVMNlBxNDBRNEtZZloxSjFDVU9waGZqZHNadEhpMnZPY2pYR2NBOHRjaGNMS1BNb2FoMmpmeW5GNFRLVFdLZGxoeF8wWjNUakJ2MmFKZW02aG5yTUtRQklUT3VQMmw5REUyRncyNThwT2F0SkZuZkNlcnFtWkg4WQ?oc=5",
+  "published": "2026-12-22T15:11+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -575,7 +590,7 @@
   "published": "2026-12-22T15:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -600,7 +615,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 49
  },
  {
   "source": "NDTV Profit",
@@ -652,7 +667,7 @@
   "published": "2026-12-22T13:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 43
  },
  {
   "source": "Moneycontrol",
@@ -667,7 +682,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 66
  },
  {
   "source": "NDTV Profit",
@@ -744,7 +759,7 @@
   "published": "2026-12-22T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 66
  },
  {
   "source": "Economic Times",
@@ -784,7 +799,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -809,7 +824,7 @@
   "published": "2026-12-22T12:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 63
  },
  {
   "source": "CNBC-TV18",
@@ -874,7 +889,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Business Standard",
@@ -889,7 +904,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 61
  },
  {
   "source": "Zee Business",
@@ -919,7 +934,7 @@
   "published": "2026-12-22T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -969,7 +984,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -1013,7 +1028,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -1023,7 +1038,7 @@
   "published": "2026-12-22T10:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 48
  },
  {
   "source": "Zee Business",
@@ -1048,7 +1063,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1088,7 +1103,7 @@
   "published": "2026-12-22T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -1121,7 +1136,7 @@
   "published": "2026-12-22T09:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 44
  },
  {
   "source": "NDTV Profit",
@@ -1146,7 +1161,7 @@
   "published": "2026-12-22T09:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -1156,7 +1171,7 @@
   "published": "2026-12-22T09:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 86
  },
  {
   "source": "NDTV Profit",
@@ -1241,7 +1256,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -1275,7 +1290,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -1285,17 +1300,7 @@
   "published": "2026-12-22T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Trading Plan: Can Nifty 50 defend 25,500, Bank Nifty hold above 62,500 amid ongoing consolidation?",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdHY3MklXNFBYbHpxZ2lDYXF6NGpUTjJ4SkFMaXJYbTVaX1FnU1BXY29aZEsyZEVTclV0UFNYNjVRN3dEa0JKRUhqNzUzdjVVdHFnRTRMZlVEZWd6V0hHTjZDLUt1UVoyMnkwdlBpckdfVGhFWklVNUhnV01iTTl6b3FuSFM5Vlp2bDFnMjNYZjFNT0NRdGtTRU9SdGZPWEh2Q2JlcUFWcExVUnd1dWlYOXZ1NXBOTXFYRldfWWZIdXVvZVktZE9QbXlXYXBQNnA0aDNhckdERnN1a1laU3pabWJTdC1HaVp6MGNCbmtmRnNud9IB9wFBVV95cUxPQXFuQWxCWTlIQTVLcWZ2WFVMbXlIVVVpNV90OVNzOF9nbnUzS3JkSkkyTm1sQkVpSWkwTHZsWjE3ektzOUwwZmxPT0lPVFFpb0ZSb2hKQVg3NEdwaUREWXVURERYMWxkT1lHbW1aSzl6WFpJVzNWa082WFZDUl9VUGZMZmUtXzBRUUstV001OGV0dnN3bm9PeEhqWmlXaU5qR1BhalYzXzdpbnZnNGxMblpGZl8xQ3RXS3hxVHUyMlpYWHEybWd5eGNrd3FzY2pWa0lxNFJoUGk4T1dKa3MzaWpRMzdtQ3NTUjhHdl9KRVdZaXAxcnRr?oc=5",
-  "published": "2026-12-22T07:47+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "NDTV Profit",
@@ -1322,7 +1327,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -1351,7 +1356,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 60
  },
  {
   "source": "Economic Times",
@@ -1385,7 +1390,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 43
  },
  {
   "source": "NDTV Profit",
@@ -1405,7 +1410,7 @@
   "published": "2026-12-22T06:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 92
  },
  {
   "source": "Economic Times",
@@ -1415,7 +1420,7 @@
   "published": "2026-12-22T05:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 36
  },
  {
   "source": "NDTV Profit",
@@ -1473,7 +1478,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -1488,7 +1493,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 60
  },
  {
   "source": "NDTV Profit",
@@ -1503,6 +1508,6 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 1
  }
 ]
