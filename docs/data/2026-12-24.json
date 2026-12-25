@@ -36,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 56
  },
  {
   "source": "Economic Times",
@@ -46,7 +46,7 @@
   "published": "2026-12-24T22:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -86,7 +86,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 70
+  "rank": 67
  },
  {
   "source": "NDTV Profit",
@@ -101,7 +101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -171,7 +171,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -235,7 +235,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -285,7 +285,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 53
  },
  {
   "source": "Economic Times",
@@ -313,6 +313,16 @@
   "rank": 41
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TaWUzenpZeFM3bENQdnZRR0pkOXZBVGpGeWZsWFJuZWhKYW0ySXFlZW4xMm1MRmwxVGlQbDA5eFJaMVFKcV9RcFNOOVlqRjBJRVU2eVUyUHVIOS1CSXF5OHcwOHV0Z0RESTc1cUtKTW5YaUlvZmc5b0JtQTk?oc=5",
+  "published": "2026-12-24T18:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 22
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Bank of India 700-day Samriddhi FD: How much will \u20b910 lakh, \u20b920 lakh and \u20b930 lakh grow?",
@@ -325,7 +335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -335,7 +345,7 @@
   "published": "2026-12-24T18:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 54
  },
  {
   "source": "Business Standard",
@@ -450,7 +460,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -525,7 +535,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -556,16 +566,6 @@
   "fno": [],
   "read_body": false,
   "rank": 11
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkZSSTFmUUI0OGVrSWJMdy02UDNubkc1VFcwbk5WSDRFNlJHOUtRdVlEMjhSMmFXdENBeTJtZ19iTnQ4XzJYbzRISTlCVW9ROG1RRTRVYjJGMXYwLXY3ejVESFFTTHViVHI0YnFHdzVSUlE4bThFRlc5S3d6TnUwTVBtWQ?oc=5",
-  "published": "2026-12-24T15:28+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -614,7 +614,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -649,7 +649,7 @@
   "published": "2026-12-24T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -659,7 +659,7 @@
   "published": "2026-12-24T15:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 97
  },
  {
   "source": "Business Standard",
@@ -689,7 +689,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -733,7 +733,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 65
  },
  {
   "source": "Economic Times",
@@ -743,7 +743,7 @@
   "published": "2026-12-24T13:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -758,7 +758,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 43
  },
  {
   "source": "Zee Business",
@@ -867,7 +867,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -915,7 +915,7 @@
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -972,16 +972,6 @@
   "rank": 14
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
-  "published": "2026-12-24T11:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 3
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Laurus Labs, Sai Life hit new highs in weak market; zoom up to 163% YTD",
@@ -1004,7 +994,7 @@
   "published": "2026-12-24T11:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -1094,7 +1084,17 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 99
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaUsweEUyNXVOMWU1MkhVMGVjeHNuVWdleUNBNFdNMGQxdE5ySzZzU3dxTHJ2dHp1dmJfdzNsVXc1OE82bWZwRFJvOWh3eTNrTHZUaDcwYUNLR0Q1MjZiOWVJYi0wWk9NQy05RTlwNXJCYUJYZUNYWm9DZVFGT1lvRTVBZGUweTV6ZGxWSExNU1VQdXFkeW5CWmpDd0hUTUNKNlNfaEowdV9EOXdqaUNFNHdxUWZDLUVTejFrVHVHZEpHRWVfc3o1eEJTTDhzN0pWVXltQnIyQ2xGa3hq0gHcAUFVX3lxTE5pSzB4RTI1dU4xZTUySFUwZWN4c25VZ2V5Q0E0V00wZDF0TnJLNnNTd3FMcnZ0enV2Yl93M2xVdzU4TzZtZnBEUm85aHd5M2tMdlRoNzBhQ0tHRDUyNmI5ZUliLTBaT01DLTlFOXA1ckJhQlhlQ1hab0NlUUZPWW9FNUFkZTB5NXpkbFZITE1TVVB1cWR5bkJaakN3SFRNQ0o2U19oSjB1X0Q5d2ppQ0U0d3FRZkMtRVN6MWtUdUdkSkdFZV9zejV4QlNMOHM3SlZVeW1CcjJDbEZreGo?oc=5",
+  "published": "2026-12-24T09:42+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -1142,7 +1142,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -1201,7 +1201,7 @@
   "published": "2026-12-24T08:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -1282,7 +1282,7 @@
   "published": "2026-12-24T07:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -1305,7 +1305,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -1428,7 +1428,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "NDTV Profit",
@@ -1550,7 +1550,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1598,7 +1598,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 55
  },
  {
   "source": "NDTV Profit",
@@ -1629,7 +1629,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 30
  },
  {
   "source": "NDTV Profit",
@@ -1664,7 +1664,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 29
  },
  {
   "source": "NDTV Profit",
@@ -1687,6 +1687,6 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 47
  }
 ]

@@ -1,5 +1,30 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "IndusInd Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
+  "published": "2026-12-25T16:58+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSINDBK",
+    "name": "Indusind Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 15
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+drop+below+23250 | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxOWtrZmV0NldQWVBoVnNVbkxhbkx6MG1VakpMOGhhU1lSMmtPZm9MOHFkOEVFaU0zNzU0WHdzX3NzR0ZnbHBaYUZta2VqQkFQZDZBTjNYRWNyNi1ZQl81b3ktRE9XRndQLUhPT1JXWlVUNkJYcWc?oc=5",
+  "published": "2026-12-25T16:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Higher capacity, utilisation to boost H2FY27 financials of Waaree Energies",
@@ -12,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -27,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -97,7 +122,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -107,7 +132,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -122,7 +147,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -157,7 +182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -167,7 +192,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -177,7 +202,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 80
  },
  {
   "source": "Zee Business",
@@ -232,7 +257,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -267,7 +292,17 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 57
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzdubGVBRVJTa1Fvc0hIa2lxNW5hUGZ0V3hIb1pBZFVXYVhZaVBWcDNIbEc4Qkg0MmRUdjRYSV9hRzVXUFFpeTBwVmhzLXhuRU1fcnFpeFdkQWV2Ykh6MU4zekd6aDctQkN3YUxDSDRralJFenBYbld5THZ5N3RBWjZCV3VsTTg?oc=5",
+  "published": "2026-12-25T07:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -278,16 +313,6 @@
   "fno": [],
   "read_body": false,
   "rank": 0
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 100 ETF",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnhod3B4OE1ndGRCM2dUWGtHY25kS1pGN1NvaHFJcU12a2JfX0NjNlZRNjVPZUpLUVdzalVKb3BfeWNFYkdGUC1ScFBSVUtrbXZGcExFN2NpTWUtZHFuV2xxTXd4TEZ3WkpRLTJpSTNEUUhHc0dCckFMSm9CdmdHdU4yVXhNZw?oc=5",
-  "published": "2026-12-25T07:21+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -322,7 +347,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 56
  },
  {
   "source": "Moneycontrol",
@@ -382,7 +407,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 54
  },
  {
   "source": "Economic Times",
@@ -397,7 +422,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 49
  },
  {
   "source": "Business Standard",
@@ -412,7 +437,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -437,6 +462,6 @@
   "published": "2026-12-25T00:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  }
 ]
