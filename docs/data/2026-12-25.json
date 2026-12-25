@@ -1,5 +1,45 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "AI and IT Jobs: Govt has no data on AI-linked layoffs; What Nifty IT firms' headcount reveals",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb21ka3VqVW5USGJURVJSelBmZkNJd3RnSGtpdjNZNmNkdUZsNmtCQjltVF9EaU5qODgyNTRFb3V6ZE5vTXZzR1pZSEMxNl9pdnV4VTBEM0lEYmt2NE9SSkVkdkpORWFPWjNMS1g0N3h5WThmTFRGX1BZaWswbTloc2pzSFlaUVQwaHJET3B2THpOMEdMc2FyVUVLenVEeFNoVmVtSEMtRzhzemt0ZFcwelhGSUU5T3VVTi12ZzdHMkRTZnJTQ3dCREIzYmIxeUpFRmR2SURB?oc=5",
+  "published": "2026-12-25T13:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "CDSL, NSDL expand consolidated account statements to show bank deposits",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkd6elJkOFB3Z2JGR1J4WlFLT0ZrZ2JmUGdidDVsN0J2NTZWcmhSUVExTzNCXzhwMzg2LWdBcEk3Zy1tR2QzbkhhallzNXFuU1JnNFBsM3VmQzhMNGhGQWx4ZlBCUWtZdWZnWDlEd3l0VjBwY3gyQlRVZDNsWkhmUHJYZE83LVMwcGFlSjVDRVpCQVNsMUJxZVRCZzA2azhZVEdQd2RKRFVzajY1c3ZnaU5lNVMwVVNPc3Z2dXBEWU05bkZic0NSWGRIcEotZXPSAdQBQVVfeXFMTktMdFRpOUMxR0pqSi1FN3FRYlhQNkFYVXN2MG1QaGtJRENvYXVGVnJPTk9XdDczbUdyWGNGRnNFYnlyMHZqRk80VFBiX25iT3VPZXY4UHRQVGFZQXBxMldtNnRIbG1ieHh6NnRtSjM2ZlFROGFxSmdPWXlwRF9kR0otRU84OUFNX2htbml2VmJ3ME9Ha1JkNDJXYVM0MUE5S1VaRmh6VzgxNGt1Yi1oVjU1QmZYeVN3czhFQnViX2hkSDJVbE5wUkdFRWhuN1ZRZk5iZlY?oc=5",
+  "published": "2026-12-25T13:06+05:30",
+  "fno": [
+   {
+    "symbol": "CDSL",
+    "name": "Central Depo Ser (I) Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Govt extends Tata Power's Mundra plant full-capacity order until May 2027",
+  "url": "https://www.business-standard.com/industry/news/govt-extends-tata-power-s-mundra-plant-full-capacity-order-until-may-2027-126122500257_1.html",
+  "published": "2026-12-25T12:58+05:30",
+  "fno": [
+   {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 7
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Budget 2027: Will A Tax Cut Fuel AC And Fridge Sales? Consumer Durables Stocks To Watch",
@@ -7,7 +47,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "CNBC-TV18",
@@ -47,7 +87,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -57,7 +97,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -67,7 +107,17 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "JMG Corporation > Company History > Plastics > Company History of JMG Corporation - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jU3AxbUY5VTF5N2ZUZFg1SHZ5QzA2Y1dPLVB6LVpJajVnRXdxYWRQLWhpQlNaVEZNemtHVFJtd3E5VWhodlFzNjVlYjFpSV9fMFZoNGhGb1FHVFhPemJCeUp2bGgxZGtDWlZUMW92TnlBUWc?oc=5",
+  "published": "2026-12-25T10:33+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 82
  },
  {
   "source": "Zee Business",
@@ -77,7 +127,7 @@
   "published": "2026-12-25T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -87,7 +137,7 @@
   "published": "2026-12-25T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -102,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -112,7 +162,7 @@
   "published": "2026-12-25T09:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -122,7 +172,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -137,7 +187,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
@@ -167,7 +217,7 @@
   "published": "2026-12-25T06:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -182,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -212,7 +262,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -222,7 +272,7 @@
   "published": "2026-12-25T01:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -232,7 +282,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -247,7 +297,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 39
  },
  {
   "source": "Business Standard",
@@ -262,7 +312,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 55
  },
  {
   "source": "Business Standard",

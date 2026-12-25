@@ -36,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 61
  },
  {
   "source": "Economic Times",
@@ -46,7 +46,7 @@
   "published": "2026-12-24T22:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 99
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -86,7 +86,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 74
  },
  {
   "source": "NDTV Profit",
@@ -101,7 +101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -116,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -132,6 +132,21 @@
   ],
   "read_body": false,
   "rank": 57
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bank of India suspends digital banking services after cyber incident; CSB Bank reports unauthorised transact..",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUU9VcGI0clByV2lLNjh4UmJqczFRd2JlMmdKMlNJaFAzMFJLT2hsU1lRQzJsSVFiSEtZY3RwV3hCVUpSdm1iMU9tSnZqTnVQOHpKY2xfQ1Rvb1JxNzNRQkp1Y2Y2WjBiZ2ZTWktjMFYxX2dtV2RBSlB4MlhLaGNwa0tkWUVxVnBiWEFUc2lrYlBUZ1hnV000M3RCckZRMTJPTHNzNkdJTTZEWnRicXVBLUc1aGV1UTg3N3piSmtvUGtFZVNwZkdvVGN1VXNYdGJ0VHpGR0ZjUklmbHRQTWJkbktuUnNzNS1TNDVQVVhCSDhXXzBTZkFyZVNwenAxbTZXTVHSAYcCQVVfeXFMTUFOdEhnTExUUXpSZTY4dnR1blZ0dF9sZ2czVlRkcTFUNzRYU0gzdWxHekhCdGFJT0pOMVV4b1d1QXhXc2ptRkdmakttME5oem5ZT0NVSFEwMHIyTXdTbmY3b012ZWhFeXVMekRUQ1ZzUENBb2VXWnRYeGVRNDBYNWY5SG1mbW8yWElfT2VnZTNYaEtqeXJxN04xNmRrbmZQeGswcmEzWEJ1ak9YVUJNOTZXVHg3eHFuNFRxbVBOT2Z0eVJqY2JybERjeGJBdHgzX1hWLVlXejNJaDhnWkk2TjZXMllzN1MxWDljV2dnV1NvTVBNQlAyazBzU0djdTFxWmwyemFJenc?oc=5",
+  "published": "2026-12-24T21:49+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -186,7 +201,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
@@ -220,7 +235,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 88
  },
  {
   "source": "Business Standard",
@@ -270,7 +285,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -320,7 +335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -405,7 +420,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -455,7 +470,7 @@
   "published": "2026-12-24T16:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 35
  },
  {
   "source": "Economic Times",
@@ -520,7 +535,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -599,7 +614,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -609,7 +624,7 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -634,7 +649,7 @@
   "published": "2026-12-24T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -703,7 +718,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "Economic Times",
@@ -753,7 +768,7 @@
   "published": "2026-12-24T13:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -821,7 +836,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -852,7 +867,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -900,7 +915,7 @@
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -947,16 +962,6 @@
   "rank": 7
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
-  "published": "2026-12-24T11:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty Auto Falls 6% From Peak: From 14% hike to 14% cut! Goldman Sachs revises TPs on these 11 auto stocks",
@@ -964,7 +969,7 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -979,7 +984,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 62
  },
  {
   "source": "NDTV Profit",
@@ -990,6 +995,16 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOUlNSXFFczB0Zkhvd3VQZFliYzlBWHNtMkpPekxIWTNTOUwzVU1OclFvMWZtM2JRY2Jlc2RsQ1duUU8tdUI3b3FuYVdna1k1Vk45YXpkb1BlZzBtRzFvY083OGVxaUlKaE9NU2ZEWmg3SnlocHBKTngtbnk0eVdGNmhDdHlPV0VXNjVQNlo3bFhCQmFRRzVSTTVyM0VTQkc5dU5tVTlZZlVDcHBEcWd3Zm1kSzBXRHRWUDlDeWk2Mm5hT0NtWmZDcGNaMHRpTV9zaDBZZDVR0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
+  "published": "2026-12-24T10:55+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -1014,7 +1029,7 @@
   "published": "2026-12-24T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "CNBC-TV18",
@@ -1024,7 +1039,7 @@
   "published": "2026-12-24T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Economic Times",
@@ -1049,7 +1064,7 @@
   "published": "2026-12-24T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "NDTV Profit",
@@ -1127,7 +1142,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 73
  },
  {
   "source": "Economic Times",
@@ -1157,7 +1172,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -1176,7 +1191,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1186,7 +1201,7 @@
   "published": "2026-12-24T08:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1196,7 +1211,7 @@
   "published": "2026-12-24T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "NDTV Profit",
@@ -1413,7 +1428,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "NDTV Profit",
@@ -1461,7 +1476,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 73
  },
  {
   "source": "Economic Times",
@@ -1517,16 +1532,6 @@
   "fno": [],
   "read_body": false,
   "rank": 6
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Live Updates: Sensex slides over 700 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-  "published": "2026-12-24T06:57+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 14
  },
  {
   "source": "NDTV Profit",
@@ -1593,7 +1598,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 60
  },
  {
   "source": "NDTV Profit",
@@ -1624,7 +1629,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "NDTV Profit",
@@ -1659,7 +1664,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1682,6 +1687,6 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 57
  }
 ]
