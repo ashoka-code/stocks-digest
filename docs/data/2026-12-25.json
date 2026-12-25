@@ -1,5 +1,20 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Bharat Electronics Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0gxRHozUmpYUXUyX2dNU0VKRXNYd3llUHB0UzQxWWxrc3NBVWZKODM2WTZzRmZyMm8zYlJyMHRneVJjbWdiQnFGVlFYejFYYkVsOExpZVBNdUFZejRfNHpEM1M0NmtORjYxbFZzaEt2ZUpjc1RicDViU3Z3VEE0LUU1VFpOYXRtY2hKLWpubXJJam5f?oc=5",
+  "published": "2026-12-25T19:03+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 62
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Govt extends special operating norms for Tata Power's Mundra till May 2027",
@@ -12,7 +27,22 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ITC Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
+  "published": "2026-12-25T17:19+05:30",
+  "fno": [
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -28,21 +58,6 @@
   ],
   "read_body": false,
   "rank": 15
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "ITC Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
-  "published": "2026-12-25T16:37+05:30",
-  "fno": [
-   {
-    "symbol": "ITC",
-    "name": "Itc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -67,7 +82,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "Business Standard",
@@ -82,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -137,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 42
  },
  {
   "source": "NDTV Profit",
@@ -162,7 +177,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -172,7 +187,7 @@
   "published": "2026-12-25T11:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "Economic Times",
@@ -197,7 +212,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -207,7 +222,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 50
  },
  {
   "source": "Zee Business",
@@ -237,7 +252,7 @@
   "published": "2026-12-25T10:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Moneycontrol",
@@ -247,7 +262,7 @@
   "published": "2026-12-25T10:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -272,7 +287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -282,7 +297,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -292,7 +307,7 @@
   "published": "2026-12-25T08:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "NDTV Profit",
@@ -307,7 +322,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -317,7 +332,7 @@
   "published": "2026-12-25T07:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -372,7 +387,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 56
  },
  {
   "source": "Moneycontrol",
@@ -412,7 +427,7 @@
   "published": "2026-12-25T02:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 76
  },
  {
   "source": "Business Standard",
@@ -432,7 +447,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -462,7 +477,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -487,6 +502,6 @@
   "published": "2026-12-25T00:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 57
  }
 ]
