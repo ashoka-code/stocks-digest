@@ -1,5 +1,20 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Govt extends special operating norms for Tata Power's Mundra till May 2027",
+  "url": "https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html",
+  "published": "2026-12-25T17:58+05:30",
+  "fno": [
+   {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "IndusInd Bank Ltd.",
@@ -13,6 +28,21 @@
   ],
   "read_body": false,
   "rank": 15
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ITC Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
+  "published": "2026-12-25T16:37+05:30",
+  "fno": [
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -37,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 75
  },
  {
   "source": "Business Standard",
@@ -52,22 +82,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "ITC Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
-  "published": "2026-12-25T15:32+05:30",
-  "fno": [
-   {
-    "symbol": "ITC",
-    "name": "Itc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 25
+  "rank": 18
  },
  {
   "source": "Economic Times",
@@ -107,7 +122,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -122,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 39
  },
  {
   "source": "NDTV Profit",
@@ -147,7 +162,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -157,7 +172,7 @@
   "published": "2026-12-25T11:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 87
  },
  {
   "source": "Economic Times",
@@ -182,7 +197,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -192,7 +207,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Zee Business",
@@ -202,7 +217,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -222,7 +237,7 @@
   "published": "2026-12-25T10:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -232,7 +247,7 @@
   "published": "2026-12-25T10:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -257,7 +272,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -267,7 +282,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -277,7 +292,7 @@
   "published": "2026-12-25T08:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -292,7 +307,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -325,6 +340,16 @@
   "rank": 0
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "F&o+market | Tag | legal",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UcFZVVy1objdQT3dTc0llUWxKZjNDa0I5eWJ5MmJRMVdwdzhURXo5eU9RS3RZX2NvVlRtMUc5eEFqdE5LVmVveTBBeldoRWoyTE5FUVVtZGJ6clNmZG15RjM0Ynhpc1pneEFJ?oc=5",
+  "published": "2026-12-25T06:31+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Godrej Properties Ltd.",
@@ -347,7 +372,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 57
  },
  {
   "source": "Moneycontrol",
@@ -387,7 +412,7 @@
   "published": "2026-12-25T02:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 74
  },
  {
   "source": "Business Standard",
@@ -407,7 +432,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 56
  },
  {
   "source": "Economic Times",
@@ -437,7 +462,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -462,6 +487,6 @@
   "published": "2026-12-25T00:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 54
  }
 ]

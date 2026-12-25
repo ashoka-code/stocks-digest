@@ -89,7 +89,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 54
  },
  {
   "source": "NDTV Profit",
@@ -109,7 +109,7 @@
   "published": "2026-12-23T22:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -209,7 +209,7 @@
   "published": "2026-12-23T20:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 16
  },
  {
   "source": "CNBC-TV18",
@@ -257,6 +257,16 @@
   "rank": 1
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONXRfeXZlY2hDQnZyb3dsVjNhd19nY19ZekFEQWxqbmlsUzNKc2RIaDF5eW9BczdCc3E4WkROTXBrSVhwRE1MZUNXX1RxUTRqa1M3X3hGRlhEVnVPc182UldtRDE3QXNLSVBmcTU4NzNPTUd2aVZSTXNEbE1OQmpNVQ?oc=5",
+  "published": "2026-12-23T19:19+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 48
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "watch",
   "title": "Stocks to Watch for December 24: TCS, Bharat Electronics, Eicher Motors and more",
@@ -287,7 +297,7 @@
   "published": "2026-12-23T19:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -312,7 +322,7 @@
   "published": "2026-12-23T18:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -452,7 +462,17 @@
   "published": "2026-12-23T17:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 42
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREVkNThQWVpEUzFZbUExRW1ja1VJTVQycG9RWEpISy0zQ0drRm9rQkF6QzMtckpwanRCcDhOd2lKbjBtck5taVdoZVROOXViZElHRDRQMGliM2F3dFBPZ0pWZzA3V2lZSDZtYVNXYWxLbDRoYndtSWlHZUVwaUdnOXJPaw?oc=5",
+  "published": "2026-12-23T17:04+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 51
  },
  {
   "source": "Business Standard",
@@ -520,7 +540,7 @@
   "published": "2026-12-23T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -560,7 +580,7 @@
   "published": "2026-12-23T16:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "CNBC-TV18",
@@ -632,7 +652,7 @@
   "published": "2026-12-23T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -651,7 +671,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -661,7 +681,7 @@
   "published": "2026-12-23T15:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -700,7 +720,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -710,17 +730,7 @@
   "published": "2026-12-23T15:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeGFxOWVNbXJqc01IMklMS1lMRHk1YUVycnhjYlhhRlNPeTRKVGF1S2REMmpkQjMtMTFjTS1LNjRidFBrVmIwTlM3OHczN3hrdncydDN1UnNibnJzSEZYYjVpemlNQXFQZEQ2elFHaWZFenltdG4zSk9mbFBUeXVHMQ?oc=5",
-  "published": "2026-12-23T15:20+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 99
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -730,7 +740,7 @@
   "published": "2026-12-23T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -740,7 +750,7 @@
   "published": "2026-12-23T14:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "NDTV Profit",
@@ -755,7 +765,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -800,7 +810,7 @@
   "published": "2026-12-23T14:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 49
  },
  {
   "source": "CNBC-TV18",
@@ -815,7 +825,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -825,7 +835,7 @@
   "published": "2026-12-23T13:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -880,7 +890,7 @@
   "published": "2026-12-23T13:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -890,7 +900,7 @@
   "published": "2026-12-23T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "CNBC-TV18",
@@ -949,7 +959,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -978,7 +988,7 @@
   "published": "2026-12-23T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -1077,7 +1087,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 32
  },
  {
   "source": "Zee Business",
@@ -1176,7 +1186,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 88
  },
  {
   "source": "Business Standard",
@@ -1191,7 +1201,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -1201,7 +1211,7 @@
   "published": "2026-12-23T11:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Economic Times",
@@ -1226,7 +1236,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "Zee Business",
@@ -1245,7 +1255,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 32
  },
  {
   "source": "Economic Times",
@@ -1315,17 +1325,7 @@
   "published": "2026-12-23T10:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Anjali Labtech IPO allotment today; check status on BSE, NSE and registrar",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY1hJMWFQb0RLeEZjSE53bVp1aFpDNC1XaGNKcUFHc01qVmJEV2c5ZGdzUjFzSS1mN0YwNzNKaG5hUzlrLVZOWWFDNDdzODNjWjlDQjJZdzVVazZhd1VuXzVhY0VwaWRmcGxkUVMtSmEwN1lxSEprQllnVXBSNm83ek1nOVVTcUQxUE11VFJTdWxVeU9GZVp0UWFMbC1kR1VaYk9vY3A3ZGxDOTZMSTlEWFM0OUxuWllfN1FJdzQ2bmRsb1ZBVkpzc1otTU5qbVNpSkkwSkNCS2FEWXFURUhTTFBDT25Od9IB6wFBVV95cUxOa1l0YkFNTXRrNnZNRFNtdndMaFFDbGFoaGhKaExFd0pvQXVhdGpDLXNYdXZLWlBDd25XLS1mUllTbF96dlNlSm5ydXl1bVE4T19YbGtvOTR4TmlGRkRreU8ySHVOLXdSZk45VkJfWTQzbFVrekJwbHI4MFc1WUR2LVRoN3ZBODhHdTkwdlRVckZoelVBSEROTUkxdEQ1dVV5eW5vanRUcWJJdWFRSWJEM0tOcWZJT1o4VWpRbDQwTm96OE14Q25TaEYzbjBVcFNvNkNfRk9aNWd6TU1RbEo2RGpaWHlQNlRVeUdB?oc=5",
-  "published": "2026-12-23T10:22+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 49
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -1375,7 +1375,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -1400,7 +1400,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 61
  },
  {
   "source": "NDTV Profit",
@@ -1420,7 +1420,7 @@
   "published": "2026-12-23T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -1460,7 +1460,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -1512,7 +1512,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "Zee Business",
@@ -1549,7 +1549,7 @@
   "published": "2026-12-23T07:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 43
  },
  {
   "source": "Business Standard",
@@ -1588,7 +1588,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 81
  },
  {
   "source": "NDTV Profit",
@@ -1702,7 +1702,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -1742,7 +1742,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -1762,7 +1762,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -1772,7 +1772,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "Economic Times",
@@ -1782,7 +1782,7 @@
   "published": "2026-12-23T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Economic Times",
