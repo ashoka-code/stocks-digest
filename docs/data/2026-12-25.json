@@ -37,7 +37,7 @@
   "published": "2026-12-25T06:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -77,7 +77,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -112,7 +112,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Economic Times",
@@ -127,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -157,6 +157,6 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  }
 ]

@@ -36,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -76,7 +76,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -195,7 +195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -305,7 +305,7 @@
   "published": "2026-12-24T18:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 51
  },
  {
   "source": "Business Standard",
@@ -360,7 +360,7 @@
   "published": "2026-12-24T17:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -380,7 +380,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -445,7 +445,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -564,7 +564,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -639,7 +639,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 63
  },
  {
   "source": "Zee Business",
@@ -668,7 +668,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 69
  },
  {
   "source": "Economic Times",
@@ -683,7 +683,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 62
  },
  {
   "source": "Economic Times",
@@ -708,7 +708,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -786,7 +786,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 78
  },
  {
   "source": "NDTV Profit",
@@ -817,7 +817,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -860,12 +860,22 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
+  "published": "2026-12-24T12:36+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Nifty+declines | Tag | bfsi",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYUNrZkd3NmNZNWlsN0RxZTFad190c3dMNlhrSmQtTzAwTVhtYUdPWE93OTNabUNTSUtIQXZMTTJ3S3NybnY1YnZ2bnJrNmdyOF9aTlJmYnoxOGE1eGNTVVNIa0s3YXRYcWc0LQ?oc=5",
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -931,16 +941,6 @@
   "rank": 5
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
-  "published": "2026-12-24T11:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty Auto Falls 6% From Peak: From 14% hike to 14% cut! Goldman Sachs revises TPs on these 11 auto stocks",
@@ -963,7 +963,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -988,7 +988,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Zee Business",
@@ -1063,7 +1063,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 90
  },
  {
   "source": "CNBC-TV18",
@@ -1111,7 +1111,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 79
  },
  {
   "source": "Economic Times",
@@ -1170,7 +1170,7 @@
   "published": "2026-12-24T08:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Zee Business",
@@ -1218,7 +1218,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -1251,7 +1251,7 @@
   "published": "2026-12-24T07:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -1274,7 +1274,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "Business Standard",
@@ -1445,7 +1445,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -1676,6 +1676,6 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
  }
 ]
