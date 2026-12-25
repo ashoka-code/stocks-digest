@@ -1,5 +1,30 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Indian oil companies face \u20b91.4 lakh crore funding needs in FY27, says CareEdge",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT1RMZkc3R1Q0VG8xXzRCWDgwblVONktXMTdsQ3VNUndRRmZ0cWk1T2tRQnJveHc3aHYyQWgtNUd0SDBBdEZnUUZWMjc4aXd5ME1mME9OWGVDYnVoa0oyLUJQbGwwYldTRXMwWm5LWlZGMUZzVWFuMFBMNzlPN0p6d3F1QnJsQVAzTWI0N1NjbjV4YTFWVkNyVzh3czJwRXFEc3ZDOFdsWmw3Y0FUNWIwelhpLU94Z054NlJ5VjUwOXpUVTl2ZjdJeTNac3dab1HSAc8BQVVfeXFMTU9UTGZHN0dUNFRvMV80Qlg4MG5VTjZLVzE3bEN1TVJ3UUZmdHFpNU9rUUJyb3h3N2h2MkFoLTVHdEgwQXRGZ1FGVjI3OGl3eTBNZjBPTlhlQ2J1aGtKMi1CUGxsMGJXU0VzMFpuS1pWRjFGc1VhbjBQTDc5TzdKendxdUJybEFQM01iNDdTY241eGExVlZDclc4d3MycEVxRHN2QzhXbFpsN2NBVDViMHpYaS1PeGdOeDZSeVY1MDl6VFU5dmY3SXkzWnN3Wm9R?oc=5",
+  "published": "2026-12-25T11:41+05:30",
+  "fno": [
+   {
+    "symbol": "IOC",
+    "name": "Indian Oil Corp Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 52
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Stock Market Holiday Today: BSE, NSE shut for Christmas on December 25; When will trading resume?",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QTTAzT0dOalNjSThtLW5OWmVSY0hCOTRyNldEbGJtNVJ0aXJUUmZsbWxSeEFMWXI5bFZhUDlSSVg0ZXNBclZqRDdKbW5rUjg2Z0M2eTRLTQ?oc=5",
+  "published": "2026-12-25T10:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 91
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty at 32,200 in 2027? Shrikant Chouhan shares market outlook and top sector bets",
@@ -7,7 +32,7 @@
   "published": "2026-12-25T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -17,7 +42,7 @@
   "published": "2026-12-25T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -32,7 +57,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -42,27 +67,32 @@
   "published": "2026-12-25T09:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Zero Nifty Mid",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMTJldlR2V1pCcXBGZVlyWk9qR3VnTE1CYjVuSVZKX0hDVWZvSVFxYjFEeGN3RHF0bzhHMnhBcV8zMXdkV1JoalhPWUtQNkJOZVFESW5mVFdXX2hCSzU2M3cwdVZpaEpHd3RFVUlVR2dGRlhPa3pteVVuMTRIc0hQeTdMLTJjNkg2bC1tamdqUzduYU1ZSUFz?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLXJvSi1TQnBscG5LT2lZZEhkNlptRUZmUjV6Y0RkSWNVOUwtRmZYQXZ2NGhoM29PcFh3M0pUQmhxa0ZRbjlyRHU5NkU0a3cxQ1gxbGxNY2pmQnU2ZXBOSnV6OU8wa2hsQWV2YkV3MGU1bzdnVUl0UUFIMUpZNXcwd25qaDFFdW5jZ1UzVjRtT1hzSWJWU3RwU01ZWGxjUDM2QmtB?oc=5",
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 70
  },
  {
-  "source": "Zee Business",
+  "source": "NDTV Profit",
   "kind": "news",
-  "title": "Stock Market Holiday Today: BSE, NSE shut for Christmas on December 25; When will trading resume?",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZjNXMl9aM2hiTWJmc1M3cmdEdExtS3ZsMXlQSmtpc0hJZEU2dUVsLVlNWUpBUHhBMFRLSHZfYXMydU5ZLUtkcGRuS19QeHE4ZzZ5YzZZTGhMNzVHSXJTdk1zYlJCMFVob0w2VzZzX011Mk50U1JBNWhYQ2FXbUlLaHBTTG9PcDNqVmo5OTZzT2t5ZnpWdTdOTEdSS2taeElsZHhmOW11WW5DOGtUU3YzUkM2QUxLdFhZeFN1VDh2RTJmTDREM3RkZ21FemlOMnpKZFlleTlpYw?oc=5",
-  "published": "2026-12-25T07:52+05:30",
-  "fno": [],
+  "title": "SBI Life Flags Suspected Cyberattack On Internet-Facing Application, Says Customer Services Continue Normally",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZzczNUdOeWZEZnY3NFkwWGRfd2tIbktaeElOQkszVkVPYmN5RW81eXY0NTViNFE4eGVPb0RkaHlzRzJvWERuTG1ENDRMM2c0VmxtQmZjMkVoOTVQM2FrTHpjZ3FPUk5kN0k5eUpiZDJpWTUyaWNQekg4d0Z5Z3ZYT09xcWRYejN4U2Foc3IxY2JWdTFlYmJkWHBYMENFcWpvOVdsUEtKTUVTWVBWRVZ0dXFMRnVwVkxYTm1vdnF4Y1VBVkFKQ0RDaUtaYXNJc3l4c1lNZy1od0pSdkVETDAwN3gxY291MkVy0gHwAUFVX3lxTE9MZTZucUNKbTZHN2VlUlZ3Qnc3bEJQUl85aXROMnlTbXNOdjZTamU3a3QyVFYwdndVVV9EREVDbHlQSHFCMUNSNXdiMXNmRGw0QkJoX1FMNVFnTko2cl9uQUlhc2p0RlhYMzU1WjNiVHphQkZkSndtdUlLSTZMbXJoWG9DWEx3M1ViQWVLVjZlRmswdnQ5SERiVWFzNzl2NDE1eXFfNjB0eGptUldNVE41QVdoUlEtT29kd0o1UnBDSFJZWlNxUkQ2SUI2WFAzVXM4VlV0QlA4b1RSN195RVhVcXVQT1VzYmNyeFg4SXFkcQ?oc=5",
+  "published": "2026-12-25T07:51+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
   "read_body": false,
-  "rank": 11
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -92,7 +122,7 @@
   "published": "2026-12-25T06:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -107,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -122,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -137,7 +167,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 33
  },
  {
   "source": "Business Standard",
@@ -157,7 +187,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 33
  },
  {
   "source": "Economic Times",
@@ -187,7 +217,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 38
  },
  {
   "source": "Business Standard",
