@@ -1,5 +1,70 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Bandhan Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczhsTlJmY0tJTXo0TjZiRDNSeGY1Zk91RHpKYmE5bzdyME9Tcy1LT3NFdEtlaW9SSk1FbUVLdUVaU010cG1qQ2ZoS1pUaHZ2LWVKYWpZUkp1Y19KQjlQdjh3WFFaWnF4WG9VUlU4cFdOdFFPNy1kU1lSZmZxU3NmdjI4OVpDNjlVYUEzMW5HenJtQQ?oc=5",
+  "published": "2026-12-26T03:02+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 67
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: Avenue Supermarts, HCL Technologies, Infosys, Reliance Industries, Shree Cement, Tata Motors, Yes Bank",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa2FSc1BuejJXdVlDalIwRXlqYmYxVXFwNnBYdW5fNVZJNDVISFI3aXJjYmg3VHBPaTVpTy1FLS1IYTNUMjZxNkJmUUJHMWFPajliMlFDVkJvRDd2ODNZbzFMUGN0WGh1T3pDaXFJdFRsdEpDOXBfYkZ5TERZQmc0ZkNKSUJjZ2R5Zms0ck5pOUNjN0RLalMzcUVrX3c4OU1PbWZ2V1NJSzJFWHRnNUpCTkZxOUd3TWdaUDQ0NEwxTktGcnhma0JQWm9aTTFQWkVPN1dVX0dMdDFzWmZGNDFoNldlOEl6OGRObXZXdnRn?oc=5",
+  "published": "2026-12-26T02:09+05:30",
+  "fno": [
+   {
+    "symbol": "DMART",
+    "name": "Avenue Supermarts Limited"
+   },
+   {
+    "symbol": "SHREECEM",
+    "name": "Shree Cement Limited"
+   },
+   {
+    "symbol": "HCLTECH",
+    "name": "Hcl Technologies Ltd"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   },
+   {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd"
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 25
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "AU Small Finance Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYzk3MjFvajJxdTlCSFYyMVQyOV85VTg1SlVMTTZXRWxucTZFaDhTZUZnb0VuZzdHakpIMGd1Zm92eTkxYjZWb2pnY2NENUNUYk1TT1lrYmp6b2FQNlRmSDlsaElkUWZpYzVOVXluX01KTkU0cnRsaUlDOEQwZ3hNNTVrZk9CRzRlc014b3MtRVpHODhrQ21Od25MSjQ?oc=5",
+  "published": "2026-12-26T02:09+05:30",
+  "fno": [
+   {
+    "symbol": "AUBANK",
+    "name": "Au Small Finance Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 77
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "SBI MSCI India ETF, ETFs Fund , SBI Mutual Fund, Aum(Rs Cr) - 29.95",
@@ -12,7 +77,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 56
  },
  {
   "source": "Moneycontrol",
@@ -22,7 +87,7 @@
   "published": "2026-12-26T01:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
@@ -71,6 +136,21 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 49
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Rbl+bank+stock+news",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wWVJvaGJJYmRDZ3BDblpoOE9wRDk2SjhwZDNHSk1XWDR6X2ZtR2ZZa25pYU1QZlFjcC0xRnF2NmxidEs1emhwN2gyZllqYXdSeXRBb1ZNZDRjYXVVT3cxQVQxazl3d0JpVnZNaGw5cWZjV28?oc=5",
+  "published": "2026-12-26T00:08+05:30",
+  "fno": [
+   {
+    "symbol": "RBLBANK",
+    "name": "Rbl Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 30
  }
 ]
