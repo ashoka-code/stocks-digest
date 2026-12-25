@@ -27,7 +27,7 @@
   "published": "2026-12-25T23:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -67,7 +67,17 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero CASE Nifty",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2E5VjlpeUF3cjJMSlVLQk1zT21PeTU4VGExRUZtMl9BeVJvTW1xVFRmT0VYYU1HTVBfOXRZenF1MzBGdF9XZjFuQWpOTmRsbU5yUTFpZ25QT1V3b2gtcTdaaFJmZHFSTDJlZEt0MWxTb1RiVjJsc0c2alBaTUQ1b0RwaGhQenlRNUt5Y0VQdw?oc=5",
+  "published": "2026-12-25T22:17+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -142,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 66
  },
  {
   "source": "Business Standard",
@@ -252,7 +262,7 @@
   "published": "2026-12-25T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 28
  },
  {
   "source": "Economic Times",
@@ -317,7 +327,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 66
  },
  {
   "source": "CNBC-TV18",
@@ -352,7 +362,7 @@
   "published": "2026-12-25T11:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -377,7 +387,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 62
  },
  {
   "source": "Zee Business",
@@ -387,7 +397,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "Zee Business",
@@ -462,7 +472,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 95
  },
  {
   "source": "NDTV Profit",
@@ -482,32 +492,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Zerodha CASE Nifty 100 ETF",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzdubGVBRVJTa1Fvc0hIa2lxNW5hUGZ0V3hIb1pBZFVXYVhZaVBWcDNIbEc4Qkg0MmRUdjRYSV9hRzVXUFFpeTBwVmhzLXhuRU1fcnFpeFdkQWV2Ykh6MU4zekd6aDctQkN3YUxDSDRralJFenBYbld5THZ5N3RBWjZCV3VsTTg?oc=5",
-  "published": "2026-12-25T07:30+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 20
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zero CASE Nifty",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEp1RmhXa1RpbG9XRnRNNUlhWlNhV0RheXlVZG91dGxXTVZBZTFQY1R2X2hfaXRFSDBoakNiTHp5d0hEanVUZXg1UmdaRkhqTkYxZUhoeFB0MlRNY3pCeUUtYWxmc0dCQkJKMWFhankyWjFyRlRNSkR5N0hmWXc0WV93X25zV0V3d1BGQWkxRXZnM3c?oc=5",
-  "published": "2026-12-25T07:24+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 98
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Stock market holiday today: NSE, BSE to remain shut for Christmas",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkUxaFloaHJkUV94WFdMTEVfU0QzMG1aNDEtVTBWVElESll4Rk9jbE1kWk9hZmxqaEhrX0RTNUc0cUpNTjlKeHFRbWdRTDlyTy1BdUhKcHlFR1d0LUNOeWVxbkJFUzlxa21Yd2dVS0FLOTU2MTJWeU03QmMxWENaUjFVd01zXy1fWmh2c2FieDVTaHd4YTZLUVN4T2Z0Nll0c2MwYmJmeldWN1BrSXZtRXRRZmsxY2Y3bFRxNklhS0djSUxJaXfSAcsBQVVfeXFMUFczWVJnQVhZZUtkckUwZWlpR2Izd1cxV0pDem1PS3d5VXhKZGh3ejYzckJ2eUFrdUxlRmUydlhuQkRyT0ozNmVwZngtZ1BXdFJPaUdXVDRWS1hOV3ZsVjhLZ055MHdSY2VGbU5TcG1fUF9sODZSS0ZMLUw0RmVsdV9aaEFidkotd0JNcnBvX0hEeldWMGswRGtuQUtMOUg1by0tWl9OUk9rcXlSRFRrV3lyQnBxZ1daWTNpc2V4UHVKLWJmdU1TaEx5NUE?oc=5",
   "published": "2026-12-25T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnhod3B4OE1ndGRCM2dUWGtHY25kS1pGN1NvaHFJcU12a2JfX0NjNlZRNjVPZUpLUVdzalVKb3BfeWNFYkdGUC1ScFBSVUtrbXZGcExFN2NpTWUtZHFuV2xxTXd4TEZ3WkpRLTJpSTNEUUhHc0dCckFMSm9CdmdHdU4yVXhNZw?oc=5",
+  "published": "2026-12-25T07:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 19
  },
  {
   "source": "Business Standard",
@@ -537,17 +537,17 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVURNMkFEZWNqU2EtX1FaUEdVZGZxY0haWlBvdlZwelpWNEljbThXU0pRRzFNb1lIT2JabXNDV2p1WTFFWWFva2NZamg3MjltNXdmTjdqZUxnNXNhdzhWQ0J4WEtETzFBYVZHb3RyUzRTb0pLMzJuR0t2ckRxTEdDcXdIaUZDN0hENDF2ZQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWxFN1RKVUp4WWVrTUU3dWdUcUpuZUowV2ZBUDRXcmZKc0ZINXFqbmV2S1BzMEp5ZEcwMXZlamFZbkI5dE45VmtnNUMtSjNLM1JQZWIzZDMzb0pUQmNQNDBNNi1zQldOQnBBQ0Q0THI3RGMtcHM4Wk8tRXZlZHN3U1RPYw?oc=5",
   "published": "2026-12-25T04:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -557,7 +557,7 @@
   "published": "2026-12-25T04:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -582,7 +582,7 @@
   "published": "2026-12-25T02:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 86
  },
  {
   "source": "Business Standard",
@@ -602,7 +602,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Economic Times",

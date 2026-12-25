@@ -39,16 +39,6 @@
   "rank": 50
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFdMaGYzMFg2ZDRhTkV6RlU0WlNYei1iNElYcHJZR3ozX1NZTlhnR0NRZkRHUldYbGRBMUZMWkJ0dUlnb2xRN0hQWXR4ZjBwU0g0TDhieXB2dWo1OXYxQUJqa3M3Z25ERTRHU01kSHdJUkMxLW5IUG1NMlpFalVLMjRnczJ5QQ?oc=5",
-  "published": "2026-12-24T23:27+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 9
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "GOOGLE AI FUTURES FUND",
@@ -56,7 +46,7 @@
   "published": "2026-12-24T22:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -96,7 +86,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -111,7 +101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -126,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -156,7 +146,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -171,7 +161,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 69
  },
  {
   "source": "NDTV Profit",
@@ -260,7 +250,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -345,7 +335,7 @@
   "published": "2026-12-24T18:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "CNBC-TV18",
@@ -445,7 +435,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -455,7 +445,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -495,7 +485,7 @@
   "published": "2026-12-24T16:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 42
  },
  {
   "source": "Economic Times",
@@ -520,7 +510,7 @@
   "published": "2026-12-24T16:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -610,6 +600,16 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzBqZFFLWVB6T05VWWI0aG5XR0JNaDdRUjJxZHR0d28ycWRmUTZVQXMxaW5RLW81U2dDOWlkc3VPUHpDRWFIZGZQWVdhY1hVaHc1YmU0cl9DM1JjZWpsZUFlT3paQktqYkoyN2pNa3JxUFVWOUNqUWdsekk2MjRaYXdR?oc=5",
+  "published": "2026-12-24T15:24+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "NHPC Ltd.",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORktURDZiVjFYcVBOWjI3ZXNoekNoRVY3XzRSaksyOFFBMEJTMTJweWQyR0RGZXVhaEgzMVBKN0xDOW8zY0RScU9wbnJJb0NDQVktRUdjNFBpeHB2cTMxMEFyMXlqc05Fd1FBVHBQcnQwYU1MbVRicmVVblpVN1RRM2RaR3d6Ukw5cnh5aXJVQmpvUQ?oc=5",
   "published": "2026-12-24T15:24+05:30",
@@ -639,7 +639,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -659,7 +659,7 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -669,7 +669,17 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 50
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFpxLVhiMXdkZHZ4bllIdndvVG81aEQxSVptTkcyT2Ffa0d1aGNnTDB2Rmtfc1FibEhjYzBtMlJDc2hhSXdZMnkzQmZsaEZXRW9welAwaWt4MHN0anRxVTFZUk4xYldTMVdJNTZMQi1QaXAwVGZfN2UyaEVDM1V5ZzNFRjltejV5QnYtUVpnVE1rUmxiUFRBemt6ZXZBNU1rQXc?oc=5",
+  "published": "2026-12-24T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -704,7 +714,7 @@
   "published": "2026-12-24T15:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 93
  },
  {
   "source": "Business Standard",
@@ -763,7 +773,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "Economic Times",
@@ -833,30 +843,7 @@
   "published": "2026-12-24T13:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M&M, Maruti Suzuki slide amid US fed rate...",
-  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUFh0cEpLMFlUenJJYld1a2tTdy1QVVEtTEFrUl9YN1JadnN1MjJ1djRRX2VkTHlaWUVGRGlmY1hROTZpZXpJQ1hoNEpvOHR0M0lhckhXdGU3bFdFN21aaUFzWVN4dEljTkpYSWhCQlZZWU0tT0w4WDYtcS0tdHhKamIzUV9DLUtDSXEtZHlXemQ2dVQydS12LXpINjBVbHFWaUY2WDNyZkl2VHVidHhxR3JjMVExbWU1WnRwc0U0MFlMeDB1SWJ4eU50elhhdktHMnE2Tnh2MW1ZQW4wVFJhYUZnNXptSFF2eW1xd1MzU3lfc2FXODN6MHlSUEp1cUXSAYQCQVVfeXFMUHFNcE5sb3MzM0Q5SnJoT1haY084NzNqdHJCVDdyYkFhZkJWWVJoclNyVzVra1U3cTZtQlpibkZkSVBlUVhTYlp0cVVSU1ExRkdtaWhINlFGZzBqZWFhaWRsWGdRRG5GM3FYNkotWE1INl9CaUhTUHVWc1NHYTUxQVlNX00wQWJVb1RQME5PdGZ1dTNGeG5ZeERNWlVxQXhGSjRuTzhpSG8xUGs2VTZzalc5ODN4WXZ1ZXB3Tm50TDdZc2dYZEFibnZ0SVlieGw0R3RKUkg4SmU3Y1g0Q0E2MHZSX0I3a0JIV2FzdmJkMmIwcXpwb0R0YlRhd2pqYmZvZEtwS1U?oc=5",
-  "published": "2026-12-24T13:00+05:30",
-  "fno": [
-   {
-    "symbol": "BOSCHLTD",
-    "name": "Bosch Limited"
-   },
-   {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge Ltd"
-   },
-   {
-    "symbol": "M&M",
-    "name": "Mahindra & Mahindra Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 12
+  "rank": 23
  },
  {
   "source": "NDTV Profit",
@@ -887,7 +874,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -1070,7 +1057,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -1128,7 +1115,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -1291,7 +1278,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -1414,7 +1401,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 33
  },
  {
   "source": "NDTV Profit",
@@ -1462,7 +1449,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 92
  },
  {
   "source": "Economic Times",
@@ -1615,7 +1602,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "NDTV Profit",
@@ -1650,7 +1637,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
