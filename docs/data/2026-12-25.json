@@ -1,10 +1,25 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Pune police question 30 in \u20b992-crore Bank of Maharashtra cyber fraud probe",
+  "url": "https://www.business-standard.com/india-news/pune-police-question-30-in-92-crore-bank-of-maharashtra-cyber-fraud-probe-126122500351_1.html",
+  "published": "2026-12-25T15:45+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
-  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVWdCRm80ZWhZS1V1czBkR0Nsd1N2OUNFUWh6VTZvNXVORFg1Um8xY3dJZkVTRldhY1BJejU2WDdDQjNTbDdCRVc0bUpuX2N0eEZnSFVPTXRWa1QyblZHbDcwSnlnd0xjQURHYUFlMXE1ZXJ0LUFpVVRjakY1OEFESF9sVU5VNEpic3hCV1YyV1RtUEJPaHpVbk8wNjBQWWt1RlNZWEY4YnAwV1BNM2VoQ2dySU9TMEFJdlBtZHFEX2QzNGRMQ2xvS0JaaU9wRHlJRUZITW9OY0FIaHVlTVI3WEhocXhhSncwbFdReE1nLXJLOEdqb1ZmTnctanEtcElk?oc=5",
-  "published": "2026-12-25T14:31+05:30",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+  "published": "2026-12-25T14:13+05:30",
   "fno": [
    {
     "symbol": "ETERNAL",
@@ -12,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -37,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -52,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -62,7 +77,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 30
  },
  {
   "source": "CNBC-TV18",
@@ -77,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -88,6 +103,16 @@
   "fno": [],
   "read_body": false,
   "rank": 82
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Why+nifty+it+is+falling+today | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RR3pqZVdVTEZhWlVyaFhIVGNBMTFoSy1WQ041bENrRTVRam1mVGxPV2FMOW9xNS1Fa1BLcTdCNUw5ZkxRdHB3Q2VZZ2xITFFkSWZQZDZjSU1GRUZfTXg3bFBQSVJSeDVjX1k3SlR1WVhLblZFdktxLXNoazhNYk0?oc=5",
+  "published": "2026-12-25T11:12+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -102,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -112,7 +137,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -122,7 +147,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 81
  },
  {
   "source": "Zee Business",
@@ -145,6 +170,16 @@
   "rank": 86
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "JMG Corporation > Listing Details > Plastics > Listing Details of JMG Corporation - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOXJQZEJoZUJpOVJibnZtRV95RThDOWwtaU1aYUk1M09JX3VWaEdFMzMtMWQ5WnhXVXhEMWZuaFZiUnViX1lkeXc2M3BrQkhYeGZxOWtTdXN4SFVRTFJ2TnY1Mzh6Sm9Nc3IzYUJPTzVEck0?oc=5",
+  "published": "2026-12-25T10:32+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 88
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty at 32,200 in 2027? Shrikant Chouhan shares market outlook and top sector bets",
@@ -153,16 +188,6 @@
   "fno": [],
   "read_body": false,
   "rank": 7
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xM0daaUhQcEZCRWxWdnFOZUxPb3VVVEQ3OFpMMFIwY2V0ZU5rcDQ5NWxXdHFpRVZKSHBPWWRyOTZvV1FWS3B0QlBKMnpod3ZoY21YVXpPMXA0cTJGdlE?oc=5",
-  "published": "2026-12-25T09:59+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -177,7 +202,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -187,7 +212,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -212,7 +237,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -248,6 +273,16 @@
   ],
   "read_body": false,
   "rank": 47
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdUZsMUwtc0hHdTRUanJSbzRCN0NnY0RsM0VjTThGU1JaWlRlTlI5Sy1ZTUVPUGpDTE9IVGNQUHpyZHlQcGd6TE1CNFZkem5LRkxOMVpGN003Ty1kc0FnNUVYQk10d09VeU9qVjVaVVhPSXFWNnhkVUZaTmNEMFd6SURYdWJGOWNkU29xSlo3RUMxTjg0Tm1Jbl9Qak9yZFl3bVFEZm5nVDU3blFmbUhDMk1BN1NTa1FrNjd1QnJfbkd6ay1ibmxXbjBMdDZ3VXZGT0NVU1ZnTE1hQmc1S1c1ZVZLWFZlS21lNldUMldUS1BlVE1BWXc4UUx6N3RPSElQT1Rway1B?oc=5",
+  "published": "2026-12-25T04:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 57
  },
  {
   "source": "Moneycontrol",
@@ -297,7 +332,7 @@
   "published": "2026-12-25T01:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -307,7 +342,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 49
  },
  {
   "source": "Economic Times",
@@ -322,7 +357,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 47
  },
  {
   "source": "Business Standard",
@@ -337,7 +372,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 69
  },
  {
   "source": "Business Standard",
@@ -362,6 +397,6 @@
   "published": "2026-12-25T00:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 48
  }
 ]
