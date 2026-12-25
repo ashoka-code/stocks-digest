@@ -27,6 +27,21 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Godrej Properties Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1BIdUdDeTg4d0ItamlwS0JQaGR2ck51S3ZIcUF3Vkk1NWhnamtiMnlQUUlMTE9wQjB2amRHTmJtSC1POGY3X1dDRFpUYk9XSm5kY2xscWpNOEhsSHh5bjl0UkZqS1hCUlQ2YUN4Vmx0ZHdaVXNtY1JxaTNJTVRzd2g0VnUzdnRUTnpoVWlacWMxWWRvVy01N3F0cGF5Ni1BU3RFeVFYRVFmSFhD?oc=5",
+  "published": "2026-12-25T21:29+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJPROP",
+    "name": "Godrej Properties Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 46
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Steel Authority of India Ltd.",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGk0ajA3UGFhckF5bV80bkRubl92b2J0cGYxLTNlQzQ1aDY2RzBQLWhyc0xrRkMzYlVjX18wM3VTQlhpdkdJcFZJTUxPMGtITGIxLTVMS2YybER0Mm5UclRlTmRnVFU4eTNpU3Rob0FvMjR3SlZhVkNFcXp1UFZtQW9KRno4NFV2TXQwWUdqNA?oc=5",
   "published": "2026-12-25T21:11+05:30",
@@ -112,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -167,7 +182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -182,7 +197,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -197,7 +212,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -262,7 +277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 74
  },
  {
   "source": "NDTV Profit",
@@ -272,7 +287,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -287,7 +302,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -297,7 +312,7 @@
   "published": "2026-12-25T11:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -322,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -332,7 +347,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -342,7 +357,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 76
  },
  {
   "source": "Zee Business",
@@ -362,7 +377,7 @@
   "published": "2026-12-25T10:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -392,7 +407,7 @@
   "published": "2026-12-25T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -407,7 +422,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 105
  },
  {
   "source": "Moneycontrol",
@@ -417,7 +432,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -427,7 +442,7 @@
   "published": "2026-12-25T08:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "NDTV Profit",
@@ -452,7 +467,7 @@
   "published": "2026-12-25T07:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -482,22 +497,7 @@
   "published": "2026-12-25T06:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Godrej Properties Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1BIdUdDeTg4d0ItamlwS0JQaGR2ck51S3ZIcUF3Vkk1NWhnamtiMnlQUUlMTE9wQjB2amRHTmJtSC1POGY3X1dDRFpUYk9XSm5kY2xscWpNOEhsSHh5bjl0UkZqS1hCUlQ2YUN4Vmx0ZHdaVXNtY1JxaTNJTVRzd2g0VnUzdnRUTnpoVWlacWMxWWRvVy01N3F0cGF5Ni1BU3RFeVFYRVFmSFhD?oc=5",
-  "published": "2026-12-25T05:36+05:30",
-  "fno": [
-   {
-    "symbol": "GODREJPROP",
-    "name": "Godrej Properties Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 47
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -507,7 +507,17 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 54
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXpIb2pjaGYzQzBDU1Brczd4bmtEb0pEeEtqWTZqRkFKXzR6ZEkzc0UxcHFrWHV0S0lMZHowXzFVSldxVWpYMXJtLTNUYzhZaEhzVXVacEtEWmVMbXUwWnRyQVVJUFJqVXpBVVRrVXphZVh6ZDF0ejdUZjRhMlJPcFpB?oc=5",
+  "published": "2026-12-25T04:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -532,7 +542,7 @@
   "published": "2026-12-25T02:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 85
  },
  {
   "source": "Business Standard",
@@ -552,7 +562,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 65
+  "rank": 66
  },
  {
   "source": "Economic Times",
@@ -567,7 +577,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Business Standard",
@@ -582,7 +592,7 @@
    }
   ],
   "read_body": false,
-  "rank": 116
+  "rank": 122
  },
  {
   "source": "Business Standard",
@@ -607,6 +617,6 @@
   "published": "2026-12-25T00:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 65
  }
 ]
