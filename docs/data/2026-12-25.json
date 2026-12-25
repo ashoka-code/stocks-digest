@@ -7,7 +7,7 @@
   "published": "2026-12-25T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -17,7 +17,7 @@
   "published": "2026-12-25T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -32,12 +32,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Zero CASE Nifty",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMDJuX2E1ZUhuQklnWVFaVUV4bGZKVlJJNE8xVk5BMm1pWmNGdlg2SW1Zb1p6S1JGQjdjcnZQMU13V0RTTnNacjloX3VBUWlDa0VtbHMyQTdIZTI3U3RRMjRydzVMa0I3MDdyQ09FOGdNSTlydk1RS1JRUTI2TGJxcS1manVkMzhLaXd3MVI4bw?oc=5",
+  "published": "2026-12-25T06:00+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 80
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEE0c29tbmE5aTV5cVJLQlhFLWxYOHdyNUx1cURYODhzREp2TDJIaG0tRFVDZGl3UWhGeDhUTDlGUG1BWWdYd2ZWV2xERS1hanQ1S09idTJfSUhQV1JoNGhkMmtVUmdXZFJrRVRoQWpERWpCR3JSQ0JCNUVSd2tLNXJzNl9sZXl1Q0tJVVlMQmJRZTUx?oc=5",
   "published": "2026-12-25T05:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -52,17 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zero CASE Nifty",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcndPTGZaN1BmSVpNMlNSZGMyUWdGZ0lPbXBMTlhqcTFYeXBHUWtmMUxuYzVwU0gwRWZGTHIxMWMtd0s4LVg3dXVoQ2tvNDlXb1BTcmg0a2NKWW82OVF3QXpwdzNkVWU5VUtVRXBrdnZBLVN6TDZKd2V2dHNxeGo5R0JxU18?oc=5",
-  "published": "2026-12-25T03:38+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 9
+  "rank": 57
  },
  {
   "source": "Moneycontrol",
@@ -77,7 +77,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -92,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -112,7 +112,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -127,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Business Standard",
@@ -142,7 +142,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 13
  },
  {
   "source": "Business Standard",

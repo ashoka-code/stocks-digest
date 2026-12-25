@@ -36,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -76,7 +76,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 62
+  "rank": 61
  },
  {
   "source": "Moneycontrol",
@@ -91,7 +91,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -116,7 +116,7 @@
   "published": "2026-12-24T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "CNBC-TV18",
@@ -131,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -161,7 +161,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -195,7 +195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -210,7 +210,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -225,7 +225,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 61
  },
  {
   "source": "Business Standard",
@@ -245,7 +245,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -295,7 +295,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -320,7 +320,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -360,7 +360,7 @@
   "published": "2026-12-24T17:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -380,7 +380,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -405,7 +405,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 97
  },
  {
   "source": "CNBC-TV18",
@@ -420,7 +420,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
@@ -445,7 +445,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -455,7 +455,7 @@
   "published": "2026-12-24T16:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -495,7 +495,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -505,7 +505,17 @@
   "published": "2026-12-24T15:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb3h5UGhZeVAwcElEd3hnNnVUb0VyVWMxYUl2YjJoMnZRNEdYLVBVbEU5b01xQ0lYckJkMWJGS2x6OXJ2ekphZi1TdEJoeVhpVnVuYWl3b2RrYVk4UlpVQVpNWmJBeGFHYWJMYjV5eDA2OURYZzIxTVRjbDNIUUtrNFZn?oc=5",
+  "published": "2026-12-24T15:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -555,6 +565,16 @@
   ],
   "read_body": false,
   "rank": 79
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ICICI Prudential Nifty Top 15 Equal Weight ETF",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM0xJZXRrQ2o1X2pLT0JoYi04Mi1KenN0OWd4UWpTME1SOUxoaDl1MFd4RlZWZXh6b0FLSHVGaHRGcjlFZlFjdFZ2aW1nRXdUcWZncHhHaUxhMFNMcHhjWURWNEtLYzFya2wyZkI2Nkl4SGxtdjhyWDFVMmNfZW9mUzBYaWpmb2NkUEZXYmgtOVJXamhPUWstYzlfQ2ZKQzNRdWY2NTFB?oc=5",
+  "published": "2026-12-24T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -619,7 +639,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 65
  },
  {
   "source": "Zee Business",
@@ -648,7 +668,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 70
  },
  {
   "source": "Economic Times",
@@ -663,7 +683,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -723,7 +743,7 @@
   "published": "2026-12-24T13:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -733,7 +753,7 @@
   "published": "2026-12-24T13:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -766,7 +786,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 79
  },
  {
   "source": "NDTV Profit",
@@ -797,7 +817,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -840,22 +860,12 @@
  {
   "source": "Economic Times",
   "kind": "news",
-  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
-  "published": "2026-12-24T12:36+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
   "title": "Nifty+declines | Tag | bfsi",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYUNrZkd3NmNZNWlsN0RxZTFad190c3dMNlhrSmQtTzAwTVhtYUdPWE93OTNabUNTSUtIQXZMTTJ3S3NybnY1YnZ2bnJrNmdyOF9aTlJmYnoxOGE1eGNTVVNIa0s3YXRYcWc0LQ?oc=5",
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -896,16 +906,6 @@
   "rank": 55
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUFKSjBTZG53OEhCMGVEeFV0cGcxQmJwYjZWc012QUwyMDdtTkVCNGRPS21oT21KY3h1S01ZN3c0dV9ERDZoTjFlUmwzMzhGRXZ6U20xYUdPWUxBWW5tOW05U2RjcGNIS2otaHk0QWdPbVduakxocVp3dTRFYTdKM1hhcWpyTTM2ZWpZN1pJTG84ci1lbF9HaTR4TE81RFdwZ0N4dy12YTI?oc=5",
-  "published": "2026-12-24T12:06+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 57
- },
- {
   "source": "Zee Business",
   "kind": "watch",
   "title": "stocks in news chalet hotels eicher motors bel dec 24 2026",
@@ -921,16 +921,6 @@
   "rank": 98
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QbWhFXy1HX2QtTDRqdFN0X0FBYW1IaFVvWnhESmN5SWxseF9RRTV5R296Q2ZpVVhTVGhkdjI0dE5vVXFPck52dEZ4ODhWS2JNRENaSnphNElRcmVNR1B6ZDQ4bDYzWHM?oc=5",
-  "published": "2026-12-24T11:57+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 30
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Nse+updates+today | Tag | cfo",
@@ -939,6 +929,16 @@
   "fno": [],
   "read_body": false,
   "rank": 5
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
+  "published": "2026-12-24T11:46+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -963,7 +963,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 67
  },
  {
   "source": "NDTV Profit",
@@ -988,7 +988,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "Zee Business",
@@ -998,7 +998,7 @@
   "published": "2026-12-24T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "CNBC-TV18",
@@ -1063,7 +1063,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "CNBC-TV18",
@@ -1111,7 +1111,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 77
  },
  {
   "source": "Economic Times",
@@ -1141,7 +1141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -1160,7 +1160,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -1170,7 +1170,7 @@
   "published": "2026-12-24T08:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "Zee Business",
@@ -1180,7 +1180,7 @@
   "published": "2026-12-24T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -1203,7 +1203,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Business Standard",
@@ -1218,7 +1218,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 43
  },
  {
   "source": "Zee Business",
@@ -1251,7 +1251,7 @@
   "published": "2026-12-24T07:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -1274,7 +1274,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -1397,7 +1397,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1407,7 +1407,7 @@
   "published": "2026-12-24T07:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1445,7 +1445,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 76
  },
  {
   "source": "Economic Times",
@@ -1539,7 +1539,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1587,7 +1587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 50
  },
  {
   "source": "NDTV Profit",
@@ -1618,7 +1618,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1653,7 +1653,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -1676,6 +1676,6 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 58
  }
 ]
