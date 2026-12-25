@@ -36,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 63
  },
  {
   "source": "Economic Times",
@@ -46,7 +46,7 @@
   "published": "2026-12-24T22:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -86,7 +86,22 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 77
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bank of India Suspends Online Fund Transfers, QR Payments After Suspected Cyber Incident",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2FOc3pNS3lReFROa3pIQjVadFlQenVFaGsxcVBiamtNU3B3c1NzeEFON3hrdzI5bmt2QTI1cVl3T1h1X1hrV25lYTBqMmxldFBaQkRXU3hCcFR0TGhCSmliNVExQU1sRlhOLVg1YXpHMEw5MWdVc3FPX1NjZ1FLR2psVlZycEZjMlhkNlRNWXBYOW5SNS01MzdUNjRsdnlzR2gwTXFIZWtTR09hbzBnWjRWaF9EMXM1a0lDRdIBxAFBVV95cUxNMTQ3ZVl4a2ZPdzZrbHFabkxEby1JRXZPZkp1U0d5WDZhRExWeEJ0NjduR2VYSjJWY1pvVWwyOE9xWVN1US1lWnQ4YVVyT09NZ3hBX2FfOEI1ejVoQ1V1Z3pmUWZDcHQ4cGNzUmRHcnR3MlpIWGZxZkVBV1FBZlMxU19oMUZxelZWRkVUd2JITlQ5cDdjaW80YVE0eEVRZDJxMzRPaDlDSDFqcHoyaEhfM1JpVEV0cjlQY05VaGYxSWFNajRC?oc=5",
+  "published": "2026-12-24T21:54+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -126,7 +141,7 @@
   "published": "2026-12-24T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -141,7 +156,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -171,7 +186,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -235,7 +250,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 95
  },
  {
   "source": "Business Standard",
@@ -255,7 +270,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 61
  },
  {
   "source": "Economic Times",
@@ -305,7 +320,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -315,7 +330,7 @@
   "published": "2026-12-24T18:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Business Standard",
@@ -390,7 +405,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -400,7 +415,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -430,7 +445,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -505,7 +520,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -515,7 +530,7 @@
   "published": "2026-12-24T15:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -525,7 +540,17 @@
   "published": "2026-12-24T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 14
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero Nifty Mid",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUDItUnY3QWpVUXlqSDFvb1ptRHRXWEpuOVRCclJzS1llNU9BM0FROExhNHExeEJDM2hRU2VhdndETmhBRmo5SG1WVVU5cUJlTHByclZLTlRLb3pvSFVwSHd6TnRNS1RXQTRUY185dXFIUGZaM25ycXJXYnFIZDdKMUpRSGYyNW1oTVE?oc=5",
+  "published": "2026-12-24T15:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -574,7 +599,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -584,7 +609,7 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 22
  },
  {
   "source": "Business Standard",
@@ -649,7 +674,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -678,7 +703,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 68
  },
  {
   "source": "Economic Times",
@@ -693,7 +718,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 63
  },
  {
   "source": "Economic Times",
@@ -703,7 +728,7 @@
   "published": "2026-12-24T13:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -728,7 +753,7 @@
   "published": "2026-12-24T13:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -753,7 +778,7 @@
   "published": "2026-12-24T13:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -763,7 +788,7 @@
   "published": "2026-12-24T13:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -786,7 +811,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -796,7 +821,7 @@
   "published": "2026-12-24T12:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -827,7 +852,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -894,26 +919,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
-  "published": "2026-12-24T12:10+05:30",
-  "fno": [
-   {
-    "symbol": "COFORGE",
-    "name": "Coforge Limited"
-   },
-   {
-    "symbol": "TECHM",
-    "name": "Tech Mahindra Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 55
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -938,7 +944,7 @@
   "published": "2026-12-24T11:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -958,7 +964,7 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Business Standard",
@@ -983,7 +989,7 @@
   "published": "2026-12-24T11:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -998,7 +1004,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Zee Business",
@@ -1073,7 +1079,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 96
  },
  {
   "source": "CNBC-TV18",
@@ -1121,7 +1127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 77
  },
  {
   "source": "Economic Times",
@@ -1151,7 +1157,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1170,7 +1176,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -1190,7 +1196,7 @@
   "published": "2026-12-24T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -1213,7 +1219,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -1417,7 +1423,7 @@
   "published": "2026-12-24T07:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -1455,7 +1461,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 72
  },
  {
   "source": "Economic Times",
@@ -1539,7 +1545,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1618,7 +1624,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1653,7 +1659,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -1676,6 +1682,6 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 59
  }
 ]
