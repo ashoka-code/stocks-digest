@@ -1,5 +1,20 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "SBI MSCI India ETF, ETFs Fund , SBI Mutual Fund, Aum(Rs Cr) - 29.95",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVFJZ01sY3lzeHVkYkNWcUxNUlFRZHJBaFk2WHUwcWJOQ21VWkZCbEFyMUYwbkp2SjN4cDR0dG1KQzRIWGoyY2xYYVRuXzJZWDUyX01BWHM0S2FPQTVTLXphbklvTllURzRvQkFlbWh2ZTctNlNzWEl1R3N0RWE5RUMtelU?oc=5",
+  "published": "2026-12-26T01:39+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 58
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Zero Nifty 50",
@@ -7,7 +22,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "NDTV Profit",
@@ -46,6 +61,6 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  }
 ]
