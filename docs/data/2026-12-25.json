@@ -1,5 +1,20 @@
 [
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVWdCRm80ZWhZS1V1czBkR0Nsd1N2OUNFUWh6VTZvNXVORFg1Um8xY3dJZkVTRldhY1BJejU2WDdDQjNTbDdCRVc0bUpuX2N0eEZnSFVPTXRWa1QyblZHbDcwSnlnd0xjQURHYUFlMXE1ZXJ0LUFpVVRjakY1OEFESF9sVU5VNEpic3hCV1YyV1RtUEJPaHpVbk8wNjBQWWt1RlNZWEY4YnAwV1BNM2VoQ2dySU9TMEFJdlBtZHFEX2QzNGRMQ2xvS0JaaU9wRHlJRUZITW9OY0FIaHVlTVI3WEhocXhhSncwbFdReE1nLXJLOEdqb1ZmTnctanEtcElk?oc=5",
+  "published": "2026-12-25T14:31+05:30",
+  "fno": [
+   {
+    "symbol": "ETERNAL",
+    "name": "Eternal Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "AI and IT Jobs: Govt has no data on AI-linked layoffs; What Nifty IT firms' headcount reveals",
@@ -37,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -47,7 +62,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 29
+  "rank": 32
  },
  {
   "source": "CNBC-TV18",
@@ -62,7 +77,17 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 59
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero CASE Nifty",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHd3MC1sUUtGZDR1NXpSZzVpM2NFWWVYOEZ1Q1REclN6VEs0TDIwS2VMblZISEF6eDRMSFZKcVZHVXpFZDVEeEdWLXFHOU9NUnB5d0JMc2psdWdMdEEwRHNyemJDTUIwYi0xRkhmcHN4RHhpS0wwdEttbkJxOWpmRTJNZU4zMDFmZUEwaXVKaDRWRjByWXJV?oc=5",
+  "published": "2026-12-25T11:41+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 82
  },
  {
   "source": "CNBC-TV18",
@@ -77,7 +102,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -87,7 +112,7 @@
   "published": "2026-12-25T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -97,7 +122,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -117,7 +142,7 @@
   "published": "2026-12-25T10:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 86
  },
  {
   "source": "Zee Business",
@@ -127,7 +152,7 @@
   "published": "2026-12-25T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -137,7 +162,7 @@
   "published": "2026-12-25T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -152,17 +177,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty Midcap 150 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd3NhaUlObG0wR1FjYm9TSGJscVA3OFNtQU5tTDY2VzRXdDU2WVBpOXNMRWwycEFrN1AwT1FBa3lfN05Kb2Nuc25hajc2Vk80Vnp1aUMxSzdERUdMZ3FQbVgtT3pfWTVON1ByMzJncVd4cWVMTGNCa2g3cld6N2ktaDhIOEc5MG9Yc2U4?oc=5",
-  "published": "2026-12-25T09:07+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 81
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -172,7 +187,17 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 78
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty Midcap 150 ETF",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0R1NmN1c2d5b1JZS2owQWNVaWlnbHZCbWsyVWJtT0xGNC1NU01HVWMyUnhnb2tyeWNBY2MwdzM1LWhqemRZWWVOSHpCeW5DU1hiSzZFREN4Q1RxRnBZRWp1YjJsdlRxSE5uUzZ5V0RNZHFtdWZEYUFzcXpHOE8zQjVLclB0MEkyUTdSaEQzYw?oc=5",
+  "published": "2026-12-25T08:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 83
  },
  {
   "source": "NDTV Profit",
@@ -187,7 +212,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 61
  },
  {
   "source": "Moneycontrol",
@@ -212,16 +237,6 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Zero CASE Nifty",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMDJuX2E1ZUhuQklnWVFaVUV4bGZKVlJJNE8xVk5BMm1pWmNGdlg2SW1Zb1p6S1JGQjdjcnZQMU13V0RTTnNacjloX3VBUWlDa0VtbHMyQTdIZTI3U3RRMjRydzVMa0I3MDdyQ09FOGdNSTlydk1RS1JRUTI2TGJxcS1manVkMzhLaXd3MVI4bw?oc=5",
-  "published": "2026-12-25T06:00+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 78
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Godrej Properties Ltd.",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1BIdUdDeTg4d0ItamlwS0JQaGR2ck51S3ZIcUF3Vkk1NWhnamtiMnlQUUlMTE9wQjB2amRHTmJtSC1POGY3X1dDRFpUYk9XSm5kY2xscWpNOEhsSHh5bjl0UkZqS1hCUlQ2YUN4Vmx0ZHdaVXNtY1JxaTNJTVRzd2g0VnUzdnRUTnpoVWlacWMxWWRvVy01N3F0cGF5Ni1BU3RFeVFYRVFmSFhD?oc=5",
   "published": "2026-12-25T05:36+05:30",
@@ -232,7 +247,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -265,6 +280,16 @@
   "rank": 30
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Motilal Oswal Nifty 5 yr Benchmark G Sec ETF",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEtkZHRjV04zeU94VXNIR19panZESmx2RG1hbTNmVXN5VGk2eWg4bmpFcVUtdS1mbkg3Qk5odlktdnFiRUstWTZIRkpPUFk0anVmYW1NN2ptLUdERlhRaHRBNmJnQ3pONmkyYTdOcHcyOGNaMWxRTE5TajVnTHgyM1VUN3NLa290YUxpdXB2b0VnUXFEb24xZnJBWXB2ZjRReEE?oc=5",
+  "published": "2026-12-25T02:15+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 69
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
@@ -282,7 +307,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -297,7 +322,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -312,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 64
  },
  {
   "source": "Business Standard",
@@ -328,5 +353,15 @@
   ],
   "read_body": false,
   "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHJQbjR6aU83RFMwcFRaWkstamxYWE0ycjBncUdCdk5GclVaV0xRUGowZjdST0JpTjJXVzdpSVA4R1hFNTFaaF9SUzdDSkVZZ1dsWkpjN0JFQlJmTTE1cDk3ZUlzdlM5X0pnQzZFd29XcVVwX0hSYWJiRFlLMzJ1Rzk0SEk?oc=5",
+  "published": "2026-12-25T00:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 45
  }
 ]
