@@ -27,7 +27,22 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 7
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ITC Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
+  "published": "2026-12-25T15:32+05:30",
+  "fno": [
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -67,7 +82,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -82,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "NDTV Profit",
@@ -107,7 +122,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -142,7 +157,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -162,7 +177,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 82
  },
  {
   "source": "Zee Business",
@@ -202,7 +217,7 @@
   "published": "2026-12-25T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -217,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 59
  },
  {
   "source": "Moneycontrol",
@@ -252,17 +267,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 100 ETF",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzdubGVBRVJTa1Fvc0hIa2lxNW5hUGZ0V3hIb1pBZFVXYVhZaVBWcDNIbEc4Qkg0MmRUdjRYSV9hRzVXUFFpeTBwVmhzLXhuRU1fcnFpeFdkQWV2Ykh6MU4zekd6aDctQkN3YUxDSDRralJFenBYbld5THZ5N3RBWjZCV3VsTTg?oc=5",
-  "published": "2026-12-25T07:30+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 16
+  "rank": 56
  },
  {
   "source": "Moneycontrol",
@@ -273,6 +278,16 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnhod3B4OE1ndGRCM2dUWGtHY25kS1pGN1NvaHFJcU12a2JfX0NjNlZRNjVPZUpLUVdzalVKb3BfeWNFYkdGUC1ScFBSVUtrbXZGcExFN2NpTWUtZHFuV2xxTXd4TEZ3WkpRLTJpSTNEUUhHc0dCckFMSm9CdmdHdU4yVXhNZw?oc=5",
+  "published": "2026-12-25T07:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -367,7 +382,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -382,7 +397,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "Business Standard",
@@ -397,7 +412,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 76
  },
  {
   "source": "Business Standard",
@@ -422,6 +437,6 @@
   "published": "2026-12-25T00:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 50
  }
 ]
