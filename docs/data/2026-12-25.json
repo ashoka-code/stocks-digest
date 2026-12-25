@@ -1,5 +1,30 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero Nifty 50",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGVJMFR1ZGJrbEhjQm92bE5MNGRMcW9QS0loQWFwV2VvZXg4Tzd6dFIzbkl3Nl9aQnF4aUZUWjdlN3ZfZktBV1p2NXdyTktLbXUzbHo0OWIwUlZVR3MwWEZubGR0MGsyQzZtOWtLb2NENGpnbF8tbEpQSndMTkVhWlVLTFBZZEFlbG9ic0tB?oc=5",
+  "published": "2026-12-25T23:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 99
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "IndusInd Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
+  "published": "2026-12-25T23:05+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSINDBK",
+    "name": "Indusind Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 12
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Axis Nifty LargeMidcap 250 Index Fund - Direct (G), Index Fund , Axis Mutual Fund, Aum(Rs Cr) - 9.83",
@@ -23,6 +48,16 @@
   ],
   "read_body": false,
   "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero CASE Nifty",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2E5VjlpeUF3cjJMSlVLQk1zT21PeTU4VGExRUZtMl9BeVJvTW1xVFRmT0VYYU1HTVBfOXRZenF1MzBGdF9XZjFuQWpOTmRsbU5yUTFpZ25QT1V3b2gtcTdaaFJmZHFSTDJlZEt0MWxTb1RiVjJsc0c2alBaTUQ1b0RwaGhQenlRNUt5Y0VQdw?oc=5",
+  "published": "2026-12-25T22:17+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -52,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -97,7 +132,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 62
  },
  {
   "source": "Business Standard",
@@ -127,7 +162,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 48
  },
  {
   "source": "Moneycontrol",
@@ -143,21 +178,6 @@
   ],
   "read_body": false,
   "rank": 26
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "IndusInd Bank Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
-  "published": "2026-12-25T16:58+05:30",
-  "fno": [
-   {
-    "symbol": "INDUSINDBK",
-    "name": "Indusind Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -182,7 +202,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 83
  },
  {
   "source": "Business Standard",
@@ -197,7 +217,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 58
  },
  {
   "source": "Business Standard",
@@ -212,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 61
  },
  {
   "source": "Zee Business",
@@ -277,7 +297,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -287,7 +307,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 74
  },
  {
   "source": "CNBC-TV18",
@@ -305,16 +325,6 @@
   "rank": 64
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zero CASE Nifty",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHd3MC1sUUtGZDR1NXpSZzVpM2NFWWVYOEZ1Q1REclN6VEs0TDIwS2VMblZISEF6eDRMSFZKcVZHVXpFZDVEeEdWLXFHOU9NUnB5d0JMc2psdWdMdEEwRHNyemJDTUIwYi0xRkhmcHN4RHhpS0wwdEttbkJxOWpmRTJNZU4zMDFmZUEwaXVKaDRWRjByWXJV?oc=5",
-  "published": "2026-12-25T11:41+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 97
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Why+nifty+it+is+falling+today | Tag | cfo",
@@ -323,6 +333,16 @@
   "fno": [],
   "read_body": false,
   "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty Midcap 150 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbENUTERvclhwWDBwbWtDbWsyVi1iLXN6cmVXS21Ld0l3ZjU5ejRCcUo4UnF3cl9fMmt0VzZUZllCWC1oUmpIUzdhX2t1V3RqTzBSTVZhVnhFUktyaHBjMmV5QVk3MXZPWHFhT1ZfcDA1WEtLV2xXeEk1S1lZYW8wWDlLQzR1eW5pYXlB?oc=5",
+  "published": "2026-12-25T11:10+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -357,7 +377,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Zee Business",
@@ -407,7 +427,7 @@
   "published": "2026-12-25T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 28
  },
  {
   "source": "Business Standard",
@@ -432,17 +452,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty Midcap 150 ETF",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0R1NmN1c2d5b1JZS2owQWNVaWlnbHZCbWsyVWJtT0xGNC1NU01HVWMyUnhnb2tyeWNBY2MwdzM1LWhqemRZWWVOSHpCeW5DU1hiSzZFREN4Q1RxRnBZRWp1YjJsdlRxSE5uUzZ5V0RNZHFtdWZEYUFzcXpHOE8zQjVLclB0MEkyUTdSaEQzYw?oc=5",
-  "published": "2026-12-25T08:59+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 98
+  "rank": 95
  },
  {
   "source": "NDTV Profit",
@@ -457,7 +467,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -467,7 +477,7 @@
   "published": "2026-12-25T07:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -497,7 +507,7 @@
   "published": "2026-12-25T06:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -507,7 +517,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -517,7 +527,7 @@
   "published": "2026-12-25T04:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -562,7 +572,7 @@
   "published": "2026-12-25T01:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 68
  },
  {
   "source": "Economic Times",
@@ -577,7 +587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 45
  },
  {
   "source": "Business Standard",
