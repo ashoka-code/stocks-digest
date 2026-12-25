@@ -1,0 +1,51 @@
+[
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero Nifty 50",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVVjRGVHVzZJc0NyRkZETG9IS09sMjY4cDhYY0pwZ0JTZkhabFZ3UGJYWjlLa0xiNE5wTnZsZUczY1lyMTNJYjFyN2xHcUxJa0FzT3ZPUXc0emcxNFY3c3EwWEdwb2RyV1BuYkxvSW96elUzUzJyRGdSY1doRUxlQTZMSXV6QQ?oc=5",
+  "published": "2026-12-26T00:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 97
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: BPCL, DHFL, DLF, Eicher Motors, GAIL, M&M, Mindtree, Nestle, Power Grid, Raymond, Sun Pharma, Wockhardt",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjNFaUJ6OENJTnMzb3MtX0xnejFyWld5RDVrQnIxd0FBRlFSSkx2eGZEVVdDb0xmdEV4ZkdNMXJNcWFyQjN3S2Q4M2tkR190a3VtQnd1MUZjV3doTEdFaVFZWVc0UnlLQnV5alJ4Y3VPMExWYUh3NE9YaEsyVERTNjN2UFVraW9USjc5cTFheUd6cks1T0dsdWtsVHg2THVxLWNMRl83RXN3VDlUamJHWDZsUzBzdEVmb3dzQm1CR2JTd1A3RzNmZjRsQ0lWWGJIcnNoTjJTOEZIX2NYUFp5aGllSEloZw?oc=5",
+  "published": "2026-12-26T00:11+05:30",
+  "fno": [
+   {
+    "symbol": "DLF",
+    "name": "Dlf Limited"
+   },
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   },
+   {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd"
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Ind L"
+   },
+   {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corp. Ltd."
+   },
+   {
+    "symbol": "GAIL",
+    "name": "Gail (India) Ltd"
+   },
+   {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corp  Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 49
+ }
+]
