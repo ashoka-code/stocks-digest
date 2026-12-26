@@ -1,5 +1,15 @@
 [
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 13",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmltekVJUG44dWhwUExCYUU4dV9KT21tazVnUDc3dHBRTjI4d2k5RVF3ODg5b1did3VrXzFPSGl4ak5td3NSZldNQTVFc1d0ZUNsWDNjNkFreERqbU1iNHRfV3g0QlY4c3dSUFd6YXhNNklqaTVUbXAyMTFzZjBxTHVwMG1ub0RudUpzS1NZUnJKOVV0SWZCcQ?oc=5",
+  "published": "2026-12-26T12:14+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 29
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Coal India Ltd.",
@@ -15,6 +25,21 @@
   "rank": 12
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Godrej Properties Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1BIdUdDeTg4d0ItamlwS0JQaGR2ck51S3ZIcUF3Vkk1NWhnamtiMnlQUUlMTE9wQjB2amRHTmJtSC1POGY3X1dDRFpUYk9XSm5kY2xscWpNOEhsSHh5bjl0UkZqS1hCUlQ2YUN4Vmx0ZHdaVXNtY1JxaTNJTVRzd2g0VnUzdnRUTnpoVWlacWMxWWRvVy01N3F0cGF5Ni1BU3RFeVFYRVFmSFhD?oc=5",
+  "published": "2026-12-26T11:21+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJPROP",
+    "name": "Godrej Properties Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 53
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "IPOs Next Week: 3 mainboard issues worth Rs 1,015 crore to open; check price band, lot size & other details",
@@ -22,7 +47,7 @@
   "published": "2026-12-26T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -81,7 +106,17 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 61
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDlMcVVGVkNzNlA4X25JQXFkTTVLZUlCMmw5c085NG9wMEZSaDl4bnhzcnY2VS1KS2V2SDVCZk5OYUhqbUkyeEdTZHhQZk9lR3N1Sm40Z2htNDNnRVp5N01Yb01JVVRqVVpqRkxKUTFja3hTbGs2eVQ2N25qa0NpUkdkZFc4alBZWDhrZ2JtVk43WHJJaU1MZkpzQWxTd0trM3ZBdXB5QzZmeHhqa1pOU0xsX2I?oc=5",
+  "published": "2026-12-26T07:51+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -141,7 +176,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -191,7 +226,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -240,7 +275,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 33
  },
  {
   "source": "Economic Times",
