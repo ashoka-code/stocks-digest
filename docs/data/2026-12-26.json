@@ -12,12 +12,27 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "IndusInd Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
+  "published": "2026-12-26T23:22+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSINDBK",
+    "name": "Indusind Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 14
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeC1NTkZzc1lNeWVKVDVBWUtfemlHdmVOVGNCcXlYMF9GYmxsNmV5eFFBX2FDN2JCYmNVR2JxaEttNzFKMGVIb3BIV0RTSmRZSG9WbVM0ck53c0tNckhFNnZEeTVWcXJpampiLWo1ZGVxS1FJSXJIbXdhNkc2SlZ5WU82RUdIWFVfRkhKc3FfUlFqNkVhZmg3OVF6MmRjNlI3RDRRU2JDM1BndzB2dy03RmpuZHd4dlluOWhrdHZJR3M3TEVwRzVOcUxQVlhQM3hlRU94VEZiNTVUeFVrbDM4TFRkYmxsZGtjTC1jdnhwb08yWDNn?oc=5",
-  "published": "2026-12-26T23:29+05:30",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXRGSlJyTFpPQUhBQ3dQWTJ3Ylp3UFFPUUc0ZktvVXVHRGpUeW9WdWlidGxZbE1BeUpFaWl2RWVIckl6QUpDdndTUU9tNVlpdUk1RGk0THEycVNIQ2JWT3dDbmhOZDBtZlJzdFlJVWRia2pQOElVdUJhQ3c5TXlVczJPVWhESjhWODZiSF8yY2hjYzloYUNUdGVET0E5M2Yt?oc=5",
+  "published": "2026-12-26T21:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -32,7 +47,17 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 47
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+near+record+high | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lemU2TG9DTGdodlliaXA2aVhMaTA4ZklMemFPTXlYVjJzSWlRdGhidkRHTFVOYjNlZXBxTFRjR0xhVFprUzZ6NThXQTZXa0xRMHJwdHV4WjN1X2hDZEFFbU5qZnpJbnJ6T1JjekJEanpaWVc1bjhF?oc=5",
+  "published": "2026-12-26T20:34+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -155,7 +180,7 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  },
  {
   "source": "Economic Times",
@@ -180,7 +205,7 @@
   "published": "2026-12-26T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 45
  },
  {
   "source": "NDTV Profit",
@@ -299,7 +324,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 53
  },
  {
   "source": "Business Standard",
@@ -309,7 +334,7 @@
   "published": "2026-12-26T07:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -324,7 +349,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 92
  },
  {
   "source": "Economic Times",
@@ -439,7 +464,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -503,6 +528,6 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 26
  }
 ]
