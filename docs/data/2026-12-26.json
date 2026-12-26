@@ -1,13 +1,23 @@
 [
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Options trading: Each exchange should maintain a minimum number of strikes near the market price",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWhtSzVGaEExS0RaOVZMUkU3NVgxdjNqN3FkMkZfN1lCT2JDRk96Um1xMURScUxDVnAxblJicmNwMVQ0TFd6QkxfakNEQ3FOdkxEdWN0Tm8wcmhvc183SlpxeDB4NUtVMEtqT2FwOUFvbWhCdm9rYlg3THNOSE0xMTJRUlE?oc=5",
+  "published": "2026-12-26T23:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 14
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXRGSlJyTFpPQUhBQ3dQWTJ3Ylp3UFFPUUc0ZktvVXVHRGpUeW9WdWlidGxZbE1BeUpFaWl2RWVIckl6QUpDdndTUU9tNVlpdUk1RGk0THEycVNIQ2JWT3dDbmhOZDBtZlJzdFlJVWRia2pQOElVdUJhQ3c5TXlVczJPVWhESjhWODZiSF8yY2hjYzloYUNUdGVET0E5M2Yt?oc=5",
-  "published": "2026-12-26T21:57+05:30",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeC1NTkZzc1lNeWVKVDVBWUtfemlHdmVOVGNCcXlYMF9GYmxsNmV5eFFBX2FDN2JCYmNVR2JxaEttNzFKMGVIb3BIV0RTSmRZSG9WbVM0ck53c0tNckhFNnZEeTVWcXJpampiLWo1ZGVxS1FJSXJIbXdhNkc2SlZ5WU82RUdIWFVfRkhKc3FfUlFqNkVhZmg3OVF6MmRjNlI3RDRRU2JDM1BndzB2dy03RmpuZHd4dlluOWhrdHZJR3M3TEVwRzVOcUxQVlhQM3hlRU94VEZiNTVUeFVrbDM4TFRkYmxsZGtjTC1jdnhwb08yWDNn?oc=5",
+  "published": "2026-12-26T23:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -52,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "CNBC-TV18",
@@ -145,7 +155,7 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 50
  },
  {
   "source": "Economic Times",
@@ -180,7 +190,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -274,7 +284,7 @@
   "published": "2026-12-26T08:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -289,7 +299,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 55
  },
  {
   "source": "Business Standard",
@@ -314,7 +324,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 90
  },
  {
   "source": "Economic Times",
@@ -374,7 +384,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -429,7 +439,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -493,6 +503,6 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 28
  }
 ]
