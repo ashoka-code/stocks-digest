@@ -42,16 +42,6 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXRGSlJyTFpPQUhBQ3dQWTJ3Ylp3UFFPUUc0ZktvVXVHRGpUeW9WdWlidGxZbE1BeUpFaWl2RWVIckl6QUpDdndTUU9tNVlpdUk1RGk0THEycVNIQ2JWT3dDbmhOZDBtZlJzdFlJVWRia2pQOElVdUJhQ3c5TXlVczJPVWhESjhWODZiSF8yY2hjYzloYUNUdGVET0E5M2Yt?oc=5",
-  "published": "2026-12-26T21:57+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 97
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Bank of Maharashtra",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcF9EZjczOGIzdVFuTEpFSFpFc2JkRC1Dc2NyV2RfZVVtZjJxWGROZW5sLWQ2RFVxaGtRU1FMeU96enh1aE1kNDJHY0tjck9CYnZvTlFBYU43WFV1U2JLelkyQm1pX3EtVDcwNDBlSnFlb1RoSXgxZ1AyZFljRWxxcUVqZlBXWFFLTHZGdGRvbUpKd21qM1E?oc=5",
   "published": "2026-12-26T21:29+05:30",
@@ -62,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -102,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
  },
  {
   "source": "CNBC-TV18",
@@ -125,6 +115,16 @@
   "rank": 0
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVVRUenVnclBWZG9ZRTFSVkdtZjdqb3dMenpESDFFdTZUNFAtMVJsaGR0UGV6TlI1c3pqVkpIb3MtN3lxOUVKMHV5NkZWSzdfNEppLWprSzhxR2U2X254d1YwNjhWZUpsSU9TYkMtODltYXJPRi1aZHRQUW8zVUlaVDR3?oc=5",
+  "published": "2026-12-26T15:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 93
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Grasim Industries plans to raise up to \u20b91,380 crore from ADB via NCD issue",
@@ -138,6 +138,16 @@
   ],
   "read_body": false,
   "rank": 34
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex jumps over 400 points, Nifty crosses 22,500 as markets snap 8-day losing streak",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVU1d3BNOFQwQlNTd05sSjFsbzFtY2dHOHRnNXo0Q1A4ZHp0R2FYZzZkRkFoZDZGZlliQTF1bjhSV19VcExwOEY0SXlPZVAyTDFwdEVtQUppUEMtZU9IWnE2MFNjZ0lwOTlNSEFVTEJGbGIzdDgxU3praVotem4ydVpQUmZ3VGEtYW5BT19BOEdqdXBfMDlxVDQxSXRTYzJSYkk0bl9QX2VMUnF6V1o5UnRGUjctRHFtel9BQkRPWXVJLW9fSkhkdUE0WERYaGRoQ2s5U2hlNjlsa2pLNVhqZNIB3AFBVV95cUxNQmR6dEhHaUNEdEpTYnZhRXJ2NDczUjFaOG1WWVZuTk82Nm1DcURCVG9oc0E2Z3RqX25uYzZMZUlieHpscHViYm93em1PX0dHelB0LWV3T2Z4cGZ5eVY4V3RrNnBHUDVTaFY3anZzWGhfc0Fya0pPOW1RcnRKVHZ2MTZJY2kxbzJ4T3FmZXpQQ1NKa29tZkQyWlBqd0ljT2dpOERhN19nSm9lVU9iSm9SRjVUX3RVV0FsSWoyT1ZZYXRJdUo3YVc5ZXZYTTRoYnVIUk1BOWE1dFJIV3RL?oc=5",
+  "published": "2026-12-26T14:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -195,7 +205,7 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Economic Times",
@@ -230,7 +240,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -246,6 +256,21 @@
   ],
   "read_body": false,
   "rank": 12
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bank of Baroda says no fresh data leak, links reports to July 2026 incident",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZTVkTnpyN0ZuNHVmOW5DTFZwZTJ4VUJ1Nl90QnpYTThkckZwRE9yRFExZGxVNy1vWU1ObTcyZGtJWkdMS0xCMjRaOTdfVlNnN2JPbkN1bUhJbWhTX0xBR0hVeFAtZkpRVnBWZGdxSXNpVktsWlBvaVJkSEF4b1ZNSF91akpLa2Jpeng4WWVpakEtdkthblR5ejVXbmRFUXB3UU1qaUhvdi1TX0FZd3VPemZqdUpqaU1yRDZNRXBEZHI3ZEttMnd3cUFIdVJ6TFp3elFzdVZPVHZSM0Z5MjF3dzJtejRMQdIB6wFBVV95cUxQX3kxQkxZOHd5UUF1SkRtZGFjTndBamdvOHlRREd1Y1UwaWI3dzFHUFFkeVdvbVFQa0ZNVFdoanVTQU5BOGt1Vlo5TTZ0ajlhZ1dqTlNzU0ZxSXQ3NEMyQkl3V2Voa3R3aUtRTmVvT3FsaDV3V2dxaGJZU0RtVldOVUN1S1lPMjNGclRuWWN3aXpNY0hVSktvQ3F4Uy1WOTNucFVCZkVXSnVhYUFkRDVBaEVLTHBqdVlBSmVDZVRkSGYtLUZmc1dEV2lhNWppaXNGRjdDaURlN0VpaVU5NFA0NGljOVFab3YtTDlj?oc=5",
+  "published": "2026-12-26T11:25+05:30",
+  "fno": [
+   {
+    "symbol": "BANKBARODA",
+    "name": "Bank Of Baroda"
+   }
+  ],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -270,7 +295,7 @@
   "published": "2026-12-26T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 29
  },
  {
   "source": "Economic Times",
@@ -290,6 +315,21 @@
   ],
   "read_body": false,
   "rank": 5
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bank Of Maharashtra Cyberattack: Police Freeze Rs 20 Crore, Probe Spreads To 12 States",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDRxOUhub29yVWJ5c3F0Z0hRNjZPSnBRZ0Q5bmZSbEE1LWZEcXZlWlg2VHhVcVlTNmhoZEdiSC1mOXNLNnJXbThwV25uY3ltUVNJaFlIblJCSXJMOUs0aG0yeWowbEZfM1ZBc2VrX0dZX0xWcGh2NGtaempqYmozT2VrZElmZzcxeTNEenZoenhLYUhmWk5yNkZ4UFZyZERfdFVZVENoeVFQTkJxTG1IVmZzancxYjU3QXp4dUlmZDQxNUVU?oc=5",
+  "published": "2026-12-26T10:15+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -324,7 +364,7 @@
   "published": "2026-12-26T08:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -339,7 +379,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -454,7 +494,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Moneycontrol",
@@ -479,7 +519,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -489,7 +529,7 @@
   "published": "2026-12-26T00:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "NDTV Profit",
