@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 58
  },
  {
   "source": "CNBC-TV18",
@@ -35,6 +35,16 @@
   "title": "Between Red and Green: Nifty 50's top 5 worst and best days in 2026",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHZ5U3J1RWUyTU1qRFY5MW9saEJRUi10R2hoYi1SSzNEUzdvdjI0dUp2Q0FpUktGU0pFdnRZQTVWdm92TWE3UG9LUHZ4YXMwV1F1MGhOMWEyRzd4bzVVRkJnVUwwV0I4dFpGTG44b1NObmUtcFNLc3pVOEVnQ2pSTTFfdFdIUENfRWpKRkdlZDZRVDBReVpKa3pmSVp3NmFhUHNJbURHZDc5S1h5RUN2UjlIZWZEXzlWSlpaS1lybEh4NGlkcjNTdHZHN3HSAdIBQVVfeXFMTmNJeUlrUm5OU0NLUEJGX1QxcGhBMHBlYVhUVW5BV1hoNzFhOFBDeklnRHFfRDRlZm9rNURWTHR4bUlFN0c5aVFDY0lFbnpCVTg2Qi1zMDFWYTlQMTA5SFdQX245aVNkYmc5ZXNmWFRpSzVFMTVRSFhlNlZnXy02VEpic0wzbGhzcmhrdDFmRnJ2S0dJTFJ4d3RSdWNMYm5zUlVXSW8yX3lmUTBoeEpkY2xjYTZ5Z2UyUjFMN3VvcHZzY2dkbDlwMHBER3EwM3ZTa3N3?oc=5",
   "published": "2026-12-26T16:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "nifty support and resistance levels",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFpIU2V0YmRfYXRqblBEbUFGN1hpdUVrTGFKNDBzeTNvamdwazdjeUhkbXRabkthMnRrbTRBV2V6dHZPdnZQNW5jTmdyWWJwZlhsUmxLcGdpQ1NINkdNVG8zT2s2eHpLMHdPZFB5SkRNUXVNbktMMVpfcDBaN2VuQ1VLdUlic1Jl?oc=5",
+  "published": "2026-12-26T15:55+05:30",
   "fno": [],
   "read_body": false,
   "rank": 0
@@ -52,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -115,22 +125,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Tata Steel Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqaXJmVjRpeGd2UlZBcVVHd19kTTZPRF8tcGQ4YzBaWlFCM2R6OV9MaVNhTVZvRFJ0YmlLeXJmS3ZnZzNZdk54bmhadS1hNG8tZUdDeXo5N08yaW5YUS1mLURkaXhpazN1aDIyNkMtQ1NtLUpOSXhGa0FFR1hTTTQ?oc=5",
-  "published": "2026-12-26T14:12+05:30",
-  "fno": [
-   {
-    "symbol": "TATASTEEL",
-    "name": "Tata Steel Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 60
+  "rank": 31
  },
  {
   "source": "Moneycontrol",
@@ -140,7 +135,22 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 45
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bank+of+baroda+bse+nse+clarification | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDYtcWhqT3l0UjJYZmcwdUdrT0M0RFYwdzllUG5fejA4M0QxSEU0TEdJRXdyMmxpV1NkTlhSYXA5NVYyTC04aHRrMF9ZVXlMZktCU2U1SVdSN1lWcVc1SEZ1MmFyd05ibzJEU0dKNFB4UDQ5MVlZZXYyNmVEOTNXc3VQQXBBMTA2?oc=5",
+  "published": "2026-12-26T13:32+05:30",
+  "fno": [
+   {
+    "symbol": "BANKBARODA",
+    "name": "Bank Of Baroda"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -160,7 +170,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -259,7 +269,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 54
  },
  {
   "source": "Business Standard",
@@ -284,7 +294,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Economic Times",
@@ -295,6 +305,16 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeExmN1AxdUFwWThaZV95bE5lV0JsaHpYX1JmWHFla3ZfbzBRMjZveElrdHVDanFPNzZYc3ZqSDl4QWJIQUtmc2U4NkFkMURkUHQyTjF1U1lkcVVCWHpiOVVCV1RWU3dNTTYyTndXMTQ2eV9Ca0NobzRfUVF3TXVPQ01VMW5WblZ2V0NSQlJleXlxdGNjeUF3OU5zTVk4LUM2VnNoT1QtRTNJQ05qNkdGbQ?oc=5",
+  "published": "2026-12-26T05:28+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -374,17 +394,22 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaWFlejQ2a1JURFctX0UxTThpQllkVmpIMVVTZTBldUJhUExjeTRNSFlJbUY1dE1va1NMSm9ULW5HbnM3RzZCUjc0RTJBbk00OTJjdThuNy1FVWFFUXo1T1U4RVRnUkh6REI0YnBwR19FQWkzWVdLRlhDMVh0TW41M3BR?oc=5",
-  "published": "2026-12-26T01:29+05:30",
-  "fno": [],
+  "title": "Tata Steel Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqaXJmVjRpeGd2UlZBcVVHd19kTTZPRF8tcGQ4YzBaWlFCM2R6OV9MaVNhTVZvRFJ0YmlLeXJmS3ZnZzNZdk54bmhadS1hNG8tZUdDeXo5N08yaW5YUS1mLURkaXhpazN1aDIyNkMtQ1NtLUpOSXhGa0FFR1hTTTQ?oc=5",
+  "published": "2026-12-26T01:24+05:30",
+  "fno": [
+   {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Limited"
+   }
+  ],
   "read_body": false,
-  "rank": 27
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -394,7 +419,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 80
  },
  {
   "source": "Moneycontrol",

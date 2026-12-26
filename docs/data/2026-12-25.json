@@ -17,7 +17,7 @@
   "published": "2026-12-25T23:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -42,7 +42,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -72,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 22
  },
  {
   "source": "Business Standard",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 89
  },
  {
   "source": "Business Standard",
@@ -102,7 +102,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -137,7 +137,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -312,7 +312,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -337,7 +337,7 @@
   "published": "2026-12-25T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -362,7 +362,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 83
  },
  {
   "source": "Economic Times",
@@ -427,7 +427,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 32
  },
  {
   "source": "Moneycontrol",
@@ -492,7 +492,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "Zee Business",
@@ -552,7 +552,22 @@
   "published": "2026-12-25T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 29
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Bank Holiday Today, December 25: Are SBI, HDFC & other bank branches open or closed? Check city-wise list",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQY3lxNHNMenNCWEctUlBxSGRnX0FCUmZaVFFXV0hMUkE1Zzc4NWdUbzdvNXViZklGTlkzc1ZGUUVVd0I1STBubVdWeUFBLWtUOXZfQzZJaGlEd0k2WllScXo0Mml1WUNFU3NjeHpEMnZwTUs2T1N2cHdmQjczY2hYVFFUVXFJaFFwb0ZSX3h3UWNHUTBhcFRWeTBkZXJUZ3o1NUxYNTBtMWxSdlFORG04RXFKTGNOa1lnS0dmOVZxVWRUVXJVV0F5czE3T1MwZW1iV3NvSEVyQmJhNlRUdjBnWkNHd1FVMTBzVjdSNnpIQXg?oc=5",
+  "published": "2026-12-25T09:30+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 97
  },
  {
   "source": "Business Standard",
@@ -587,7 +602,7 @@
   "published": "2026-12-25T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -602,7 +617,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -612,7 +627,7 @@
   "published": "2026-12-25T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -652,7 +667,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -672,7 +687,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -682,7 +697,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -702,7 +717,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 88
  },
  {
   "source": "Economic Times",
