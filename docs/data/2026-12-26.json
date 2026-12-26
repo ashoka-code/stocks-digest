@@ -1,5 +1,15 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Between Red and Green: Nifty 50's top 5 worst and best days in 2026",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHZ5U3J1RWUyTU1qRFY5MW9saEJRUi10R2hoYi1SSzNEUzdvdjI0dUp2Q0FpUktGU0pFdnRZQTVWdm92TWE3UG9LUHZ4YXMwV1F1MGhOMWEyRzd4bzVVRkJnVUwwV0I4dFpGTG44b1NObmUtcFNLc3pVOEVnQ2pSTTFfdFdIUENfRWpKRkdlZDZRVDBReVpKa3pmSVp3NmFhUHNJbURHZDc5S1h5RUN2UjlIZWZEXzlWSlpaS1lybEh4NGlkcjNTdHZHN3HSAdIBQVVfeXFMTmNJeUlrUm5OU0NLUEJGX1QxcGhBMHBlYVhUVW5BV1hoNzFhOFBDeklnRHFfRDRlZm9rNURWTHR4bUlFN0c5aVFDY0lFbnpCVTg2Qi1zMDFWYTlQMTA5SFdQX245aVNkYmc5ZXNmWFRpSzVFMTVRSFhlNlZnXy02VEpic0wzbGhzcmhrdDFmRnJ2S0dJTFJ4d3RSdWNMYm5zUlVXSW8yX3lmUTBoeEpkY2xjYTZ5Z2UyUjFMN3VvcHZzY2dkbDlwMHBER3EwM3ZTa3N3?oc=5",
+  "published": "2026-12-26T16:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Grasim Industries plans to raise up to \u20b91,380 crore from ADB via NCD issue",
@@ -12,7 +22,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -52,7 +62,7 @@
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj0gH8AUFVX3lxTE95N1l6SXRmdk9TekM0ZmV3SGVneVJJSU1JTDNyalA4Ym5mQzNXdVlWRmZaN0N5dTJtTWhKQmN6eFVwcF9GeDdRSlFDSFR0VzNpMnBPTm95VF9pQVlsM0lud2pTUkdLcjNGWDg5bkpDZS1LSDcwUVYwOEpiZ2ZONFhDWE9vOC0xVDllNDhnS2p2SE12VWxlS09YRmlTQk55R25XTk5kZ1NwX3RIcGw5b1FLQm0yclhLSUtRNUVHY3d4cVd1R3dPREtUSC1maGZEVkx4WFgyckxJUGR5X2J5WWhJaEdfb0VnbnVENUhlb1BfUVNUVzlteHdvZzZKZw?oc=5",
   "published": "2026-12-26T14:14+05:30",
   "fno": [],
   "read_body": false,
@@ -75,7 +85,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -93,6 +103,26 @@
   "rank": 57
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TaWUzenpZeFM3bENQdnZRR0pkOXZBVGpGeWZsWFJuZWhKYW0ySXFlZW4xMm1MRmwxVGlQbDA5eFJaMVFKcV9RcFNOOVlqRjBJRVU2eVUyUHVIOS1CSXF5OHcwOHV0Z0RESTc1cUtKTW5YaUlvZmc5b0JtQTk?oc=5",
+  "published": "2026-12-26T13:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 44
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty Midcap 150 ETF",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjF5NDhkSVBLakdvNXBpU2RmaHpkUWhKUm5CbXVPV0hKSUM0bkI2OU1EN1FqSGFoYzd2a3liZWV4WnU2WlZrY2VkODZ1MHF3Uk9ISFVtd1lvajBhZmtDbV85a0RnOWJyNHFtVjR4dU5wTFI4LS1UMnNwZnhNT1NuTXBXWWd3T0dMQktMZ3lxOA?oc=5",
+  "published": "2026-12-26T12:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 42
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 13",
@@ -100,7 +130,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -212,6 +242,21 @@
   "rank": 1
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Grasim Industries Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEd4aGpoTnVaRmhOZDAxLTJ3MFpnUTlmMnd4dkphQTJaMGltOGdGU1dRNHZwdTNIcUhHZ2ZjMFZmZEw0Z0wxUmczWDRVdE1XVXpCbWxnT0FPcDV3c0pDcko3U093alVrdGV0T1hUdWpMYjZ6enZOZmtEMGhXZnE2WUFsWkhlTllwOWhsWg?oc=5",
+  "published": "2026-12-26T06:43+05:30",
+  "fno": [
+   {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 92
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Nifty+breakout | Tag | bfsi",
@@ -299,7 +344,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -309,7 +354,7 @@
   "published": "2026-12-26T01:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -319,7 +364,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -329,7 +374,7 @@
   "published": "2026-12-26T00:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "NDTV Profit",
@@ -368,7 +413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 25
  },
  {
   "source": "Economic Times",
