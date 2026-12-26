@@ -39,6 +39,16 @@
   "rank": 50
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFdMaGYzMFg2ZDRhTkV6RlU0WlNYei1iNElYcHJZR3ozX1NZTlhnR0NRZkRHUldYbGRBMUZMWkJ0dUlnb2xRN0hQWXR4ZjBwU0g0TDhieXB2dWo1OXYxQUJqa3M3Z25ERTRHU01kSHdJUkMxLW5IUG1NMlpFalVLMjRnczJ5QQ?oc=5",
+  "published": "2026-12-24T23:27+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 10
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Dr Reddy\u2019s Begins Hunt For New CEO As Erez Israeli Decides To Move On",
@@ -61,7 +71,7 @@
   "published": "2026-12-24T23:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -90,7 +100,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "Moneycontrol",
@@ -130,7 +140,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -145,7 +155,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -190,7 +200,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -230,7 +240,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -290,7 +300,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 95
  },
  {
   "source": "Business Standard",
@@ -309,7 +319,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 81
  },
  {
   "source": "Business Standard",
@@ -324,7 +334,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Business Standard",
@@ -399,7 +409,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -484,7 +494,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -494,7 +504,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -509,7 +519,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -539,7 +549,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -549,7 +559,7 @@
   "published": "2026-12-24T16:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 49
  },
  {
   "source": "Economic Times",
@@ -574,7 +584,7 @@
   "published": "2026-12-24T16:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "CNBC-TV18",
@@ -624,7 +634,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 83
  },
  {
   "source": "Zee Business",
@@ -667,6 +677,21 @@
   "rank": 93
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bajaj Finance Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1Z2bUZLa2x3SjNhaWZqU1dsaGl0N2ljNlRUN2NQTk1zeVkzcHVxS3ZmVzBNVW9WMFExZWZ6NDB6N2luTGtmaXJoN256NkFDYkFwamJ2SDBySlhGTU91ZjJFaHdqQ0ZDUkpGY2MtNVloYXI4eVlPeGNLaXZlQVI5LU41aG12X1JxaE5oLVB3aV8?oc=5",
+  "published": "2026-12-24T15:28+05:30",
+  "fno": [
+   {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 30
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "INDUS TOWERS Ltd.",
@@ -699,12 +724,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzBqZFFLWVB6T05VWWI0aG5XR0JNaDdRUjJxZHR0d28ycWRmUTZVQXMxaW5RLW81U2dDOWlkc3VPUHpDRWFIZGZQWVdhY1hVaHc1YmU0cl9DM1JjZWpsZUFlT3paQktqYkoyN2pNa3JxUFVWOUNqUWdsekk2MjRaYXdR?oc=5",
-  "published": "2026-12-24T15:24+05:30",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40NVVHSHFTR20xY3d4TWI5MG5Cc2k5UFZSczk1YXpLMXZHcUNKNVBMem44VWcxSWlMcWJGUGgxY0NISlBfc0xiZnRZbG9yOFZPeVN0VGdNR0k4UkEtMzdiUFRvSnN6cmJZTzZRTGQ5Q045bUxkamlBc1VuU0tLVzg?oc=5",
+  "published": "2026-12-24T15:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -761,16 +786,6 @@
   "rank": 14
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "ICICI Prudential Nifty Top 15 Equal Weight ETF",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM0xJZXRrQ2o1X2pLT0JoYi04Mi1KenN0OWd4UWpTME1SOUxoaDl1MFd4RlZWZXh6b0FLSHVGaHRGcjlFZlFjdFZ2aW1nRXdUcWZncHhHaUxhMFNMcHhjWURWNEtLYzFya2wyZkI2Nkl4SGxtdjhyWDFVMmNfZW9mUzBYaWpmb2NkUEZXYmgtOVJXamhPUWstYzlfQ2ZKQzNRdWY2NTFB?oc=5",
-  "published": "2026-12-24T15:20+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 32
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "NBCC sells 71 apartments in Delhi's Sarojini Nagar for \u20b91,892 crore",
@@ -793,7 +808,7 @@
   "published": "2026-12-24T15:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -833,7 +848,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 69
  },
  {
   "source": "Zee Business",
@@ -953,7 +968,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -981,22 +996,12 @@
  {
   "source": "Economic Times",
   "kind": "news",
-  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXF4TkE4ZlBxTWxadjhuellaelQwQTFEZ3VhX3c5WG8xWGhMN3EyTm16Q3NlcWZiMXNGVEZGenhFMEJTWDJaajNTZnFqSUI1ekdyaUlCazI1dWtoUXZQVGxMb1pjSW4wbXBrRVF6R3h6dXFDdU5ISTBkemtxOUNCUXVvTjYtM3Ntdi16bmNUblVDLTdzbFZiTF9EeEZhZklyVFBBV0F0dXp3bkF0R0k0QzgwNTNoU21XVXhHRER1WTI0ZkNCb3ZlWEl2SVp3T1VI0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
-  "published": "2026-12-24T12:36+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 8
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
   "title": "Nifty+declines | Tag | bfsi",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zYUNrZkd3NmNZNWlsN0RxZTFad190c3dMNlhrSmQtTzAwTVhtYUdPWE93OTNabUNTSUtIQXZMTTJ3S3NybnY1YnZ2bnJrNmdyOF9aTlJmYnoxOGE1eGNTVVNIa0s3YXRYcWc0LQ?oc=5",
   "published": "2026-12-24T12:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -1057,6 +1062,16 @@
   "fno": [],
   "read_body": false,
   "rank": 2
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOUlNSXFFczB0Zkhvd3VQZFliYzlBWHNtMkpPekxIWTNTOUwzVU1OclFvMWZtM2JRY2Jlc2RsQ1duUU8tdUI3b3FuYVdna1k1Vk45YXpkb1BlZzBtRzFvY083OGVxaUlKaE9NU2ZEWmg3SnlocHBKTngtbnk0eVdGNmhDdHlPV0VXNjVQNlo3bFhCQmFRRzVSTTVyM0VTQkc5dU5tVTlZZlVDcHBEcWd3Zm1kSzBXRHRWUDlDeWk2Mm5hT0NtWmZDcGNaMHRpTV9zaDBZZDVR0gHWAUFVX3lxTFA5SU1JcUVzMHRmSG93dVBkWWJjOUFYc20ySk96TEhZM1M5TDNVTU5yUW8xZm0zYlFjYmVzZGxDV25RTy11QjdvcW5hV2drWTVWTjlhemRvUGVnMG1HMW9jTzc4ZXFpSUpoT01TZkRaaDdKeWhwcEpOeC1ueTR5V0Y2aEN0eU9XRVc2NVA2WjdsWEJCYVFHNVJNNXIzRVNCRzl1Tm1VOVlmVUNwcERxZ3dmbWRLMFdEdFZQOUN5aTYybmFPQ21aZkNwY1owdGlNX3NoMFlkNVE?oc=5",
+  "published": "2026-12-24T10:55+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -1126,7 +1141,7 @@
   "published": "2026-12-24T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "NDTV Profit",
@@ -1166,7 +1181,7 @@
   "published": "2026-12-24T09:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -1204,7 +1219,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -1253,7 +1268,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1311,7 +1326,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 64
  },
  {
   "source": "Zee Business",
@@ -1519,7 +1534,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -1560,16 +1575,6 @@
   "source": "Economic Times",
   "kind": "news",
   "title": "Stock Market Live Updates: Sensex slides over 550 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
-  "published": "2026-12-24T06:57+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 6
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Live Updates: Sensex slides over 600 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
   "published": "2026-12-24T06:57+05:30",
   "fno": [],
@@ -1641,7 +1646,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "NDTV Profit",
@@ -1672,7 +1677,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -1730,6 +1735,6 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  }
 ]
