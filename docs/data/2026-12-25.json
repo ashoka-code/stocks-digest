@@ -17,7 +17,7 @@
   "published": "2026-12-25T23:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -27,7 +27,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -52,7 +52,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 95
  },
  {
   "source": "Business Standard",
@@ -62,7 +62,17 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 99
+  "rank": 97
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Krishna GVK Luxury Hotels Ltd Quarterly Results, 24 Dec 2026 - NSE 287.70, BSE 289.45",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmlOQUtobmd2Sllpc3pzcEYzcWNyeldkYnFHOV9abkJBdGpuSW5uZTNvQTBRQU9IUmxjWnN3Z0s1QnhReXd3dmxnTGUwb3FCcHZuU0FRZU1ERkg3SWdwWDdYM3ZpU1pwRXczRjhzY3JlU2dia3ctclowLXJYVFVhWlN2RnJIbHBJYnNtcVByV0FSWE9pRkR0MExkMVVaM0hIWVdJQmRkYnhreF9GNkFacm5pZXREdw?oc=5",
+  "published": "2026-12-25T22:44+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Business Standard",
@@ -97,7 +107,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -202,7 +212,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -277,7 +287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Business Standard",
@@ -292,7 +302,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -302,7 +312,7 @@
   "published": "2026-12-25T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 91
  },
  {
   "source": "Zee Business",
@@ -312,7 +322,22 @@
   "published": "2026-12-25T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 19
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "'Operations running smoothly': Bank of India assures customers after suspected cyberattack",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONXA5SmZodW5CTGFzbkVLV2ZRazl6dmpseldmaXR6dS00Z3FsWnRHcFF2MEF2eFl4X0FYUDAwemVWbnp2Y09tNUwtcC1oQkhiZ3pLWXRETVJkRGdaTDMySEhnSGRFU0JmemxfNUFkSXpIZE9OLXNEZTFyWkNKQ0pfTzZQNFEteGpCZWtPX0tLVHE1Y3JUdWZhdXhZYVVMckpvTmZOdUg1SEFQM3J6ZzM4N20zTzBxLUd1ZVgwbjlVWnhEbnJBZHBGQWE4cUo?oc=5",
+  "published": "2026-12-25T14:21+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -327,7 +352,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Zee Business",
@@ -377,7 +402,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -402,7 +427,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -427,7 +452,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -437,7 +462,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 51
  },
  {
   "source": "Zee Business",
@@ -457,7 +482,7 @@
   "published": "2026-12-25T10:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -467,7 +492,7 @@
   "published": "2026-12-25T10:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -487,7 +512,7 @@
   "published": "2026-12-25T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Business Standard",
@@ -512,7 +537,7 @@
   "published": "2026-12-25T09:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -522,7 +547,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -537,7 +562,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -557,7 +582,7 @@
   "published": "2026-12-25T07:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Business Standard",
@@ -587,7 +612,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -597,7 +622,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -607,7 +632,7 @@
   "published": "2026-12-25T04:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -617,7 +642,7 @@
   "published": "2026-12-25T04:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 56
  },
  {
   "source": "Business Standard",
@@ -627,7 +652,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 98
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -637,7 +662,7 @@
   "published": "2026-12-25T02:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -647,7 +672,7 @@
   "published": "2026-12-25T01:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -662,7 +687,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Business Standard",
