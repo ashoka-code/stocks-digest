@@ -17,7 +17,7 @@
   "published": "2026-12-25T23:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -27,7 +27,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -77,7 +77,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 91
  },
  {
   "source": "Moneycontrol",
@@ -182,7 +182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -227,7 +227,7 @@
   "published": "2026-12-25T16:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -272,7 +272,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 71
  },
  {
   "source": "Zee Business",
@@ -337,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -347,7 +347,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -357,7 +357,7 @@
   "published": "2026-12-25T11:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "CNBC-TV18",
@@ -400,16 +400,6 @@
   "rank": 76
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0xGWV9lWU9BMlFhSE5BaDdRVkFoTW1PbXhtZWZxMnJ3QUE0Tm1YcHdYWG1YTGxYMEdHb3U3Vk5EdFhIcE5PVUNSaG1NM0xDNUNaYzJIbkgwd0xOLWUwSURWVVZqSmlCQXJ6UTlhWm0tajh3ZmpwdEVNYjRYTFR1eldQQQ?oc=5",
-  "published": "2026-12-25T10:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 61
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Stock Market Holiday Today: BSE, NSE shut for Christmas on December 25; When will trading resume?",
@@ -417,7 +407,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 74
  },
  {
   "source": "Zee Business",
@@ -437,7 +427,7 @@
   "published": "2026-12-25T10:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -447,7 +437,7 @@
   "published": "2026-12-25T10:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -492,7 +482,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
@@ -502,7 +492,7 @@
   "published": "2026-12-25T08:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 94
  },
  {
   "source": "NDTV Profit",
@@ -517,7 +507,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -527,7 +517,7 @@
   "published": "2026-12-25T07:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -557,7 +547,7 @@
   "published": "2026-12-25T06:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -567,7 +557,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 48
  },
  {
   "source": "Moneycontrol",
@@ -587,7 +577,17 @@
   "published": "2026-12-25T04:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 50
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzl5d0cyc0NLXzdkclgtYVFIR1cxY25kbGFrR3hzbzdCVTRiWlBoZlpuU29PekplUFVISF9iODE1ZGc0eFdGeWt5WVhBRGd2bkw5Z19JSUhaazlWejZLWUJDUkVlZ09SajBsbWpLWlBVM244LWs3a0doYklhWnAwVy1NT09iY0tu?oc=5",
+  "published": "2026-12-25T02:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -612,7 +612,7 @@
   "published": "2026-12-25T02:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 84
  },
  {
   "source": "Business Standard",
@@ -667,6 +667,6 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 6
  }
 ]
