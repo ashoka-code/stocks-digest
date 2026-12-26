@@ -1,5 +1,20 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Coal India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPczhHT09hZXBiZ1FQdU94OWFoSERBczBUNFAtTUJ1bGItZVF6enE1a2lPUVdPUWVHOVdhLVU5bXFtTFJQUEZFMk1qci1Ob3d4NGJMQ0t4aEtMZ0xROW5weTMwS2NzYVVkTGYtb21WOC1jb3V6UHNkQWREb0FKZkhVaGE4T0lvMnc?oc=5",
+  "published": "2026-12-26T11:29+05:30",
+  "fno": [
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 12
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "IPOs Next Week: 3 mainboard issues worth Rs 1,015 crore to open; check price band, lot size & other details",
@@ -7,7 +22,7 @@
   "published": "2026-12-26T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 51
  },
  {
   "source": "Economic Times",
@@ -26,7 +41,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -41,7 +56,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -126,7 +141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -156,7 +171,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -166,7 +181,7 @@
   "published": "2026-12-26T01:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -176,7 +191,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -225,7 +240,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -240,6 +255,6 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 30
  }
 ]

@@ -51,7 +51,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 88
  },
  {
   "source": "Moneycontrol",
@@ -61,7 +61,7 @@
   "published": "2026-12-24T23:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "Economic Times",
@@ -71,7 +71,26 @@
   "published": "2026-12-24T22:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 30
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent \u2014 Ask Profit",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnVjSzBLUk4xQmgzRHFVbnptQ2drTDdLNDZYNlVfR05pNFFQTWlZaUtiWjQ3amRVdDhCenFpejVCNlJVa01qcldpMU9IWWJwdmwtem5XUXVqblloRF9HYWFYU1ZBUlluX2xrQ1pSVkN3QjVOSkd4Sm5lQWx3QmlGZzRiWVB3YTduMEZlTHNYc1I4SjFyOVNCemF4V29rOUk4MlBHODQwMzJlOXNVZTlEeTJsemF1YzdDNmNmQjBFUldkeHF3UTJ3N2RyU2xXdkJE0gHYAUFVX3lxTE5Bc3hsM3A2RFJlSnB4LS1QNDFDel9tZGEtN2xOSVZRdjJvNllxT1NYeTN6UmZHUnNhYmZsclZ3WkN2RjN2RlhLU3p0MDBYVGtiX2VyaTdwa3E4dlQzMTZtTVdSZmpvTjNSOFc0YjljaXdUTDQ0c1FSUGczUUdjUGhwMjViRW9HMUdKRzdRNEZmV2gyTG9YV3IyVkxNd09vUjVoN2o5MHFoUzBPV2w5bjFxY1p6WkdYMVNRZk50dmptLUFSeE1tNS1vTjNfVHA5bVp4UGZqRS04cQ?oc=5",
+  "published": "2026-12-24T22:08+05:30",
+  "fno": [
+   {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Limited"
+   },
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
@@ -111,7 +130,7 @@
   "published": "2026-12-24T21:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 42
  },
  {
   "source": "NDTV Profit",
@@ -126,7 +145,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -196,7 +215,7 @@
   "published": "2026-12-24T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 85
  },
  {
   "source": "CNBC-TV18",
@@ -211,7 +230,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -315,7 +334,7 @@
   "published": "2026-12-24T19:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -325,7 +344,7 @@
   "published": "2026-12-24T19:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 31
  },
  {
   "source": "Economic Times",
@@ -360,7 +379,7 @@
   "published": "2026-12-24T18:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -375,7 +394,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -385,7 +404,7 @@
   "published": "2026-12-24T18:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "Business Standard",
@@ -460,7 +479,7 @@
   "published": "2026-12-24T17:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -500,7 +519,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -510,7 +529,7 @@
   "published": "2026-12-24T16:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -566,7 +585,7 @@
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Income tax deadlines in January 2027: Key dates for TDS, TCS deposits and filings",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTFZjM2FRTkpYaUgwWkVYbFdsYmhDYjdXbzZUZ2Z3eU5LZjFOb2JGMERhbmFzVHNhOXJTUzMyQmxqR2RzLUFtX0dCZGNpcGVoSkZNdENGa3lwcWp1Q1VYOWhneklFeXk0c0cwZUFDZHRsQ1d1dlpxaW5Bc0kwdjRGQno1OElQb0VlTnFiNmNFWXItUGFCQmhYNFM2Smg4VkU4V3hRN1JEM1YtdkRmd3B0SWJCSHZpY1JYcXF2ajB6NkLSAcYBQVVfeXFMTWNpdFlyNnhWaXBpamtRX3A0WHBPaDJnb1J3UmNwTzJyUkc0NUp4bmEwNjJudUVnQjRNMjEwSkU5U1hqS1JyRTVZaU0xZVkxZWhNY0ViV1pseFROZFJNNXg3cTItUmNWdkZhRVNYUlQxeHhIcjk1V2JJeTlPT3FWSDdIUzFJOUxyRjRFRXRwaGZNeWU1RnBjZEtxTUxmbjgtQ3BWTkxCdWNueEJYcEFzS2ZaTWhaVUwxT0w0UmMwcWRjaTJnMkl3?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2l0WXI2eFZpcGlqa1FfcDRYcE9oMmdvUndSY3BPMnJSRzQ1SnhuYTA2Mm51RWdCNE0yMTBKRTlTWGpLUnJFNVlpTTFlWTFlaE1jRWJXWmx4VE5kUk01eDdxMi1SY1Z2RmFFU1hSVDF4eEhyOTVXYkl5OU9PcVZIN0hTMUk5THJGNEVFdHBoZk15ZTVGcGNkS3FNTGZuOC1DcFZOTEJ1Y254QlhwQXNLZlpNaFpVTDFPTDRSYzBxZGNpMmcySXfSAcYBQVVfeXFMTWNpdFlyNnhWaXBpamtRX3A0WHBPaDJnb1J3UmNwTzJyUkc0NUp4bmEwNjJudUVnQjRNMjEwSkU5U1hqS1JyRTVZaU0xZVkxZWhNY0ViV1pseFROZFJNNXg3cTItUmNWdkZhRVNYUlQxeHhIcjk1V2JJeTlPT3FWSDdIUzFJOUxyRjRFRXRwaGZNeWU1RnBjZEtxTUxmbjgtQ3BWTkxCdWNueEJYcEFzS2ZaTWhaVUwxT0w0UmMwcWRjaTJnMkl3?oc=5",
   "published": "2026-12-24T15:40+05:30",
   "fno": [
    {
@@ -575,7 +594,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -631,7 +650,7 @@
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzBqZFFLWVB6T05VWWI0aG5XR0JNaDdRUjJxZHR0d28ycWRmUTZVQXMxaW5RLW81U2dDOWlkc3VPUHpDRWFIZGZQWVdhY1hVaHc1YmU0cl9DM1JjZWpsZUFlT3paQktqYkoyN2pNa3JxUFVWOUNqUWdsekk2MjRaYXdR?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzRxWk8yWEFRTGNyR1VfSWptaW5DMTJIcHE0STdKYVkwLXVJVkpTTXNsbk15R081bWpfandFRUtfYXBpUGdTU2VoRmhYYWxoVUpjN252NHlfdm1SMEVvbGhudFpkYzR6NThCZ2w2VzExRzExRzZock5ZLWlkNVY0ZDI0LUw?oc=5",
   "published": "2026-12-24T15:24+05:30",
   "fno": [],
   "read_body": false,
@@ -669,7 +688,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -679,7 +698,7 @@
   "published": "2026-12-24T15:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -689,7 +708,7 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -699,7 +718,7 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -709,7 +728,7 @@
   "published": "2026-12-24T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 70
+  "rank": 73
  },
  {
   "source": "Business Standard",
@@ -744,7 +763,7 @@
   "published": "2026-12-24T15:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 74
  },
  {
   "source": "Business Standard",
@@ -803,7 +822,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "Economic Times",
@@ -818,7 +837,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -828,7 +847,7 @@
   "published": "2026-12-24T13:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -853,7 +872,7 @@
   "published": "2026-12-24T13:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -894,7 +913,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -917,7 +936,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -927,7 +946,7 @@
   "published": "2026-12-24T12:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -972,7 +991,7 @@
   "published": "2026-12-24T11:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Business Standard",
@@ -1047,7 +1066,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -1057,7 +1076,7 @@
   "published": "2026-12-24T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -1067,7 +1086,7 @@
   "published": "2026-12-24T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -1097,7 +1116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 86
  },
  {
   "source": "CNBC-TV18",
@@ -1107,7 +1126,7 @@
   "published": "2026-12-24T09:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1122,7 +1141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -1145,7 +1164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -1160,7 +1179,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Zee Business",
@@ -1237,7 +1256,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -1252,7 +1271,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 59
  },
  {
   "source": "Zee Business",
@@ -1479,7 +1498,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 88
  },
  {
   "source": "Economic Times",
@@ -1601,7 +1620,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -1632,7 +1651,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 18
  },
  {
   "source": "NDTV Profit",
@@ -1690,6 +1709,6 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 25
  }
 ]
