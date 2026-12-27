@@ -75,6 +75,16 @@
   "rank": 0
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 1D Rate Liquid ETF",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnh0MER3X1Y0bUxtNXI4OUtaMy1JYXpPVWdsSjh3d1hrby1Qd0VDQ2pteVpWVzVzSjc4bGJZU0xJTU5qa3QwVFRuNGxrWWxrZDJRMVJ1RDlWRWhZU1AtYTBsTFd3eHVlVHZGOTFka3pEUjUxVUlrOE1jc3Y1Q1Q4Vlg4dGNGbE8ybVFxcDlHRG9fOGlSci1QOQ?oc=5",
+  "published": "2026-12-26T20:31+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
@@ -121,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 85
  },
  {
   "source": "CNBC-TV18",
@@ -151,7 +161,7 @@
   "published": "2026-12-26T15:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 88
  },
  {
   "source": "Business Standard",
@@ -166,7 +176,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 83
  },
  {
   "source": "Economic Times",
@@ -224,7 +234,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -234,7 +244,7 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -259,7 +269,7 @@
   "published": "2026-12-26T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 45
  },
  {
   "source": "NDTV Profit",
@@ -269,7 +279,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -299,7 +309,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -324,7 +334,22 @@
   "published": "2026-12-26T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 16
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Karur Vysya Bank's DLite mobile app restored after brief suspension; Here's why app was paused",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQenZxTzQ1M0N1RVg3N2loUWpCTlZXSnRQYW5QQUp6NVpCSHJiZldzR20tUHpHb0pYdXZXMnNVMTBmbGppYnBfX3NfN2xidjlPZXJLM3JrbzNYaVZxZzNtWGp1NFFqYXd1eXFGRXhLQ3BrWW9HU2pCNkcxZ2pCbjRiSXhDVDBuNVlwQm5GMUFBd0pOajI2LXlra2RnTHA1UWlVaEp0R3RZSUpuQXFyWk03bkRlQktWc1lPbWRobUdQV25BMVFVWW9yRDZvbTRRVWFaUlhRVHNsdmNHZE41Xy1mV0ZBdm90OVVMR2pYYUJURkZtTC1ScDZubnVR0gH_AUFVX3lxTE5HX0NaQjBjZkdoUEVvM21HbkZkbTdvWGhJWllpMzNybXZZbjg5MkdhUGMtSTlOUVRlY3dVWkktWUV5eElHdndHR195bDJ2NEZUREE5dnc4bk1rXzBKZHNXOVAxR0VtTElqR2tBVjlDbmpYYXAweHp0ZkllSnR5UnVpS2lyT2NLWWI2aWJqbEowS0xFUmRULUVYNHBiOXFTR0VRVi1LTTBEV3Z1Y0U1Ujg0UWRXbnJoZGtjMTRKTzk3VGVfazdNVWZRV1dWakdwM19iSU5mU2hvZ2MxcnBxeUZFUjBWTlJwRDNwTXNJTGJQTjRzNGw3NXJzREU1bm1CSQ?oc=5",
+  "published": "2026-12-26T10:30+05:30",
+  "fno": [
+   {
+    "symbol": "KARURVYSYA",
+    "name": "Karur Vysya Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Economic Times",
@@ -358,7 +383,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -423,7 +448,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -538,7 +563,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -563,7 +588,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -573,7 +598,7 @@
   "published": "2026-12-26T00:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 24
  },
  {
   "source": "NDTV Profit",

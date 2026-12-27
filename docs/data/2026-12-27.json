@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -34,6 +34,21 @@
   "rank": 0
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Bharat Electronics Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0gxRHozUmpYUXUyX2dNU0VKRXNYd3llUHB0UzQxWWxrc3NBVWZKODM2WTZzRmZyMm8zYlJyMHRneVJjbWdiQnFGVlFYejFYYkVsOExpZVBNdUFZejRfNHpEM1M0NmtORjYxbFZzaEt2ZUpjc1RicDViU3Z3VEE0LUU1VFpOYXRtY2hKLWpubXJJam5f?oc=5",
+  "published": "2026-12-27T12:27+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 45
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Bharat Electronics eyes growth from strong order pipeline, new products",
@@ -46,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -101,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -116,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -141,7 +156,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -181,7 +196,7 @@
   "published": "2026-12-27T07:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -202,6 +217,21 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Rail Vikas Nigam Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWC1jREVJdnV6aFRZSDFwWjVaUFJ6N0hRVy0wc3BzcnFhTWU4RzZwRXdqWXB2UXVMV25STC1XNGlib1duVjVSbHdDTFVMZ0NaWHhHdTg0b0h5VUNmOUUwZXFoSEtITVNFRFdLZFFaOGxqRS1WZkgyZ2EyeFZRcS16M2llNU9fUHFyRE8w?oc=5",
+  "published": "2026-12-27T05:29+05:30",
+  "fno": [
+   {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
