@@ -22,7 +22,17 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 41
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FX2JxTW1aOUt0WnRsSzZjVWhVU1hyX1JQYXhuWWY0bVdMYllsUWZtRGRyNVVmbHdUb3EyR3VNNUZpMjRiSHA1UXZDUGFVUml2OW1ISHlhMEpneHVZWDAwMjQ4MmFwYjdOdVBpVWpzNTJ5S0tXbG5IMnhXLWI?oc=5",
+  "published": "2026-12-28T00:38+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -37,7 +47,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 95
  },
  {
   "source": "NDTV Profit",
@@ -72,6 +82,6 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 30
  }
 ]
