@@ -42,7 +42,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 80
  },
  {
   "source": "Business Standard",
@@ -102,7 +102,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -112,7 +112,7 @@
   "published": "2026-12-25T22:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -137,7 +137,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -227,7 +227,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -337,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "Business Standard",
@@ -387,7 +387,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -418,16 +418,6 @@
   ],
   "read_body": false,
   "rank": 7
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWhZckU5NmZQWl9yZFQ0M1oxQjhsbGtPam0ybWljbkFOb2diZHh5SzkwNnk4S2VyWE9UdVJiWUcwQjh5TldReWtPaEMtak9qTHZjV2pJZEg1SWhoTklCMHFwVU44Mmo4OTItUHdzY01wOVl0aEJsNklJQnNDWVZWNE9IXzVZVW9TYzJGWEw3REQ2ZWJudzUyUkYtREhKMVE?oc=5",
-  "published": "2026-12-25T13:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -477,7 +467,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -517,7 +507,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -537,7 +527,7 @@
   "published": "2026-12-25T11:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "CNBC-TV18",
@@ -602,7 +592,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 29
  },
  {
   "source": "Zee Business",
@@ -662,7 +652,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -672,7 +662,7 @@
   "published": "2026-12-25T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 33
  },
  {
   "source": "NDTV Profit",
@@ -687,7 +677,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -707,7 +697,7 @@
   "published": "2026-12-25T07:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -737,7 +727,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -747,7 +737,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 57
  },
  {
   "source": "Moneycontrol",
@@ -757,7 +747,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -767,7 +757,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -783,6 +773,16 @@
   ],
   "read_body": false,
   "rank": 51
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTGNOdXE2U0I3RTVrdkZZV1U1TnU5Z1ZyX2VCbjZ1eFE0aEFTazdMWWxveUtuYnRDdWsteEVIdC0ySXZGRFVSTDVSMkVEa0dSMjY1QXZUZmRGNUZHZ1IxWnZRUTM2Q3hPYkR3RTZWUWphZEtRRHdsVmdZRW9QbFVHbjl2NGY2RGtEUnY5blJtYjUybnNLZUNTa21henh6dzU0OFE2TkdFOE44ZlNhTWdmYWxpMzhQeVQxSTY5eg?oc=5",
+  "published": "2026-12-25T01:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 13
  },
  {
   "source": "Economic Times",
