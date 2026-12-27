@@ -22,7 +22,7 @@
   "published": "2026-12-26T23:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +57,7 @@
   "published": "2026-12-26T22:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -92,7 +92,7 @@
   "published": "2026-12-26T20:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -102,17 +102,7 @@
   "published": "2026-12-26T20:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 1D Rate Liquid ETF",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnh0MER3X1Y0bUxtNXI4OUtaMy1JYXpPVWdsSjh3d1hrby1Qd0VDQ2pteVpWVzVzSjc4bGJZU0xJTU5qa3QwVFRuNGxrWWxrZDJRMVJ1RDlWRWhZU1AtYTBsTFd3eHVlVHZGOTFka3pEUjUxVUlrOE1jc3Y1Q1Q4Vlg4dGNGbE8ybVFxcDlHRG9fOGlSci1QOQ?oc=5",
-  "published": "2026-12-26T20:31+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 8
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -142,7 +132,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -161,7 +151,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 53
  },
  {
   "source": "CNBC-TV18",
@@ -235,7 +225,7 @@
   "published": "2026-12-26T14:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -299,7 +289,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -329,7 +319,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -403,7 +393,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -443,7 +433,17 @@
   "published": "2026-12-26T08:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 1D Rate Liquid ETF",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeVg4Tmx1NE9pdnBsdlQwUGpiM1E5eEZ6RTRQOFMtSUM4WTZWZjdxNjVjcnNBbEZhVkMtTk5RaXA4Yy1rUGc0S211c0VxeUVCYVpjSVZIOFJ5YklJSjhWNEZ1Z0xTUDVueFdGVnk1RU5kNUFIWm9zSXRXTWpYUWlfRnpQSnROSEVYbGg5aFZPdDZGR3pXN0ZOZA?oc=5",
+  "published": "2026-12-26T08:34+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -623,7 +623,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -643,7 +643,7 @@
   "published": "2026-12-26T00:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 94
  },
  {
   "source": "NDTV Profit",
