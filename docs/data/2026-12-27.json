@@ -37,7 +37,7 @@
   "published": "2026-12-27T23:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -60,21 +60,6 @@
   "rank": 0
  },
  {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Bharat Electronics trails peers, but growth prospects remain intact",
-  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEItVzRtOS00MHBWTWU3UjJ6ZHE1VnZvYVM2SkxmZ09RNkphQlJSakI5bFBLdjRjdkdscXZMdzhGZ2c4MGRESmFuQ0llZ1FZdFJaRm02RkRTYXRnbTFhV2FNbVoxbjBRZ2lVRTdJSEhRX2Zsa05ITkxWbGI0R3p0cWxSNzluaEZDb1g1ZFNGQVU4c2ZQdDRwX0xCdHYzX3VkX2tCOFVEYlJmTWtEZmFmY2dqRHNkWnd1ams2bzRtOWZ4QUU2WHNuVjJoVE9XekVGSUN0WnltRUhTNVlzcG56a0JvM29meUlaZWx5eG5IakhkdnVhaHdMRG9wcnRweDVT0gGGAkFVX3lxTE4wTmR2VXk3NXdtSUszRU1fWjdxSi1HSWxGTFBwTVVnY3hYMTNFdGZ2dkZ2dTliLUxPLWVpcENobTI0WHRtcUtEaXdJSzgxVUZkRElnYnJ3TWJEUUJuRXRiN2dRZGtUaV9vdTZGdk1IclpQU2MzVHRFdGJhZDlCYlBFWTF0WVQ1SHRXUHBTRlVkZHhZclpCVGZqS2c4Z1ltb1UwY2JBOE1yVEZPbEphMmxPSDVhSHljbDZFSEN5MDdENXRMWUZJcXA0TFJaUEc3cXlTS1FVanVBam1PUFVBOTJfRkd5U2E0amEtcEpWZS1UaktqNk4yeFJGZ1FtS3B2QXZRTEJ5MHc?oc=5",
-  "published": "2026-12-27T22:51+05:30",
-  "fno": [
-   {
-    "symbol": "BEL",
-    "name": "Bharat Electronics Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 9
- },
- {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Vedanta Oil and Gas Ltd.",
@@ -87,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Economic Times",
@@ -112,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -127,7 +112,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 81
  },
  {
   "source": "Economic Times",
@@ -142,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -157,7 +142,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -192,7 +177,7 @@
   "published": "2026-12-27T18:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -237,7 +222,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -277,7 +262,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 67
+  "rank": 65
  },
  {
   "source": "Zee Business",
@@ -307,7 +292,7 @@
   "published": "2026-12-27T14:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -317,7 +302,7 @@
   "published": "2026-12-27T14:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Economic Times",
@@ -414,6 +399,21 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Bharat Electronics trails peers, but growth prospects remain intact",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEItVzRtOS00MHBWTWU3UjJ6ZHE1VnZvYVM2SkxmZ09RNkphQlJSakI5bFBLdjRjdkdscXZMdzhGZ2c4MGRESmFuQ0llZ1FZdFJaRm02RkRTYXRnbTFhV2FNbVoxbjBRZ2lVRTdJSEhRX2Zsa05ITkxWbGI0R3p0cWxSNzluaEZDb1g1ZFNGQVU4c2ZQdDRwX0xCdHYzX3VkX2tCOFVEYlJmTWtEZmFmY2dqRHNkWnd1ams2bzRtOWZ4QUU2WHNuVjJoVE9XekVGSUN0WnltRUhTNVlzcG56a0JvM29meUlaZWx5eG5IakhkdnVhaHdMRG9wcnRweDVT0gGGAkFVX3lxTE4wTmR2VXk3NXdtSUszRU1fWjdxSi1HSWxGTFBwTVVnY3hYMTNFdGZ2dkZ2dTliLUxPLWVpcENobTI0WHRtcUtEaXdJSzgxVUZkRElnYnJ3TWJEUUJuRXRiN2dRZGtUaV9vdTZGdk1IclpQU2MzVHRFdGJhZDlCYlBFWTF0WVQ1SHRXUHBTRlVkZHhZclpCVGZqS2c4Z1ltb1UwY2JBOE1yVEZPbEphMmxPSDVhSHljbDZFSEN5MDdENXRMWUZJcXA0TFJaUEc3cXlTS1FVanVBam1PUFVBOTJfRkd5U2E0amEtcEpWZS1UaktqNk4yeFJGZ1FtS3B2QXZRTEJ5MHc?oc=5",
+  "published": "2026-12-27T11:53+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "Bharat Electronics eyes growth from strong order pipeline, new products",
   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEItVzRtOS00MHBWTWU3UjJ6ZHE1VnZvYVM2SkxmZ09RNkphQlJSakI5bFBLdjRjdkdscXZMdzhGZ2c4MGRESmFuQ0llZ1FZdFJaRm02RkRTYXRnbTFhV2FNbVoxbjBRZ2lVRTdJSEhRX2Zsa05ITkxWbGI0R3p0cWxSNzluaEZDb1g1ZFNGQVU4c2ZQdDRwX0xCdHYzX3VkX2tCOFVEYlJmTWtEZmFmY2dqRHNkWnd1ams2bzRtOWZ4QUU2WHNuVjJoVE9XekVGSUN0WnltRUhTNVlzcG56a0JvM29meUlaZWx5eG5IakhkdnVhaHdMRG9wcnRweDVT0gGGAkFVX3lxTE4wTmR2VXk3NXdtSUszRU1fWjdxSi1HSWxGTFBwTVVnY3hYMTNFdGZ2dkZ2dTliLUxPLWVpcENobTI0WHRtcUtEaXdJSzgxVUZkRElnYnJ3TWJEUUJuRXRiN2dRZGtUaV9vdTZGdk1IclpQU2MzVHRFdGJhZDlCYlBFWTF0WVQ1SHRXUHBTRlVkZHhZclpCVGZqS2c4Z1ltb1UwY2JBOE1yVEZPbEphMmxPSDVhSHljbDZFSEN5MDdENXRMWUZJcXA0TFJaUEc3cXlTS1FVanVBam1PUFVBOTJfRkd5U2E0amEtcEpWZS1UaktqNk4yeFJGZ1FtS3B2QXZRTEJ5MHc?oc=5",
   "published": "2026-12-27T11:53+05:30",
@@ -439,7 +439,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -460,16 +460,6 @@
   "fno": [],
   "read_body": false,
   "rank": 1
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazRET01nRDlONWtpUFpCVnRCeEJDRzRfSExYQUlnZmQzTXJFb2JxU3VJRURWSWJWT1ZIZndBWXdyNkM3OVRxaUNBbnlYeXQ0ZWtNZ3Z2ajFlLUtVc0xNdVRuX19uTTlZSDBxdnAwVW01a3dlcDVkS2NtbExuZnRwM19nWElyazVC?oc=5",
-  "published": "2026-12-27T11:07+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -504,7 +494,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 15
  },
  {
   "source": "Business Standard",
@@ -520,6 +510,16 @@
   ],
   "read_body": false,
   "rank": 77
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0xGWV9lWU9BMlFhSE5BaDdRVkFoTW1PbXhtZWZxMnJ3QUE0Tm1YcHdYWG1YTGxYMEdHb3U3Vk5EdFhIcE5PVUNSaG1NM0xDNUNaYzJIbkgwd0xOLWUwSURWVVZqSmlCQXJ6UTlhWm0tajh3ZmpwdEVNYjRYTFR1eldQQQ?oc=5",
+  "published": "2026-12-27T10:40+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -549,7 +549,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -559,7 +559,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -664,6 +664,6 @@
   "published": "2026-12-27T01:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 99
+  "rank": 97
  }
 ]
