@@ -42,7 +42,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -72,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Business Standard",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -102,7 +102,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 80
  },
  {
   "source": "Business Standard",
@@ -137,7 +137,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -337,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 69
  },
  {
   "source": "Business Standard",
@@ -362,7 +362,7 @@
   "published": "2026-12-25T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 80
  },
  {
   "source": "Zee Business",
@@ -420,6 +420,16 @@
   "rank": 7
  },
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWhZckU5NmZQWl9yZFQ0M1oxQjhsbGtPam0ybWljbkFOb2diZHh5SzkwNnk4S2VyWE9UdVJiWUcwQjh5TldReWtPaEMtak9qTHZjV2pJZEg1SWhoTklCMHFwVU44Mmo4OTItUHdzY01wOVl0aEJsNklJQnNDWVZWNE9IXzVZVW9TYzJGWEw3REQ2ZWJudzUyUkYtREhKMVE?oc=5",
+  "published": "2026-12-25T13:46+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "AI and IT Jobs: Govt has no data on AI-linked layoffs; What Nifty IT firms' headcount reveals",
@@ -467,7 +477,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Moneycontrol",
@@ -507,7 +517,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 99
  },
  {
   "source": "Economic Times",
@@ -527,7 +537,7 @@
   "published": "2026-12-25T11:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -592,7 +602,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 26
  },
  {
   "source": "Zee Business",
@@ -652,7 +662,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -662,7 +672,7 @@
   "published": "2026-12-25T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -677,7 +687,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -687,7 +697,7 @@
   "published": "2026-12-25T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -727,7 +737,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -737,7 +747,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -747,7 +757,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -757,7 +767,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "Economic Times",
@@ -775,16 +785,6 @@
   "rank": 51
  },
  {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTGNOdXE2U0I3RTVrdkZZV1U1TnU5Z1ZyX2VCbjZ1eFE0aEFTazdMWWxveUtuYnRDdWsteEVIdC0ySXZGRFVSTDVSMkVEa0dSMjY1QXZUZmRGNUZHZ1IxWnZRUTM2Q3hPYkR3RTZWUWphZEtRRHdsVmdZRW9QbFVHbjl2NGY2RGtEUnY5blJtYjUybnNLZUNTa21henh6dzU0OFE2TkdFOE44ZlNhTWdmYWxpMzhQeVQxSTY5eg?oc=5",
-  "published": "2026-12-25T01:58+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 12
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Stock picks for December 24: Exide Industries, Tata Consumer Products and Fortis Healthcare",
@@ -797,7 +797,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Business Standard",
