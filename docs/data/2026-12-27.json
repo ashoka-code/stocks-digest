@@ -1,5 +1,30 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report",
+  "url": "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
+  "published": "2026-12-27T17:26+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQT0ltM3h2b0xBRWxZdHFtM1d2amt3WHQ5LXRVYlFxamFTdmhVNDFia1B4T0pVak15NFUyVWlmVnhwNG1qbWFBSU9BSmMwTnhnQnUtTGhMb2xVRU9kZVFzVHM4M3M3MGppZnhxSWhfTGpPUEdjUHNfVWdOYmtuZw?oc=5",
+  "published": "2026-12-27T16:04+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 63
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "nifty-outlook-2027",
@@ -42,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 20
  },
  {
   "source": "CNBC-TV18",
@@ -91,7 +116,22 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 14
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bank of Maharashtra Cyberfraud: Couple Arrested In Pune; Cash, Bank Cards Seized In Raids",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2t5cldobVFISTIzNkY2RDB2TVlWTlZ2cE9falFVR1VYSkFpNFljdkZtbWZBNE9rNDMxM0JlSkFER3VMaHVCOUM0MXlWTFNFck5GN2llN0hCQ3hRRWpXTHlGWm9PVVpjanIzUFBxVWhKS1lUNHNJSWFQR3h4bzJsZHRoempWMmxnX05ZcThTcEZqLWtIVUVDVWhUbVQ4Nk9fRVFSMFl3a2o5UnVuVmdNcGhEbjVoVTQ2a3lIZ3FPVFJtV3NKSEww?oc=5",
+  "published": "2026-12-27T11:27+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -146,7 +186,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -161,7 +201,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -196,7 +236,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -236,7 +276,7 @@
   "published": "2026-12-27T07:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -311,6 +351,6 @@
   "published": "2026-12-27T01:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  }
 ]
