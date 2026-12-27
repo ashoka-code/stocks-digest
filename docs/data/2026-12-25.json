@@ -42,7 +42,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -72,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 80
  },
  {
   "source": "Business Standard",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 81
  },
  {
   "source": "Business Standard",
@@ -102,7 +102,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -137,7 +137,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -213,6 +213,21 @@
   ],
   "read_body": false,
   "rank": 66
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Mankind Pharma Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWDF1aVA5VnZnU2w5Y3pvbGRkd2xIUDlxZ2xnTlpiY0pGZzU4Mk9kT2VpcnBmcGVIYWNJVmNYWGRidGllUTgxRl8wZTFoUmRPVy1yYVZOR3E3UlN6VTJ6Z0pkSFZWUDJjRldXeVd4UjExZDRjc21ERW9kYTNLbkcxMi1XTGl4VHg3azJQSGlNT0dqMGFqdDg2X1RONlQzWEpoSzBLY1FtT0hFNng2YzBPOTVsTVltMDJaY3ZYQ1N1dHBKZVnSAcsBQVVfeXFMTjJTSlVfc2lybUdLZGI1YnREVUx6Y1dBUW5naW1aamJabXdFSUlYOHc5QmdwcXdMRGZaQy00ekFzeWNpbWZKUmtXRzV5TVhCZU1KdTF0Y2k2Z21Sc2YyWTNCWEdsWnJHRXdzYlNGVDQ5Zm1ndHY2YzJPZzUyTGFDcmRVd2Vwb0hzV2dCWHpySTdBM3hzdGxWUjVwS1lpYUJFcHl1Uk9zZnVRTTB3N3pKZEJ6NnpkaXNzeGNwd2EzMW43R08yTWNCT3lsOUk?oc=5",
+  "published": "2026-12-25T19:01+05:30",
+  "fno": [
+   {
+    "symbol": "MANKIND",
+    "name": "Mankind Pharma Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -322,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 71
  },
  {
   "source": "Business Standard",
@@ -347,7 +362,7 @@
   "published": "2026-12-25T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 83
  },
  {
   "source": "Zee Business",
@@ -452,7 +467,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -477,7 +492,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -577,7 +592,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 28
  },
  {
   "source": "Zee Business",
@@ -637,7 +652,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -647,7 +662,7 @@
   "published": "2026-12-25T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "NDTV Profit",
@@ -662,7 +677,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -672,7 +687,7 @@
   "published": "2026-12-25T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -712,7 +727,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -732,7 +747,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Business Standard",
@@ -742,7 +757,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -782,7 +797,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 14
  },
  {
   "source": "Business Standard",
