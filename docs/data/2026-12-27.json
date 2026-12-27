@@ -1,5 +1,20 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Pidilite Industries Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRHFxUWI5eWdaTzRvaHhUM2NXVzdvQkgyNnBvMzRCX0tfV2drZEJ4dGljTFVtSkRwcVA3RnBPV1VUU2tuZnh2Vi1vRTZrOHJxLVo3Y1A4NXoyLWZqUXI0TUUzVnp5VGRkV0dtczBIejlXRDRicGo4cmhkN0U1WlFoNjdBcDNRUEU2Q1pvYg?oc=5",
+  "published": "2026-12-27T21:56+05:30",
+  "fno": [
+   {
+    "symbol": "PIDILITIND",
+    "name": "Pidilite Industries Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Pune Court Remands Mayur and Shruti Bafna to Police Custody in Bank of Maharashtra Cyber Fraud",
@@ -12,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -45,6 +60,16 @@
   "rank": 95
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN3VGUHk3SEtnV1FLQ2xCNXA0NXBUVGl1dzhuNGtXUFJqZW42MlVtQkdfMU10RDQzTlhBXzl4d3ozTUhKMk1sSk82TzhpWmZBVi1HTXViQk9zekV6VmhOcXNScVA1N0FIcjZtMmtiXzNFUWd1VF8xd1ppRFUxZ3pEV3FadU5XRHViZG5JX0F1bVRPTWNwOG00LWZRNGprNUF4NG1KNFRmaXRuNEoxSVl1bjgwRC10OWJxNG9FX09VT0psbGFDSlFscThFYzZiWlgyUTFZdEFzTmFzUlNiQTljdGV3SjZQRnRnVWJvY3B3WjZuV0p0N2tZ?oc=5",
+  "published": "2026-12-27T19:03+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 14
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Nifty may test 24,600 if key support breaks: Experts",
@@ -67,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -97,7 +122,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -112,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 96
  },
  {
   "source": "Business Standard",
@@ -127,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -137,7 +162,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 65
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -172,22 +197,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uSzhKSVlfeGxXN2NHWVNRZG5LaWo4OVprY0loR1k3cGNacVQ2eHJ4bHprNWQtRzdzQ1pEMk40X2xMTWh1MGZ6U3Q0aTF1Z1hLLV9jRmVNajcyckZMN2pYMVJ6VQ?oc=5",
-  "published": "2026-12-27T14:26+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 18
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "SJHCSJV | Splits > Computers - Software > Dividends declared by SJHCSJV - BSE: 532129, NSE: SHBCHS",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9faTZxXzBHRlVlSUhwcko4Q1gxTkQycG12UFFyWk9IYlV2elBRaXAyUktjRmNZR0FOdy1JTmQxaEhCWXN4NnA4VGdDQXA0cUg1dk9PUFlJRy1Bd3poS3JBQWxHVjlza25oLVgzR25zSFI?oc=5",
   "published": "2026-12-27T14:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -212,7 +227,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 37
  },
  {
   "source": "CNBC-TV18",
@@ -254,7 +269,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -294,7 +309,22 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 9
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Bharat Electronics trails peers, but growth prospects remain intact",
+  "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html",
+  "published": "2026-12-27T11:53+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -309,7 +339,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -389,7 +419,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -419,7 +449,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -479,7 +509,7 @@
   "published": "2026-12-27T06:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
