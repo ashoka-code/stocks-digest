@@ -22,7 +22,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 14
  },
  {
   "source": "CNBC-TV18",
@@ -41,7 +41,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -56,7 +56,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -81,7 +81,7 @@
   "published": "2026-12-27T11:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -141,7 +141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -216,7 +216,7 @@
   "published": "2026-12-27T07:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -251,7 +251,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 85
  },
  {
   "source": "Moneycontrol",

@@ -7,7 +7,7 @@
   "published": "2026-12-25T23:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -45,6 +45,21 @@
   "rank": 23
  },
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Bank of Baroda says no fresh data leak, clarifies reports refer to July incident",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHBPVHJRSmhxcEFVQWVncFNDM2U0S2JSMFlvUE5pSDRScUJoaEhNeEJzbUhjd3lreENJUWttcTNKc0pUemx2d1BpMU5RS2ZSY1N1dzhfdHBxOWxtMzVHN1VldW5sd3NQZ2FoeGYxcVhhTFRZVjZ6Yk96SmRZMHU4YThtQzlHTTRYQjBWR2ZzOXR3V0pPNnJwN19IWDBWOVlvcUZUMkxkeW9HaXhkYy12NG1NeTRVY3VuRHFWcFBUeUhQSkJH0gHKAUFVX3lxTE1oOTRGcjdOMGc5UUJCODRucjQ1ODhBV3FMWU11d0MxSUNjR3JDMVNMU0dYalhaTEFOdjFhb1RXTWJHbTBremhvOUsteE0tZFJETXRJVmt6UWV1UnlqalVwWG5fMWl3Q3NHblNpY3p1X004OWVFNnY2MjBfSXhHUHFTWW1sZElkaVl5eWNVbThZcjBCLTJScVUtNGxNc2N1MkRfaTg4ZXQxTjhWdzBQaUtYVzZMTmFUd00yc0EyclVtTk1kTm5mRmhTaGc?oc=5",
+  "published": "2026-12-25T23:16+05:30",
+  "fno": [
+   {
+    "symbol": "BANKBARODA",
+    "name": "Bank Of Baroda"
+   }
+  ],
+  "read_body": false,
+  "rank": 89
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "IndusInd Bank Ltd.",
@@ -60,6 +75,26 @@
   "rank": 12
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Company History > > Company History of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXdqaTQ2WEpXY2ZFR2Q5cDVjU0pRSU9PSHBWaXN6dkxmSE5mRjQ5ekc0eDdiYnQyQ2tyd2tXRlNVX2RSbzRtWmJYZ3ExNDVwS2phYldkMjBaZ2lzZWk1dWFfQzU3WDlwVHl2X1h6cmNIUlF5c3V4Zi1BWGJENGpXbVBrQUw?oc=5",
+  "published": "2026-12-25T23:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 37
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGtzalhwMzY1VGRYXzVFMXBUVFIwemozd0J4VFZhNzVOeXROdjQ2VjNranZmdmJvclBpZ0dZbG9tbUpTUXlESk5TTG1vNkdzaHplRzFIYl9XcE52VlFhQXlldGM2MGNPWjZQOERtQ2tGRUNkWXNPNnk3RFdldVVEMzhxNTNzczA?oc=5",
+  "published": "2026-12-25T23:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 36
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Bank Of Baroda Denies Fresh Data Leak After Hacker Claims 5TB Breach",
@@ -72,7 +107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 40
  },
  {
   "source": "Business Standard",
@@ -82,7 +117,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 51
  },
  {
   "source": "Business Standard",
@@ -92,7 +127,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 52
  },
  {
   "source": "Business Standard",
@@ -102,7 +137,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 53
  },
  {
   "source": "Business Standard",
@@ -128,16 +163,6 @@
   ],
   "read_body": false,
   "rank": 5
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zero CASE Nifty",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2E5VjlpeUF3cjJMSlVLQk1zT21PeTU4VGExRUZtMl9BeVJvTW1xVFRmT0VYYU1HTVBfOXRZenF1MzBGdF9XZjFuQWpOTmRsbU5yUTFpZ25QT1V3b2gtcTdaaFJmZHFSTDJlZEt0MWxTb1RiVjJsc0c2alBaTUQ1b0RwaGhQenlRNUt5Y0VQdw?oc=5",
-  "published": "2026-12-25T22:17+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -183,6 +208,16 @@
   ],
   "read_body": false,
   "rank": 92
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XWnJNMGdiQVdWSl9OdWh2aWJMX0pSV01TOUpDaVZQR2w2dXFwamFBSENYUEtkOEJRNWpuMkZDeHlORThSSmNuZ0tJTmRJWDdVZGRFTmxjMVFMRFV6ekxZdm9xZHRqVUxNMjdaX194S2RIWFpvVEVtc2RNWmMtd1E?oc=5",
+  "published": "2026-12-25T20:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -237,7 +272,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -297,7 +332,7 @@
   "published": "2026-12-25T17:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -312,7 +347,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 63
  },
  {
   "source": "Economic Times",
@@ -333,6 +368,16 @@
   "fno": [],
   "read_body": false,
   "rank": 44
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero CASE Nifty",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWdxMmJJM1BSa01fLWFaSzNpcndnOGVsWk1lT1lBQkFYVkpWLUZJaS1DZUxRWE1KaVZDb0Jodnk3ZTVRZ1c4enhrekk5WkxBeHFGRWt4aFpBNHphZ2dXbjluSFg2UGtvNmtnZ3I3RFU5YkZ0UzViMEdHNDhhMFdJUTVhVGRMdG1YZGJYMGF1MGY?oc=5",
+  "published": "2026-12-25T16:45+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 51
  },
  {
   "source": "Economic Times",
@@ -382,7 +427,17 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 35
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1NXWDNTeGFmTGV1YTlPWEd3WjE3Y2hxTVctQUhTTnlZQjh6dEhZUl82dnlhVzY1bEVhN0ZzSUxfUUhHZEs3cnVQY1hTQ2hLY2xoTFcyc3NEMXBFUGR2ZW10QUxvWW80MmFTamRhTHdVcjFmX0NFekc0djN1cFF3cnVBN1c0aE9y?oc=5",
+  "published": "2026-12-25T15:53+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Business Standard",
@@ -432,7 +487,7 @@
   "published": "2026-12-25T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 70
  },
  {
   "source": "Zee Business",
@@ -447,7 +502,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -462,7 +517,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 23
  },
  {
   "source": "Economic Times",
@@ -478,6 +533,21 @@
   ],
   "read_body": false,
   "rank": 11
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Coal India Limited : Latest News Headlines, Videos and Photo Galleries on Coal India Limited",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjhVeklLR3hUNjIxS3RnbVlMdkhGMGFKOGpvYjhUcFE2cklrdkpjYVA3WU9LUXpYN1Nzbm0zX1Y3Y2x3NmlCSFJESE81Wl8yMlJTYXZubVV4VkpsVHZXLWFJZk9najZROG9NakFwNmVsb3RtYzB0NlhIZEdjY3k0bTc4NHNTdnBjQk1JWXlZdm1ab1BlS1dEWGdaS191SHByMWwtdU9laHJaTVRSM1dUemN1SExkR016SGRHTGJrYw?oc=5",
+  "published": "2026-12-25T13:21+05:30",
+  "fno": [
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -527,7 +597,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -552,7 +622,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 62
  },
  {
   "source": "Economic Times",
@@ -567,7 +637,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 61
  },
  {
   "source": "Economic Times",
@@ -592,7 +662,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 80
  },
  {
   "source": "Zee Business",
@@ -602,7 +672,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -642,7 +712,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 54
  },
  {
   "source": "Zee Business",
@@ -667,7 +737,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -683,7 +753,7 @@
   "source": "Business Standard",
   "kind": "news",
   "title": "BOI halts fund transfers after cyber scare; SBI Life flags security event",
-  "url": "https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzJ3Z2JoUGRlamlaSkREa2JNTGl1amFnNVVlamNGVzNvMWZxYzlTN2FTaHY1UHdwNkxXMnJZS19XZTV2WFVhcVVwZDBTN3hrNnJEWGdWSFgxWE5OS0lHRm5waElfNW05eUU1VXA0emNyQWxQdEhlamUtbjU2STVOV3BRRGtNVmRjWDdXdDVfNVhvci1ncFFWMzZjZFF5TC1HNGhiWWZKNEk0QUlja2lkd0dYWEJQbTJjM1VyRVMzdDNqOWVUTWJ2TnhTZmpVQ1VpOEg1UWlfaHBmYUVuWnfSAd4BQVVfeXFMTU8yd2diaFBkZWppWkpERGtiTUxpdWphZzVVZWpjRlczbzFmcWM5UzdhU2h2NVB3cDZMVzJyWUtfV2U1dlhVYXFVcGQwUzd4azZyRFhnVkhYMVhOTktJR0ZucGhJXzVtOXlFNVVwNHpjckFsUHRIZWplLW41Nkk1TldwUURrTVZkY1g3V3Q1XzVYb3ItZ3BRVjM2Y2RReUwtRzRoYllmSjRJNEFJY2tpZHdHWFhCUG0yYzNVckVTM3QzajllVE1idk54U2ZqVUNVaThINVFpX2hwZmFFblp3?oc=5",
   "published": "2026-12-25T09:08+05:30",
   "fno": [
    {
@@ -692,27 +762,7 @@
    }
   ],
   "read_body": false,
-  "rank": 105
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Company History > > Company History of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzBEbFNnV2FmR0ZyNXB4SVZSNDhBMnh6Mm9UUVhHb1g0ZEtVUEFXWjNLYmNkY3pEdVBpZnl4VUZWaUhPXzBta1NaRjFLYTZDZV9jX296ckdOSU9aNzR5bllHNzhWa0dsVlZoN1JJVFgwSXBhVkVnbXF4bFQ4bHFudQ?oc=5",
-  "published": "2026-12-25T09:08+05:30",
-  "fno": [],
-  "read_body": false,
   "rank": 99
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Motilal Oswal Nifty Midcap 100 ETF Key Financial Ratios",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmExTjNoVEROQVlBZUlKMFJFRktmWG1DQ3Y2U0hDcnhiMlhtWWVLdnp4Um41QXVuc2VueC1jNmNrMW9JeHAxYnBZRE16ZG9TWjJ3aEdsQzQyYUxjLVRic2ZXdTFzMG0taUFXdWdsbl84aktLRGY3WTh5WVhRTnI4RUQwN25xc0xESGpFQTJzeGxLbVg0aXc?oc=5",
-  "published": "2026-12-25T08:31+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 59
  },
  {
   "source": "NDTV Profit",
@@ -727,27 +777,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Ujin Pharma | Rights > Trading > Rights declared by Ujin Pharma - BSE: 545081, NSE: UJINPHARMA",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UVNub1dkT2g2WFhNakZmSnJmd3otZW9QWERraTJldWY2LWc2WW81dzlmZHFpclVGSzhpSmFOckZzUTl2ZGdld0xFNm5XV2lEbFdvTXV5a3VIejRkdXB0NU14YzA4UUg3eENtUlc1VEt0LXVTeUE?oc=5",
-  "published": "2026-12-25T07:43+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 79
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Stock market holiday today: NSE, BSE to remain shut for Christmas",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkUxaFloaHJkUV94WFdMTEVfU0QzMG1aNDEtVTBWVElESll4Rk9jbE1kWk9hZmxqaEhrX0RTNUc0cUpNTjlKeHFRbWdRTDlyTy1BdUhKcHlFR1d0LUNOeWVxbkJFUzlxa21Yd2dVS0FLOTU2MTJWeU03QmMxWENaUjFVd01zXy1fWmh2c2FieDVTaHd4YTZLUVN4T2Z0Nll0c2MwYmJmeldWN1BrSXZtRXRRZmsxY2Y3bFRxNklhS0djSUxJaXfSAcsBQVVfeXFMUFczWVJnQVhZZUtkckUwZWlpR2Izd1cxV0pDem1PS3d5VXhKZGh3ejYzckJ2eUFrdUxlRmUydlhuQkRyT0ozNmVwZngtZ1BXdFJPaUdXVDRWS1hOV3ZsVjhLZ055MHdSY2VGbU5TcG1fUF9sODZSS0ZMLUw0RmVsdV9aaEFidkotd0JNcnBvX0hEeldWMGswRGtuQUtMOUg1by0tWl9OUk9rcXlSRFRrV3lyQnBxZ1daWTNpc2V4UHVKLWJmdU1TaEx5NUE?oc=5",
-  "published": "2026-12-25T07:23+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 42
+  "rank": 29
  },
  {
   "source": "Business Standard",
@@ -757,7 +787,7 @@
   "published": "2026-12-25T07:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -767,7 +797,7 @@
   "published": "2026-12-25T06:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -777,7 +807,7 @@
   "published": "2026-12-25T05:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -787,7 +817,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 50
  },
  {
   "source": "Economic Times",
@@ -802,7 +832,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 73
  },
  {
   "source": "Business Standard",
@@ -827,13 +857,13 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Business Standard",
   "kind": "news",
   "title": "Former bureaucrat seeks details of RIL's \u20b916,371 cr settlement with Centre",
-  "url": "https://www.business-standard.com/companies/news/former-bureaucrat-seeks-details-of-ril-s-16-371-cr-settlement-with-centre-126122500014_1.html",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTWQ5R2lhcmI3TExoSjBnbDYtVXloRlNKVDJJd2lTcnlIM0Y0SlVJaXZDRklETWtjYk5WZWVPWnVSTndvM1l6Ql9ZR3ZTc19Ld2Z5ZFdSaldyT1RReTZWaVA0M0ZYQ1hqUG1WdFJGbGYxbEhsMGVVYm85UDhob1RJeWs4eTdkTDhJalhKNjFHdzF6bVQxbTF1S3hYM0RiTzVvc3AwUU9XSzlLV1BKdXpKT1FWS0lMLXdxUGZzT1BXVUVMajRwdUYzdlpKZk9xa2NpV1pDU1RhR0tvQdIB3wFBVV95cUxPS25CM3hqZ1dmUlRlX2s2elR6bWlXQVF4NktTWFVUa3BiY2hfYmk3RnZGMDZNRjRCbFhDOVdteWU0cjZ2ckEyVnlRV25FVnlCaUJMS1pvS2pKcWNxWVpiOEFLWnBYRXpvMU10dXowSHh6VzM4UkNHNE1STTB6SHZqVVFXVXZkWVpuUnBIQ1N3YVlDa2FGY0ZaUDNRZmNadzVWU0ZMVDNyZ3NVVDQzZ0V4WmVoc0tkMWU1bzk4a3JLLUcydV9RenZtdl94MWhVXzBlZi1qYS13UVFrLXZ5ZU13?oc=5",
   "published": "2026-12-25T00:22+05:30",
   "fno": [
    {
@@ -842,21 +872,6 @@
    }
   ],
   "read_body": false,
-  "rank": 122
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Coal India Limited : Latest News Headlines, Videos and Photo Galleries on Coal India Limited",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlpkejBjcmNtNW96RDFVeUMzOGVYbDlYUlJiTXFGa3g1YXBoTWprSi1OakRYTjhibU14dnBFTFFPNHBwQ2dNdGFudDhMQm1LRUpFTmdYekwzQTNSYk9XN3VDVGI0Zklpb0Vna3p0d2Q1azFzdWRyTTVYcUYwYjVjWFBnTThWR0RLVnRlZ0xoS1l5bXNBbkNRM3JZaXN4WURTdHU0dkRPdXp0OU1qaG9tWklkSUFrMzgyYm9mYTF6UQ?oc=5",
-  "published": "2026-12-25T00:08+05:30",
-  "fno": [
-   {
-    "symbol": "COALINDIA",
-    "name": "Coal India Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 0
+  "rank": 98
  }
 ]
