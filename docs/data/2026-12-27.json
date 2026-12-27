@@ -1,5 +1,60 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb1UxcmpKX0w5VUhsdTRUenQ1ZXNvXzh5anRNZEc1NVYxbHd5LWlSUF9NbDFweWtKWUJQVTAteTFGZktEU2M4N2hLbGFQMjhtRURNWG5XQWhxWVlxQVFvbVdMV3BOOS0ySEw1VUJYTzA0WmpSWl84Y2J2YUJzamFJRWd5T3ZWVU5xdERXTkJnNzZxX3I1SXVMbW84VzhGdUFzSHRubTFDaFV0c1hjUGVqMXYwLXBSQ3JYa3JrYmU0V0gwWmZUTG9kZkpicjV3MDladmhqMWJ1cUVSTmgwQ3N6dzZHS2wwbVZo0gHuAUFVX3lxTE9CSTV6ZzJZMEFBaVpmLXROelhCcDJqYVBsVEptQmZ0MzFoTjMyei1QTGFCRk9YT1hhT1NUNWRZMkhkVFlQNUV4Rmg5Wks1VU1PaDlPdllta0M1LTNBSEVBakd3MXZ1eUNUYkR4bExuOENUN0U2T19PNlE4ZlNtcUhVTTBSckdQaDRDMjRyZnpWNE9NMWQ1ajJIc0pGbmFqNW56ZDNXdFVkM2xpVEVwX0ttd1d1dGdRUUhYNXdWdmpIZWc2SEVTYUxwRGJ3cWQ3ZUZOZGlwQnpCR09FbVFZVTZnSndlb1pJU19ta1RGeWc?oc=5",
+  "published": "2026-12-27T11:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Nifty Outlook 2027: Market rally to broaden? Expert sees opportunities in midcap, smallcap stocks",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaV8tM2lVY1VsR21rRXBPLXpxdGRTMm53X2VzR0s5cWtYUTBDcy03WUlMWXB4Y0JaTmQxVWpIbkVWUldjS0dCaEZ5WTR4NkYycDl3YlRFanNoTk9reURYUnZoSDJPZ2pQNzVBeVIwbnVWNE9LNWlHd05JcVp1M1BGemNyOXdURXV0aTlxTEJNaFZZR3RaSk93VFVQWG1RWUVYNmNMT0llR0Y2RldlQ2ZvdElIT1VyODdLRkF0QjNZN3N0QVhoRDlYLXFYQ1d2ZFNuX0FQQUdkU24?oc=5",
+  "published": "2026-12-27T11:09+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: Avenue Supermarts, HCL Technologies, Infosys, Reliance Industries, Shree Cement, Tata Motors, Yes Bank",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa2FSc1BuejJXdVlDalIwRXlqYmYxVXFwNnBYdW5fNVZJNDVISFI3aXJjYmg3VHBPaTVpTy1FLS1IYTNUMjZxNkJmUUJHMWFPajliMlFDVkJvRDd2ODNZbzFMUGN0WGh1T3pDaXFJdFRsdEpDOXBfYkZ5TERZQmc0ZkNKSUJjZ2R5Zms0ck5pOUNjN0RLalMzcUVrX3c4OU1PbWZ2V1NJSzJFWHRnNUpCTkZxOUd3TWdaUDQ0NEwxTktGcnhma0JQWm9aTTFQWkVPN1dVX0dMdDFzWmZGNDFoNldlOEl6OGRObXZXdnRn?oc=5",
+  "published": "2026-12-27T10:46+05:30",
+  "fno": [
+   {
+    "symbol": "DMART",
+    "name": "Avenue Supermarts Limited"
+   },
+   {
+    "symbol": "SHREECEM",
+    "name": "Shree Cement Limited"
+   },
+   {
+    "symbol": "HCLTECH",
+    "name": "Hcl Technologies Ltd"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   },
+   {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd"
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 4
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: NFAP",
@@ -12,7 +67,17 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 9
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 6",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxUcG5OYUM0eVRSQ25BVmFESjlUR1hSa0pGOUF0LU9GcXB4NTA0dnVhSnBQbDN4UEtqSXQ1eG9zYXhJU2tJeVUzdk5rbG1wRHVXWEI0OXBhZ01UQVhsLWN0YUxxS2N0TkJvSUxRSzhfS1Y2QXFGR0pHb2JmWEx1dXlNSU9yZ0FLcGRVMkxZelFYcVVzQkx3?oc=5",
+  "published": "2026-12-27T09:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -35,6 +100,16 @@
   "rank": 0
  },
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Nifty Outlook for December 28: Exaggerated price moves likely as volumes dwindle further",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWXpmTXlEVXozNFB1ZTAwN202MGF2YnEyS1VMbUl4TWI3ejI0QzVhNzFxM0s3MW1SUHFiOWtjLXd0TXNFeUYtcXlGTzdkY3ZfdHY2U3d6bXpNbDJ6TFVtc09Za0RqSDNZNEZpRnlrMi1qOWRwZ3dsVUs3QjBsUU1GSE1wWWF6Q1lnbkpzRnk0QjlMY3c3S2tpTlVWS0g1SnpnVzdxSVVIb19ma1N4dC12SlFoSnlBTTJDSjBiR2tCZWFEUXZDRllocVZPYlU0eDlva3R0SDh4TTVQRW1n0gHiAUFVX3lxTE1ZdDFlVXp6ak5Gdkt1dEY0X2FleEhLak5CVC04N19XX2pTQlJxVkdZZnZwVzBjOE9jTV9zWXBpdzdiNGRpRXgxWEJTN2owSEFKa3AyaVVZaEQwcFFYRF9DVHVROVFiS3l2RHVjcTdGbXF3c1R0OUVOaFI3UFhBQndCRlV1UWk4SVl4WWc2ZndBd2VHalU4a1Y2OEVmSm1IT2hXWmlDOGZJSEJrZ2s2dV9lb0txQVp4ZENjUnhiRklWclJzNHJnQ0VjNkkwMFo0YkNSOTZ4MllpUkQ0bXMwaUhWMnc?oc=5",
+  "published": "2026-12-27T07:50+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
@@ -42,7 +117,7 @@
   "published": "2026-12-27T07:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -53,6 +128,16 @@
   "fno": [],
   "read_body": false,
   "rank": 1
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex+nifty+today | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15YXB1Q0h0Rk5SN1lvcFJYZEF2LUJfUVJCMERvZE9aYlFWQ2VEME03ZHN0Z0pBWWJaTThJYUdEZW5YTXNySVV4dGptM1R5c2dmLThHV3JHTGRiaHczTFNRd2tjVjV0UVlUMTZRX0kySlA2UQ?oc=5",
+  "published": "2026-12-27T06:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Moneycontrol",

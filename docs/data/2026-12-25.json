@@ -72,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 32
  },
  {
   "source": "Business Standard",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 65
+  "rank": 64
  },
  {
   "source": "Business Standard",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 65
  },
  {
   "source": "Business Standard",
@@ -102,7 +102,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 67
+  "rank": 66
  },
  {
   "source": "Business Standard",
@@ -227,7 +227,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -278,6 +278,21 @@
   "fno": [],
   "read_body": false,
   "rank": 2
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Rs 15,000 Crore AMCA Project: Bharat Forge-led consortium wins bid for 5th-gen fighter jet - Details",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMmVYVHJLMjRSYnhmakI0dzZ3a2NuWUhURXRHX0ZjclJRMW10VmRhQklLWVpZMHQ4RTJtSmtZWUdGSERENDdMTzZ0RG00cnBSNE5vZVNPQ042SjlVZGJMa3Q5bXpHYkljc21Oa2pvZ0toT3NuVlZfV2JTNTZlYk8tcG5QSk11b2hhNnBFUHRBcmtiZHFtTmt1ZkdtWTI3bmNSWkdVNjh6MW1ibGFNcFNpQ3hwSlVtSXV2dzVBOVMtYXEwMnVnQm5nWjRWWEpNOU96Z0pzVGIyUmc?oc=5",
+  "published": "2026-12-25T17:23+05:30",
+  "fno": [
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -337,7 +352,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -367,7 +382,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -402,7 +417,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 69
  },
  {
   "source": "Zee Business",
@@ -417,7 +432,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -482,7 +497,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -507,7 +522,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 69
  },
  {
   "source": "Economic Times",
@@ -522,7 +537,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -547,7 +562,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -557,7 +572,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -597,7 +612,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 37
  },
  {
   "source": "Zee Business",
@@ -607,7 +622,7 @@
   "published": "2026-12-25T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -632,7 +647,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 57
  },
  {
   "source": "Business Standard",
@@ -667,7 +682,7 @@
   "published": "2026-12-25T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "NDTV Profit",
@@ -692,7 +707,7 @@
   "published": "2026-12-25T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -702,7 +717,7 @@
   "published": "2026-12-25T07:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -712,7 +727,7 @@
   "published": "2026-12-25T06:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -722,7 +737,7 @@
   "published": "2026-12-25T05:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -732,7 +747,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -742,7 +757,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 61
  },
  {
   "source": "Moneycontrol",
@@ -752,7 +767,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -762,7 +777,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 81
  },
  {
   "source": "Business Standard",
@@ -772,7 +787,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 63
  },
  {
   "source": "Economic Times",
@@ -787,7 +802,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 94
  },
  {
   "source": "Business Standard",
@@ -797,7 +812,7 @@
   "published": "2026-12-25T01:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -812,7 +827,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 13
  },
  {
   "source": "Business Standard",
