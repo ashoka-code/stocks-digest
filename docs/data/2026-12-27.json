@@ -1,5 +1,20 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: NFAP",
+  "url": "https://www.business-standard.com/world-news/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-nfap-126122700112_1.html",
+  "published": "2026-12-27T10:43+05:30",
+  "fno": [
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Nifty may see more profit booking, Rahul Ghose picks two stocks for 2026\u2019s final trading week",
@@ -27,7 +42,17 @@
   "published": "2026-12-27T07:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+50+earnings+estimates | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qV2RuUGZSRHdhMDZWMFdPTlJtaVFoa2N5bEk3MjlIMzRHRWNrYnBzUGd2V2hBYngxWlJac3dOeXA2TWI2WDBjb0tLMlRwd3JkRHdtYzV4alo2cnlONXhNVGpoZm5SSmFqSVVDTkVaNG1STDdPNkM0WTVNd3k?oc=5",
+  "published": "2026-12-27T07:24+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Moneycontrol",

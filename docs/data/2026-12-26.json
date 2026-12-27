@@ -62,7 +62,7 @@
   "published": "2026-12-26T21:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -87,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",
@@ -102,7 +102,26 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 51
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "TCS, Infosys see up to 95% drop in H-1B registrations after US visa fee hike; here's what report says",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWkFkT1ZZbUpEWEduaV9zT1JTbWdwMG9SSnN3aGE2OWRMTkdoRXBBeXY3c29tNWk2R1JraDN3RHBVYUZsaDZFaGxRdlphc1pWT1RRTnZMV2lyb3M0UWhyU2J5U0NJTjZKT252LWJFQ1NidzdJOG1ydnIzNGZOdmd1V0o5cXFtYlVadE5iQTdmYWZfUzJXOThJbk40eHhMVXNhXzBmcnNJRE9pLVRJTVcwM2tlbVpTOWVSNmRTRnNILVhCMHptbE4yQnRIWVRUU1JVcnVNV1dXRy1Edw?oc=5",
+  "published": "2026-12-26T17:19+05:30",
+  "fno": [
+   {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Serv Lt"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 96
  },
  {
   "source": "CNBC-TV18",
@@ -132,7 +151,7 @@
   "published": "2026-12-26T15:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 92
  },
  {
   "source": "Business Standard",
@@ -147,7 +166,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 55
  },
  {
   "source": "Economic Times",
@@ -157,7 +176,7 @@
   "published": "2026-12-26T14:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -176,7 +195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -205,7 +224,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -215,7 +234,7 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 55
  },
  {
   "source": "Economic Times",
@@ -240,7 +259,7 @@
   "published": "2026-12-26T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 42
  },
  {
   "source": "NDTV Profit",
@@ -280,7 +299,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -305,7 +324,7 @@
   "published": "2026-12-26T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -324,7 +343,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -339,7 +358,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -369,7 +388,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -389,7 +408,7 @@
   "published": "2026-12-26T08:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -404,7 +423,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -519,7 +538,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -544,7 +563,7 @@
   "published": "2026-12-26T00:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -554,7 +573,7 @@
   "published": "2026-12-26T00:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "NDTV Profit",
