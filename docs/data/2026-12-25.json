@@ -42,7 +42,7 @@
   "published": "2026-12-25T23:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -72,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 70
  },
  {
   "source": "Business Standard",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 71
  },
  {
   "source": "Business Standard",
@@ -102,7 +102,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 72
  },
  {
   "source": "Business Standard",
@@ -137,7 +137,7 @@
   "published": "2026-12-25T22:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -227,7 +227,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -310,16 +310,6 @@
   "rank": 1
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHlXTm1zNUdmR0JLLWY2WF8wcU1KOTEtQTg3Rjl2WHd0QTU5T2Z6MHNlbDQ3YzBZeG9GNlhpT25ZeVhjX0VkSXJXd1FiLUM1cVdNOV9kaFBfbEpoOUhHSGpWN0FNS2w1RU5WblhhYW4zcDBUVFVCZktKWnVyY3FSNmVnMlMyczI0cVBHMU5nMmtDYk1GMUczd0dacEUxY0R5Rmc?oc=5",
-  "published": "2026-12-25T16:02+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 37
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Higher capacity, utilisation to boost H2FY27 financials of Waaree Energies",
@@ -347,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 62
  },
  {
   "source": "Business Standard",
@@ -363,6 +353,21 @@
   ],
   "read_body": false,
   "rank": 98
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bharat Forge-Led Consortium Wins L1 Bid For India's Indigenous Fifth-Generation Fighter Jet AMCA",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTd5XzFZLWNJZjJuRzdDdnBseVJPM0p1cVdQSEdCQlByWVBUbjNXc1VYTkZ2RkNtWUpCYWJRZFFKWGVUV1NsRGtJV0ZYMFUwdzRBY3M0RjQydWg4b3A1NDJkQ1l0aWpFQWZxSmh1R05NZmZyVFpNVS0zcFhwVzY4Z1ZGV3JIVUZGc0RWTUIyRzNmXzNRUVhVeXJJSVd4NTFubFhEamhmUzhyS2hGaDYzRDdsaUY5dnFwdmZzbXIzU250SDROVzlyeGFkUUF3dFpHSEtKRkRiMNIB3wFBVV95cUxONkVQa182NGc2TVFqNGtCOWpDcTdJaWRqNnA2c1hoTFdXeEQ0SzF2OVh4YmNOcndURkdSLWRYRFRkcWE0bUZ3UVFEakVyeG8zS2tTM2laaWFrUUpvcXhqb2NpcGxFMktMcWIxb3B3VjNjM1BJNmp3MnpxRGZOYm5RTE5OZkY3bmtQMllfTzc0bXhBMl92ZFZQOWtacHV2YUt0RU5JN0xVOThodTJlRXhOQ1VsYUN0WEhHaUJrcVZPQTh3a1kyQjF5TEFVNngwVk9vZzVtaWFhVF9rMnhuRXhr?oc=5",
+  "published": "2026-12-25T15:40+05:30",
+  "fno": [
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -382,7 +387,7 @@
   "published": "2026-12-25T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -397,7 +402,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 88
  },
  {
   "source": "Zee Business",
@@ -412,7 +417,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -477,7 +482,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -502,7 +507,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -517,7 +522,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 87
  },
  {
   "source": "Economic Times",
@@ -537,7 +542,7 @@
   "published": "2026-12-25T11:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "CNBC-TV18",
@@ -552,7 +557,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -562,7 +567,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 31
  },
  {
   "source": "Zee Business",
@@ -602,7 +607,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 31
  },
  {
   "source": "Zee Business",
@@ -637,7 +642,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 73
  },
  {
   "source": "Business Standard",
@@ -662,7 +667,7 @@
   "published": "2026-12-25T09:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -672,7 +677,7 @@
   "published": "2026-12-25T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -687,7 +692,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -707,7 +712,7 @@
   "published": "2026-12-25T07:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -732,12 +737,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdUZsMUwtc0hHdTRUanJSbzRCN0NnY0RsM0VjTThGU1JaWlRlTlI5Sy1ZTUVPUGpDTE9IVGNQUHpyZHlQcGd6TE1CNFZkem5LRkxOMVpGN003Ty1kc0FnNUVYQk10d09VeU9qVjVaVVhPSXFWNnhkVUZaTmNEMFd6SURYdWJGOWNkU29xSlo3RUMxTjg0Tm1Jbl9Qak9yZFl3bVFEZm5nVDU3blFmbUhDMk1BN1NTa1FrNjd1QnJfbkd6ay1ibmxXbjBMdDZ3VXZGT0NVU1ZnTE1hQmc1S1c1ZVZLWFZlS21lNldUMldUS1BlVE1BWXc4UUx6N3RPSElQT1Rway1B?oc=5",
+  "published": "2026-12-25T04:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 53
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Zerodha CASE Nifty 100 ETF",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb3h5UGhZeVAwcElEd3hnNnVUb0VyVWMxYUl2YjJoMnZRNEdYLVBVbEU5b01xQ0lYckJkMWJGS2x6OXJ2ekphZi1TdEJoeVhpVnVuYWl3b2RrYVk4UlpVQVpNWmJBeGFHYWJMYjV5eDA2OURYZzIxTVRjbDNIUUtrNFZn?oc=5",
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -747,7 +762,7 @@
   "published": "2026-12-25T04:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 74
  },
  {
   "source": "Business Standard",
@@ -757,7 +772,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 69
  },
  {
   "source": "Economic Times",
@@ -772,7 +787,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 97
  },
  {
   "source": "Business Standard",
