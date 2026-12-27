@@ -1,5 +1,85 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
+  "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+  "published": "2026-12-27T23:37+05:30",
+  "fno": [
+   {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "At five of seven Coal India arms, 80% of output is from private miners",
+  "url": "https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html",
+  "published": "2026-12-27T23:25+05:30",
+  "fno": [
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Dalal Street Week Ahead: FOMC minutes, auto sales, FII mood, F&O expiry among 10 key factors to watch",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLVY4Ql9WMTk4c1VYSjVqZ252bG5qdnFkMXcxeVJDZjU5aFFvSG1qQUJ0QWxuNWl2VEQyMVZUYXNldkFSaWRrRllMR1dhOUt5WW4xclF5RXNRZ29BWjA4Y09MNEE5NElUN3RmTEdISTFHWjlKa1hOU1NHNXFhcWxwUG5rdUZrV0YySTBmQUNXNXpncmNEZ29IMDNhU1dQckt0TEp2ZC1MVjlmdjVBaktfbDNvWU1hb3JYVzZXQjU0b0hCVXJwR0s5YVl5ak9uRnBMUVVFZUtQLU1ZbVFibFJwQUUtU0FEeVZDSlVVRmcwQl8xQWZf0gH6AUFVX3lxTE5WemdaLV9lQ2p5WDItQ0lQXzFZbm5aY01ra29xaE5vV1Q1dEtMbTF6bzl3MURKOHcyZm5FcWNzWmFKUmhaYTNGUndTR3pZak5oTkFyYmsyRHlMS2JfY0hlUGpzcnlUMlpBV3Z4U0pjb0Fxb2pvenZhTUlRMzR4QjZROVNSY1NFYVVMNmQ5QjU1THJYT0IwVHhselFBclJXSHRQMUJvVEJVY0otUnRaN3A1cXJUX3dUUFFJcV90VG4wQVpxRzRSNGJ6UllYclVFbEJHSmhRdkVoWVlyMmxXbGdORFBubkJ1UmZmWHE0TEZTYVQ4MDA0cDJwYnc?oc=5",
+  "published": "2026-12-27T23:14+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Street Signs: Govt tops 2026 IPOs, gold rush fades, Nifty set for 1st loss",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdm04dEh4WkhQYjNJNzRoXzRkcVZ0eGFlRTB2ajlqSGZnd3l3SThyanRFYlh6MmJ5MUNrQUt4VWs4TmFSN3Q2Nl9xbDBCSnF4TERya1RiSkNSMllJa1NzWDBYT3F1c3JDUmdMQzFiZU01VzJuNlZSZWRJWThEUkRFU1lTTEVCNVd0eHB4VHNEaDI3elFrMG5OTS1qTEVFYzVobjROaXYxOUNwSW1VWWk0OHFRc1phYmFvTVRfLTVRRDYyZGxxSThWSEtCUDR2N2ZTSDc1c9IB2gFBVV95cUxQY21HTHkya2xGQzhTQ1RPaUZKdHJaSEdJQ2hXN1hISmhzS1VIZGNXenBkX0R5WmhBN3hjWHE0VHRBZGN4X242SmctSkF1cEEzNTU0Ri1qZURHQkdqRHJ5RHlHcGlCdVhJZXVyN0ZBTjZqVEFtRk81eXJaSTM4cFJWUzU4TlZ1R2hGODdjWkU0ZXRQWkh4WVNxR3l5UlY5WXRrUllreEhKamNQaFNaSGpEN1BPdzZDNGs4YkZackhhUjQ1MXducTY2XzVHc3pDSVM2WTVWV01oMkdxZw?oc=5",
+  "published": "2026-12-27T22:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Bharat Electronics trails peers, but growth prospects remain intact",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSEItVzRtOS00MHBWTWU3UjJ6ZHE1VnZvYVM2SkxmZ09RNkphQlJSakI5bFBLdjRjdkdscXZMdzhGZ2c4MGRESmFuQ0llZ1FZdFJaRm02RkRTYXRnbTFhV2FNbVoxbjBRZ2lVRTdJSEhRX2Zsa05ITkxWbGI0R3p0cWxSNzluaEZDb1g1ZFNGQVU4c2ZQdDRwX0xCdHYzX3VkX2tCOFVEYlJmTWtEZmFmY2dqRHNkWnd1ams2bzRtOWZ4QUU2WHNuVjJoVE9XekVGSUN0WnltRUhTNVlzcG56a0JvM29meUlaZWx5eG5IakhkdnVhaHdMRG9wcnRweDVT0gGGAkFVX3lxTE4wTmR2VXk3NXdtSUszRU1fWjdxSi1HSWxGTFBwTVVnY3hYMTNFdGZ2dkZ2dTliLUxPLWVpcENobTI0WHRtcUtEaXdJSzgxVUZkRElnYnJ3TWJEUUJuRXRiN2dRZGtUaV9vdTZGdk1IclpQU2MzVHRFdGJhZDlCYlBFWTF0WVQ1SHRXUHBTRlVkZHhZclpCVGZqS2c4Z1ltb1UwY2JBOE1yVEZPbEphMmxPSDVhSHljbDZFSEN5MDdENXRMWUZJcXA0TFJaUEc3cXlTS1FVanVBam1PUFVBOTJfRkd5U2E0amEtcEpWZS1UaktqNk4yeFJGZ1FtS3B2QXZRTEJ5MHc?oc=5",
+  "published": "2026-12-27T22:51+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 10
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-27T22:27+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 70
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Pidilite Industries Ltd.",
@@ -12,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -27,7 +107,22 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 87
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "bank of baroda bse nse clarification",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeDJETUJTZFlVbk1Nbm1ZMUUya1ZIaWV4UFI1QTE2UXFHQlQ2WkNPbnp1eUVyMHNvaWItSllvazZrNWVkSC1FdkpsM3A5VUsxOGJKZVJfM3ZxS0lpR0FnUGs5ZWdpUWF5cFQ5T2NiSmNOT0xhS3Y1Rmllc0doTWZZQ0JldjhxNnFCbDJJ?oc=5",
+  "published": "2026-12-27T21:33+05:30",
+  "fno": [
+   {
+    "symbol": "BANKBARODA",
+    "name": "Bank Of Baroda"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -42,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 50
  },
  {
   "source": "CNBC-TV18",
@@ -58,16 +153,6 @@
   ],
   "read_body": false,
   "rank": 95
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN3VGUHk3SEtnV1FLQ2xCNXA0NXBUVGl1dzhuNGtXUFJqZW42MlVtQkdfMU10RDQzTlhBXzl4d3ozTUhKMk1sSk82TzhpWmZBVi1HTXViQk9zekV6VmhOcXNScVA1N0FIcjZtMmtiXzNFUWd1VF8xd1ppRFUxZ3pEV3FadU5XRHViZG5JX0F1bVRPTWNwOG00LWZRNGprNUF4NG1KNFRmaXRuNEoxSVl1bjgwRC10OWJxNG9FX09VT0psbGFDSlFscThFYzZiWlgyUTFZdEFzTmFzUlNiQTljdGV3SjZQRnRnVWJvY3B3WjZuV0p0N2tZ?oc=5",
-  "published": "2026-12-27T19:03+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -92,7 +177,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -122,7 +207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -152,7 +237,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -162,7 +247,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -197,6 +282,16 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uSzhKSVlfeGxXN2NHWVNRZG5LaWo4OVprY0loR1k3cGNacVQ2eHJ4bHprNWQtRzdzQ1pEMk40X2xMTWh1MGZ6U3Q0aTF1Z1hLLV9jRmVNajcyckZMN2pYMVJ6VQ?oc=5",
+  "published": "2026-12-27T14:26+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 20
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "SJHCSJV | Splits > Computers - Software > Dividends declared by SJHCSJV - BSE: 532129, NSE: SHBCHS",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9faTZxXzBHRlVlSUhwcko4Q1gxTkQycG12UFFyWk9IYlV2elBRaXAyUktjRmNZR0FOdy1JTmQxaEhCWXN4NnA4VGdDQXA0cUg1dk9PUFlJRy1Bd3poS3JBQWxHVjlza25oLVgzR25zSFI?oc=5",
   "published": "2026-12-27T14:24+05:30",
@@ -227,7 +322,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 56
  },
  {
   "source": "CNBC-TV18",
@@ -269,7 +364,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -312,21 +407,6 @@
   "rank": 9
  },
  {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Bharat Electronics trails peers, but growth prospects remain intact",
-  "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html",
-  "published": "2026-12-27T11:53+05:30",
-  "fno": [
-   {
-    "symbol": "BEL",
-    "name": "Bharat Electronics Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 47
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Bank of Maharashtra Cyberfraud: Couple Arrested In Pune; Cash, Bank Cards Seized In Raids",
@@ -339,7 +419,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -349,7 +429,7 @@
   "published": "2026-12-27T11:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -419,7 +499,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -449,7 +529,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 90
  },
  {
   "source": "NDTV Profit",
@@ -459,7 +539,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -469,7 +549,7 @@
   "published": "2026-12-27T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -499,7 +579,7 @@
   "published": "2026-12-27T07:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -509,7 +589,7 @@
   "published": "2026-12-27T06:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
