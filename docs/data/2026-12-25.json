@@ -7,7 +7,7 @@
   "published": "2026-12-25T23:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -17,7 +17,7 @@
   "published": "2026-12-25T23:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -27,7 +27,7 @@
   "published": "2026-12-25T23:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +57,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +82,7 @@
   "published": "2026-12-25T23:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -92,7 +92,7 @@
   "published": "2026-12-25T23:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 40
  },
  {
   "source": "NDTV Profit",
@@ -107,7 +107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 44
  },
  {
   "source": "Business Standard",
@@ -117,7 +117,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 45
  },
  {
   "source": "Business Standard",
@@ -127,7 +127,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -137,7 +137,7 @@
   "published": "2026-12-25T22:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 47
  },
  {
   "source": "Business Standard",
@@ -163,6 +163,21 @@
   ],
   "read_body": false,
   "rank": 5
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bank Of Maharashtra Cyber Fraud: Pune Police Question 30 People, Examine 60,000 Accounts",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzhvYTZBdVZXak9XcTZPeWRpb1lnRmNBT0NpNGdMVjNsZDZ1d1YwVktkczBZMUxsamFVNnJCdVlQVjUyWnVUSG9Yd3R3TWNkRi1tN2RhYVhKSDNyTGs0OHB1NkdNdTBTcFAyVzJNUHdwelU5ZUp6SUVlMDdSakxiczY0SWVwUW1fb2REU20xS2Z5UncxWU9vTThOTC1VYTdqVjNBSVR2R0RTcnlYYlpfdksxSHFiRmhPa0NyRDVONkw5TkZUQ2ZR?oc=5",
+  "published": "2026-12-25T21:30+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -217,7 +232,7 @@
   "published": "2026-12-25T20:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -227,7 +242,7 @@
   "published": "2026-12-25T20:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 88
  },
  {
   "source": "Moneycontrol",
@@ -272,7 +287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -332,7 +347,7 @@
   "published": "2026-12-25T17:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -347,7 +362,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -367,7 +382,7 @@
   "published": "2026-12-25T17:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 48
  },
  {
   "source": "Moneycontrol",
@@ -377,7 +392,7 @@
   "published": "2026-12-25T16:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 57
  },
  {
   "source": "Economic Times",
@@ -397,7 +412,7 @@
   "published": "2026-12-25T16:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -427,7 +442,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 32
  },
  {
   "source": "Moneycontrol",
@@ -467,7 +482,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -502,7 +517,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 48
  },
  {
   "source": "Zee Business",
@@ -517,7 +532,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -537,17 +552,12 @@
  {
   "source": "Business Standard",
   "kind": "news",
-  "title": "Coal India Limited : Latest News Headlines, Videos and Photo Galleries on Coal India Limited",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjhVeklLR3hUNjIxS3RnbVlMdkhGMGFKOGpvYjhUcFE2cklrdkpjYVA3WU9LUXpYN1Nzbm0zX1Y3Y2x3NmlCSFJESE81Wl8yMlJTYXZubVV4VkpsVHZXLWFJZk9najZROG9NakFwNmVsb3RtYzB0NlhIZEdjY3k0bTc4NHNTdnBjQk1JWXlZdm1ab1BlS1dEWGdaS191SHByMWwtdU9laHJaTVRSM1dUemN1SExkR016SGRHTGJrYw?oc=5",
-  "published": "2026-12-25T13:21+05:30",
-  "fno": [
-   {
-    "symbol": "COALINDIA",
-    "name": "Coal India Ltd"
-   }
-  ],
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWhZckU5NmZQWl9yZFQ0M1oxQjhsbGtPam0ybWljbkFOb2diZHh5SzkwNnk4S2VyWE9UdVJiWUcwQjh5TldReWtPaEMtak9qTHZjV2pJZEg1SWhoTklCMHFwVU44Mmo4OTItUHdzY01wOVl0aEJsNklJQnNDWVZWNE9IXzVZVW9TYzJGWEw3REQ2ZWJudzUyUkYtREhKMVE?oc=5",
+  "published": "2026-12-25T13:46+05:30",
+  "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -557,7 +567,7 @@
   "published": "2026-12-25T13:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -597,7 +607,7 @@
   "published": "2026-12-25T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -622,7 +632,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 60
  },
  {
   "source": "Economic Times",
@@ -637,7 +647,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -662,7 +672,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -672,7 +682,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -682,7 +692,7 @@
   "published": "2026-12-25T10:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -712,7 +722,7 @@
   "published": "2026-12-25T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -722,7 +732,7 @@
   "published": "2026-12-25T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -737,7 +747,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -762,7 +772,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 76
  },
  {
   "source": "NDTV Profit",
@@ -777,7 +787,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -787,7 +797,7 @@
   "published": "2026-12-25T07:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -807,7 +817,7 @@
   "published": "2026-12-25T05:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -817,7 +827,7 @@
   "published": "2026-12-25T04:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 44
  },
  {
   "source": "Economic Times",
@@ -832,17 +842,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTGNOdXE2U0I3RTVrdkZZV1U1TnU5Z1ZyX2VCbjZ1eFE0aEFTazdMWWxveUtuYnRDdWsteEVIdC0ySXZGRFVSTDVSMkVEa0dSMjY1QXZUZmRGNUZHZ1IxWnZRUTM2Q3hPYkR3RTZWUWphZEtRRHdsVmdZRW9QbFVHbjl2NGY2RGtEUnY5blJtYjUybnNLZUNTa21henh6dzU0OFE2TkdFOE44ZlNhTWdmYWxpMzhQeVQxSTY5eg?oc=5",
-  "published": "2026-12-25T01:58+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 15
+  "rank": 29
  },
  {
   "source": "Economic Times",
@@ -857,7 +857,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -872,6 +872,21 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 87
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Coal India Limited : Latest News Headlines, Videos and Photo Galleries on Coal India Limited",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlpkejBjcmNtNW96RDFVeUMzOGVYbDlYUlJiTXFGa3g1YXBoTWprSi1OakRYTjhibU14dnBFTFFPNHBwQ2dNdGFudDhMQm1LRUpFTmdYekwzQTNSYk9XN3VDVGI0Zklpb0Vna3p0d2Q1azFzdWRyTTVYcUYwYjVjWFBnTThWR0RLVnRlZ0xoS1l5bXNBbkNRM3JZaXN4WURTdHU0dkRPdXp0OU1qaG9tWklkSUFrMzgyYm9mYTF6UQ?oc=5",
+  "published": "2026-12-25T00:08+05:30",
+  "fno": [
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
  }
 ]
