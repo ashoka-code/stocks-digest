@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 70
  },
  {
   "source": "Business Standard",
@@ -87,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "Economic Times",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "Economic Times",
@@ -167,7 +167,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -247,7 +247,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -280,16 +280,6 @@
   "rank": 37
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEJ6OUVGOS0tTHlDSm5kWk1tQ1hpY2Nka2J4bzlhWFg1X25PcGJrQUl3WmJJd0ROZ1c0ZVhWMXB1NnBuSVVMOVMyRnkxRWdkQWEwME9POVVyVExRR2sxc09tWGo4NFRhMDlQWlRISHlIV0g4TjE0Z2ZJZnE3ZHlUVG9JRTRuUGZYMi1oa0NB?oc=5",
-  "published": "2026-12-27T16:32+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 12
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Rs 40,000 Crore In Six Years: How Delhi-NCR Beat Mumbai As Godrej Properties' Biggest Market In Sales",
@@ -312,7 +302,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -322,7 +312,7 @@
   "published": "2026-12-27T15:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -382,7 +372,7 @@
   "published": "2026-12-27T13:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 85
  },
  {
   "source": "Business Standard",
@@ -439,7 +429,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -479,7 +469,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -509,7 +499,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -589,7 +579,7 @@
   "published": "2026-12-27T10:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -629,7 +619,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -640,6 +630,16 @@
   "fno": [],
   "read_body": false,
   "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSHVrV1JRd1hoRFo1dWJuaHlZWGR5ME9Wa2JSdVlsQjdON3psc0U0MWVqNjVUckFDQ2xhazdlOTVaUmdZSWhRdTBmLTdKa0hDWEZ0a1FnVGJ2TWhaWl93b2RRbDl3ZXloMlp3SkJmM0dlZlZIS2ZncXJtVV8zbE5hVHVOczQ0TmNPa1k5UHJlNFFrVHhCanZJR3hyLW0wWC1iY1NRM2xaUkdJcElWd3o1ajFzMHMyM3hkSW5PZGxJRFVoQWV6X0hLMEI3alFwdkMtWVhhc0hUZml3eGlxQUFjRGx1Rm1fYUNVYlN5RUduODk?oc=5",
+  "published": "2026-12-27T07:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "CNBC-TV18",
@@ -734,6 +734,6 @@
   "published": "2026-12-27T01:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 93
  }
 ]
