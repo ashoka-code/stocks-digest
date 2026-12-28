@@ -1,13 +1,197 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "11:11 | Brent eases, a 20% stock crash, Yes Bank, Sheikh Hasina's return and much more",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1h0UXg4QUJjNWE2MGYtb0R5QzRSNDFqWVVYRnRnMU9jTC1weDZSMng3QXU3bjJoaU1YY2FudzctWTZzNk5pOXNQNjlkajN5T2pEVkVWcVBnY2RFNDlsczZobVFOeDMwTEw1YTZJekdBejZUUnRzVnR0NDhfOTc3NFBfV19PdWE3a2ZWTF9yNzBNb0RoWGFxQ0ZBV0l0TFM5Vk5GUmtUVVZ6Z1lyTVpQR0FRS2I5WS1pc2ZWS01wQ01RLUXSAcgBQVVfeXFMT3ZWbWJBc3NLR0NSY0VZMHNaR3ZFTTZudVF5c20teUlGcndFdF90NE4yaGFkZ1dHb2UxcHFFVEVFanFnU0xUeVRoYXZYX0lWWUFrYUN4d0FwaURac0ZmanFjR1F3N1EybkI4VGd5MTJqcHV4Q2Q1NW1oYTg5Qlphc0U5SWpZZzZ5TXhHRW5qSFk4WDh0MlNBdUJLV1Z1ai04TVIySlNUTGoxYVlxOTJiTjVlWlVHVElDRk5VWkk0RjZ6TElsVnRvVEs?oc=5",
+  "published": "2026-12-28T10:49+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 48
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Krishna Buildspace IPO allotment today; check status on BSE, NSE and registrar",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQW1lZ3gySWtsZG9QTkJ3eC1KdHhQMGdKZkpCUlZkZFdzb09aLTdkeEZnUVVoQjdQbHRTT3Y4a1Z5RlliZGhHQXJ2ME1BODdYS0R2Zl80YnZ3ektUQU1qSVluRGVFSTdQYjhHX0N5dUZBVUd1Si1YT1RkNEp2S2p5V0dSeWlQMWlqQ1VOdXlVdFhVQVZUdkZoakJYUHdteVVMbGdwUzR0em01VWFDMzUyaU9VWnM3RUQyUlgxZ2xHdGlyREdObV84NU1tUEJHeEF0TEFr0gHYAUFVX3lxTFBuVV9wRUxjajI5NFVQa0hKNllLZUlSQ1JVbkZtSGtOYzJFQ1pDa1Z0bV9pTjZxcXRoVHFXcm1Jc1lZcGZvUnFZMXhVdU1jdGhJZDFLcEIxZWRsNTFJekN1bFFlNnJoMDZmU1R3eGdGT2dhampxUDh1dzZHc3RZbVo4Y0ZVSU9WekZvR0dzMllLbWlFT18wS0tyMW1JYUswcTJMUkpvb25GYm5QQW55Z093eVBGSFE5c2tQS3RhTlpQcXBtSGNEOEtudjVMWV8tdDg3SkdHUy16cg?oc=5",
+  "published": "2026-12-28T10:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex rises 500 pts from day's low, Nifty reclaims 25,300: Key factors behind sharp market recovery",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUkIxdzZGdEFqU3NfZ0JXX2lDZlEwU04tMnpzZTRaY3ZPYXNOcGZSQ3c5cU1paVpCMm1YMzdZZmdFa1J0MFFpYlRuZ0dCdU00X0kyV0FHRUtLQmUzTGRDeE1OWVVNOGRiZTB3NXN1Qm84OFlZYmNoVVM5U00wR3lLZ3lmbWFKQTIxQkVyUDdXNFpIai1Zb25xSVpyV2tkc0hrOWQ0RGRIQjhYMnpfRlA2azVkdWJQX2UxX2pmaFRDR2pXRF95Qlc5dnNPUzhzc0dEQzBnT19HZTFjTzBoYWpGc2RJZTFnRkc0Y0JQNUl3RkJkUkp3V1E?oc=5",
+  "published": "2026-12-28T10:31+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Gold loan auctions unlikely to rise sharply, says City Union Bank MD Vijay Anandh",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN01BMzdERy1LQ283ZlhWQkp0Q3kySVhlWmE1dk1TT1dzcm9KaE9SWjhhcXEySmlDVnh4a3BiRGFqeGlmbnNaYmtrRHVKUGpEdjRuSnlDaFVhM0xldGVpT2hzVGg4NWxnNWZyaG5sOUhkWVRySFdNaW5UZFN5dXdfTTVySzhmdzBiNnkzaUFwZVQtSFhZY3JETU1ZUlh2MGZSVy0zbnp2eDE4ajZ4ZTJVbzdwdmE5azVYclYtUHp4Vlc5enNlM0x5YkhuYW96YzBHLWtLT2VKSXZiS3hW0gHiAUFVX3lxTE9TYmhEZnhpRTZZUnVPdlQ1WDNQWjRPMy1sWEw3Z2p2UlBPdjZkdWZMVEtUMlFlaW5uU09hQWlPOTk5NWgwUzlNNkQ3bGt4cWRObE5DZ0Q0VDY1NzNUMndEaExIbk5IWVdSVWR6RTBsVGNCQVBGTWlsdnlrUWVRSUwtaTY1aHk2aXM1bTB3MVVBSDZybHY0NXhiWnZGb0pxOTlLNU4ycnNxWjJPRC15U091YnMtTllNU2ZiSGtURkVzbVpvSU40MzJBWGJId1hUN0RreHB2QWNuVDV2Ym9oaURyVlE?oc=5",
+  "published": "2026-12-28T10:23+05:30",
+  "fno": [
+   {
+    "symbol": "CUB",
+    "name": "City Union Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 98
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkl3SERPaFlFRTdleDE3NjBud2F3dWhrel9WQWFYVnNJclpKVE5DdWZqNnBUOWZtbENzanBvcndEbXllZFB6c2VzYU5PVldFOS1vQTdJanFsdkdSaW5FblB6TUhPZXp1NGtxaGFMbFZqTzNSMEZfeE1QVEFpQTVQX3g5dmZOTVRZaHJHbVJUMEx1Y2ZSeExKYThMeTZUQWVDcnFwb3hPRGhEMFpiYWlwTWFTekhzRzhqV18tTWNpUzNwTWc5NjF5SlBVONIB0AFBVV95cUxORmV2OHpOb01yNmRic1dQbGw2TnlQWUxfQUlIQjg2MXVXbVktYWVrZngzSjIxMnVjSWZVMTlYVmdTdTVOZjlOSUN1d2cyZFJLQ3hzZk5NNF9nM2JTekRBOHVTa193dU9SOF85M2x6NnA3S3JsdFdzU0dRbEdNNTl1VEs5X1NFVTNzZVBOWDFCUVFlWGwyX1ctOTdvTjNvcGc4T3NDRVU5eTBSejNuS0dpb090SmZMVUxlVy1lYUtfVmItdG5tdzlKZlJUS2xmWlZw?oc=5",
+  "published": "2026-12-28T10:14+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 13
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Supreet Chemicals IPO allotment today; check status on BSE, NSE and registrar",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWZEU3FGTWpGZ3ZJZGEzYnp1UUdoQUpsTW04dVp4WmxlckpiY09MdE9OYzhtVjN3S0hiWkRmdGM1V0tGNktqY1Q0MDdoVE5fTENEY2RSZnJfbEhQWVdXeXJBZ3dsOHB3ck1Ca05pUnFFZ1NfRi1PQjFOZklsal9LaVpLNi1BdjFlSEl3SF9yOUpiZ3JKdzF6UWpNejVkc2NxUy1TRElRRHZHTGRBbFJCM0lmRTlfX21WMXlxYnN4aDRLTjJlaVkzamd2MHF2Tmtv0gHWAUFVX3lxTE1UUkI4clk1dHFUdDE5ejk0bU5IOC1lMmR0alhvQTVzdEkyWWxxN1FkamdBd2MtZFJwUlZQLU1WVEZiTWVQV1ZUdnpGaUw3Ny1WOWcwX3lRTzhINk1qNWVwYzZONjYzTlJsMi1kUkFlQ2x6UlB0QnZkaXMzV0N3U0Y0Y3lBMGZSdDluaHQtbjI3VDM5VHAtSExQMmh3SEpHVkd2TnpuLTc2SElXRXJRY3h1ekJ3d21PYmNMYTRuSVV3bzVBTVgwNGxNQUZZcE1oMFc5YmhZTFE?oc=5",
+  "published": "2026-12-28T10:10+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 9
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "PSU Bank shares fall up to 10% in a month; Is correction a buying opportunity? Jefferies' view on SBI, PNB & BoB",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQU9COEVWV3gzQzctUEdzbXpvNnlaNzFzVU9XNVJmX24xUVN5amRqSERXQm5PUGZLWUNJektvWjRaRnBUbC1oT29HWnZSWktIdXYyeVBzdmpNZTdzTF9nV2kzcm5FMjRWNFVyRzFPLXBBVmhrR0g0cGd0M2NXcXQ0bC0zcEg1b0NnOVFlWlNmVExDUjVIOXRmSVplbU5YYmgtbWNfMGdXUGhqcjhYUHdja3l1Q21qMEVXWE5ILXpQTkRaQ0VrVGwtb2lrdUlGMUxBYkJ0ejA5bHNsaTlnMFRYN2x6Wl9kc3c?oc=5",
+  "published": "2026-12-28T10:09+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Anjali LabTech IPO Listing: Shares make strong debut on BSE, NSE at nearly 50% premium",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1NNTnNIN0JjNTJnQVk5VG00WmRTMnFvWlNLa0NpeHJaR1FrYmJSZHJYM3hHUWpscVhWLVJJa002X3gwbUdIcVl4U29IVndBZm56RFN5aXpsZTZsamJSSkt4ek1rNXo4SDZyNnNtbkNjOE9XMVlabkp0bnFVbUd4UXl2bDR1aXhQaUQ1THdORlJsR1NoSGc4ZDlfRDVrVUQ1LWRpSWd4U0NDaG1SSnBDNUNTLUd4c3ZLY1dtN3JQU1ZoNDNBUFZQbjV3?oc=5",
+  "published": "2026-12-28T10:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex falls 250 pts, Nifty below 25,200: Key reasons behind market decline",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2h6X1ptODJhcjBHMDN6bVFGWXI3bU1SYWM4NEgzd2NYZXR0emVSMTZLQ3pGblZJNVM5UUMtcXAtdFJ2V0ZaSVM0NUlUR3k5M2VvV0toOV9PaWw5YkRSWktsMWNhbVNja2JWYWlVODJmcUdZOGkwYXA4NVZ2NUwwVGtMZmgtRG9IdERoV2NsTW1UWDhnVjJzR3hRdVBNdFplTUFLRXZpZG0tX3VTR0Nod09uUW1ORGIzX0dpZExTb2V5NTJ6ZlJOcnhuWG1NSGFySU5obtIB2gFBVV95cUxPVjVkQXdDN01LRnFNN1VBQmtydXpiRnpjQjRreFFVMFhpN2pqZTlqRHJ1c2lTWHdlc3NvQ2tteWhIdkdCSjJnaXcwSEh1QlhMUUdKUlcwaS1JSFZmRHg0TUttV0hHSm5uS04tRGhEalA5elc3YWEwYV9UV3Z6Q09wLXpaNGRmSFhtVFpqNkpwUENhVTJJbUYwZjBnSnRaeXpMZTNoTnJPZU1Ya2Ryd2dwNjNNN3QtSWpXcFhrZ29CSjl6ekVmcWtkaEtERmxDcVpkVTRHU1pMT2Vldw?oc=5",
+  "published": "2026-12-28T10:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMXlaLXV6aC1YcmNKdS1lN2dfNktpWEdLd1ZoVUtTckNWdWoxRFlIOW9OZ2tVWUlDYzVyZm0wX3pjbkhhNjFrRFB1c3M5RTVubGlCQ3d6Q2hmd2NPSWpGMU8xZU1yM2Q0SkNoTDIycEcyN003dC1lWHR0VERMMnhFRDYwazNlcGppck9BUkk2eWhMem40aUwzemhOYWQ2NHkyVUwwMDhidHp4dWppbkM1ZjRrXzg5X1NJb0pzVmhGLW5IQkFMZFJycmxscDlTNHZPY0NuN1Jyd0VDRWZtWkVFWVFGNNIB6AFBVV95cUxPS3lNbGhpN19tajFwM0RCLVZzcV9rUkxCNVM0R2F0Vk04SGZZZ1ZwdGt0cTJpdld6OFVZMVVxTzV2S0lmWDhwYkJRWHQwUFhHdnN4bjR3clpTQXkyRXUwTlV5dm9lZWNTeDVFbWw1d24xSHdtdzBPYU5BYU92cGFpTDVIaDNiQ0pidWFzZVN6VFI2aVZ5QUQ0R2tsVkxfbFIycWEwRVdabGkybEpRTTNmY3hyaVRWN0dIOVRKWGJGcnVaVW02RFJnRXlpY3U0SVhibkFPQkdhVW1jSHVWbE90U3p5YUFGWkJB?oc=5",
+  "published": "2026-12-28T10:00+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXZBU2lqOWp3QVVwaEh1S0VMblpLSmI2Wkt4TWcxN3NVOTYzZXVNYU96czR1V1BoZ1ZpLVoxQ0FZX3lWLUZtYVpTUDhfU2JoVzFhQkVkTUxLd0I3LUhWb0FVMjZuelN2ZTY0ZG9ILW9wTUhWV1prdUdpN20yY01sOFpjLU5iMW1ubGlzM2h0akU2UTl2clBUdjNLcGp2OUxadDhwb19oTHBta3Bmc2pYZEc5bUVkWFFPNnl0Z2xBZXJ4OW5YcnVJSjcxLWtSaHZsbkhjMnR3T0RVV1UtRHlNcThpb0ZoOWpieHE5enY3eFJ3dw?oc=5",
+  "published": "2026-12-28T09:49+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
+  "published": "2026-12-28T09:49+05:30",
+  "fno": [
+   {
+    "symbol": "ETERNAL",
+    "name": "Eternal Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Anjali Labtech shares list at 50% premium over IPO price on BSE, NSE",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTVZ4eU1IanFnVUN6dFc4OUFsSWxqN0thTVJTX2xTVUhlM2xBQWQ0enZ4anJPbU9IdlpFbFAwcThTa2s4LThoaFBCNW5xMXF3Q2FwbXBDNG1aSnV6MFpaVUdob3NIcjJxMHZ5bDd3aURWZWJoOWkyNUZyVHZ4b19wa2kwZ1RtaE1qOUFhcWZIYW5aTl9WN1VkRHFTMzdFbGRTeE00ZGEyc3R5d3ktdEdUQjJidzZCYmk1cnB6SjFFWmJNSjZsQlZ0aDZIdWNpVTB3S0VWTS1JZHJpZDJ2MEE5SGZFa3hGdk1KUkFn0gHwAUFVX3lxTE5maDV2Tjk0N2cwTl9WMFdNUzNHN2QxTVF2UkZmYTBraWJpbDdULUVCT0FHb01qLVRRdjllTmI2LXZnbzJobElKYXdRWE90NW1kT29wemxEaW9TUFhxOFU3WmhkLUxaQ3M5RXVIbVNIdzNCY0I3aFZWWEprZmZCekZNelYyVDk5QzQyNlM1YVFINXhobXM5ZzAwUDlHX2NyUDI2TWJQUEVSamFUOGVxMVozTVhvem5ic1dqZ3dUUFNlWGc3TFBHd0x2emZCQVpMWUFUaXpmWi1TZUhoSEp0SlpYRkRJZDE3OUhCRzN3TzRqOA?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTVZ4eU1IanFnVUN6dFc4OUFsSWxqN0thTVJTX2xTVUhlM2xBQWQ0enZ4anJPbU9IdlpFbFAwcThTa2s4LThoaFBCNW5xMXF3Q2FwbXBDNG1aSnV6MFpaVUdob3NIcjJxMHZ5bDd3aURWZWJoOWkyNUZyVHZ4b19wa2kwZ1RtaE1qOUFhcWZIYW5aTl9WN1VkRHFTMzdFbGRTeE00ZGEyc3R5d3ktdEdUQjJidzZCYmk1cnB6SjFFWmJNSjZsQlZ0aDZIdWNpVTB3S0VWTS1JZHJpZDJ2MEE5SGZFa3hGdk1KUkFn?oc=5",
   "published": "2026-12-28T09:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 4
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
+  "published": "2026-12-28T09:41+05:30",
+  "fno": [
+   {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Bandhan Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczhsTlJmY0tJTXo0TjZiRDNSeGY1Zk91RHpKYmE5bzdyME9Tcy1LT3NFdEtlaW9SSk1FbUVLdUVaU010cG1qQ2ZoS1pUaHZ2LWVKYWpZUkp1Y19KQjlQdjh3WFFaWnF4WG9VUlU4cFdOdFFPNy1kU1lSZmZxU3NmdjI4OVpDNjlVYUEzMW5HenJtQQ?oc=5",
+  "published": "2026-12-28T09:37+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 47
  },
  {
   "source": "Zee Business",
@@ -37,7 +221,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -84,7 +268,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -99,7 +283,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 37
  },
  {
   "source": "Zee Business",
@@ -114,7 +298,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 45
  },
  {
   "source": "Zee Business",
@@ -129,7 +313,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -144,7 +328,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 58
  },
  {
   "source": "Zee Business",
@@ -159,7 +343,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -184,7 +368,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -199,7 +383,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -222,7 +406,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -232,7 +416,7 @@
   "published": "2026-12-28T08:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -265,7 +449,7 @@
   "published": "2026-12-28T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -309,6 +493,21 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Stock Market LIVE: Sensex up 500 pts from day's low; Nifty near 25,300; Dr. Reddy's, Max Health gain",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+  "published": "2026-12-28T07:58+05:30",
+  "fno": [
+   {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories"
+   }
+  ],
+  "read_body": false,
+  "rank": 31
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0xHUU1IRnE0em81VDdwc3B0MWlETUtmeFkwVFlGMjFxaUFpTm9QWnJzYWxGRy0tajZ1NEUxOVN1Ni1Kc1Rta2g1TGxUOU9XSXU2UUVuUmFqcHhDc3dkWmZkRG01enVWUHZmTHdKbElEU204M055SWk1b1o0ZUR2WVhFaUhnUk16dnI2cGVwN081QlRBbWZxNDQ2aHY0aS1pS1ptS2RxNzlyQ1JNcmVBNzY2aTBUQktTdDZNQmFMeGhtVkFMd29pejE4eDRyMlJhRFR5MHlVV2bSAd4BQVVfeXFMT09TWC1TT25GTnRmczA1dVVGMUU2cnJvV2hwQXB1YTJCb0dHbTdkMjFIRmc2TTZSNGxaMk5JSk1kREZTckh5VngydS1qQjEybV9BZ1ZSVmRYbW9DZTNfbFBQOHpIeTVTRzl4RDhyMzkzYVpCZzdWeS1vanFFT2RHR3NlYWR3ZExyaTNpNUp5S2FWVWhZYkxGUEljd2hGSXNpNmkxcnM3bm9TTl9kQkF6MG16MWlCaWNnOHlpeEdEVXZOTC1pNWN6TVJibFk2Ul9CRk5GMy1MSkd1aHROTWZR?oc=5",
   "published": "2026-12-28T07:54+05:30",
@@ -334,7 +533,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -349,7 +548,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -359,7 +558,7 @@
   "published": "2026-12-28T07:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -374,7 +573,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -384,7 +583,17 @@
   "published": "2026-12-28T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 49
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Company History > > Company History of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaG1fQXRtaTh4TEthN0V0ZjFaRXJMYTNwUDhyT1dKY3JlbGVLSWoyeTZ6LURWaDJuazVfcEVDd0RUaE5WV3o2cmlwTThmRXVoQXNXUU9wMmdLTmlaTmtydnZva2dmdGZJOXd5NFpWUmkwVzV4RjJxX0JMQ0k?oc=5",
+  "published": "2026-12-28T07:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 29
  },
  {
   "source": "Economic Times",
@@ -416,6 +625,26 @@
   "rank": 2
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex gains over 200 pts, Nifty above 25,300; IT, banks stocks support bulls",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+  "published": "2026-12-28T07:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 10
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex rallies over 500 pts from day's low, trades positive; Nifty above 25,300",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+  "published": "2026-12-28T07:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Stock Picks Today: Bajaj Auto, Eternal, Swiggy, Cyient DLM, Greenply And More On Brokerages' Radar",
@@ -436,7 +665,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -461,7 +690,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -476,7 +705,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -507,21 +736,6 @@
   ],
   "read_body": false,
   "rank": 66
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Bandhan Bank Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczhsTlJmY0tJTXo0TjZiRDNSeGY1Zk91RHpKYmE5bzdyME9Tcy1LT3NFdEtlaW9SSk1FbUVLdUVaU010cG1qQ2ZoS1pUaHZ2LWVKYWpZUkp1Y19KQjlQdjh3WFFaWnF4WG9VUlU4cFdOdFFPNy1kU1lSZmZxU3NmdjI4OVpDNjlVYUEzMW5HenJtQQ?oc=5",
-  "published": "2026-12-28T05:30+05:30",
-  "fno": [
-   {
-    "symbol": "BANDHANBNK",
-    "name": "Bandhan Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -561,7 +775,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 46
  },
  {
   "source": "CNBC-TV18",
@@ -576,7 +790,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -616,7 +830,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -626,7 +840,7 @@
   "published": "2026-12-28T03:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -646,7 +860,7 @@
   "published": "2026-12-28T01:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 37
  },
  {
   "source": "NDTV Profit",
@@ -671,7 +885,7 @@
   "published": "2026-12-28T00:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -721,6 +935,6 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 65
  }
 ]

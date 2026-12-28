@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 43
  },
  {
   "source": "Business Standard",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 49
  },
  {
   "source": "NDTV Profit",
@@ -97,7 +97,7 @@
   "published": "2026-12-27T22:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 88
  },
  {
   "source": "Economic Times",
@@ -152,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -167,7 +167,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -202,7 +202,7 @@
   "published": "2026-12-27T18:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -277,7 +277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 79
  },
  {
   "source": "NDTV Profit",
@@ -292,7 +292,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -302,7 +302,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 79
  },
  {
   "source": "Economic Times",
@@ -312,7 +312,7 @@
   "published": "2026-12-27T15:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -337,12 +337,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uSzhKSVlfeGxXN2NHWVNRZG5LaWo4OVprY0loR1k3cGNacVQ2eHJ4bHprNWQtRzdzQ1pEMk40X2xMTWh1MGZ6U3Q0aTF1Z1hLLV9jRmVNajcyckZMN2pYMVJ6VQ?oc=5",
+  "published": "2026-12-27T14:26+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 23
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "SJHCSJV | Splits > Computers - Software > Dividends declared by SJHCSJV - BSE: 532129, NSE: SHBCHS",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9faTZxXzBHRlVlSUhwcko4Q1gxTkQycG12UFFyWk9IYlV2elBRaXAyUktjRmNZR0FOdy1JTmQxaEhCWXN4NnA4VGdDQXA0cUg1dk9PUFlJRy1Bd3poS3JBQWxHVjlza25oLVgzR25zSFI?oc=5",
   "published": "2026-12-27T14:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -352,7 +362,7 @@
   "published": "2026-12-27T14:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -362,7 +372,7 @@
   "published": "2026-12-27T13:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -372,7 +382,7 @@
   "published": "2026-12-27T13:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 98
  },
  {
   "source": "Business Standard",
@@ -387,7 +397,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -429,7 +439,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -469,7 +479,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 18
  },
  {
   "source": "Business Standard",
@@ -499,7 +509,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -509,7 +519,7 @@
   "published": "2026-12-27T11:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -519,7 +529,7 @@
   "published": "2026-12-27T11:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -529,7 +539,7 @@
   "published": "2026-12-27T11:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -564,7 +574,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 23
  },
  {
   "source": "Business Standard",
@@ -619,7 +629,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -629,17 +639,7 @@
   "published": "2026-12-27T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSExkaDRPTUJBYzZtTXhvZW1CaWRZQnRxZ2tKcDliNU4wMnB5QWg4NXo3ellubUNEUU9KUDBXWmI0NDR3YmdrcVNUdnYyc3RTeWRvdjdYRVNkbFpGY0l2LWdGRlg1TzFDYnJCNmh5QU51eF82TFJMdVZiN1N4dVMtMTVCUHZXakFBRmMxSUNDZFpZNjg4a3E1Rm5mclVXT2FhRTBzeGZkNnh3NVdrTFptMFdHc1FqbWliRTlrdlB4THNrcnk0bmdvcGNoVEI0cDhNX21KTmtDLUNQT0FqRW9aRkNTOG5QeENuTzloeGhnUQ?oc=5",
-  "published": "2026-12-27T07:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 17
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
