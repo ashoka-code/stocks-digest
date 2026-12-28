@@ -1,5 +1,45 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Moneyboxx Finance secures term loan from ICICI Bank, lender base expands to 12 banks",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWpUSVRGa01KMHdralhmdkV5d3BFbVQ0dTV3Qjh4VndxZHZwd1VIbWc5cU41SEw2R1FzYldXcGlVX28xUXhnQlNSNnhFTVJhOS0zWTg3eUxPZTlQeFh5TTQ4aWgtTmhVZkJ3QVhnVTZMSXczZmU4dkVJazhNQlVKM0FyRUotQWItSWFqTkNJRWZJYTJ4Z0Q5c09qTEFYUk9GU25vRHZCZVh6TXp3Q2RGOHFGdUd6OUV6X1RMdmptZXhwdEFwZlBVdHlZb9IBywFBVV95cUxQMWpUSVRGa01KMHdralhmdkV5d3BFbVQ0dTV3Qjh4VndxZHZwd1VIbWc5cU41SEw2R1FzYldXcGlVX28xUXhnQlNSNnhFTVJhOS0zWTg3eUxPZTlQeFh5TTQ4aWgtTmhVZkJ3QVhnVTZMSXczZmU4dkVJazhNQlVKM0FyRUotQWItSWFqTkNJRWZJYTJ4Z0Q5c09qTEFYUk9GU25vRHZCZVh6TXp3Q2RGOHFGdUd6OUV6X1RMdmptZXhwdEFwZlBVdHlZbw?oc=5",
+  "published": "2026-12-28T14:33+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 17
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Stock Market Today: Sensex rises 146 points, Nifty holds 25,300; Anil Singhvi shares strategy ahead of expiry",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRG5aV0NfR25hSUJTeldHaHJFUGcySXRNSGliUEhBMTJ4NV96OUV5dlZTZ296S3hOSkRSdDFmdGU3RUhQVHdtWnBzbDZQc0hpTy1vZVgwRDhjRXRBZ0RYbnUxTEZPVVoxNnZiSVVWcGo2ZjFoZ1djelBWTTVZbkJWdlhDY25wUFBjeGc0OF9MTnIyc0w1UkRQR1RLd054UWV0STBqRmlJWlZWRUtrdlZ6M0ZTTWM0MWJvTmNfeDN6dDZ3WHpHclF2Rk15cVVtZ1dBamZkRHJEdGtPeF9NY09zZEZaajdpaFU?oc=5",
+  "published": "2026-12-28T14:28+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Bank of India shares fall 5% after cyber incident after likely data breach",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnN3RDRKdks0bEFXTFdoMnZUY3hrTzRHTnM0QlMyM05QU2VUUXBhQlkwR01MWjRFeWU1dE54SHE4NUNIZzdNY3RIOTZleFNmdl9uanMzUDhiLTVrLVpaTTVtUWVNM2NibUtzNzFhMkxQaEVEZU9UMzltV25XT296MTdiOXp3Uk9LNWNHZFVSLUJkTVlIcTJiaFNzb1MwN3laRWIzQU5HZEdUMGxmV3NhYk5qZ1ZkZ1BZaGhzLTJ6X3ZQTTZKT1Nja0NUbmg0V2RZQ2ZLT9IB2gFBVV95cUxQcGZrbzIxbDdpSXA3cGRYdW9pOGg2X0MwMDYwVW92enJHWGNzNDdsZS1rc3h2YldXOEJUd1lmNklHT2VoOW9BQ21nQ0ZHdk5qYjB2dVpiRENFNjR4SnZQQy1reFo4UGdwTUREMjlLOV91ZGxOTi1uOGxlVEl6X1ZhRFBlNHA5LXNrbVBYNDF2TV95OEE0UWFWbHJVSG5JYTFoOHFoR3QtUTFTaXc3OG9sRTJPczB1SGpmMG9RZWJRcnBBMDBDWlhXd1pwVUtSeVZJN0xIRE5LeFBOQQ?oc=5",
+  "published": "2026-12-28T14:19+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 12
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Flat Nifty, restless market: The 10 events that rewired Dalal Street in 2026",
@@ -7,7 +47,7 @@
   "published": "2026-12-28T13:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",
@@ -22,7 +62,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 42
  },
  {
   "source": "CNBC-TV18",
@@ -37,7 +77,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +102,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 36
  },
  {
   "source": "CNBC-TV18",
@@ -73,6 +113,31 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NTPC Green Energy Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1fWlItbzBDMVgtZGs5UXBQNUNZNVlJZm1DLVk3a2htLTU5NGFlOTdaSm1Nd2JZYThiTF9jUnc1VFNrb1B5YzZQRlJxVy1CYmhpVTFUMndmc21jaURldllTQTRfS19oZmVlcTRCcmVaMExHUVd3V29jcVlJRjZTb1g0eVZuZHdmVEFOaUVuM2w2TU14c0tJb2Z0RGZIQllk?oc=5",
+  "published": "2026-12-28T13:06+05:30",
+  "fno": [
+   {
+    "symbol": "NTPC",
+    "name": "Ntpc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 94
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2FjS2doV2RWMkc2dkQtcnNsNzBSTlJjSW5GLUNTQ21kaHo0YVp5ejBOOVRPYUZUNF9RRWZET2tScWRTbmpQSkN6bzY1SmJPNkt6ZzZhb0xtaXBiYWhEa1p4TFVoZmhzbkRVR2RPVFVtR19QNnF0b1hFTGdPUFFOUVIxRkplYm5LTjdWZ2pucklHZHlJb3h1dFFoMTE1b2dicUdGbGx6TWlOT0FXb0J1VHp1VldIZks2dEtkc1VRbzMzb3UzdjA4cFZ4Zy1CdFU?oc=5",
+  "published": "2026-12-28T12:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 22
  },
  {
   "source": "CNBC-TV18",
@@ -87,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -105,6 +170,71 @@
   "rank": 98
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "HDFC Bank Merchant App Access Hit By Third-Party Service Glitch; Core Banking Unaffected",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzljQ0R2czN5Sl9TaEp4bkU0OUZQOEIxTEgwdFhUR2NIV1VCQlMwZkpYMkhfcmlBSi1yREJWSV9hb0E5bG15SGJOSW50Z2JFSHBaTGNtN0VYcm1XRkN1YWtmZTdRWjZSMVNybUFZQVJEN0JPYUVQUV9sb2hPcXZPT1BLbWZtV1I5dXpiSXV0Mk9uMmVUVVo2STZWNmlMQXlwdzhSNzlMbkNzblJpQXlaTzhPelZpTFpjMFNyTEo3UUViczV0dmhlQnUyeUTSAdQBQVVfeXFMUE83b2VRN1V3d1F6d1dDWWVrMVJWd2xjRUN6VmJaQ1ltTlJUYmxRdHVaZkItOUsyVFJ4UzFtUjJXb2ozdUZvbUVlY2JoNzEyMUhvTGVDbmR1X243MnhmVGlhc3BHYTFiU0xRSG9odnNOSHVDVXR3bVhLVlRfZElaZ2VQT3pfb0hTMWZWeUFwV05wcXNoSUNrTXhhb0ZSUkFFOGd1b3Q0bjBvanZxOTJzTFlYc1RaMEhPOUYzUjJYalNiMlFZbU5FOHVWUFd1OEVfX21KWFg?oc=5",
+  "published": "2026-12-28T12:51+05:30",
+  "fno": [
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 19
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "market strategy dec 28 year end crude fii nifty bank nifty",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTm1DRHo2dUhEUEVjLXRveEVFY3RJTFppNjJuN1gyeElOUGJxOXFOTE9GX3NfbEtVTTV2R213SjJ0aTNmUHBySzdRQ3pvSDRpZVJ0X1J1a3BYdEtqYXlTOHNxWWZyMnlhOG1jbXVaeTFhdWZtY2U3LTQyWDVfTWNxcHNOMXBlcmt2Rk9iaFBZRFlqSDk0YUJ3OWk0eW9aaEtaUDNOZWpSbS12YnIxcjVBVHFGTTk?oc=5",
+  "published": "2026-12-28T12:45+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 6
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "HCL Technologies Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHNnOXNmOGZyQVh5Q2sxVmtMd1NDU3hQWndVSnJ2Sm51bm5Ic216U2FsOG81QlJaLXAxekZUQ2VWTnd1aW81VGp0WXVPbkRfY3Q4TmY5R0c1cnJEY2REZklnQVpPczNidllOcUgzMHoyZHhSRVFkZGJ2bzgwakRFaUk2T2VFNkdDTERPUFI0c3V2aDFFR2c?oc=5",
+  "published": "2026-12-28T12:44+05:30",
+  "fno": [
+   {
+    "symbol": "HCLTECH",
+    "name": "Hcl Technologies Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 72
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-28T12:43+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 75
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zero Nifty Mid",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVFPWFBvS1NHeTFkUU1JTnNDZGRIdThXaC03eDJjLUZ2YUp3YTh6YklDUDhOYmpnOHNiUHdGT0o4ZnNtUWF5OGRTcjFHeTVwYXY4UGQ0OTk2SUZYLTBCV0N2ZXFZa2swVEdiMjNfY2h5N1k3RkVscGxHdlVMMUNpbXJzZk5EMnBacmV6blZPVGYzMkFUVFlNZg?oc=5",
+  "published": "2026-12-28T12:36+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 82
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish",
@@ -117,17 +247,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMm5vZWN2ZU9Wa0c0NGRQRzFHMUw4VGZvR3pyRXlaTGRGcW1oZUZLeTlMVHY4QzRYS0lGTU40cThYUFZqeGhUYmdCcklZTUxRbVkzY3RhblhlWW4yZXJqRDFIV3VUcFliTWZSZnNJMWNLTWRjMFl1dkFtZTVkYTBPNVlDcmJVbGs3YXZLam8yNHk5cTF0YXRwYWtqQTZGb3FWYTNYLUJSWUJhbldoOVU2ZUhEUno4clBxSmtGUkthcmp2M05tcURObGJYaVFiN2ltMkRkWEN2WDF3SUxyVmdUOVVMVHhxYkJJdGY1cVlHQVdQaURHdmxKUjBQa19oUHBoMFROZFZYUQ?oc=5",
-  "published": "2026-12-28T11:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 21
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -142,7 +262,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -161,7 +281,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -179,14 +299,19 @@
   "rank": 67
  },
  {
-  "source": "Economic Times",
+  "source": "NDTV Profit",
   "kind": "news",
-  "title": "Sensex falls over 250 points in early trade, Nifty slips below 25,200",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXJiQ3E3clFiZVVtLTVqdUNRQmQyTHdVUWxtejdxQ3VKZXFZTndWWkdyNlVtdDhDalFZT0JId0MxZjdHUjNHT2hsQTBFS2VLalFGWmlZdERsVFVhQ0VjUV9UQ2VuSk5yS2lOVkhYRFdROFgyUUhUbWNLZWVwb2JXTUVXZ2phdl90RUc2dG05eTYtUzlLRmVFT2pMVVdnNElKdGVIWUlYS0hsY2tPODNqWC01MmRSeDJNaVhmMUJZLUQzbERjSm530gHMAUFVX3lxTFBrUUVGejRZaE8yWHg5MTRGVjdQRjB0S3NXcjg3RTJtVE5nNTFTUzNFbk1ET0cta3JmbjB4UzlNTHZBMHVOUDBIb2ZUNG5wV3dScV9YTzd1UDUzbXNXOUU3SkFrTHB4SjkwY0EtQnFYTE56TmJDY2N2dDNjSGdOcFhuZDR0d2s5LXZJRGw5WUhOQVZpcENwdFlkbFlTYTBvU1VhdW5IN0dkSURIcjdRXzQ4bmNJZFR6aS1jaVRrM1VFc2lMck1aLTRGUHcyWA?oc=5",
-  "published": "2026-12-28T10:56+05:30",
-  "fno": [],
+  "title": "Suzlon Energy Shares Jump 7% In Trade Today, But Remain 39% Down In 2026.; Here's What Investors Need To Know",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOREQ0OFFqUWpHZUl0SjRDRXgxUnBCb1U4Y0l3bHBRQlZfZ0JIalJMcEw2cVdGV0FLOFFDeXJYOWlUX1RJTTU0Rm1EUWY1b3Y5SGYyRzBteEZmcU1vdF9QNEhwMU1La1p0bDVoUkFoaTVJXzNmSjBGLTVoMUhwUHRIM01FN2tvTXpfc0ZfS0lrVzVaUW93eGtHemt0UVo5OGZzY3FRN1VqMDE0S2dYNUdzdFRmbGtaSWhuR0c0Y0RxQ19kei1lMnNrOEFlSm5YZENEeVNBRGsyR3FQRkM2MWtSSjVSRjVCbzBIcTVYdHpoQWpMVDdzS1NiQnVfbGlZbjlhckIzYkM5RzBUZXJFUDl5Ny03RHh3bzJSUGo2U1lUb9IBpwJBVV95cUxQUVBjekF3eVJBc0hpazdzSU1hT29oOTRJSGw3RTR1UDk3TEJOOHpXQnBlUlJzeHcwblo4SU1oa0lORW1OcURJbnpueFV2aFVxNjhXQUJlSnoxSE5reGtsWHNWekN1ZWdaUm12V3lJU1I0RXIyWFBCZXBOYmluU0NESHZZV2s1TTYxc2xYcUhYMlJUSFlwazhVQVJLV24wWmlfMmlKY1pIcjc3SjZWZ0N1a2k2Zk1yNkYtNXp3dmFTcUxjb1BFN3JFcldnUWhKQl9haTN1OVNwVVcxeEYyTGhtcklCbktlRExZM2ZUZlRrM0dNTVNIZWJhTTI3cVhvejB0cmxZOG9aM3QzWVcwT0R3QlJKZEhIdl9GUTc2WWhYdnJqclF6TTFB?oc=5",
+  "published": "2026-12-28T11:35+05:30",
+  "fno": [
+   {
+    "symbol": "SUZLON",
+    "name": "Suzlon Energy Limited"
+   }
+  ],
   "read_body": false,
-  "rank": 0
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -201,7 +326,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -216,7 +341,17 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 8
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex falls over 250 points in early trade, Nifty slips below 25,200",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSlpGd0s4dzdpaW02Zml6NWJsVUx3NnVJVDNoeElCUm1uZzR4SjhUQWF6QUZaLUZNSTBWVlhNUjFLSXZ5WmRVQ1d0dlJGZTU3RWFPVVdhTGhzSUFqLTBXZjRZNEIwdG5UUjdHUHlZYmZKeGYwdURyamVUSElNZGFQeTBDSG5EckRLdUd3SXByNFl1MkEwcnhKbXNiTzRnLW5uWGpwMzlDN25EdmlyNEpxeDNJSlVVRlRnTnNEM1htYll5ZFlhdkHSAcYBQVVfeXFMTUpaRndLOHc3aWltNmZpejVibFVMdzZ1SVQzaHhJQlJtbmc0eEo4VEFhekFGWi1GTUkwVlZYTVIxS0l2eVpkVUNXdHZSRmU1N0VhT1VXYUxoc0lBai0wV2Y0WTRCMHRuVFI3R1B5WWJmSnhmMHVEcmplVEhJTWRhUHkwQ0huRHJES3VHd0lwcjRZdTJBMHJ4Sm1zYk80Zy1ublhqcDM5QzduRHZpcjRKcXgzSUpVVUZUZ05zRDNYbWJZeWRZYXZB?oc=5",
+  "published": "2026-12-28T10:52+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -231,7 +366,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -251,22 +386,7 @@
   "published": "2026-12-28T10:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NTPC Green Energy Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1fWlItbzBDMVgtZGs5UXBQNUNZNVlJZm1DLVk3a2htLTU5NGFlOTdaSm1Nd2JZYThiTF9jUnc1VFNrb1B5YzZQRlJxVy1CYmhpVTFUMndmc21jaURldllTQTRfS19oZmVlcTRCcmVaMExHUVd3V29jcVlJRjZTb1g0eVZuZHdmVEFOaUVuM2w2TU14c0tJb2Z0RGZIQllk?oc=5",
-  "published": "2026-12-28T10:40+05:30",
-  "fno": [
-   {
-    "symbol": "NTPC",
-    "name": "Ntpc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 99
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -306,7 +426,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -316,7 +436,7 @@
   "published": "2026-12-28T10:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -335,7 +455,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -345,7 +465,7 @@
   "published": "2026-12-28T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -355,7 +475,7 @@
   "published": "2026-12-28T10:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -365,7 +485,7 @@
   "published": "2026-12-28T10:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -380,7 +500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -405,7 +525,7 @@
   "published": "2026-12-28T09:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -450,7 +570,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 89
  },
  {
   "source": "Business Standard",
@@ -465,7 +585,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -542,7 +662,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -557,7 +677,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -572,7 +692,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -587,7 +707,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 45
  },
  {
   "source": "Zee Business",
@@ -602,7 +722,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 61
  },
  {
   "source": "Zee Business",
@@ -642,7 +762,17 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 78
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Harit Industries > Company History > Textiles > Company History of Harit Industries - BSE: , NSE: HARITIND",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0aUt4MWZqSFZOR1YzaHhsaTBRYVFEcjhDM09wMnQzeWVuYjFCS0xna2lMaFIwNnU1T3NjZGl1VG5JU0hybEtFLWdaR1NYYWpEZnVYVGZ3LW42OERFZlZRUkx1OGhSMXBiektKZ0Z3WEJoUW1fbTF6bG9SQnU?oc=5",
+  "published": "2026-12-28T08:31+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -657,7 +787,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 29
  },
  {
   "source": "Business Standard",
@@ -700,7 +830,7 @@
   "published": "2026-12-28T08:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -733,7 +863,7 @@
   "published": "2026-12-28T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -752,7 +882,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -812,6 +942,16 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Stock Market LIVE: Sensex up 200 pts, Nifty tops 25,300; defence shares decline up to 3%",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+  "published": "2026-12-28T07:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 80
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0xHUU1IRnE0em81VDdwc3B0MWlETUtmeFkwVFlGMjFxaUFpTm9QWnJzYWxGRy0tajZ1NEUxOVN1Ni1Kc1Rta2g1TGxUOU9XSXU2UUVuUmFqcHhDc3dkWmZkRG01enVWUHZmTHdKbElEU204M055SWk1b1o0ZUR2WVhFaUhnUk16dnI2cGVwN081QlRBbWZxNDQ2aHY0aS1pS1ptS2RxNzlyQ1JNcmVBNzY2aTBUQktTdDZNQmFMeGhtVkFMd29pejE4eDRyMlJhRFR5MHlVV2bSAd4BQVVfeXFMT09TWC1TT25GTnRmczA1dVVGMUU2cnJvV2hwQXB1YTJCb0dHbTdkMjFIRmc2TTZSNGxaMk5JSk1kREZTckh5VngydS1qQjEybV9BZ1ZSVmRYbW9DZTNfbFBQOHpIeTVTRzl4RDhyMzkzYVpCZzdWeS1vanFFT2RHR3NlYWR3ZExyaTNpNUp5S2FWVWhZYkxGUEljd2hGSXNpNmkxcnM3bm9TTl9kQkF6MG16MWlCaWNnOHlpeEdEVXZOTC1pNWN6TVJibFk2Ul9CRk5GMy1MSkd1aHROTWZR?oc=5",
   "published": "2026-12-28T07:54+05:30",
@@ -837,7 +977,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -877,7 +1017,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -887,7 +1027,7 @@
   "published": "2026-12-28T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -897,7 +1037,7 @@
   "published": "2026-12-28T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "Economic Times",
@@ -979,6 +1119,16 @@
   "rank": 5
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,300; IT, bank stocks rally",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+  "published": "2026-12-28T07:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "SBI, Bank Of Baroda, PNB: Jefferies Sees FPI Inflow Potential As Govt Plans 49% Foreign Ownership Cap",
@@ -999,7 +1149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1047,7 +1197,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -1065,36 +1215,6 @@
   "rank": 13
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NHPC Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORktURDZiVjFYcVBOWjI3ZXNoekNoRVY3XzRSaksyOFFBMEJTMTJweWQyR0RGZXVhaEgzMVBKN0xDOW8zY0RScU9wbnJJb0NDQVktRUdjNFBpeHB2cTMxMEFyMXlqc05Fd1FBVHBQcnQwYU1MbVRicmVVblpVN1RRM2RaR3d6Ukw5cnh5aXJVQmpvUQ?oc=5",
-  "published": "2026-12-28T05:56+05:30",
-  "fno": [
-   {
-    "symbol": "NHPC",
-    "name": "Nhpc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 70
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Grasim Industries Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEd4aGpoTnVaRmhOZDAxLTJ3MFpnUTlmMnd4dkphQTJaMGltOGdGU1dRNHZwdTNIcUhHZ2ZjMFZmZEw0Z0wxUmczWDRVdE1XVXpCbWxnT0FPcDV3c0pDcko3U093alVrdGV0T1hUdWpMYjZ6enZOZmtEMGhXZnE2WUFsWkhlTllwOWhsWg?oc=5",
-  "published": "2026-12-28T05:46+05:30",
-  "fno": [
-   {
-    "symbol": "GRASIM",
-    "name": "Grasim Industries Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 66
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More",
@@ -1107,17 +1227,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Global markets mixed; Can Nifty break 2-day losing streak | Opening Bell",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
-  "published": "2026-12-28T04:53+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 11
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -1132,7 +1242,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 57
  },
  {
   "source": "CNBC-TV18",
@@ -1147,7 +1257,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 95
  },
  {
   "source": "Business Standard",
@@ -1158,21 +1268,6 @@
   "fno": [],
   "read_body": false,
   "rank": 2
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Godrej Consumer Products Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
-  "published": "2026-12-28T04:29+05:30",
-  "fno": [
-   {
-    "symbol": "GODREJCP",
-    "name": "Godrej Consumer Products"
-   }
-  ],
-  "read_body": false,
-  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -1197,7 +1292,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 83
  },
  {
   "source": "NDTV Profit",
