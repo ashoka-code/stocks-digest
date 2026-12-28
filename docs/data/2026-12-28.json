@@ -1,5 +1,60 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Closing Bell: Sensex jumps 340 points, Nifty reclaims 25,390; Bank Nifty, IT stocks lead rally \u2013 What next?",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWG1MZ3F3WHZSNTJUM3RtSkp3ZHNNcXpXclN0MEt0QUVETUEzak10T0UtLVZPMWpIWkFLb2ZlUlV3Um5PaE1FY05oSV95bmtWYi1yLS0tdks3UThHQko0TW9vUjJDZGRWUkxQZVpPSDlnd3VZcTlvc1NtejlJLUhvWHJ6WXRVdWd2YVFtWU1jUV9obE5yNmZJNTdKZFR1SGxud2V5M3NIUTdhMlFtYnk2VWpwTFQtRkZwOXBUdGxCSlo3MmZfS3BTT0lkZ1VnMkNXRjdCVjFkZndzdFUtRTdR?oc=5",
+  "published": "2026-12-28T15:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Enviro Infra, Deepak Nitrite to IOC: Experts flag stocks that may need a rethink",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYmR3TkREYnI2VHI2ZGo0bVg5S2NrOVI0QUlPWU9Ncm5TRXNoTkdRakFONXBlOHBja21nd1J1LWFIQmdlbHBwbmFUX1d2U2YwOVBETVVUWkpiVXAzeVRiX0NxOVVVMlRuZ3c2bWtLR3prdzYxOWN2NHE5djFYa3NwaUpWYkc3UHI5blJ0Z3ZDaW9ORWdKZHpXenpTYXpSYlFzeW1RZkdPYjJkUDhVSEgyZDk2LUtVU2sxM0dUSkhKZ3h5T3ZMRXRMY0sxd0liVFBGUk8xcTZFOFN3VmRsYTliY9IB5gFBVV95cUxNdW84eVVRRmdTRTVzMjA4VEZ5U3FUZ2lCcTRFMUQyU1hrNmNVRk1wVzJKNEdweHJnUE1uaHlpQ1g3RFc3U0hxS3ZyZHZZak5qdHBOLVd4dVhoNHpjMHNoYW5VYm9mSzc5czI0OElyWVp3M1BQa2RCWWpieXF2X0Y5TFo0OS1kUS14Q1NDOGVQV2c5eG5jUHQxa0RfRlBDZUJPOUpjbVNPOHpvaFJWbkIyNXYtTGVvNHJDM1NObDBhZlFZcHNGd2RnVlNKYWJ5RDVaWnlLZnQ5MW9KU1JTNndNbzBKQ1dNUQ?oc=5",
+  "published": "2026-12-28T15:09+05:30",
+  "fno": [
+   {
+    "symbol": "IOC",
+    "name": "Indian Oil Corp Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 81
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Today: Sensex Rises Over 300 Points, Nifty Above 25,300; Dr Reddy's, Max Healthcare, Adani Ports Lead Gains",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTUVtTVVLcUpNSjZFbFBoSmJwM3lHTE9LSnJ4TndTSUJiT1UzX2JPSmxVNWxJdVh2OHg4Rk1zSFE5S2ZabzlES05LMWRSWDJKSWVDV1cxaGkyY2ZFcDJZdC1iQ20tUWdYZDg2ZzM0dkhZUkFRS1VjUkl1Z1dUZERSMjRDdjd4aHktZFNKa0kzSXl6SWVLTkN2eVlZQTJBU3M3d0ZaODJoRmFKSmFPa0swNGR0RWY1T0dqajd0WjJZTEo5Y3Z1RVNra2Q4UkNsaUl1TjlNS0dfTktzeXJRS1FTWFNJYXJ3dC1UYlBRdU1NT3B0cld6akHSAf4BQVVfeXFMT1JIVGNQWDBLYzRLaUloZ2JJUnpIYjQydnBDQmxuTElpd2F0SGZHZWF6WVpFeGVrNTU3QUduYnFJTUZUUld5anNFekpaSXI1VHdEdVM0TUc1cGRmNzlYemV5cUNhM1RaeFowUDlTZS1DSFM1VG9Fd3UxaXVmZFgta1VLbnZORTdXYXdrdTVxX2xIYjN3cERlRnEySHBFX1NMakFKcmdMdE1NcHpWNXIxODFMbDVOYTJpV0R0aWVHXzFuWG10LUladk4zVHc3bnJZOFhPMXJRcXFZekd5WjUwTWJkb2YxQzdKOG1SODRWWFNCZzg3amJpRkg2YTJhOWc?oc=5",
+  "published": "2026-12-28T15:01+05:30",
+  "fno": [
+   {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "H-1B visa approvals: Amazon, Google, Infosys lead; Microsoft, Meta slip",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUVBVMHVEdy1jU1NXYVAyTlZlRjdQZ3ZpX3p3NC1UcDRZU3lHT1VIN0c2eDl6NWtLWEI5WU0yUXJHNjh4ZE5jdmhqMERZb1lZM2duWV94Y1g4TWlCckhTWGZqQkRtYlNEU21UM2ljQ0pveEdzMlUxQ3FqdmtkMVJlcW91S3VlZV92TGFxenExQlJudmU5VHhoSEhoZnl3bm00aE1KdzBMVzB0UUNnY1FGdWRZa0tweE9MMjVUSTNfaTZRdjBwQkxHMDcwSTLSAdIBQVVfeXFMTVVqc1J5TEY0eldNdFJWZko3dTN6eHh3a192VWFEZDQ1TUZjajhPdFJ1d0RPbmRtUmFyMmhTdzM1YzY0RWhFZkd2SmVDNmNvMmxNcDQzX3A1TTZZaFFsTi1PcUZ5d2FJVE95R2V1M0ZpYklKRXpzeVFubUJpeFNHWDJXUjdlY19TLUhPVVhicEx2Y0NpcHY5cWtRcDcweHBad2FxU29lZXA5SjhTYldYYlVELXNRMDF2S2ZBLWtMa0pvSWhwZ29oMUx3MFFtVllfNzN3?oc=5",
+  "published": "2026-12-28T15:01+05:30",
+  "fno": [
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 48
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Moneyboxx Finance secures term loan from ICICI Bank, lender base expands to 12 banks",
@@ -25,6 +80,21 @@
   "rank": 3
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "INDUS TOWERS Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
+  "published": "2026-12-28T14:28+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSTOWER",
+    "name": "Indus Towers Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 14
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Bank of India shares fall 5% after cyber incident after likely data breach",
@@ -42,12 +112,27 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "NTPC Green Energy Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1fWlItbzBDMVgtZGs5UXBQNUNZNVlJZm1DLVk3a2htLTU5NGFlOTdaSm1Nd2JZYThiTF9jUnc1VFNrb1B5YzZQRlJxVy1CYmhpVTFUMndmc21jaURldllTQTRfS19oZmVlcTRCcmVaMExHUVd3V29jcVlJRjZTb1g0eVZuZHdmVEFOaUVuM2w2TU14c0tJb2Z0RGZIQllk?oc=5",
+  "published": "2026-12-28T13:47+05:30",
+  "fno": [
+   {
+    "symbol": "NTPC",
+    "name": "Ntpc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 92
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Flat Nifty, restless market: The 10 events that rewired Dalal Street in 2026",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONHdpX1NzUkVqTV9Eam5sT09aMGkyX0xNMFJZTWRyeVVaT1ZMRmc0MjJwVkVjQXhDVUdKZThGeks5WEpKZWhJcnhDUk5NY1ZTTVNrdi1kWTI3OWdfZGFieXJDV1lPSHhrZnhGbkRJYUg1V1ZrVjMyeUlzaVBKOEdGbXFYcjFKWTVDU3Nwc1F2UEtFQ1ZlMTc4M0YyQW1saUh2SE8tVEZXaGpTNUhUU3J1dTZQZERtMHJHQjUtZjA5VGNRNnp3QkpkcGEyOXFUcU1rLTRZT0lB0gHbAUFVX3lxTE5DQjU3S3pMMjVrdmpiYjdkWlh3OHVualhwREJrQm5MX2lYdi1ZaS15MEhYNmZYN0RsRmdFR1hTdG5Yd2Mxdl9YNk9tYmVzOEZRMjkyQnYtUlZhUGNkYzJ5V3VuUzRmaDNGNXhBUGwzd2M1a2FMTmtyd3JWc2tpV1hVSUltXzdvaGVZeU1IUFdhMDVUWVR4d1lQRFEyN0pzcXhORVV2MWNDU19Zd1pQU0VJOUVoOWxaVjhQZUQtcWNReGlqSkp4RXhvVFlJZWxJYXdKWTJTbENUUzJUMA?oc=5",
   "published": "2026-12-28T13:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -62,7 +147,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 46
  },
  {
   "source": "CNBC-TV18",
@@ -77,7 +162,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -102,7 +187,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -117,27 +202,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "NTPC Green Energy Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1fWlItbzBDMVgtZGs5UXBQNUNZNVlJZm1DLVk3a2htLTU5NGFlOTdaSm1Nd2JZYThiTF9jUnc1VFNrb1B5YzZQRlJxVy1CYmhpVTFUMndmc21jaURldllTQTRfS19oZmVlcTRCcmVaMExHUVd3V29jcVlJRjZTb1g0eVZuZHdmVEFOaUVuM2w2TU14c0tJb2Z0RGZIQllk?oc=5",
-  "published": "2026-12-28T13:06+05:30",
-  "fno": [
-   {
-    "symbol": "NTPC",
-    "name": "Ntpc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 94
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2FjS2doV2RWMkc2dkQtcnNsNzBSTlJjSW5GLUNTQ21kaHo0YVp5ejBOOVRPYUZUNF9RRWZET2tScWRTbmpQSkN6bzY1SmJPNkt6ZzZhb0xtaXBiYWhEa1p4TFVoZmhzbkRVR2RPVFVtR19QNnF0b1hFTGdPUFFOUVIxRkplYm5LTjdWZ2pucklHZHlJb3h1dFFoMTE1b2dicUdGbGx6TWlOT0FXb0J1VHp1VldIZks2dEtkc1VRbzMzb3UzdjA4cFZ4Zy1CdFU?oc=5",
   "published": "2026-12-28T12:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "CNBC-TV18",
@@ -152,7 +222,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
@@ -167,7 +237,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -182,7 +252,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -207,7 +277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -222,7 +292,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -232,7 +302,7 @@
   "published": "2026-12-28T12:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -262,7 +332,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -281,7 +351,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 81
  },
  {
   "source": "CNBC-TV18",
@@ -296,7 +366,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 51
  },
  {
   "source": "NDTV Profit",
@@ -351,7 +421,7 @@
   "published": "2026-12-28T10:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -366,7 +436,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -386,7 +456,7 @@
   "published": "2026-12-28T10:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -426,7 +496,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -436,7 +506,7 @@
   "published": "2026-12-28T10:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -455,7 +525,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -465,7 +535,7 @@
   "published": "2026-12-28T10:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -485,7 +555,7 @@
   "published": "2026-12-28T10:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -500,7 +570,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -525,7 +595,7 @@
   "published": "2026-12-28T09:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -556,21 +626,6 @@
   ],
   "read_body": false,
   "rank": 41
- },
- {
-  "source": "Zee Business",
-  "kind": "news",
-  "title": "NAM-INDIA",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSk11QkQ4SWJUWkRWd09yYVhDRV96cldjb25pTy1HQlhoX1hPZk5CWjZ6cl9BMjl2MmY3T2ZsalVHNDlZa1FGWnpVc0dBUlZHNTJHMWZXMTR2Q0c1bU1fenh6bTV5ZEFnWUVHaTBkUlZRMjUzTWVfYl9NYXJEbXVSNVZiVDJFamsxMHlNaGJiNTU4N0huRXg3cnZRSm4?oc=5",
-  "published": "2026-12-28T09:33+05:30",
-  "fno": [
-   {
-    "symbol": "NAM-INDIA",
-    "name": "Nippon L I A M Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 89
  },
  {
   "source": "Business Standard",
@@ -662,7 +717,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 85
  },
  {
   "source": "Zee Business",
@@ -677,7 +732,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -692,7 +747,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "Zee Business",
@@ -707,7 +762,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -722,7 +777,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 59
  },
  {
   "source": "Zee Business",
@@ -737,7 +792,22 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 58
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "NAM-INDIA",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSk11QkQ4SWJUWkRWd09yYVhDRV96cldjb25pTy1HQlhoX1hPZk5CWjZ6cl9BMjl2MmY3T2ZsalVHNDlZa1FGWnpVc0dBUlZHNTJHMWZXMTR2Q0c1bU1fenh6bTV5ZEFnWUVHaTBkUlZRMjUzTWVfYl9NYXJEbXVSNVZiVDJFamsxMHlNaGJiNTU4N0huRXg3cnZRSm4?oc=5",
+  "published": "2026-12-28T09:02+05:30",
+  "fno": [
+   {
+    "symbol": "NAM-INDIA",
+    "name": "Nippon L I A M Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -762,7 +832,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -772,7 +842,7 @@
   "published": "2026-12-28T08:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -830,7 +900,7 @@
   "published": "2026-12-28T08:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -863,7 +933,7 @@
   "published": "2026-12-28T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -882,7 +952,17 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Apar Advertisers | Splits > Media > Dividends declared by Apar Advertisers - BSE: 545084, NSE: null",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91eHZ1XzBBOW1pd0R4Qm1mbV9SZ25RVUdtRmJRMU1Ha0lfU3FsUHUwMkdyTDFKNTQ3Z3Mxa1Q4ZTMzYVdhcFU2OENxNEFwSkpPUFhPZDV5UE9pdFJaS0FBNElqTTlBUHR2RTNtYS0xU2Vsei1CZENiOUVBVFk?oc=5",
+  "published": "2026-12-28T07:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Business Standard",
@@ -952,6 +1032,16 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Stock Market Close: Sensex ends 340 pts higher, Nifty at 25,391; bank & realty shares outshine",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+  "published": "2026-12-28T07:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 92
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0xHUU1IRnE0em81VDdwc3B0MWlETUtmeFkwVFlGMjFxaUFpTm9QWnJzYWxGRy0tajZ1NEUxOVN1Ni1Kc1Rta2g1TGxUOU9XSXU2UUVuUmFqcHhDc3dkWmZkRG01enVWUHZmTHdKbElEU204M055SWk1b1o0ZUR2WVhFaUhnUk16dnI2cGVwN081QlRBbWZxNDQ2aHY0aS1pS1ptS2RxNzlyQ1JNcmVBNzY2aTBUQktTdDZNQmFMeGhtVkFMd29pejE4eDRyMlJhRFR5MHlVV2bSAd4BQVVfeXFMT09TWC1TT25GTnRmczA1dVVGMUU2cnJvV2hwQXB1YTJCb0dHbTdkMjFIRmc2TTZSNGxaMk5JSk1kREZTckh5VngydS1qQjEybV9BZ1ZSVmRYbW9DZTNfbFBQOHpIeTVTRzl4RDhyMzkzYVpCZzdWeS1vanFFT2RHR3NlYWR3ZExyaTNpNUp5S2FWVWhZYkxGUEljd2hGSXNpNmkxcnM3bm9TTl9kQkF6MG16MWlCaWNnOHlpeEdEVXZOTC1pNWN6TVJibFk2Ul9CRk5GMy1MSkd1aHROTWZR?oc=5",
   "published": "2026-12-28T07:54+05:30",
@@ -977,7 +1067,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -992,7 +1082,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -1017,7 +1107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -1027,17 +1117,7 @@
   "published": "2026-12-28T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Company History > > Company History of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaG1fQXRtaTh4TEthN0V0ZjFaRXJMYTNwUDhyT1dKY3JlbGVLSWoyeTZ6LURWaDJuazVfcEVDd0RUaE5WV3o2cmlwTThmRXVoQXNXUU9wMmdLTmlaTmtydnZva2dmdGZJOXd5NFpWUmkwVzV4RjJxX0JMQ0k?oc=5",
-  "published": "2026-12-28T07:23+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 41
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -1129,6 +1209,16 @@
   "rank": 5
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+  "published": "2026-12-28T07:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "SBI, Bank Of Baroda, PNB: Jefferies Sees FPI Inflow Potential As Govt Plans 49% Foreign Ownership Cap",
@@ -1172,7 +1262,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 94
  },
  {
   "source": "NDTV Profit",
@@ -1197,22 +1287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "INDUS TOWERS Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
-  "published": "2026-12-28T06:20+05:30",
-  "fno": [
-   {
-    "symbol": "INDUSTOWER",
-    "name": "Indus Towers Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 13
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1227,7 +1302,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 49
  },
  {
   "source": "Business Standard",
@@ -1242,13 +1317,13 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 59
  },
  {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Axis Bank becomes ninth lender in two weeks to report cyberattacks, says no impact on operations",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTlNQckZwRmFXaEJrZUtUQ1dDa0w2TFMwTDNxOHM4RG5Mdlp0blp3ZGIyeHJ0WTRCWWRqeERwZWI2aFF0VnUtWktOLWlqR1VaTmRRRzRtb2szLWRBUW1yT2hpVXZGWVBNcGFRY1RDLWJGZjZHLWtfdmdsX1N4Yk1ST0FZRk9SQXBzSzE2SWJzRHotTGZRaDRlYU02T3NwYkw4SkdFSnNOV1dxMk4zTWVGQ3FIa2dYb3ZieDR3ZDhCTXNtbzVxZndxeXdmZDlkcV9vUW1YQzhjMmV4VjNQcktVRmdrUdIB6AFBVV95cUxOazlyYkdYdWFwSEpFcjNCZ0JqakQta3o1MDhqSG5EdHk5UHU1bUFodlhFRzJUeUJoWFZUeE9tUUVFcy1WbnNOYVc3SndwZlJfU0ZRREJCQ2U0SXBseGFROUlKT0pmSnctb2RyNl9ORlpUNEdhbjhfWlZybmNxa241XzRIRDZsNmpyajZkeU9TeXFFOEVpclBjMjhCdDBkS1VWZ3ZhM0k5aXV1akdGSmU2cDNubFotcXZ1cTJfanZzanhpVnF1cmZvUlVDNWk1b1RRQWYxVHZkMXBjWmc2Y0FQbE1PR2xLRUNo?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOazlyYkdYdWFwSEpFcjNCZ0JqakQta3o1MDhqSG5EdHk5UHU1bUFodlhFRzJUeUJoWFZUeE9tUUVFcy1WbnNOYVc3SndwZlJfU0ZRREJCQ2U0SXBseGFROUlKT0pmSnctb2RyNl9ORlpUNEdhbjhfWlZybmNxa241XzRIRDZsNmpyajZkeU9TeXFFOEVpclBjMjhCdDBkS1VWZ3ZhM0k5aXV1akdGSmU2cDNubFotcXZ1cTJfanZzanhpVnF1cmZvUlVDNWk1b1RRQWYxVHZkMXBjWmc2Y0FQbE1PR2xLRUNo0gHoAUFVX3lxTE5rOXJiR1h1YXBISkVyM0JnQmpqRC1rejUwOGpIbkR0eTlQdTVtQWh2WEVHMlR5QmhYVlR4T21RRUVzLVZuc05hVzdKd3BmUl9TRlFEQkJDZTRJcGx4YVE5SUpPSmZKdy1vZHI2X05GWlQ0R2FuOF9aVnJuY3FrbjVfNEhENmw2anJqNmR5T1N5cUU4RWlyUGMyOEJ0MGRLVVZndmEzSTlpdXVqR0ZKZTZwM25sWi1xdnVxMl9qdnNqeGlWcXVyZm9SVUM1aTVvVFFBZjFUdmQxcGNaZzZjQVBsTU9HbEtFQ2g?oc=5",
   "published": "2026-12-28T04:47+05:30",
   "fno": [
    {
@@ -1257,7 +1332,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -1292,7 +1367,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 38
  },
  {
   "source": "NDTV Profit",
@@ -1327,6 +1402,6 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 72
  }
 ]
