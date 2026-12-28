@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 93
  },
  {
   "source": "Business Standard",
@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +62,7 @@
   "published": "2026-12-28T23:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 34
  },
  {
   "source": "CNBC-TV18",
@@ -85,7 +85,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -95,7 +95,7 @@
   "published": "2026-12-28T23:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
@@ -105,7 +105,7 @@
   "published": "2026-12-28T23:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -115,7 +115,7 @@
   "published": "2026-12-28T23:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -140,7 +140,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -155,7 +155,17 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 55
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+outlook+2027 | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQkUwWnVlTlVvMUFtMGVrYkY2Mjh5aUpQNExWNWJHczVfOWlhd1RQb0ltTjFTTGJ0RkR3NjdNc3VrSXEybzNzUjc0OGZabVh3YjlHS00wMFp5Z3dsczhacmlEQUhSbW5ONnplb0w0aU4?oc=5",
+  "published": "2026-12-28T21:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -170,7 +180,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -215,7 +225,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -230,7 +240,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -249,7 +259,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -268,7 +278,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 32
  },
  {
   "source": "CNBC-TV18",
@@ -298,7 +308,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 72
  },
  {
   "source": "CNBC-TV18",
@@ -332,7 +342,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 54
  },
  {
   "source": "Economic Times",
@@ -343,6 +353,31 @@
   "fno": [],
   "read_body": false,
   "rank": 5
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Siemens Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFRKMFE5RE1CRzAzZjRxcmlxRmcwRWZUcE5mWktDX2JEU2VLMXZyNHowWUJ1aWdKSXJyY3R3UnMxRlJUdk5aaTd4SWVfQ2NCc3RaOXppUG92LWNoenVRakZmSlUtYnFYcGRHc1JCTEJlZmZOR1NLOFJKcG85RzZ3RnhoVjdTcm9JbDln?oc=5",
+  "published": "2026-12-28T19:02+05:30",
+  "fno": [
+   {
+    "symbol": "SIEMENS",
+    "name": "Siemens Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 43
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Brokerages IIFL Capital hold in Nifty 50",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUtFWlpIcG1hNnRDcWZNR1lIOHFqVi1JckRpUXFUa0JQN2ZpY2Y5U2xZdjViUE5jbGtkNnNTWnJOd2Y1R0hxNkI4MVNILUE5bWtZQmFHbFFkT3BhYnhMZnZRdFpYWjFDdXJNYUdnU1JHNGdDa1pxOXJhakJZWGF5b20zQ1NtdkVfQ0tOTFVVTmM4LXVERVM0Q1dQSENlc2d4aW9n?oc=5",
+  "published": "2026-12-28T18:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 22
  },
  {
   "source": "CNBC-TV18",
@@ -440,6 +475,21 @@
   "rank": 65
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "GAIL India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0xjUFFMMGVsRGx5OEw1ZlpyLWFHN09LSjlYdEZVaDBPMVdXb2p3Z3pTbHA3aUNVQ1hZa2FuVmNzcXdaNzZBN3VGT19uQkJzTnBRQnBzc0pyUy1wdGNLckluaVByZnRocFpocV82TUs2bm1SNWpmY2dDbXdaTTdvdUpMeGwtVEJ4cDJ4SlZRM0NIQQ?oc=5",
+  "published": "2026-12-28T18:06+05:30",
+  "fno": [
+   {
+    "symbol": "GAIL",
+    "name": "Gail (India) Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "INDUSTOWER",
@@ -482,7 +532,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -492,7 +542,17 @@
   "published": "2026-12-28T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nse+rejig | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKbGY3MDF5YUhBcTAwWWRVRmotRHVuaXN1QzZfV0tzSGptVVpTSUpoOXlTZ2hXeHdpNDVHRExNMTlQbzM0Y2puWmJuYVB0aVQ1dEpnRlhycUFoUFI3OW03ek42Yzk?oc=5",
+  "published": "2026-12-28T17:27+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -502,7 +562,7 @@
   "published": "2026-12-28T17:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -556,7 +616,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -584,21 +644,6 @@
   "rank": 9
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Siemens Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFRKMFE5RE1CRzAzZjRxcmlxRmcwRWZUcE5mWktDX2JEU2VLMXZyNHowWUJ1aWdKSXJyY3R3UnMxRlJUdk5aaTd4SWVfQ2NCc3RaOXppUG92LWNoenVRakZmSlUtYnFYcGRHc1JCTEJlZmZOR1NLOFJKcG85RzZ3RnhoVjdTcm9JbDln?oc=5",
-  "published": "2026-12-28T16:01+05:30",
-  "fno": [
-   {
-    "symbol": "SIEMENS",
-    "name": "Siemens Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 44
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "stock insights iifl finance rally biocon buy levels dec 28",
@@ -621,7 +666,7 @@
   "published": "2026-12-28T15:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -636,27 +681,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "GAIL India Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0xjUFFMMGVsRGx5OEw1ZlpyLWFHN09LSjlYdEZVaDBPMVdXb2p3Z3pTbHA3aUNVQ1hZa2FuVmNzcXdaNzZBN3VGT19uQkJzTnBRQnBzc0pyUy1wdGNLckluaVByZnRocFpocV82TUs2bm1SNWpmY2dDbXdaTTdvdUpMeGwtVEJ4cDJ4SlZRM0NIQQ?oc=5",
-  "published": "2026-12-28T15:39+05:30",
-  "fno": [
-   {
-    "symbol": "GAIL",
-    "name": "Gail (India) Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 92
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "> Company History > > Company History of - BSE: , NSE:",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LX0FoTThwbUk3UzYxdGduTGZlbzFJZ2NmeFgxN21MRlpmTVRINk9uMEpfQm1yU3RPeGozRnhjVF9scW02czlwYk5QVHlyTWRmaDBVckt5ZVFScjRGamc5TmtoVE4xbmFJYkJsS0dNY1A4WWxBTUhZcUl1SnNnRG8?oc=5",
   "published": "2026-12-28T15:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 62
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -681,7 +711,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 42
  },
  {
   "source": "CNBC-TV18",
@@ -726,7 +756,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -736,7 +766,7 @@
   "published": "2026-12-28T14:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Moneycontrol",
@@ -761,7 +791,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 31
  },
  {
   "source": "Zee Business",
@@ -801,7 +831,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -812,16 +842,6 @@
   "fno": [],
   "read_body": false,
   "rank": 6
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHpOQ2JKc2hGOGVlUktDMGZzOUpTZzFOWEdrRzZJQ3NNb3h3Y3QwOVF2S3F1MkF3TFc1bUJPUTdfNWpGcXFLVzBLbFRvc2Y1UEJUOUNNNVVuWHVtb2dPaEcwX0duT2E2amtJWGFqVE9zS3N4T2FQOFZ4RURsaEdlVTdqbHpCTE4yb2s2SEdpa25mRTJyTm9TMTdLeUItU05PMVp1c2IyV2tMeEs5cnc?oc=5",
-  "published": "2026-12-28T14:04+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -861,7 +881,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 88
  },
  {
   "source": "CNBC-TV18",
@@ -891,7 +911,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -916,7 +936,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -926,7 +946,7 @@
   "published": "2026-12-28T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -941,7 +961,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -956,7 +976,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 31
  },
  {
   "source": "Zee Business",
@@ -964,6 +984,16 @@
   "title": "market strategy dec 28 year end crude fii nifty bank nifty",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTm1DRHo2dUhEUEVjLXRveEVFY3RJTFppNjJuN1gyeElOUGJxOXFOTE9GX3NfbEtVTTV2R213SjJ0aTNmUHBySzdRQ3pvSDRpZVJ0X1J1a3BYdEtqYXlTOHNxWWZyMnlhOG1jbXVaeTFhdWZtY2U3LTQyWDVfTWNxcHNOMXBlcmt2Rk9iaFBZRFlqSDk0YUJ3OWk0eW9aaEtaUDNOZWpSbS12YnIxcjVBVHFGTTk?oc=5",
   "published": "2026-12-28T12:45+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVm5LM2h3MklsNGR2dkFFSFJoZ3FRNUF5WE9SZGRGRGZLcmtlRjRnNDVBN0JjVUgyWU5uNUdwWloxTEJwY2pwYnVFY1dGTml4bHN4dkNJcHpDNVJQZ0tRSWI3cDk0THpsVkYzNTJ3ZS10b0JCa1BQblNFVE85alVfTXlCM3FiTTlLcmZIc0JjWFRzY0stSHJFRDZSWngwLS1VT1NNbHpySFU1cldUc2c?oc=5",
+  "published": "2026-12-28T12:44+05:30",
   "fno": [],
   "read_body": false,
   "rank": 3
@@ -996,7 +1026,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -1045,7 +1075,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -1089,7 +1119,7 @@
   "published": "2026-12-28T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -1104,7 +1134,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -1119,7 +1149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "CNBC-TV18",
@@ -1164,7 +1194,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "Zee Business",
@@ -1218,7 +1248,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -1263,7 +1293,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -1491,7 +1521,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -1638,7 +1668,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -1653,7 +1683,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -1678,7 +1708,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1823,7 +1853,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 98
  },
  {
   "source": "NDTV Profit",
@@ -1848,7 +1878,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1863,7 +1893,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 55
  },
  {
   "source": "CNBC-TV18",
@@ -1878,7 +1908,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
@@ -1903,7 +1933,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -1913,7 +1943,7 @@
   "published": "2026-12-28T00:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1948,6 +1978,6 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 75
  }
 ]

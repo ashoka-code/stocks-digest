@@ -1,5 +1,20 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Coal India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPczhHT09hZXBiZ1FQdU94OWFoSERBczBUNFAtTUJ1bGItZVF6enE1a2lPUVdPUWVHOVdhLVU5bXFtTFJQUEZFMk1qci1Ob3d4NGJMQ0t4aEtMZ0xROW5weTMwS2NzYVVkTGYtb21WOC1jb3V6UHNkQWREb0FKZkhVaGE4T0lvMnc?oc=5",
+  "published": "2026-12-29T00:17+05:30",
+  "fno": [
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 9
+ },
+ {
   "source": "NDTV Profit",
   "kind": "watch",
   "title": "Stocks To Watch Today: Shriram Finance, PC Jeweller, Canara Bank, Aditya Birla Capital, TVS Supply Chain And Bank of India",
@@ -24,6 +39,21 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 33
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "The Tata Power Company Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTc2WkRsUm9PdDgzU3F3RjZkSGMwaGxvVjBTWUFuZDRtYWZnQzdhaU9ZOTFvRlJWQXhwZ1hkbjhUa2kwaDFzdnVnaGdxOVR4aHplQ0kzeGlMbjF4SkdsdjhkSFk2cHp4VklDNENlMHN4emJHYW5RQlBxWVVPdExTSUtnRS1sc2ZncVFTSXl3TFRWWHlBU0s4Ul9KcU8xSlVKdEFhMTVB?oc=5",
+  "published": "2026-12-29T00:00+05:30",
+  "fno": [
+   {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 60
  }
 ]
