@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 72
  },
  {
   "source": "Business Standard",
@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 15
  },
  {
   "source": "NDTV Profit",
@@ -87,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -167,7 +167,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 56
  },
  {
   "source": "Economic Times",
@@ -202,7 +202,7 @@
   "published": "2026-12-27T18:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -247,7 +247,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -277,7 +277,17 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 45
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEJ6OUVGOS0tTHlDSm5kWk1tQ1hpY2Nka2J4bzlhWFg1X25PcGJrQUl3WmJJd0ROZ1c0ZVhWMXB1NnBuSVVMOVMyRnkxRWdkQWEwME9POVVyVExRR2sxc09tWGo4NFRhMDlQWlRISHlIV0g4TjE0Z2ZJZnE3ZHlUVG9JRTRuUGZYMi1oa0NB?oc=5",
+  "published": "2026-12-27T16:32+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -292,7 +302,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -342,7 +352,7 @@
   "published": "2026-12-27T14:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -352,7 +362,7 @@
   "published": "2026-12-27T14:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -362,7 +372,7 @@
   "published": "2026-12-27T13:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -372,7 +382,7 @@
   "published": "2026-12-27T13:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -387,7 +397,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 64
  },
  {
   "source": "CNBC-TV18",
@@ -469,7 +479,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -499,7 +509,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -554,7 +564,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -569,7 +579,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -579,7 +589,7 @@
   "published": "2026-12-27T10:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -609,7 +619,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -619,7 +629,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -629,17 +639,7 @@
   "published": "2026-12-27T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSHVrV1JRd1hoRFo1dWJuaHlZWGR5ME9Wa2JSdVlsQjdON3psc0U0MWVqNjVUckFDQ2xhazdlOTVaUmdZSWhRdTBmLTdKa0hDWEZ0a1FnVGJ2TWhaWl93b2RRbDl3ZXloMlp3SkJmM0dlZlZIS2ZncXJtVV8zbE5hVHVOczQ0TmNPa1k5UHJlNFFrVHhCanZJR3hyLW0wWC1iY1NRM2xaUkdJcElWd3o1ajFzMHMyM3hkSW5PZGxJRFVoQWV6X0hLMEI3alFwdkMtWVhhc0hUZml3eGlxQUFjRGx1Rm1fYUNVYlN5RUduODk?oc=5",
-  "published": "2026-12-27T07:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 12
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -734,6 +734,6 @@
   "published": "2026-12-27T01:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 95
  }
 ]
