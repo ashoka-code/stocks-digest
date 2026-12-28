@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 92
  },
  {
   "source": "Business Standard",
@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 70
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +62,7 @@
   "published": "2026-12-28T23:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +82,7 @@
   "published": "2026-12-28T23:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 71
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -117,7 +117,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -132,7 +132,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 50
  },
  {
   "source": "Economic Times",
@@ -142,7 +142,7 @@
   "published": "2026-12-28T21:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -157,7 +157,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -172,7 +172,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -232,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -266,7 +266,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -285,7 +285,17 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYm9LQnBhbGRfUGxPbF91cm16WnBia3NVa2RncFM1RkVfU0ZYZzBMQjlFNHdyTWctNkwyWlIwOHRRNjhyTHl2RU5talFuUUcxQ1FuSlo3OExlSkEzZWdFN09XUUdjOVNUaEFpQ0JLRzNVN1FaN0JRM2JsSHloOGJhdWRXTmpEdzg?oc=5",
+  "published": "2026-12-28T20:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 89
  },
  {
   "source": "CNBC-TV18",
@@ -315,7 +325,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -338,7 +348,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -372,7 +382,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 57
  },
  {
   "source": "Economic Times",
@@ -392,7 +402,17 @@
   "published": "2026-12-28T19:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 0
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Brokerages IIFL Capital sell in Nifty 50",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2YzaE1YY0QwRWpsLVFQNXByc2Q3Z29jWTV3N2tMal9LUEdEV094LWI3NHo5OFBhbzN2RlF5em1Fbm1KVkVzRkhrY0lPZ3J3UmJoblpvSThQWFR6MHJxUUlEeXNZdDlSeUI3WTQzeUlZOTFJa0ZFVVBDZjNMYXZXS3l0QkVnVnB4eEI3cE5DT0NBTWFXTTVHZW80b3dfaWtZazJz?oc=5",
+  "published": "2026-12-28T19:15+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 45
  },
  {
   "source": "Moneycontrol",
@@ -407,7 +427,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -417,7 +437,7 @@
   "published": "2026-12-28T18:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 47
  },
  {
   "source": "CNBC-TV18",
@@ -472,7 +492,7 @@
   "published": "2026-12-28T18:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -507,7 +527,7 @@
   "published": "2026-12-28T18:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -537,7 +557,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -666,7 +686,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -736,7 +756,7 @@
   "published": "2026-12-28T15:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 67
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
@@ -746,7 +766,7 @@
   "published": "2026-12-28T15:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -761,7 +781,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 45
  },
  {
   "source": "CNBC-TV18",
@@ -806,7 +826,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -841,7 +861,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 32
  },
  {
   "source": "Zee Business",
@@ -894,21 +914,6 @@
   "rank": 6
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NTPC Green Energy Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1fWlItbzBDMVgtZGs5UXBQNUNZNVlJZm1DLVk3a2htLTU5NGFlOTdaSm1Nd2JZYThiTF9jUnc1VFNrb1B5YzZQRlJxVy1CYmhpVTFUMndmc21jaURldllTQTRfS19oZmVlcTRCcmVaMExHUVd3V29jcVlJRjZTb1g0eVZuZHdmVEFOaUVuM2w2TU14c0tJb2Z0RGZIQllk?oc=5",
-  "published": "2026-12-28T13:47+05:30",
-  "fno": [
-   {
-    "symbol": "NTPC",
-    "name": "Ntpc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 96
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "IndusInd Bank Expects Strong Growth In H2FY27: MD & CEO, Rajiv Anand | CNBC TV18",
@@ -921,7 +926,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 88
  },
  {
   "source": "CNBC-TV18",
@@ -951,7 +956,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -966,7 +971,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 73
  },
  {
   "source": "CNBC-TV18",
@@ -991,7 +996,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 36
  },
  {
   "source": "NDTV Profit",
@@ -1120,7 +1125,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -1224,7 +1229,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -1397,7 +1402,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -1528,7 +1533,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 65
  },
  {
   "source": "Business Standard",
@@ -1593,7 +1598,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -1668,7 +1673,7 @@
   "published": "2026-12-28T07:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Business Standard",
@@ -1713,7 +1718,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 55
  },
  {
   "source": "Economic Times",
@@ -1738,7 +1743,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -1860,7 +1865,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -1883,7 +1888,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -1893,7 +1898,7 @@
   "published": "2026-12-28T06:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -1908,7 +1913,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 29
  },
  {
   "source": "NDTV Profit",
@@ -1923,7 +1928,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 49
  },
  {
   "source": "CNBC-TV18",
@@ -1939,16 +1944,6 @@
   ],
   "read_body": false,
   "rank": 26
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Equity+futures+and+options | Tag | bfsi",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wSVFqQ1NVaG15d01ybTExLTYtM1k1Vzh4Y2ltV3IzS2hvOGxmUHQtc0dxZnRUNGg5UGdTTU9FbkUyRS01X1Q3Qm5SYlZ1V1FqMnZlOEZCOXBHdWhDT3p2bUFORVRIcFdCRGFjWTh4d2NHSGFtUjU5d1F2OUc?oc=5",
-  "published": "2026-12-28T04:26+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -1973,7 +1968,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -2008,6 +2003,6 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 79
  }
 ]
