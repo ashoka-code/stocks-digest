@@ -1,5 +1,30 @@
 [
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Six Stocks To Buy: Exide Industries, ABB India, Aether Industries, FirstCry & More",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHdybkNSTEhodExqNUtFOHpXcWM0Z3lidnZyN1VpWk8zLS1OdHVMMmNKanFrUWlQVnhYbHhMYVg2UDVHVHloa3BrNmxzSkJIZjFEdHd0d1ZYQ2JYWUJHYVRxQlc2QkxXX0dQS0thQlg0M3FTaWN0a1ppVncwQW9FdWU0N0Nyc0RmZEx4SlRlZDk1RmJhc1c5UkxLeUNMOWtVTWlCUzluZFk4V3FlZlFkWm5Fc2xIZ0JqV0QyOdIBxAFBVV95cUxQYmNBRmhJTFN2c2dZejB4eXVSNm14SWFpTHpNVGI5VF85VGVwd0k3N0NnZktmU2thcGZycHV0bndCSjZ4TzF5bUNPSFZzS0tXOEtldFd4UHBST1libW1TSEhGUkp3eUFOS1RXTmJRZF9sSUlKNjVyLTUxaDU3eGROYi0wUVNrTFFUZW5Fd3RQWHRlU2VQNURrX3Q5cTkzaENUYnFQLTE0SEdsYWhQMDZMX2pHQUFhODlhUVZBZ0JhUjlMZWpz?oc=5",
+  "published": "2026-12-28T05:00+05:30",
+  "fno": [
+   {
+    "symbol": "ABB",
+    "name": "Abb India Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 38
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Global markets mixed; Can Nifty break 2-day losing streak | Opening Bell",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+  "published": "2026-12-28T04:53+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "SBI MSCI India ETF, ETFs Fund , SBI Mutual Fund, Aum(Rs Cr) - 29.95",
@@ -12,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 28
  },
  {
   "source": "CNBC-TV18",
@@ -27,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 63
  },
  {
   "source": "Business Standard",
@@ -42,12 +67,42 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Godrej Consumer Products Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
+  "published": "2026-12-28T04:29+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJCP",
+    "name": "Godrej Consumer Products"
+   }
+  ],
+  "read_body": false,
+  "rank": 85
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Larsen and Toubro Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWFkdy0xU3BCcUQzNzdsWVhXRXV1YTJ1MkVzRHc3clVTYlBIQlh0bDM5NWxLV3p2Y1QwOU1McE5XZ3pJSm9tSXVjZDRPN09Ea1BtdWRmbDVwYTk1YU10VkFjSHdLWXFNOVFveFN6LW9ZMVJUQnNaX0VxOEdpOUVpN0NhMmJLdF9qRWc2YThKd3hLZEE?oc=5",
+  "published": "2026-12-28T03:58+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 15
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHJQbjR6aU83RFMwcFRaWkstamxYWE0ycjBncUdCdk5GclVaV0xRUGowZjdST0JpTjJXVzdpSVA4R1hFNTFaaF9SUzdDSkVZZ1dsWkpjN0JFQlJmTTE1cDk3ZUlzdlM5X0pnQzZFd29XcVVwX0hSYWJiRFlLMzJ1Rzk0SEk?oc=5",
   "published": "2026-12-28T01:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +112,7 @@
   "published": "2026-12-28T01:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 96
  },
  {
   "source": "NDTV Profit",
@@ -72,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -122,6 +177,6 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  }
 ]
