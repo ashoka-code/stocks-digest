@@ -1,5 +1,50 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Vedanta Aluminium CFO Change: Anup Agarwal resigns, Rahul Arora named interim CFO",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPODN3NVJRX3l5NnNuMk5QVDVVRnFxRGpfZjE0eGktZ1VVQktaSnkydk1rR1hjV2x1VEhuZVlnQUtja2hCWGpJai1GdUM1MVpKTTZUT2Fyc203emtBMzExbzU5ZVhEdnVpaE5pVFZmQmx6REdMQnJzbk9CcGFmQmJ3aDYybjVZOWNMWjN1LTVxTDROQ0plQ1VRdW9lNndzSmRlYjN5NzV0MElhWWlTdkxRcXZrTlNfaElhclRmZmVadm80Zw?oc=5",
+  "published": "2026-12-28T20:53+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 60
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "SBI data breach affected 4,280 customers, bank tells Parliament",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkMwd3I2bWVCZmowNnpRUXJCdkczdGoydUhpby1RS21hSk1Cdy1SMHR3NndEUHJGQmM4Rm1yaVR0cEQ5UGE3QXVieWp1UEdteW43dWpVVkdzaFg5QVRrWlQ2bGR0c2ZYOTNpcXdQTzhha1E3NU5PVnNYU3FkN1JJZXpXcU5ibzJiQkhiOERzejZhWEw1SUVYcWxpdHRBcU9jOTVIRlJ1VnNVd0g3QVV4RE84dVRBaWPSAbwBQVVfeXFMTThPaTRXQVNhNXFOckJGdnRwOXdnNS1YckhWVTV5UTliWU9iaGhtVjkzNnM0WGJVd0FPTkt2QUVJOWYxYno0ZEpFSERNTmlrREpsRjVNYXZiYzFDYVRlWkxpWTNvRlcyWUVKem1sczZ1R2ZxdHpuVUJXNUNZUHhGRkpHNHhYdFZvZF90X29yeGZmV1BOSUt1NjhLMUc1anBVdi0xM1dLV0xsY2JBTnR5R0tVLS1aS2FGNHFIOV8?oc=5",
+  "published": "2026-12-28T20:47+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 32
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Kotak Mahindra Bank gets RBI nod to appoint Jaideep Hansraj, Paritosh Kashyap as joint MDs",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdDZ5RG1vQWlRQzduTmFBX1JxZWRJYnduYWNHWUtGSVNudzA0ZnRWaG5jWGhKUmdxaktRQXoyN0cydWNvRnBpSmNfZ3RXTzhXMzEwbnI0UzFJVWx1dFNreGVWTS1GR2U5aFF1RmswQlExX2U5Q3RwQVZPaGxCbkZydTNscTZ3NUtrNUZBX2xNZkJCbzBvV1lTQWg1TDItUWV4TnFNT0FackZrVDJVakcydnAxTUVUcTUyNEtwUk9aRUtLY2c1bnZjelRVeTltQXp6MlRMSGRYcVNsS2R1R0tPcEJVajlSXzJf0gHuAUFVX3lxTFA5cVhZWm9ZZmJ4TFFEZkUwak5BQ1lIZWxxZXpWMGlqRW5naEtKT2RpQnZTdDBxX05YcU5DWjUzdmtWaWRUTDJ6bUVpQkF1MVhLWnVoSE0xRlBrVk52SFZIbm1oSF9zdzJzUDR4Y2dUZnhPR0ZtcG9EX2o1VWJLS294UWRXR1daNVcyQTQ5dXVJRS13UDJYNHdSVlI4MkFsQkNnT0J3aTFwR295eDdzQ3J5anY0RlJtYkxfYS1BTGN6MGZWeXhaZzhNTGdCUUM4RU94a1NMTXpIQjRqRENNV3o0MFRnNWx4RkVXN3BzU3c?oc=5",
+  "published": "2026-12-28T20:11+05:30",
+  "fno": [
+   {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "watch",
   "title": "Stocks to Watch for December 29: Indian Bank, CreditAccess Grameen, Bharat Forge and more",
@@ -16,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -42,6 +87,21 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-28T18:46+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 86
  },
  {
   "source": "Economic Times",
@@ -76,27 +136,37 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Tata Steel Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqaXJmVjRpeGd2UlZBcVVHd19kTTZPRF8tcGQ4YzBaWlFCM2R6OV9MaVNhTVZvRFJ0YmlLeXJmS3ZnZzNZdk54bmhadS1hNG8tZUdDeXo5N08yaW5YUS1mLURkaXhpazN1aDIyNkMtQ1NtLUpOSXhGa0FFR1hTTTQ?oc=5",
+  "published": "2026-12-28T18:23+05:30",
+  "fno": [
+   {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 49
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSnpGRlhDU2dXekd3ei1MakFSdFRWR3RVbHVJZmx5cEJOeEp5dTlfeVlBQnRYMGl5WnJ6ZVZIQzRjbm8wOHZsQkN5bkJYWnVpbUFxQWF4c1NlTTRHR1VtWTZTUVZlVm5zV3B5TENGTUtLMzJ6YTJLTFl2dHJWYXM?oc=5",
+  "published": "2026-12-28T18:11+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 70
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Nifty 50 poised for new highs in 2027, says Motilal Oswal; check brokerage's top 10 picks for next...",
   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQUNJTXJ4djNyTTNKbDZfZ1djazVUZDNnSkMyMG5ZaDNvUVdaUEdNZ3NOQzBYRmJaLXBlblItdktiQmZUWldpcmVGZkU1NkNZcGEyTXlBYVFqSVdJWVl6bThyOGRGby1hSnVwVkRkVVZ6ODhZSjMxLTJINXl4VEVPX3dUSGJvalM1QllPcmx1ZGdzUzJTX1ZyUnFfNU51cmVHc3c0NDVBLVVrbDRCazhna01iR09TcFY3dExEN2RRcjVya1hlSVB2M251RE15R2c3U21uNG5vZkNlSjNKS3dmaVhaZWU0eTJsZEg0Vk0xQ2FPR29zRHlWSThn0gH_AUFVX3lxTFB6cmlxWmJ5Tmpjdk9feGlpZ29KT0tLWm5DdS1WQ3RZS1l0MW5obklNb09xTk5fNjYza3lrdHBDR1JrOEhjS1cxYUdTcWY0N2k0bE5xdHdCaGtlREo5bnpTcHpWbkFaLVZRbzhsMVRvTnB6Ym96R3FLemtOTEJjSnJqNnhFM1ZMVU55Ym1YT3RjZGFwbjQzREJNWmVkdzhhWmFtQ0lqNVhuUng2cWJFVngwOFlCcVJjSnMyTFllbGJ2ZWJzTUp3N2JpSlJQX2NzOExyMWhrWWlILUpvVjg5MF9hTW1ZYkV5MW9xWnZuWFlsTmw5SHNRRG41MDN2MHNlMA?oc=5",
   "published": "2026-12-28T17:49+05:30",
   "fno": [],
   "read_body": false,
   "rank": 4
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Vedanta Oil and Gas Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
-  "published": "2026-12-28T17:39+05:30",
-  "fno": [
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -121,7 +191,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -136,7 +206,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 36
  },
  {
   "source": "Zee Business",
@@ -155,7 +225,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 81
  },
  {
   "source": "Economic Times",
@@ -175,7 +245,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -215,7 +285,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -265,7 +335,17 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 94
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Company History > > Company History of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LX0FoTThwbUk3UzYxdGduTGZlbzFJZ2NmeFgxN21MRlpmTVRINk9uMEpfQm1yU3RPeGozRnhjVF9scW02czlwYk5QVHlyTWRmaDBVckt5ZVFScjRGamc5TmtoVE4xbmFJYkJsS0dNY1A4WWxBTUhZcUl1SnNnRG8?oc=5",
+  "published": "2026-12-28T15:22+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -275,7 +355,7 @@
   "published": "2026-12-28T15:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -290,7 +370,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  },
  {
   "source": "CNBC-TV18",
@@ -390,7 +470,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -430,7 +510,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Zee Business",
@@ -441,16 +521,6 @@
   "fno": [],
   "read_body": false,
   "rank": 7
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Company History > > Company History of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Va0FuZS1WcFdWY2l3czVvT2tfVjFScG9QMGRScjFaWUpjQzdBYWN2WlV6Q0cxZ3dRSHNNM21aVDVhV1pONVJMb1Y5T0gxY0NBaVB2bTh0MUNNay1zZGFmMzd5QzJQZHNaX1V1cXpGZzh0eEJzQ1JXOVM3czM?oc=5",
-  "published": "2026-12-28T14:05+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 97
  },
  {
   "source": "Business Standard",
@@ -500,7 +570,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -540,7 +610,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 63
  },
  {
   "source": "CNBC-TV18",
@@ -565,7 +635,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -580,7 +650,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 96
  },
  {
   "source": "NDTV Profit",
@@ -595,7 +665,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 28
  },
  {
   "source": "Zee Business",
@@ -610,12 +680,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Harit Industries | Rights > Textiles > Rights declared by Harit Industries - BSE: , NSE: HARITIND",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MQzNpNktSRjRLSHVDaHdsWU9rRDFLMktBLXpKbTZhLVZIZ3lBbXczc1Z2NlJudm1vdlU2U3JZd1VyZ2sxVWRHN28ya3pqSkxSRnVlZmtlaVVtNUxGSUtIenhQbXRVbDRoTmwyRmkyZ1l4QmU5OUFKb2ZFVjA?oc=5",
+  "published": "2026-12-28T12:45+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 98
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Zero Nifty Mid",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVFPWFBvS1NHeTFkUU1JTnNDZGRIdThXaC03eDJjLUZ2YUp3YTh6YklDUDhOYmpnOHNiUHdGT0o4ZnNtUWF5OGRTcjFHeTVwYXY4UGQ0OTk2SUZYLTBCV0N2ZXFZa2swVEdiMjNfY2h5N1k3RkVscGxHdlVMMUNpbXJzZk5EMnBacmV6blZPVGYzMkFUVFlNZg?oc=5",
   "published": "2026-12-28T12:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 84
  },
  {
   "source": "Zee Business",
@@ -645,7 +725,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -660,7 +740,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -679,7 +759,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 84
  },
  {
   "source": "CNBC-TV18",
@@ -694,7 +774,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -768,7 +848,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -783,7 +863,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -803,7 +883,7 @@
   "published": "2026-12-28T10:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 91
  },
  {
   "source": "Moneycontrol",
@@ -856,16 +936,6 @@
   "rank": 65
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Supreet Chemicals IPO allotment today; check status on BSE, NSE and registrar",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWZEU3FGTWpGZ3ZJZGEzYnp1UUdoQUpsTW04dVp4WmxlckpiY09MdE9OYzhtVjN3S0hiWkRmdGM1V0tGNktqY1Q0MDdoVE5fTENEY2RSZnJfbEhQWVdXeXJBZ3dsOHB3ck1Ca05pUnFFZ1NfRi1PQjFOZklsal9LaVpLNi1BdjFlSEl3SF9yOUpiZ3JKdzF6UWpNejVkc2NxUy1TRElRRHZHTGRBbFJCM0lmRTlfX21WMXlxYnN4aDRLTjJlaVkzamd2MHF2Tmtv0gHWAUFVX3lxTE1UUkI4clk1dHFUdDE5ejk0bU5IOC1lMmR0alhvQTVzdEkyWWxxN1FkamdBd2MtZFJwUlZQLU1WVEZiTWVQV1ZUdnpGaUw3Ny1WOWcwX3lRTzhINk1qNWVwYzZONjYzTlJsMi1kUkFlQ2x6UlB0QnZkaXMzV0N3U0Y0Y3lBMGZSdDluaHQtbjI3VDM5VHAtSExQMmh3SEpHVkd2TnpuLTc2SElXRXJRY3h1ekJ3d21PYmNMYTRuSVV3bzVBTVgwNGxNQUZZcE1oMFc5YmhZTFE?oc=5",
-  "published": "2026-12-28T10:10+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 6
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "PSU Bank shares fall up to 10% in a month; Is correction a buying opportunity? Jefferies' view on SBI, PNB & BoB",
@@ -905,26 +975,6 @@
   "rank": 6
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TaWUzenpZeFM3bENQdnZRR0pkOXZBVGpGeWZsWFJuZWhKYW0ySXFlZW4xMm1MRmwxVGlQbDA5eFJaMVFKcV9RcFNOOVlqRjBJRVU2eVUyUHVIOS1CSXF5OHcwOHV0Z0RESTc1cUtKTW5YaUlvZmc5b0JtQTk?oc=5",
-  "published": "2026-12-28T10:08+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 99
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex falls 250 pts, Nifty below 25,200: Key reasons behind market decline",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2h6X1ptODJhcjBHMDN6bVFGWXI3bU1SYWM4NEgzd2NYZXR0emVSMTZLQ3pGblZJNVM5UUMtcXAtdFJ2V0ZaSVM0NUlUR3k5M2VvV0toOV9PaWw5YkRSWktsMWNhbVNja2JWYWlVODJmcUdZOGkwYXA4NVZ2NUwwVGtMZmgtRG9IdERoV2NsTW1UWDhnVjJzR3hRdVBNdFplTUFLRXZpZG0tX3VTR0Nod09uUW1ORGIzX0dpZExTb2V5NTJ6ZlJOcnhuWG1NSGFySU5obtIB2gFBVV95cUxPVjVkQXdDN01LRnFNN1VBQmtydXpiRnpjQjRreFFVMFhpN2pqZTlqRHJ1c2lTWHdlc3NvQ2tteWhIdkdCSjJnaXcwSEh1QlhMUUdKUlcwaS1JSFZmRHg0TUttV0hHSm5uS04tRGhEalA5elc3YWEwYV9UV3Z6Q09wLXpaNGRmSFhtVFpqNkpwUENhVTJJbUYwZjBnSnRaeXpMZTNoTnJPZU1Ya2Ryd2dwNjNNN3QtSWpXcFhrZ29CSjl6ekVmcWtkaEtERmxDcVpkVTRHU1pMT2Vldw?oc=5",
-  "published": "2026-12-28T10:05+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 10
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz",
@@ -937,7 +987,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -952,7 +1002,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -967,7 +1017,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -982,7 +1032,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -1056,7 +1106,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -1198,7 +1248,7 @@
    }
   ],
   "read_body": false,
-  "rank": 114
+  "rank": 120
  },
  {
   "source": "NDTV Profit",
@@ -1240,7 +1290,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -1357,7 +1407,7 @@
   "published": "2026-12-28T07:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 123
+  "rank": 129
  },
  {
   "source": "Business Standard",
@@ -1387,7 +1437,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1427,7 +1477,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 41
  },
  {
   "source": "Economic Times",
@@ -1526,7 +1576,7 @@
   "published": "2026-12-28T07:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1572,7 +1622,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -1582,7 +1632,7 @@
   "published": "2026-12-28T06:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -1612,7 +1662,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 32
  },
  {
   "source": "Business Standard",
@@ -1627,7 +1677,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 61
  },
  {
   "source": "CNBC-TV18",
@@ -1677,7 +1727,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -1722,6 +1772,6 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 67
  }
 ]
