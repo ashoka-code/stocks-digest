@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 74
  },
  {
   "source": "Business Standard",
@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 19
  },
  {
   "source": "Business Standard",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -87,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 82
  },
  {
   "source": "Economic Times",
@@ -115,6 +115,16 @@
   "rank": 98
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjkybjJwX05ObDk4QXhuN2lzUERfU01oTUs0NUM1NzdiWnM4djhlS2cyT09aSHFjeVZHZU5BMXBxY1dYTWNocWphR1VoTUxPQnJYUThCdFpEcEhMQ3lqNnQtaDRPVkNvTGk5UkMtck5iOHkwVjBISEd2N2pwajF2VQ?oc=5",
+  "published": "2026-12-27T21:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 37
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Nse+++ipo+news | Tag | cfo",
@@ -137,7 +147,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 81
  },
  {
   "source": "Economic Times",
@@ -158,7 +168,7 @@
   "source": "Business Standard",
   "kind": "news",
   "title": "Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZV85cDV2ZFdrdGVnQjdmTWVocWFtSUtOUDFFUjdUN3JYZ1ZDQ21VVVlRcGxTN2Nxek9jNzRfMklLT1V1bXZNVVR3UFJFLUQyaVdkLWFTazhuc3FVZmFkbHpFX29UemJybzNTOEpZYUdNWVpjYTNyZGt6dnE1anlnSjM4c3BBYkhmMGI1a0lCYnJCaWZWNDZxZ2dFaEFLREVla1oxVHNlZ28wdXliT1JGRFJ6RzZFWkJicXpUeVhWdS1LQmZ5WnlJMnVzM3pXWVZ0VWNhLTBOUV_SAd4BQVVfeXFMUFRzNXlGcDFmZmpnejNYaHREZVZiNldJcksyZjFGeEh0cnJWVlk4Wk5nSjl5dWZnQWk0NGo4R1F3YWZnNEswNFhVNnBoclQ5cWlkX1RLVFZGZjI1UzU3bXNLVWoxb0lFRm1Bd210WkI0WWdWbUxaY09KTkJUVFBjdFhRRmlrWGhRamstcHlCa3U0bzAtNUltTmlLTjB5cUluUXFCNTNDX2JEek96VVdEVGVQbTZJTXJ5UUdGdmY3SHBwNHNZckgyMFNYMmpfZGp2X2RXam1nQnhMa1BmRlp3?oc=5",
+  "url": "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html",
   "published": "2026-12-27T20:35+05:30",
   "fno": [
    {
@@ -167,7 +177,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -202,7 +212,7 @@
   "published": "2026-12-27T18:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -277,17 +287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEJ6OUVGOS0tTHlDSm5kWk1tQ1hpY2Nka2J4bzlhWFg1X25PcGJrQUl3WmJJd0ROZ1c0ZVhWMXB1NnBuSVVMOVMyRnkxRWdkQWEwME9POVVyVExRR2sxc09tWGo4NFRhMDlQWlRISHlIV0g4TjE0Z2ZJZnE3ZHlUVG9JRTRuUGZYMi1oa0NB?oc=5",
-  "published": "2026-12-27T16:32+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 12
+  "rank": 55
  },
  {
   "source": "NDTV Profit",
@@ -302,7 +302,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -312,7 +312,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 67
  },
  {
   "source": "Economic Times",
@@ -347,12 +347,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uSzhKSVlfeGxXN2NHWVNRZG5LaWo4OVprY0loR1k3cGNacVQ2eHJ4bHprNWQtRzdzQ1pEMk40X2xMTWh1MGZ6U3Q0aTF1Z1hLLV9jRmVNajcyckZMN2pYMVJ6VQ?oc=5",
+  "published": "2026-12-27T14:26+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 16
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "SJHCSJV | Splits > Computers - Software > Dividends declared by SJHCSJV - BSE: 532129, NSE: SHBCHS",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9faTZxXzBHRlVlSUhwcko4Q1gxTkQycG12UFFyWk9IYlV2elBRaXAyUktjRmNZR0FOdy1JTmQxaEhCWXN4NnA4VGdDQXA0cUg1dk9PUFlJRy1Bd3poS3JBQWxHVjlza25oLVgzR25zSFI?oc=5",
   "published": "2026-12-27T14:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -362,7 +372,7 @@
   "published": "2026-12-27T14:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -372,7 +382,7 @@
   "published": "2026-12-27T13:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -382,7 +392,7 @@
   "published": "2026-12-27T13:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -397,7 +407,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 74
  },
  {
   "source": "CNBC-TV18",
@@ -449,7 +459,7 @@
   "published": "2026-12-27T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -479,7 +489,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -509,7 +519,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -519,7 +529,7 @@
   "published": "2026-12-27T11:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -529,7 +539,7 @@
   "published": "2026-12-27T11:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -564,7 +574,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -579,17 +589,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0xGWV9lWU9BMlFhSE5BaDdRVkFoTW1PbXhtZWZxMnJ3QUE0Tm1YcHdYWG1YTGxYMEdHb3U3Vk5EdFhIcE5PVUNSaG1NM0xDNUNaYzJIbkgwd0xOLWUwSURWVVZqSmlCQXJ6UTlhWm0tajh3ZmpwdEVNYjRYTFR1eldQQQ?oc=5",
-  "published": "2026-12-27T10:40+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 98
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -619,7 +619,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 83
  },
  {
   "source": "NDTV Profit",
@@ -629,7 +629,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -639,7 +639,7 @@
   "published": "2026-12-27T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -734,6 +734,6 @@
   "published": "2026-12-27T01:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 98
  }
 ]

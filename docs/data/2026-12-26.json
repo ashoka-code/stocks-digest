@@ -22,7 +22,7 @@
   "published": "2026-12-26T23:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -47,7 +47,7 @@
   "published": "2026-12-26T22:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +57,7 @@
   "published": "2026-12-26T22:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -85,6 +85,16 @@
   "rank": 14
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Company History > > Company History of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jeVMxRlJKTEV3SFZpM0Y3Q2R4c3lSZ2RwdmJ1V0N0aFB0UVZwZ3c3U3lEQ3YwRkp5OGt2SFVLS0w4SV9fME1mazE3Q2c2czJBWkIzQi1VXzNZQWVTazJJZl9DTVhGZzJGRm0zc2I3QVRXdHg3UDFOUDN1bkphdms?oc=5",
+  "published": "2026-12-26T20:42+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 97
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Nifty+near+record+high | Tag | bfsi",
@@ -107,7 +117,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 14
  },
  {
   "source": "CNBC-TV18",
@@ -141,7 +151,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 49
  },
  {
   "source": "CNBC-TV18",
@@ -205,7 +215,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -215,7 +225,7 @@
   "published": "2026-12-26T14:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -244,7 +254,17 @@
   "published": "2026-12-26T13:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 81
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPajJSczh0SkVlZFAzNnRyMG1jU2VPUHlWeERRc25FcDY5cUtRUEw5bnJ1ajczVHpxdmVlUUpmWlNVbHhrSjNWUXBjQWZfa1dCMjhKWkZEZDJldWVlODd6VUdpV1c5ZTVycWhBWWFjTmxJQy1FbTBHNFRHc0lQc1hDVnBsNkRjYkdwNTNDQ09xVlNvb1pVcGtfY214TmM5SkNobkFiaTk4WDdEcU1KdHc0ajk3Mm1mWE1lR2pOSXBUeTNZVTBVWWVfdFVBRUZyX0tTV2RCU0wtRjlFUdIB3wFBVV95cUxPa0t2VzczQ3NOUzRmb05OZVBiYzhSRHg4Wko5UDlVTmdmc2FvQS1pWkNnbkI5Wkc3YmpVNExNX0ZDemJZTWc2QXZzQnVTQ3huNnU5QUVtdDluVXR1WVlsSFJCRkNCSGdRSUFvTDU2WVRVelYwMjdZOEIxRUJEenRqTGtiR1dRUWxLcE5TSndmRnEwRWRrWjNxdDRCUDVpYnVyS19tS2Z3XzZiUDltOUo0YjB0REFsVmlRdURFbG5IeHlEN21SakhFUFRTVmgyUjhoMDJuN1dTQXBnYVMzU09n?oc=5",
+  "published": "2026-12-26T13:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -269,7 +289,7 @@
   "published": "2026-12-26T12:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 59
  },
  {
   "source": "NDTV Profit",
@@ -279,7 +299,7 @@
   "published": "2026-12-26T12:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -309,7 +329,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -334,7 +354,7 @@
   "published": "2026-12-26T10:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
@@ -349,7 +369,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -368,7 +388,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -383,7 +403,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 56
  },
  {
   "source": "Moneycontrol",
@@ -413,7 +433,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -423,7 +443,7 @@
   "published": "2026-12-26T08:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -433,17 +453,7 @@
   "published": "2026-12-26T08:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Company History > > Company History of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlViLW1VSi01SDFEM19JSkFsQ3VFcHFFTzRneDlSYVFhX1dOTFphdGpTYVN5d2kxMHF5U1pVVFlNUWRlazMzZ0g4M2lCMEV3dFpXWFQxNExyTVZYbS1SaV9Xc0EwRGRsTTJVQ2I2dWNReDFRVjdEVlY4ZS1DeW1lWGVRRnU?oc=5",
-  "published": "2026-12-26T08:33+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 99
+  "rank": 27
  },
  {
   "source": "Economic Times",
@@ -468,7 +478,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -478,7 +488,7 @@
   "published": "2026-12-26T07:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -488,7 +498,7 @@
   "published": "2026-12-26T07:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -643,7 +653,7 @@
   "published": "2026-12-26T00:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 93
  },
  {
   "source": "NDTV Profit",
