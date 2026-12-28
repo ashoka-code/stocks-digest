@@ -1,5 +1,55 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2RGa0l3QmtDbnZ2UVFqMzJYQlFCZ3czMlVBdUJLQm4zWHlHaXYzcUdoZTBINEk1akFuLVRpM3RkREJ5b08waS1zME12SW8yY2NVakZDQTk4R3NXWk5Cbkl0ejJjdHlnZlNwc3BHbWNuYnJRTUpsV1BkUlVJMm1iX2J1bnFRa1FiNEJKZU9CbTZBN3ZIZ2pTOV9BMHBMOTYwLUlIMUdXWjBxV3dsVzNlSlZGaTQtUQ?oc=5",
+  "published": "2026-12-29T01:19+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 23
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYW5ZVVVieHd4MEIxR0EzS2d2d3FyRGJpd1B6SkZvcnhETGRGQWt5eEhNRkNyWjlVMTIzYTFnakg3NFBBdzRWNkxpT3NHUjV5VGdETHU2anhvdTNhS1RoZktQM01rWW9SNkRUVHA4QVNxa2drU2dWZVlsTEw2T29COE9MYnE1YkMw?oc=5",
+  "published": "2026-12-29T00:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 18
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-29T00:51+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 94
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "INDUS TOWERS Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
+  "published": "2026-12-29T00:18+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSTOWER",
+    "name": "Indus Towers Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 17
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Coal India Ltd.",
@@ -13,6 +63,16 @@
   ],
   "read_body": false,
   "rank": 9
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWRxc0I1alRGQldhVjBCRVd0SkFXWEs3WThhVFcyZmJJTF9BOVZIa25nY2t1bWdROGRiazBIalRuSl9pQUFqLU9SbWI2Y2cwRE5TTDFqZl9OTTA2NVFkY09uTTlLT3hORkJSTy0wejlVTDd4R0txNkFhdEpGRGdkRW1tWQ?oc=5",
+  "published": "2026-12-29T00:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "NDTV Profit",
@@ -39,7 +99,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -54,6 +114,6 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 57
  }
 ]
