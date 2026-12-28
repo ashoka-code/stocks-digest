@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 29
  },
  {
   "source": "Business Standard",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 35
  },
  {
   "source": "NDTV Profit",
@@ -52,7 +52,7 @@
   "published": "2026-12-27T23:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +62,7 @@
   "published": "2026-12-27T23:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 85
  },
  {
   "source": "Economic Times",
@@ -152,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -167,7 +167,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 57
  },
  {
   "source": "Economic Times",
@@ -202,7 +202,7 @@
   "published": "2026-12-27T18:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -247,7 +247,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -277,7 +277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -292,7 +292,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -302,7 +302,7 @@
   "published": "2026-12-27T16:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 73
  },
  {
   "source": "Economic Times",
@@ -312,7 +312,7 @@
   "published": "2026-12-27T15:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -332,17 +332,7 @@
   "published": "2026-12-27T14:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uSzhKSVlfeGxXN2NHWVNRZG5LaWo4OVprY0loR1k3cGNacVQ2eHJ4bHprNWQtRzdzQ1pEMk40X2xMTWh1MGZ6U3Q0aTF1Z1hLLV9jRmVNajcyckZMN2pYMVJ6VQ?oc=5",
-  "published": "2026-12-27T14:26+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 14
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -352,7 +342,7 @@
   "published": "2026-12-27T14:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 18
  },
  {
   "source": "Economic Times",
@@ -372,7 +362,7 @@
   "published": "2026-12-27T13:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -382,7 +372,7 @@
   "published": "2026-12-27T13:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 95
  },
  {
   "source": "Business Standard",
@@ -397,7 +387,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 84
  },
  {
   "source": "CNBC-TV18",
@@ -449,7 +439,7 @@
   "published": "2026-12-27T12:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -479,7 +469,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -509,7 +499,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -529,7 +519,17 @@
   "published": "2026-12-27T11:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazRET01nRDlONWtpUFpCVnRCeEJDRzRfSExYQUlnZmQzTXJFb2JxU3VJRURWSWJWT1ZIZndBWXdyNkM3OVRxaUNBbnlYeXQ0ZWtNZ3Z2ajFlLUtVc0xNdVRuX19uTTlZSDBxdnAwVW01a3dlcDVkS2NtbExuZnRwM19nWElyazVC?oc=5",
+  "published": "2026-12-27T11:07+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 48
  },
  {
   "source": "NDTV Profit",
@@ -564,7 +564,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -580,16 +580,6 @@
   ],
   "read_body": false,
   "rank": 98
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0xGWV9lWU9BMlFhSE5BaDdRVkFoTW1PbXhtZWZxMnJ3QUE0Tm1YcHdYWG1YTGxYMEdHb3U3Vk5EdFhIcE5PVUNSaG1NM0xDNUNaYzJIbkgwd0xOLWUwSURWVVZqSmlCQXJ6UTlhWm0tajh3ZmpwdEVNYjRYTFR1eldQQQ?oc=5",
-  "published": "2026-12-27T10:40+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -629,7 +619,7 @@
   "published": "2026-12-27T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 43
  },
  {
   "source": "Moneycontrol",
@@ -640,6 +630,16 @@
   "fno": [],
   "read_body": false,
   "rank": 4
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSExkaDRPTUJBYzZtTXhvZW1CaWRZQnRxZ2tKcDliNU4wMnB5QWg4NXo3ellubUNEUU9KUDBXWmI0NDR3YmdrcVNUdnYyc3RTeWRvdjdYRVNkbFpGY0l2LWdGRlg1TzFDYnJCNmh5QU51eF82TFJMdVZiN1N4dVMtMTVCUHZXakFBRmMxSUNDZFpZNjg4a3E1Rm5mclVXT2FhRTBzeGZkNnh3NVdrTFptMFdHc1FqbWliRTlrdlB4THNrcnk0bmdvcGNoVEI0cDhNX21KTmtDLUNQT0FqRW9aRkNTOG5QeENuTzloeGhnUQ?oc=5",
+  "published": "2026-12-27T07:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 17
  },
  {
   "source": "CNBC-TV18",
