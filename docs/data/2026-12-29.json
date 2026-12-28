@@ -1,5 +1,30 @@
 [
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty stays under pressure as SBI Securities flags Engineers India and Astra Microwave for buying",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYk1hSVljTWRiUG9sWHV0RkhJOU84SWlBX0tCX0hEMDdaOTl4dFBuaDF5dTZVb3NlblRaMzh6MFNjbmVKWHllTlEwNVdNc3JnQ1NsRElsRTVvdFBCcGJsRmVyYzUweHF2VkVrcGQwcE5CMVh1TENXSWF4ZzVRS0prUVk0V3o4SlB3TUZfY1d3aXM4UVRvSnJEdFVlVXZfQUNCNjc0OVVrNW9CMXROWGkxS29DUmJ3VGtkWXZ0WGM4MmJWRkN6eWpXa1IyR2VYVDk1WmtGM25kUGJKNzdCX09jWmZwajU3X3NjUEszUXpGQmIxMHEtbWxyUDlxbVBDcGRiRExWTEVUYW_SAY4CQVVfeXFMT2NlbGgtR0V3NnVWOWUwS2YzMW9vYWVpQVlhTVVUNGcxYWcyaUQ1bmQ1NFk5N0UzdHhXOWdTNk5BbElaQ3FKSnFYN3lnWHZPYTNOSFRjYzRIR2R1bzRJdzFMbEFmWkowTk1sUFRPa0d3VC00UEdyb1VpMWI3bnZGNFgxTktOc3pxLXRkZXlDTXE3T3hweFNuNGc4VnczQTUxY0VUVTgzQTNpVUh3ZV8xeE1rRU40RjhjTWpXSUsyLWpRZXRNZUJHekswTWsza0RmRXBZS2JJUk11SWVoeUxSYUJvSERvaTNtY3hOQldTTjBnc2IzZ2FTS2h4VG1NbzBsaFlFdkp2WG50RXI0bG9R?oc=5",
+  "published": "2026-12-29T02:39+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEFaUWhBUm9wY29QZWo0ZzZOQVp6NWx5YlRVc2hJY3BiaVNFTUNRRVVrajB2XzJYVEpjR0VDRm1CbDBueUVkN040SUlOQ0tOODdzR3dKVDNMeTYwT3BuYkFUWWR6YjVZbmRHRWhCTTR2QTZuTlpXaWItdGppb2duandrLVJnQ0QxZnRCV2wzaTNaZmNpbWpQLW5B?oc=5",
+  "published": "2026-12-29T02:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 13
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
@@ -7,17 +32,17 @@
   "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 59
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "> Location Details > > Location Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYW5ZVVVieHd4MEIxR0EzS2d2d3FyRGJpd1B6SkZvcnhETGRGQWt5eEhNRkNyWjlVMTIzYTFnakg3NFBBdzRWNkxpT3NHUjV5VGdETHU2anhvdTNhS1RoZktQM01rWW9SNkRUVHA4QVNxa2drU2dWZVlsTEw2T29COE9MYnE1YkMw?oc=5",
+  "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX2JmbXE0czdEQlpIajFtRzlreFNacWFyd3JaUkZ3S2dJQ0RyNGZTUW9wNzZUbTd2cjBpeS0tUWtrMGRPb2luY2Rjc2ZBV29PWnV1dDRRaXdiMTIxdXdydzlObU9Zd1JhS2ZiUFQyU1JpRkRrNHd6ZDN3ZmRlQ3pFQjUydmFlUQ?oc=5",
   "published": "2026-12-29T00:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -32,7 +57,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -47,7 +72,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -114,6 +139,6 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 56
  }
 ]

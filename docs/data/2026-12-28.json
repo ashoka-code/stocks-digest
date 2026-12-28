@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 98
  },
  {
   "source": "Business Standard",
@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -72,7 +72,7 @@
   "published": "2026-12-28T23:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +82,7 @@
   "published": "2026-12-28T23:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -92,7 +92,7 @@
   "published": "2026-12-28T23:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -117,7 +117,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -132,7 +132,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "Economic Times",
@@ -157,7 +157,22 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Aurobindo Pharma Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjFHcDdkVHhSVjN3elRjZDE0NTNNbXRQOHkxOUh5WmNyODhsRkJMS2ZYekdBUGhCUkF1a3M3Z0dpQTlwd0xyWU9HellqMTE4bjRiVmFjTTNxRG9jVWRrYmFPTWN6SC13czJBb05oUF9yQV9FMEJ0ZUNCNkRiWm5uWndWQl9KbDhmY09kZ0t3?oc=5",
+  "published": "2026-12-28T21:40+05:30",
+  "fno": [
+   {
+    "symbol": "AUROPHARMA",
+    "name": "Aurobindo Pharma Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -187,7 +202,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 99
  },
  {
   "source": "Zee Business",
@@ -217,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 42
  },
  {
   "source": "Economic Times",
@@ -270,7 +285,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
  },
  {
   "source": "CNBC-TV18",
@@ -300,7 +315,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 94
  },
  {
   "source": "CNBC-TV18",
@@ -323,7 +338,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 31
  },
  {
   "source": "CNBC-TV18",
@@ -357,7 +372,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -377,7 +392,7 @@
   "published": "2026-12-28T19:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 43
  },
  {
   "source": "Moneycontrol",
@@ -392,7 +407,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 40
  },
  {
   "source": "Economic Times",
@@ -402,7 +417,7 @@
   "published": "2026-12-28T18:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 42
  },
  {
   "source": "CNBC-TV18",
@@ -457,7 +472,7 @@
   "published": "2026-12-28T18:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -492,7 +507,7 @@
   "published": "2026-12-28T18:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 81
  },
  {
   "source": "Zee Business",
@@ -522,7 +537,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 95
  },
  {
   "source": "Zee Business",
@@ -567,7 +582,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -577,7 +592,7 @@
   "published": "2026-12-28T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -612,7 +627,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "Zee Business",
@@ -651,7 +666,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -701,7 +716,7 @@
   "published": "2026-12-28T15:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -721,7 +736,7 @@
   "published": "2026-12-28T15:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 65
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -746,7 +761,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "CNBC-TV18",
@@ -791,7 +806,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -801,7 +816,7 @@
   "published": "2026-12-28T14:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -826,7 +841,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 36
  },
  {
   "source": "Zee Business",
@@ -894,16 +909,6 @@
   "rank": 96
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Flat Nifty, restless market: The 10 events that rewired Dalal Street in 2026",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONHdpX1NzUkVqTV9Eam5sT09aMGkyX0xNMFJZTWRyeVVaT1ZMRmc0MjJwVkVjQXhDVUdKZThGeks5WEpKZWhJcnhDUk5NY1ZTTVNrdi1kWTI3OWdfZGFieXJDV1lPSHhrZnhGbkRJYUg1V1ZrVjMyeUlzaVBKOEdGbXFYcjFKWTVDU3Nwc1F2UEtFQ1ZlMTc4M0YyQW1saUh2SE8tVEZXaGpTNUhUU3J1dTZQZERtMHJHQjUtZjA5VGNRNnp3QkpkcGEyOXFUcU1rLTRZT0lB0gHbAUFVX3lxTE5DQjU3S3pMMjVrdmpiYjdkWlh3OHVualhwREJrQm5MX2lYdi1ZaS15MEhYNmZYN0RsRmdFR1hTdG5Yd2Mxdl9YNk9tYmVzOEZRMjkyQnYtUlZhUGNkYzJ5V3VuUzRmaDNGNXhBUGwzd2M1a2FMTmtyd3JWc2tpV1hVSUltXzdvaGVZeU1IUFdhMDVUWVR4d1lQRFEyN0pzcXhORVV2MWNDU19Zd1pQU0VJOUVoOWxaVjhQZUQtcWNReGlqSkp4RXhvVFlJZWxJYXdKWTJTbENUUzJUMA?oc=5",
-  "published": "2026-12-28T13:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 8
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "IndusInd Bank Expects Strong Growth In H2FY27: MD & CEO, Rajiv Anand | CNBC TV18",
@@ -916,7 +921,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 93
  },
  {
   "source": "CNBC-TV18",
@@ -946,7 +951,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 83
  },
  {
   "source": "Business Standard",
@@ -961,7 +966,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 74
  },
  {
   "source": "CNBC-TV18",
@@ -971,7 +976,7 @@
   "published": "2026-12-28T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -986,7 +991,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 40
  },
  {
   "source": "NDTV Profit",
@@ -1115,7 +1120,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -1144,7 +1149,7 @@
   "published": "2026-12-28T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -1159,7 +1164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -1219,7 +1224,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 80
  },
  {
   "source": "Zee Business",
@@ -1392,7 +1397,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -1523,7 +1528,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 64
  },
  {
   "source": "Business Standard",
@@ -1588,7 +1593,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -1708,7 +1713,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -1855,7 +1860,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1878,7 +1883,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -1888,7 +1893,7 @@
   "published": "2026-12-28T06:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -1903,7 +1908,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "NDTV Profit",
@@ -1918,7 +1923,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -1943,7 +1948,7 @@
   "published": "2026-12-28T04:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -1968,7 +1973,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "NDTV Profit",
@@ -2003,6 +2008,6 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 78
  }
 ]
