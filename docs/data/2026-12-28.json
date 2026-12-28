@@ -1,5 +1,60 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "HDFC Bank says some merchant services hit; UPI QR payments, NetBanking functioning normally",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZURTWk5xaWU3SGtsaDJtWk1mVGJBVVhpaUxHbXZZcnhUakNIaUU4aDhQRGhsSnQ1dlBHN19uRnFOU0hoa3VNZmV2MnFqdllhck5EczhSSFh2UlZlQWpzdkxJNjVyWHR2VXMxdGVBX3lVZmNDellPcld4MFJCYjZ4YzBhUGVGUGlMWkhjUXdzUDJ4Vkt3WDUxQ3ZEVTVzYVJhUHgzb2JmSEp1M2p4eUZtczNxaVRIWnM5SHJ4Y2JpTXBoOHlyNnYzdWR2UFFzRkXSAdQBQVVfeXFMUERYOVdGa0RUUlI3S3lLUkZlb2RrZFRxOVB5eWVNcUozQ3dDT1RiVEROVmk2WjBzSm1aallqeVFENGZjVlcxX1lPVm9PZ3NNRENlSmtJWVJlMlkybTJUUnNtV3pwLVh0RnpqRXl3SUhfdDRhcDRzb255cFJHY2oyZ0tGdkFQcHdBLUZmT0pzM2l2YlFCRGt5Z013aUplWWpjaUtreUVLQ3FoX0MwazRQZUJDTU9wUVBzVEx6Y2FLd01mZHM2M18xY2xqX1pGV1Z6ZndZRno?oc=5",
+  "published": "2026-12-28T12:54+05:30",
+  "fno": [
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 20
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Dr Reddy's shares rise nearly 3% intraday; stock outlook remains bullish despite CEO's...",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYVNJMndTR2tyaXUwTTBhemplOXFTVlZGRjBTZHpOYlFQNHVjUjF3dHljMVJpaEdBRFFuSWpLN3NwaFpRcnFIVzVYOVh4cXB4OThPT2F3WW1HSkh4MmVLT0JLWUo1Skw5LW9meEdhdmM4emktZUE1NjlqZGZWdk00RjkxblRBMmxtOGlvYWxfcE1aSU1TZ0F6SnB3TmJJV2lqTkFHU1E3RXVPb05Ga1VfZVEwczZ4NnpLTU9yRWkwS2NsTTdLeXNuZnRwdTBzc0g3OG9CREQwNTJmc0loVV9sR0ZEWVgtMXdyaDdWR1FWTVB1UzTSAfgBQVVfeXFMTVQzSlZsT19laWJZeDk5SHpGWGtnYzlUd3NKTEJ6WnBiakhlSjFCMXF1bFRmMUpES0kxbzhid2dINzhEM2M2OV9YVHR6ZjRRZVh1R2JJcVFMQ3lHaFlnYW9jTU4yUHRhamxUOGlLVVhDRy1FMFdmMW8yYmdXT3pTSGZzQ2JCT1JCQXlHbWo0TWRLMWUwUS1UaldrdWJYYW9KQzZjYWtuTmFZdUpkdU9kQlZkeHhTeGRkVGd1bElpNjEwZWlxNGtvQUpxVUwyMF9aejQ0RXBlZVE5WHpsamktX2FxLWNGbDZ1YkJiZVYxYTZXTUpKSURVZFY?oc=5",
+  "published": "2026-12-28T12:52+05:30",
+  "fno": [
+   {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories"
+   }
+  ],
+  "read_body": false,
+  "rank": 95
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Dr Reddy's shares rise nearly 3% despite CEO's exit; Nomura remains bullish",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON1pDLXliVHBQNlNJNUJuNHhKeVdRdlUzSmpyZlNtdDNhYUFXZ2d3U2hjTl9CeEgtZWlrdjBldkVXVGZ2ZGd2RmU3anA1d2xyU1hZN2dUc2syempJRmIzMl9tZmZQVTdIWGd1VFJjVkZZRXhfcXB0TlFHZ0gwdzViamNBcGc5LU56TGktNHNUbjlHcGRucHNoa1AwV1J1UmtsNmlFVnktY216WTlGSTY5OVlHa3N3WjNEaWZXMTRkVGYybjlIQ2lJMDhkV3B1bGJkLUY3Nmd6VdIB3AFBVV95cUxPYU5ySWphWUVtNThCeFJlUVQwbHRRMkJnRWNqTGFCOXNRM0NITm9UbWZ4TDRsbDdNS3R0OWc0TUh6c0paZlo5WWpyaDJNS2Y0T1BZNzFBd09UOGp5Q1g2dzhHUXlhWU1Va3NacGowSHc5OHBsU1RjZnRyMTFOQWMydVY5NXRKSjBiYXJCU0xNa1dzaV8tU3BmbGpoLU1ET2VNeDZoQjJYSlR1LWdqd0FYZ1lDUUZrQ0ZSTGY0X1BqTEgxOTVhNDFuSFFIc3NVbkFYNTNWbDVOS0xnampY?oc=5",
+  "published": "2026-12-28T12:19+05:30",
+  "fno": [
+   {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories"
+   }
+  ],
+  "read_body": false,
+  "rank": 15
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMm5vZWN2ZU9Wa0c0NGRQRzFHMUw4VGZvR3pyRXlaTGRGcW1oZUZLeTlMVHY4QzRYS0lGTU40cThYUFZqeGhUYmdCcklZTUxRbVkzY3RhblhlWW4yZXJqRDFIV3VUcFliTWZSZnNJMWNLTWRjMFl1dkFtZTVkYTBPNVlDcmJVbGs3YXZLam8yNHk5cTF0YXRwYWtqQTZGb3FWYTNYLUJSWUJhbldoOVU2ZUhEUno4clBxSmtGUkthcmp2M05tcURObGJYaVFiN2ltMkRkWEN2WDF3SUxyVmdUOVVMVHhxYkJJdGY1cVlHQVdQaURHdmxKUjBQa19oUHBoMFROZFZYUQ?oc=5",
+  "published": "2026-12-28T11:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 18
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January",
@@ -12,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -31,7 +86,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 45
  },
  {
   "source": "CNBC-TV18",
@@ -46,17 +101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
- },
- {
-  "source": "Zee Business",
-  "kind": "news",
-  "title": "Anjali LabTech IPO Listing: Shares make strong debut on BSE, NSE at nearly 50% premium",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1NNTnNIN0JjNTJnQVk5VG00WmRTMnFvWlNLa0NpeHJaR1FrYmJSZHJYM3hHUWpscVhWLVJJa002X3gwbUdIcVl4U29IVndBZm56RFN5aXpsZTZsamJSSkt4ek1rNXo4SDZyNnNtbkNjOE9XMVlabkp0bnFVbUd4UXl2bDR1aXhQaUQ1THdORlJsR1NoSGc4ZDlfRDVrVUQ1LWRpSWd4U0NDaG1SSnBDNUNTLUd4c3ZLY1dtN3JQU1ZoNDNBUFZQbjV3?oc=5",
-  "published": "2026-12-28T11:11+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 3
+  "rank": 58
  },
  {
   "source": "Business Standard",
@@ -71,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Business Standard",
@@ -86,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -101,7 +146,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -111,7 +156,17 @@
   "published": "2026-12-28T10:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzdubGVBRVJTa1Fvc0hIa2lxNW5hUGZ0V3hIb1pBZFVXYVhZaVBWcDNIbEc4Qkg0MmRUdjRYSV9hRzVXUFFpeTBwVmhzLXhuRU1fcnFpeFdkQWV2Ykh6MU4zekd6aDctQkN3YUxDSDRralJFenBYbld5THZ5N3RBWjZCV3VsTTg?oc=5",
+  "published": "2026-12-28T10:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -139,6 +194,16 @@
   "rank": 98
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex falls over 250 points in early trade, Nifty slips below 25,200",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa1FFRno0WWhPMlh4OTE0RlY3UEYwdEtzV3I4N0UybVROZzUxU1MzRW5NRE9HLWtyZm4weFM5TUx2QTB1TlAwSG9mVDRucFd3UnFfWE83dVA1M21zVzlFN0pBa0xweEo5MGNBLUJxWExOek5iQ2NjdnQzY0hnTnBYbmQ0dHdrOS12SURsOVlITkFWaXBDcHRZZGxZU2Ewb1NVYXVuSDdHZElESHI3UV80OG5jSWRUemktY2lUazNVRXNpTHJNWi00RlB3MljSAcwBQVVfeXFMUGtRRUZ6NFloTzJYeDkxNEZWN1BGMHRLc1dyODdFMm1UTmc1MVNTM0VuTURPRy1rcmZuMHhTOU1MdkEwdU5QMEhvZlQ0bnBXd1JxX1hPN3VQNTNtc1c5RTdKQWtMcHhKOTBjQS1CcVhMTnpOYkNjY3Z0M2NIZ05wWG5kNHR3azktdklEbDlZSE5BVmlwQ3B0WWRsWVNhMG9TVWF1bkg3R2RJREhyN1FfNDhuY0lkVHppLWNpVGszVUVzaUxyTVotNEZQdzJY?oc=5",
+  "published": "2026-12-28T10:15+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
@@ -151,7 +216,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
@@ -193,6 +258,16 @@
   "rank": 0
  },
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Anjali LabTech IPO Listing: Shares make strong debut on BSE, NSE at nearly 50% premium",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1NNTnNIN0JjNTJnQVk5VG00WmRTMnFvWlNLa0NpeHJaR1FrYmJSZHJYM3hHUWpscVhWLVJJa002X3gwbUdIcVl4U29IVndBZm56RFN5aXpsZTZsamJSSkt4ek1rNXo4SDZyNnNtbkNjOE9XMVlabkp0bnFVbUd4UXl2bDR1aXhQaUQ1THdORlJsR1NoSGc4ZDlfRDVrVUQ1LWRpSWd4U0NDaG1SSnBDNUNTLUd4c3ZLY1dtN3JQU1ZoNDNBUFZQbjV3?oc=5",
+  "published": "2026-12-28T10:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "> Listing Details > > Listing Details of - BSE: , NSE:",
@@ -200,7 +275,7 @@
   "published": "2026-12-28T10:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -210,7 +285,7 @@
   "published": "2026-12-28T10:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -225,17 +300,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXZBU2lqOWp3QVVwaEh1S0VMblpLSmI2Wkt4TWcxN3NVOTYzZXVNYU96czR1V1BoZ1ZpLVoxQ0FZX3lWLUZtYVpTUDhfU2JoVzFhQkVkTUxLd0I3LUhWb0FVMjZuelN2ZTY0ZG9ILW9wTUhWV1prdUdpN20yY01sOFpjLU5iMW1ubGlzM2h0akU2UTl2clBUdjNLcGp2OUxadDhwb19oTHBta3Bmc2pYZEc5bUVkWFFPNnl0Z2xBZXJ4OW5YcnVJSjcxLWtSaHZsbkhjMnR3T0RVV1UtRHlNcThpb0ZoOWpieHE5enY3eFJ3dw?oc=5",
-  "published": "2026-12-28T09:49+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 11
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -260,7 +325,7 @@
   "published": "2026-12-28T09:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -305,7 +370,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 86
  },
  {
   "source": "Business Standard",
@@ -340,7 +405,7 @@
   "published": "2026-12-28T09:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -352,6 +417,21 @@
    {
     "symbol": "AXISBANK",
     "name": "Axis Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Today: Sensex In Green, Nifty Around 25,300; Dr Reddy's, Adani Ports Lead Gains, BSE, Tata Consumer Top Losers",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTUVtTVVLcUpNSjZFbFBoSmJwM3lHTE9LSnJ4TndTSUJiT1UzX2JPSmxVNWxJdVh2OHg4Rk1zSFE5S2ZabzlES05LMWRSWDJKSWVDV1cxaGkyY2ZFcDJZdC1iQ20tUWdYZDg2ZzM0dkhZUkFRS1VjUkl1Z1dUZERSMjRDdjd4aHktZFNKa0kzSXl6SWVLTkN2eVlZQTJBU3M3d0ZaODJoRmFKSmFPa0swNGR0RWY1T0dqajd0WjJZTEo5Y3Z1RVNra2Q4UkNsaUl1TjlNS0dfTktzeXJRS1FTWFNJYXJ3dC1UYlBRdU1NT3B0cld6akHSAf4BQVVfeXFMT1JIVGNQWDBLYzRLaUloZ2JJUnpIYjQydnBDQmxuTElpd2F0SGZHZWF6WVpFeGVrNTU3QUduYnFJTUZUUld5anNFekpaSXI1VHdEdVM0TUc1cGRmNzlYemV5cUNhM1RaeFowUDlTZS1DSFM1VG9Fd3UxaXVmZFgta1VLbnZORTdXYXdrdTVxX2xIYjN3cERlRnEySHBFX1NMakFKcmdMdE1NcHpWNXIxODFMbDVOYTJpV0R0aWVHXzFuWG10LUladk4zVHc3bnJZOFhPMXJRcXFZekd5WjUwTWJkb2YxQzdKOG1SODRWWFNCZzg3amJpRkg2YTJhOWc?oc=5",
+  "published": "2026-12-28T09:17+05:30",
+  "fno": [
+   {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy S Laboratories"
    }
   ],
   "read_body": false,
@@ -382,7 +462,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -392,7 +472,7 @@
   "published": "2026-12-28T09:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -407,7 +487,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -467,7 +547,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "Zee Business",
@@ -477,7 +557,7 @@
   "published": "2026-12-28T08:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -492,7 +572,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -530,7 +610,17 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Harit Industries | Dividends > Textiles > Dividends declared by Harit Industries - BSE: , NSE: HARITIND",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXhtRFZodExkVVFvNWxlWGphVndjbzdSUFU3aUpsVFViU2d4N0lIeGJYNkxGVXBLZExOQXdwT2RHb0Z3RFJoQ00zdGNZS0pwTUxvUjFkSTBqZGxFNkQ2R1ZvUTNFaW9JbVZZN0tIa2YzTEl2UTZyTjNBZTJzcGNXNg?oc=5",
+  "published": "2026-12-28T08:12+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -540,7 +630,7 @@
   "published": "2026-12-28T08:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -592,7 +682,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -667,7 +757,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -682,7 +772,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -707,7 +797,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -717,7 +807,7 @@
   "published": "2026-12-28T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -727,7 +817,7 @@
   "published": "2026-12-28T07:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 32
  },
  {
   "source": "Economic Times",
@@ -789,6 +879,16 @@
   "rank": 5
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex rises 100 pts, Nifty above 25,300; IT, bank stocks rally",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+  "published": "2026-12-28T07:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "SBI, Bank Of Baroda, PNB: Jefferies Sees FPI Inflow Potential As Govt Plans 49% Foreign Ownership Cap",
@@ -809,7 +909,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -832,7 +932,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -842,7 +942,7 @@
   "published": "2026-12-28T06:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -857,7 +957,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -872,7 +972,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -917,7 +1017,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -942,7 +1042,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 54
  },
  {
   "source": "CNBC-TV18",
@@ -957,7 +1057,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 83
  },
  {
   "source": "Business Standard",
@@ -997,7 +1097,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -1008,16 +1108,6 @@
   "fno": [],
   "read_body": false,
   "rank": 0
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Motilal Oswal Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEthenBoXzdIMWhZQmlkVHJWWXZMS2VsT2lBWlltT0hiNHV6amZWX05rOU5TQ18tYW1PekdEcHRXbzE2WHhJZDVqeW56WnpOWVdyT2c1d3JiVkgwWWFfc3QwU3hwUHNYZW1oTlJZc1h5bTk0U19qT3QxakFHMDN6c0ZB?oc=5",
-  "published": "2026-12-28T01:36+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 33
  },
  {
   "source": "NDTV Profit",
@@ -1032,22 +1122,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NTPC Green Energy Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk1fWlItbzBDMVgtZGs5UXBQNUNZNVlJZm1DLVk3a2htLTU5NGFlOTdaSm1Nd2JZYThiTF9jUnc1VFNrb1B5YzZQRlJxVy1CYmhpVTFUMndmc21jaURldllTQTRfS19oZmVlcTRCcmVaMExHUVd3V29jcVlJRjZTb1g0eVZuZHdmVEFOaUVuM2w2TU14c0tJb2Z0RGZIQllk?oc=5",
-  "published": "2026-12-28T00:18+05:30",
-  "fno": [
-   {
-    "symbol": "NTPC",
-    "name": "Ntpc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 95
+  "rank": 84
  },
  {
   "source": "NDTV Profit",
@@ -1082,6 +1157,6 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 65
  }
 ]
