@@ -1,5 +1,44 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN1podWI0QlRXUDVYeHRIU2FJY0J3cVI4bThlRTRLWXFockpoRlM0V0RUVnNMdG1HaU9FX2JVQ0RQQlpCZkxHOW5pd1BvcXl1c1NCcUMxanVJdFl0M1k3eWhTLTBORnluSU9ldXZ3SnZrbXNKQzVhbHA5TWV0SjhlY2ZvVE1YdjlCN0E?oc=5",
+  "published": "2026-12-29T21:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 38
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: Allahabad Bank, Corporation Bank, L&T, Mindtree, PNB, UCO Bank",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenVXM3hyQS1PSjIxOTUyUDFPZUVNQUlRVHh6NHc5ZGxLT3FHOEdWMXBKUGRvNDlGUmlsNGdUcXlSbjRNTURjQVVOcFlfeGgtNDhRSXMwZlZ4aG1aa0NxbTdackQ1a3c3OGZ2d2UtS1JrdG93QkNrN2JCcnRkckR3eF9sMjdMRlhHSU5rV2FuNWFSV1pmRGQ0XzZEbTFuQ3Ftd2ZweVk1LVRZeDYzeHdBbS1SR0RMVGc?oc=5",
+  "published": "2026-12-29T20:52+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 75
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Anjali LabTech Ltd Quarterly Results, 29 Dec 2026 - NSE 832.00, BSE 825.90",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVBhOTkydmJ6a0o4V1hoelBVajg1MGhvd05zblRxbXhfMDFIRF81cEhJQVBBMHotRURXZUxGWk1DRVZndXhXQ2d5d1RnU0E5XzZNVWlEd1JFRXY4UHRrYzNDWTFXV0ZOU1EyM1BBZ2FBbmRsTkhQLWtQWjZQWHM2aDFZX19fYnozSEFoUi1FOVI2UXlXel9Qc2RMTHNmNWxQSmx4LXRYQQ?oc=5",
+  "published": "2026-12-29T20:49+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 93
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Jio Financial- Allianz JV gets IRDAI nod to commence general insurance business",
@@ -12,7 +51,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -27,7 +66,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -50,7 +89,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -65,7 +104,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -84,7 +123,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -149,7 +188,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -164,7 +203,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -214,7 +253,7 @@
   "published": "2026-12-29T17:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -229,7 +268,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -272,6 +311,21 @@
   "rank": 99
  },
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Petronet LNG Ltd",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3TUNYamMwanNRTUI0c0U0LURjZkpNRFA5TjFHeFVqekVGVU94bHd6X3JBVTJsdVNjdjMzNU0xdmNEUjZMZzlycXc1bnZqQ01DUFA1YmJidjRBaWJ4c2RLT0ctWkJyblMwekpvR0NLc2ZabXFOMmdfTldmMl9BQQ?oc=5",
+  "published": "2026-12-29T16:01+05:30",
+  "fno": [
+   {
+    "symbol": "PETRONET",
+    "name": "Petronet Lng Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
@@ -284,7 +338,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 77
  },
  {
   "source": "CNBC-TV18",
@@ -333,7 +387,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 35
  },
  {
   "source": "Zee Business",
@@ -388,16 +442,6 @@
   "rank": 34
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTS1zMWNseU1jOEZNLVotY21OdWU5bzBMQ2ZwN1ZLMnZ3ejlpRjUtdFM2UDBZb0VHMl9sLVpweS1KYWdsYUhRVWJzZUlMR1JjMlVYdHJvZUZqWkJOUElpbEdOb1NFT0lIWllXNkw1Y3RScUVSVk14YWNQY3hTTVdJZzFKYw?oc=5",
-  "published": "2026-12-29T15:20+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 21
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "BSE to levy 15% additional exposure margin on select F&O stocks from January 1",
@@ -430,22 +474,7 @@
   "published": "2026-12-29T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
- },
- {
-  "source": "Zee Business",
-  "kind": "news",
-  "title": "Petronet LNG Ltd",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3TUNYamMwanNRTUI0c0U0LURjZkpNRFA5TjFHeFVqekVGVU94bHd6X3JBVTJsdVNjdjMzNU0xdmNEUjZMZzlycXc1bnZqQ01DUFA1YmJidjRBaWJ4c2RLT0ctWkJyblMwekpvR0NLc2ZabXFOMmdfTldmMl9BQQ?oc=5",
-  "published": "2026-12-29T15:03+05:30",
-  "fno": [
-   {
-    "symbol": "PETRONET",
-    "name": "Petronet Lng Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 98
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -455,7 +484,7 @@
   "published": "2026-12-29T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -525,7 +554,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 54
  },
  {
   "source": "Moneycontrol",
@@ -560,7 +589,7 @@
   "published": "2026-12-29T14:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -570,7 +599,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -639,7 +668,7 @@
   "published": "2026-12-29T13:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -756,7 +785,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "Zee Business",
@@ -771,7 +800,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -811,7 +840,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Economic Times",
@@ -831,7 +860,7 @@
   "published": "2026-12-29T11:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "Economic Times",
@@ -851,7 +880,7 @@
   "published": "2026-12-29T11:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -896,7 +925,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -930,7 +959,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -945,7 +974,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 85
  },
  {
   "source": "Business Standard",
@@ -1437,7 +1466,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -1456,7 +1485,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -1471,7 +1500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -1510,7 +1539,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -1520,7 +1549,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -1530,7 +1559,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1541,16 +1570,6 @@
   "fno": [],
   "read_body": false,
   "rank": 41
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2RGa0l3QmtDbnZ2UVFqMzJYQlFCZ3czMlVBdUJLQm4zWHlHaXYzcUdoZTBINEk1akFuLVRpM3RkREJ5b08waS1zME12SW8yY2NVakZDQTk4R3NXWk5Cbkl0ejJjdHlnZlNwc3BHbWNuYnJRTUpsV1BkUlVJMm1iX2J1bnFRa1FiNEJKZU9CbTZBN3ZIZ2pTOV9BMHBMOTYwLUlIMUdXWjBxV3dsVzNlSlZGaTQtUQ?oc=5",
-  "published": "2026-12-29T01:19+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -1577,6 +1596,6 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  }
 ]
