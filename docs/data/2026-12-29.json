@@ -7,7 +7,7 @@
   "published": "2026-12-29T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "NDTV Profit",
@@ -26,7 +26,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "Business Standard",
@@ -54,6 +54,29 @@
   "rank": 11
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech \u2014 Ask Profit",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdENDSmJrV3dQLUZQN3NPODNxaktSZUxoMHZXaTFKakUxeUdlSW0zYW5hYzcxT1BrRWhGOFFkdUFhTFJUNW9TczB0eXViWjBsZS1vZGM0SDlQbnJFSGVkaWV1MGp6eXpoaFEzTVJxY2xQeTFlZUJNVk9hTG15MHNBX3B3TE4xbkJhdFcyUTU3bVZLMlR6UDN4emI4bnJjQjBSNjlTenprZXNoWlhwd3pkbnFIX3BkTXRhOHpNRExhUENneDMyNVhLT05HONIB0wFBVV95cUxONHlSUGFiY3JQYWV2NS1zeXRPX1g2akZ0b05fRVJPcXV5a2xyR1c1Z2lIQzRzekNaTzdadlBvMFVFbUMzQWNMUFFjRV9weURLa2JIMWIzanZRRFo5VU9vTEg0eE5sWVl2bm4wWUJ1b2M5V01rbFpfZHR2QUdZZy1GbldCdEVoczZ5MC1wWEFjUl9rUGQtc2FuQ2plZHMtV1lyNU5ZbVpLMW5JS0JrSTc4bkZwWldtdUV4OHlZQXRYbm9mZmY2c3JWSXNTTWJqRi04RC1r?oc=5",
+  "published": "2026-12-29T19:50+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   },
+   {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd"
+   },
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 8
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Bharat Electronics Ltd.",
@@ -66,7 +89,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 66
  },
  {
   "source": "NDTV Profit",
@@ -80,16 +103,16 @@
     "name": "Oil And Natural Gas Corp."
    },
    {
-    "symbol": "POWERGRID",
-    "name": "Power Grid Corp. Ltd."
-   },
-   {
     "symbol": "RELIANCE",
     "name": "Reliance Industries Ltd"
+   },
+   {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corp. Ltd."
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -104,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "CNBC-TV18",
@@ -188,7 +211,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Moneycontrol",
@@ -203,7 +226,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -293,7 +316,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -338,7 +361,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 72
  },
  {
   "source": "CNBC-TV18",
@@ -348,7 +371,7 @@
   "published": "2026-12-29T15:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -426,16 +449,16 @@
   "published": "2026-12-29T15:30+05:30",
   "fno": [
    {
-    "symbol": "ASHOKLEY",
-    "name": "Ashok Leyland Ltd"
-   },
-   {
     "symbol": "INDUSTOWER",
     "name": "Indus Towers Limited"
    },
    {
     "symbol": "COALINDIA",
     "name": "Coal India Ltd"
+   },
+   {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland Ltd"
    }
   ],
   "read_body": false,
@@ -514,7 +537,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -577,7 +600,12 @@
   "title": "Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVF9EbXAyT1pYckg3VElLYUs1MjhvWUVFLVdqRHdzSHcwaXJWMjMyVjd1Z2M3QmxsMjROa082Mm41aXdYLTJaVTJkZ3h0Q0t0Um9JS3ZNNVZMRlBrV255NkdoWEJYZjMzeXhYdzJYWFpSakM3WDE5LW9ad3Y2OGI0MGFxeDdrSm9talNKRTRXOFUwYmI3M0ZvcVFVeFhYMXRUVk5EV2J0RmpxNmtVN09kVVZMbHg5STVvNEhZMG1LdG5OcUs3Vmp6MWNmSy1aQmg3MkZOS9IB2gFBVV95cUxOWDRabTVMRUZhMjlYbm5XaE5pRm1sbnU5TVhMck1mVFRtYk51WGJfa2hUelV1b0d0Q2xmcGZ4ZXdNMURYbkVKa2E3OUw5cVpJcGtqS3BJRXdkZUJDNjlZSXE0ZGIzdlNpai1BWUZHTG1nMWdUN0R4YTFmRTBmcnhtU2Y2dFZaSWMwdVFUeTY4Z0hZV3VZU2JCSWtOamIyWC0tVk5HeXVQRXgtNEtlQVZTTjdwTHA5WmxhaURhc3l3cEpSbjRJUTBRME8yMjJnZnVKTXlLbzFOaHhzUQ?oc=5",
   "published": "2026-12-29T14:08+05:30",
-  "fno": [],
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
   "read_body": false,
   "rank": 0
  },
@@ -599,7 +627,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -619,12 +647,12 @@
   "published": "2026-12-29T13:51+05:30",
   "fno": [
    {
-    "symbol": "PNB",
-    "name": "Punjab National Bank"
-   },
-   {
     "symbol": "CANBK",
     "name": "Canara Bank"
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
    }
   ],
   "read_body": false,
@@ -761,12 +789,12 @@
   "published": "2026-12-29T11:57+05:30",
   "fno": [
    {
-    "symbol": "BANDHANBNK",
-    "name": "Bandhan Bank Limited"
-   },
-   {
     "symbol": "RVNL",
     "name": "Rail Vikas Nigam Limited"
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
    }
   ],
   "read_body": false,
@@ -785,7 +813,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "Zee Business",
@@ -800,7 +828,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Zee Business",
@@ -840,7 +868,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -860,7 +888,7 @@
   "published": "2026-12-29T11:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 99
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -878,7 +906,12 @@
   "title": "Cupid shares rise 4.5% a day ahead of F&O inclusion: Should you buy, sell, or hold?",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdi1pYzBIWXJrc19qclRnMTZNd0ZfZnlDX1BxSzNjd09nUE5NdWRmRjdWcHBYN2ZJcUpid244bHI0ZVZGMHQ2RzF5NkJ1X0ZuQzZVMFdvTk54YVhWTG1ueUtEWV9wS3ptWTBuY2JyTV9xZW10aFAtMlpIc3dXX2VRdDVZejVSNUlTSXNvRDJjbWlTNGJhSnVTb3ZnelgwSUF1REpGS0NkMTUzY20wcmVWNG9mazFrV2JZSHFkZGpadEVPcm1WdTBBVUQtVk5yd3J0aFQwRExPZHZ2VjTSAeABQVVfeXFMT3JkeHFkNlR2RU9NdlJ2WXUzSXJfS0lwMFA1TnNkOHlndkYxbFlZM19wYldDRjdWRzB0WVRSX3ljdTc3X09WalIxX18wSVJZUWlOSTNzT1NNZlN4VjVQZDVBRkMzRlBhdW1ZRmVhdWw2UjZVd3ZxaUw1Mi1tV0dOdkllLTNPQ3dPRDAyUXVuR3AzaU5pOFd5S0RRcTBjTVNYRC11dXA5bmY1SGVRT3hHTXNvc1JwcEJaQjd0V1RnQUxic3FlWDBsbUhkWnpJajNCWGRXSmlFVGxkdG85Z3BkOGs?oc=5",
   "published": "2026-12-29T11:03+05:30",
-  "fno": [],
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
   "read_body": false,
   "rank": 10
  },
@@ -925,7 +958,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -950,16 +983,16 @@
   "published": "2026-12-29T10:11+05:30",
   "fno": [
    {
-    "symbol": "WIPRO",
-    "name": "Wipro Ltd"
-   },
-   {
     "symbol": "INFY",
     "name": "Infosys Limited"
+   },
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd"
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -989,7 +1022,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -1019,7 +1052,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -1034,7 +1067,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -1193,7 +1226,7 @@
   "published": "2026-12-29T08:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -1213,16 +1246,12 @@
   "published": "2026-12-29T08:21+05:30",
   "fno": [
    {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge Ltd"
-   },
-   {
-    "symbol": "INOXWIND",
-    "name": "Inox Wind Limited"
-   },
-   {
     "symbol": "RVNL",
     "name": "Rail Vikas Nigam Limited"
+   },
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
    }
   ],
   "read_body": false,
@@ -1236,7 +1265,7 @@
   "published": "2026-12-29T07:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -1306,12 +1335,12 @@
   "published": "2026-12-29T07:48+05:30",
   "fno": [
    {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge Ltd"
-   },
-   {
     "symbol": "RVNL",
     "name": "Rail Vikas Nigam Limited"
+   },
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
    },
    {
     "symbol": "INDIANB",
@@ -1349,7 +1378,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 32
  },
  {
   "source": "Economic Times",
@@ -1453,20 +1482,20 @@
   "published": "2026-12-29T07:02+05:30",
   "fno": [
    {
-    "symbol": "TCS",
-    "name": "Tata Consultancy Serv Lt"
+    "symbol": "INFY",
+    "name": "Infosys Limited"
    },
    {
     "symbol": "WIPRO",
     "name": "Wipro Ltd"
    },
    {
-    "symbol": "INFY",
-    "name": "Infosys Limited"
+    "symbol": "TCS",
+    "name": "Tata Consultancy Serv Lt"
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -1485,7 +1514,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 76
  },
  {
   "source": "NDTV Profit",
@@ -1500,7 +1529,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 91
  },
  {
   "source": "NDTV Profit",
@@ -1539,7 +1568,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -1549,7 +1578,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -1559,7 +1588,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -1569,7 +1598,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 38
  },
  {
   "source": "NDTV Profit",
@@ -1579,23 +1608,23 @@
   "published": "2026-12-29T00:00+05:30",
   "fno": [
    {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India"
-   },
-   {
     "symbol": "ABCAPITAL",
     "name": "Aditya Birla Capital Ltd."
    },
    {
-    "symbol": "SHRIRAMFIN",
-    "name": "Shriram Finance Limited"
-   },
-   {
     "symbol": "CANBK",
     "name": "Canara Bank"
+   },
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   },
+   {
+    "symbol": "SHRIRAMFIN",
+    "name": "Shriram Finance Limited"
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  }
 ]

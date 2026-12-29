@@ -52,7 +52,7 @@
   "published": "2026-12-28T23:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -67,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 66
  },
  {
   "source": "Business Standard",
@@ -202,7 +202,17 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 51
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty Non-Cyclical Consumer",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX0MxR0dBdGRQU283eDFTcUp4cTNXNUlRWFJRZGtvQXp6d3pYYTJmb2ZiRUlhekJfcC0ya0FScjdSZXVMNG9GaXNVUEFfOEdBSU52M2Y4RmRGMmktNjJkMURZZXVPdXVCNHV0NjlWbjRSdV9McU95NFlqb18yOERTMk9URnJadFU?oc=5",
+  "published": "2026-12-28T21:49+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -292,7 +302,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 94
  },
  {
   "source": "CNBC-TV18",
@@ -341,7 +351,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 22
  },
  {
   "source": "NDTV Profit",
@@ -356,7 +366,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -415,12 +425,12 @@
   "published": "2026-12-28T19:46+05:30",
   "fno": [
    {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge Ltd"
-   },
-   {
     "symbol": "RVNL",
     "name": "Rail Vikas Nigam Limited"
+   },
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
    },
    {
     "symbol": "INDIANB",
@@ -457,7 +467,17 @@
   "published": "2026-12-28T19:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 39
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty India Railways PSU Live | NSE Nifty India Railways PSU Index Today - S&P CNX Nifty India Railways PSU",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT0N5TkY3ZHEwTVVKYjVDenR6WUdQU3RUZzI4a0Zsc0k1Y1lQek1BWXRGOXJHRUtvVFl1VHVIaHlNalhzSDJhUnUtRmliRDE1Y2l6aVp6OEFOakFGdlVoWjhvdjA2NWVqNlNqOG1wbzRxMmJ5MWlYNkpxUDVCeU5vS1RvUQ?oc=5",
+  "published": "2026-12-28T19:38+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -512,7 +532,7 @@
   "published": "2026-12-28T19:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -522,7 +542,7 @@
   "published": "2026-12-28T18:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 48
  },
  {
   "source": "CNBC-TV18",
@@ -592,7 +612,7 @@
   "published": "2026-12-28T18:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -602,7 +622,7 @@
   "published": "2026-12-28T18:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -627,7 +647,7 @@
   "published": "2026-12-28T18:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -732,7 +752,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -757,7 +777,7 @@
   "published": "2026-12-28T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -767,7 +787,7 @@
   "published": "2026-12-28T17:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -782,7 +802,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -846,7 +866,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -886,7 +906,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -980,7 +1000,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 82
  },
  {
   "source": "CNBC-TV18",
@@ -995,7 +1015,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "NDTV Profit",
@@ -1175,7 +1195,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 26
  },
  {
   "source": "Zee Business",
@@ -1195,7 +1215,7 @@
   "published": "2026-12-28T12:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -1318,7 +1338,7 @@
   "published": "2026-12-28T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -1333,7 +1353,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Business Standard",
@@ -1348,7 +1368,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "CNBC-TV18",
@@ -1412,7 +1432,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "Economic Times",
@@ -1447,7 +1467,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "Economic Times",
@@ -1477,7 +1497,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1648,7 +1668,7 @@
   "published": "2026-12-28T08:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -1696,16 +1716,16 @@
     "name": "Dr. Reddy S Laboratories"
    },
    {
-    "symbol": "TATAPOWER",
-    "name": "Tata Power Co Ltd"
-   },
-   {
     "symbol": "INFY",
     "name": "Infosys Limited"
+   },
+   {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co Ltd"
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 30
  },
  {
   "source": "Zee Business",
@@ -1719,12 +1739,12 @@
     "name": "Tvs Motor Company  Ltd"
    },
    {
-    "symbol": "TATAPOWER",
-    "name": "Tata Power Co Ltd"
-   },
-   {
     "symbol": "NBCC",
     "name": "Nbcc (India) Limited"
+   },
+   {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co Ltd"
    }
   ],
   "read_body": false,
@@ -1747,7 +1767,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -1837,7 +1857,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -1852,7 +1872,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1867,17 +1887,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nse+++ipo+gmp | Tag | cfo",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcDVWVGVLRGVyZzhKbGZXVXZLU19WZFctUGJBSGl0aEt2WXBUVXFSajd1MUU1c3ZVZVp2bV9HRXp5OXFZcWh4YkpGemJQOTdCbTFXcmFoeHo3SkpBbDhaRk5MWUJIZEE5QUE?oc=5",
-  "published": "2026-12-28T07:34+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -1893,16 +1903,6 @@
   ],
   "read_body": false,
   "rank": 70
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Gift Nifty drops marginally; Asian stocks slip",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
-  "published": "2026-12-28T07:18+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -1925,7 +1925,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -1935,16 +1935,16 @@
   "published": "2026-12-28T06:47+05:30",
   "fno": [
    {
+    "symbol": "BAJAJ-AUTO",
+    "name": "Bajaj Auto Limited"
+   },
+   {
     "symbol": "ETERNAL",
     "name": "Eternal Limited"
    },
    {
     "symbol": "SWIGGY",
     "name": "Swiggy Limited"
-   },
-   {
-    "symbol": "BAJAJ-AUTO",
-    "name": "Bajaj Auto Limited"
    }
   ],
   "read_body": false,
@@ -1973,7 +1973,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1983,7 +1983,7 @@
   "published": "2026-12-28T06:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -2033,16 +2033,12 @@
   "published": "2026-12-28T00:00+05:30",
   "fno": [
    {
-    "symbol": "BHARATFORG",
-    "name": "Bharat Forge Ltd"
+    "symbol": "NTPC",
+    "name": "Ntpc Ltd"
    },
    {
     "symbol": "ETERNAL",
     "name": "Eternal Limited"
-   },
-   {
-    "symbol": "NTPC",
-    "name": "Ntpc Ltd"
    },
    {
     "symbol": "SBIN",
@@ -2051,6 +2047,10 @@
    {
     "symbol": "BANKBARODA",
     "name": "Bank Of Baroda"
+   },
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
    },
    {
     "symbol": "INFY",
