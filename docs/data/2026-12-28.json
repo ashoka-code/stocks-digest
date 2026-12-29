@@ -52,7 +52,7 @@
   "published": "2026-12-28T23:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -67,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 66
  },
  {
   "source": "Business Standard",
@@ -97,7 +97,7 @@
   "published": "2026-12-28T23:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -128,6 +128,16 @@
   "fno": [],
   "read_body": false,
   "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWxFN1RKVUp4WWVrTUU3dWdUcUpuZUowV2ZBUDRXcmZKc0ZINXFqbmV2S1BzMEp5ZEcwMXZlamFZbkI5dE45VmtnNUMtSjNLM1JQZWIzZDMzb0pUQmNQNDBNNi1zQldOQnBBQ0Q0THI3RGMtcHM4Wk8tRXZlZHN3U1RPYw?oc=5",
+  "published": "2026-12-28T22:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -202,17 +212,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXpIb2pjaGYzQzBDU1Brczd4bmtEb0pEeEtqWTZqRkFKXzR6ZEkzc0UxcHFrWHV0S0lMZHowXzFVSldxVWpYMXJtLTNUYzhZaEhzVXVacEtEWmVMbXUwWnRyQVVJUFJqVXpBVVRrVXphZVh6ZDF0ejdUZjRhMlJPcFpB?oc=5",
-  "published": "2026-12-28T21:44+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 99
+  "rank": 55
  },
  {
   "source": "Economic Times",
@@ -307,7 +307,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -341,7 +341,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "NDTV Profit",
@@ -405,7 +405,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 96
  },
  {
   "source": "CNBC-TV18",
@@ -457,7 +457,7 @@
   "published": "2026-12-28T19:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -482,7 +482,7 @@
   "published": "2026-12-28T19:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -502,7 +502,7 @@
   "published": "2026-12-28T19:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -512,7 +512,7 @@
   "published": "2026-12-28T19:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -522,7 +522,7 @@
   "published": "2026-12-28T18:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 50
  },
  {
   "source": "CNBC-TV18",
@@ -548,6 +548,21 @@
   ],
   "read_body": false,
   "rank": 84
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NBCC (India) Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
+  "published": "2026-12-28T18:46+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 34
  },
  {
   "source": "Economic Times",
@@ -577,7 +592,7 @@
   "published": "2026-12-28T18:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 67
+  "rank": 68
  },
  {
   "source": "Economic Times",
@@ -587,7 +602,7 @@
   "published": "2026-12-28T18:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -612,7 +627,7 @@
   "published": "2026-12-28T18:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 95
  },
  {
   "source": "Zee Business",
@@ -777,7 +792,7 @@
   "published": "2026-12-28T17:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -831,7 +846,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -871,7 +886,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Zee Business",
@@ -953,16 +968,6 @@
   "rank": 89
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Company History > > Company History of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LX0FoTThwbUk3UzYxdGduTGZlbzFJZ2NmeFgxN21MRlpmTVRINk9uMEpfQm1yU3RPeGozRnhjVF9scW02czlwYk5QVHlyTWRmaDBVckt5ZVFScjRGamc5TmtoVE4xbmFJYkJsS0dNY1A4WWxBTUhZcUl1SnNnRG8?oc=5",
-  "published": "2026-12-28T15:22+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 88
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "TVS Motor's Rs 530-Crore STPL Buyout Set To Enter TVS Family Partition Battle",
@@ -975,7 +980,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  },
  {
   "source": "CNBC-TV18",
@@ -1035,7 +1040,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 56
  },
  {
   "source": "Zee Business",
@@ -1060,7 +1065,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -1155,7 +1160,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 61
  },
  {
   "source": "NDTV Profit",
@@ -1170,7 +1175,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -1220,7 +1225,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 35
  },
  {
   "source": "Zee Business",
@@ -1284,7 +1289,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -1328,7 +1333,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -1457,7 +1462,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "NDTV Profit",
@@ -1472,7 +1477,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1487,7 +1492,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -1576,7 +1581,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -1683,7 +1688,7 @@
   "source": "Business Standard",
   "kind": "watch",
   "title": "Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUjh1b3pqWkZ1QXVyVDQzMFNtc1lfY3FNQ2NRdTFMY09DWXI5ZEtyZXV1M0ZTYl9DMk54bzRySy1ERVVZa1dXYk9hek50MEFoX1hVU0tvWXljekZXcFJsWGhZamh0V1EtelZXR3FTdldSOXRyUm9iRURVLURva284bXNDOF9nWmdWS1NyTHNVVEpVSDBZeEhITG1fTkhhVXNuR1FWX2liOXFpU2RobEVtZmZUN1RuZkZDNHFtdUlycjZVMVFSNER5d2Z5X0FhLUppckU2T0xUQ1loeVpo?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUjh1b3pqWkZ1QXVyVDQzMFNtc1lfY3FNQ2NRdTFMY09DWXI5ZEtyZXV1M0ZTYl9DMk54bzRySy1ERVVZa1dXYk9hek50MEFoX1hVU0tvWXljekZXcFJsWGhZamh0V1EtelZXR3FTdldSOXRyUm9iRURVLURva284bXNDOF9nWmdWS1NyTHNVVEpVSDBZeEhITG1fTkhhVXNuR1FWX2liOXFpU2RobEVtZmZUN1RuZkZDNHFtdUlycjZVMVFSNER5d2Z5X0FhLUppckU2T0xUQ1loeVpo0gHiAUFVX3lxTFBiZXhteVdnSV9ncGJXZFZjMl9ibl9jc3NxUGh6OTF5WnZVdjBOOU5jY29BZFkyWnBybmVpU3pyX2hIR01NWHFTSDZWWUx1em9faUVlbGpiLTNXMHZHRUl1VXl3SHFYT0s5QndudWlLU0NzNTVsSkkwc0I4T3o3eXBEMUpES25GZXU5YVJYMFprMVJzZkE4T18ydDRtakVmOWpKZFJhZkpMbEVNSnF0a0pIcHFVLWNvUDZvam9VbWZHRkNwcnc4Ri1zZVVCVW45LVNCZkVwaEVmNFNqbnc2LXZtSHc?oc=5",
   "published": "2026-12-28T08:12+05:30",
   "fno": [
    {
@@ -1700,7 +1705,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 27
  },
  {
   "source": "Zee Business",
@@ -1862,7 +1867,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -1953,7 +1958,7 @@
   "published": "2026-12-28T06:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",

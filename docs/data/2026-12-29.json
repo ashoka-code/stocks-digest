@@ -1,6 +1,59 @@
 [
  {
   "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Jio Financial- Allianz JV gets IRDAI nod to commence general insurance business",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFhoTU1GVzhqb29zb2FQZ2txMDRURWktY3U3d3ZZemYzbHNHUzY2RXdsYml0Tm54RjdyakUwQ20yUHViV0tiTEY3blRyVHhnNG15b3c0eGtkbDNGRllBdEZja3hsc0otMDZWUGRUVDQ4VlNnN05GUmJ6VHlUbGhVT0xGQ3RTN3hpS1lrQm03aTM1YnJYUFNrb01JS1ZSbUN4dG1UZG1aQ1RmUEhwcDY4eVY2QnlRVlo1cGxLOXg1QnFlMENBbUtLUk1wdzZ6WEV20gHWAUFVX3lxTE1remxPN29aTHM3VU5IeXBNUUxRbjFBY3RTZlNDRmFSeU1wVjJxNnEyWjBiVkFmbEZGb2dNZGpmc3pDdFdxcEJXM0lRclRWcUVvcDk5XzcxeURTVWpjRVdXdUluNS10TVJTNXFmTVFObHBNU0dhb04za1dIeEpydERGSnFoeU9lUEdlYUpLeDJvNmx6NXFwNW1JbDV5WTFuTFAtZUVjTGpwaVY1Y0h3SXpNVU02UjNzNTJaMnhRSlVBMkVtZ2pzMTU1Y1BESFRnTlVsbW1DOFE?oc=5",
+  "published": "2026-12-29T20:06+05:30",
+  "fno": [
+   {
+    "symbol": "JIOFIN",
+    "name": "Jio Fin Services Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 10
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: Power Grid, ONGC, Reliance Industries, Jain Irrigation, GE Power India",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObHc4OC13cHMyRElieDEtNmNYU2NsOUI0eFZkRnRJaGVZdjBxdnpFNGxsSDdiLUt5bzdQSU9OXzBJaGR5U2IxRy1TYjBlTXRQb3c3OWxabUxDR1k3ZHVfU095WU45c01XMjhkRVVfR3ZnUVVwT2U1OTJvSEk2dWJ2Rk0xaDBmRlNGVG5SWU5paEFvMGpZVEg5LVZMTGJuSENaNlZKMkRJWGhoemZjdU83WUJkeEZFbGdPVEJMVWpPRkQ0X2tO?oc=5",
+  "published": "2026-12-29T19:30+05:30",
+  "fno": [
+   {
+    "symbol": "ONGC",
+    "name": "Oil And Natural Gas Corp."
+   },
+   {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corp. Ltd."
+   },
+   {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 76
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "United Spirits Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
+  "published": "2026-12-29T19:27+05:30",
+  "fno": [
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 35
+ },
+ {
+  "source": "CNBC-TV18",
   "kind": "watch",
   "title": "Stocks to Watch for December 30: RBL Bank, GE Shipping, IndiGo, IRFC, and more",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW1QLXJmbHdPaDhPNkZRQ0NsZEhWYWpJTmpwRmtoUV9DSWw1SGdZaExSNmN4bWFSVkhuRDhhRmJzam56WVVrODNrMTJwTXdXUVc2TnBwdktScGhmY0tQOTF6T3M3TFMyQmRsWmlmZTYzVVhpbHRMa0V1ci03QjZZRnhNcFktcTdBbmY3Wnc5cndnYnF1Wm92NXBDM2JXQmV6SmRVNTRlUTFoSUhFR3ZFbTAxS3FCZmxwWTl5Tk96VHdUZ9IBxwFBVV95cUxPdlJ4anppZExLUWpiQV9LWE00Z3pZNU04d2x6bmhRZDQyOXlmT1daQnBEaUtveTRLWGJmb0wxUUZmNG1TN21HNFBZaFRSRW9xZ2NIU3ZZU2VyYkkzOVdEZWdMbXRBUURpSGJTUEhKbmZqV3QydzFQTjk0MUJzT0hHNU5yZW5wakd2alhvX3lINmxnVFVpelBJUS04Z25wVTFIbDJlaWJYYVVLeEM5amdQelhtNktrTUlMRWFhb0xjRWQ5R0Zwd0Q0?oc=5",
@@ -44,6 +97,21 @@
   "rank": 4
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Steel Authority of India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGk0ajA3UGFhckF5bV80bkRubl92b2J0cGYxLTNlQzQ1aDY2RzBQLWhyc0xrRkMzYlVjX18wM3VTQlhpdkdJcFZJTUxPMGtITGIxLTVMS2YybER0Mm5UclRlTmRnVFU4eTNpU3Rob0FvMjR3SlZhVkNFcXp1UFZtQW9KRno4NFV2TXQwWUdqNA?oc=5",
+  "published": "2026-12-29T18:48+05:30",
+  "fno": [
+   {
+    "symbol": "SAIL",
+    "name": "Steel Authority Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 92
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
@@ -81,17 +149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVURNMkFEZWNqU2EtX1FaUEdVZGZxY0haWlBvdlZwelpWNEljbThXU0pRRzFNb1lIT2JabXNDV2p1WTFFWWFva2NZamg3MjltNXdmTjdqZUxnNXNhdzhWQ0J4WEtETzFBYVZHb3RyUzRTb0pLMzJuR0t2ckRxTEdDcXdIaUZDN0hENDF2ZQ?oc=5",
-  "published": "2026-12-29T18:18+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 97
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -121,7 +179,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +189,7 @@
   "published": "2026-12-29T17:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -142,6 +200,21 @@
   "fno": [],
   "read_body": false,
   "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-29T16:48+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 70
  },
  {
   "source": "Business Standard",
@@ -156,7 +229,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -171,22 +244,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "United Spirits Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
-  "published": "2026-12-29T16:03+05:30",
-  "fno": [
-   {
-    "symbol": "UNITDSPR",
-    "name": "United Spirits Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 34
+  "rank": 99
  },
  {
   "source": "Business Standard",
@@ -201,7 +259,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 78
  },
  {
   "source": "CNBC-TV18",
@@ -221,22 +279,17 @@
   "published": "2026-12-29T15:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Steel Authority of India Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGk0ajA3UGFhckF5bV80bkRubl92b2J0cGYxLTNlQzQ1aDY2RzBQLWhyc0xrRkMzYlVjX18wM3VTQlhpdkdJcFZJTUxPMGtITGIxLTVMS2YybER0Mm5UclRlTmRnVFU4eTNpU3Rob0FvMjR3SlZhVkNFcXp1UFZtQW9KRno4NFV2TXQwWUdqNA?oc=5",
-  "published": "2026-12-29T15:46+05:30",
-  "fno": [
-   {
-    "symbol": "SAIL",
-    "name": "Steel Authority Of India"
-   }
-  ],
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYkdXZzdkQllpckUtdjk1MVAxbElnclVYcDBCQVFyNllNTHdMTXBOV0dJa1JyeUlhNE5VNGNxaFdiNUpCVUtNS0tnZmtwZ0tKQ2Y0M3pmUXVNVFhSejVZcFBXZDdtaThYMTFwNS1IVGFhb0xSdWFIa1RaU040Q3QtbXUwTjZ4Zw?oc=5",
+  "published": "2026-12-29T15:50+05:30",
+  "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -265,7 +318,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -317,7 +370,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 33
  },
  {
   "source": "CNBC-TV18",
@@ -377,7 +430,7 @@
   "published": "2026-12-29T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -407,7 +460,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -417,7 +470,7 @@
   "published": "2026-12-29T14:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -447,7 +500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -472,7 +525,7 @@
   "published": "2026-12-29T14:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -492,7 +545,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -564,21 +617,6 @@
   "rank": 5
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Vedanta Oil and Gas Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
-  "published": "2026-12-29T13:19+05:30",
-  "fno": [
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 66
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "South Korea eases visa rules for Indians with HDFC, ICICI, SBI credit cards",
@@ -626,16 +664,6 @@
   ],
   "read_body": false,
   "rank": 5
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd0NOb2VuMVBmYWhzMHFxV3NVbEZwLTNTQmFuYlEwdE1CMWFDcmo0WC1JdEs4RldlMDlmelBFaHhxSHdLVzJXa0Vfb2hDN2ZOR2pWTTBnSkxEWExJb1BUeDJTcUVyQzNWQzh6ZzFzLW1PT2RMUkVZLS1nRkZVSWF1bXRfMmgzR2VTWmZQclJIWTVHU3FKajVPT0s2ZERyUQ?oc=5",
-  "published": "2026-12-29T12:39+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 22
  },
  {
   "source": "NDTV Profit",
@@ -703,7 +731,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "Zee Business",
@@ -743,7 +771,7 @@
   "published": "2026-12-29T11:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -788,7 +816,7 @@
   "published": "2026-12-29T11:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "CNBC-TV18",
@@ -818,7 +846,17 @@
   "published": "2026-12-29T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 45
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex settles 550 pts lower from day's high, Nifty ends below 25,300: 5 key reasons behind market...",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUHdzeTh2RU9NQUpaemc0NTZDQkFnMENNbVRZcllGaUZLRXdTV2ZNYVVQX3dxY3hxVHE0ZHFrcjFlUnRCUm10el8wbmwySmdkYS1GYUVoV3lpeUxSUUxRblhmaVJybUFVbkVfbnNRZUpBNkdMYlc4X3hVb0s5MHc5akZibVl1N2JydlcwWEdrNmNpbjZWQ0hnODBmV0lsTlR6WXdEM2JUbGNncmJ5SDhlQUcwN2dtcGdhMm82ZE81M1BVTDJwU005VmJVOWVYa0VXVG5VMFpINUpTRmhFUXU5MjF1eldYUGNUQ3FJ0gHwAUFVX3lxTE5ZUnA5S1hXc3BRckJWWG0wRE1MUVc1MHRjX1dIQkZwaUlKWDFHTFQ0RXRkZnFZMFBZcGdUcnNIb0VsYVZUWlM4UFIyOFdVRmdWZHVXZDhvalpOTExPMVVjWC01R0V1bElFb2VPMlpRa1RWSm9EbjJxSG5zUjBoSU5yb2VOWHVQaG5yRnJrRWlNNWozYzRlM0VSUEFwNmkzTnFpWVpRX0U2U25FMHIyUWlOaHNGN3FVREVuWkd0dG1yemRmVmRjdlNCNlgzS0toYkMzOUJMM0NpS1EzNlRwcnlXb0NyTklmcGM0bXdKZDFIOQ?oc=5",
+  "published": "2026-12-29T10:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -833,7 +871,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -858,7 +896,26 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "IT Stocks Under Pressure: Infosys, Wipro Lead Losses; Fractal Analytics, Zensar Tech Buck The Trend",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFdVV2xsUlVBM2ZjeGJraTlLZHkteEhjWGFDSmhiTGxIZWNLMEFERTZSb2hydzctMVl6Q1VBQWZNRnlvMFlTMDcxSHlZUXRLbTZWaGozdEp0VHV1UmVVVmRiMjVQY3dxWVpCVnJtWVdNV2Z4a1h6T1QzMm5vRGtZVGNEemhvc1EyeHJDbkZrWlBtRTZLcXVjRmR6YjdVX0lKYUhtd2lIdXd6T3BkSmU4NFhsRElkRUpoOC1WU2p2M05XRkJmREVncEJhdGc2R2lOVUpYNkJB0gHeAUFVX3lxTE4zWlFmSkRnSGFQcXRoZmJOdVdpRmt6OXJNZlNVUENpSmdCNTJxRDNaXzJ2Z1gxN2xZN2U2dTU2Q293RVVDQWt3Q3BCRThYNkFRZXQ4dGZla1h5WXJ3SHFqcURvdU02d2I5XzZQLU9MSEZ3c1FBQTc1VkRuT251cFc4MWl3SGVqVEJwRGZ0cmtQQ3UyLWlMTmpVRTN6djdvb2hVNmVZMWR4dklaRmlhRkRmY3J5QUdLZy00RjJ1YTZ0cWt4REdQWWZLWlBwOFM2QTRYamtjRWRnbHFSODNMZw?oc=5",
+  "published": "2026-12-29T10:11+05:30",
+  "fno": [
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 61
  },
  {
   "source": "Zee Business",
@@ -933,7 +990,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -948,7 +1005,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -997,7 +1054,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -1082,7 +1139,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -1125,7 +1182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 39
  },
  {
   "source": "Business Standard",
@@ -1218,7 +1275,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -1233,7 +1290,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -1248,7 +1305,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Economic Times",
@@ -1342,7 +1399,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "NDTV Profit",
@@ -1365,7 +1422,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -1384,7 +1441,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -1399,7 +1456,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 93
  },
  {
   "source": "NDTV Profit",
@@ -1458,7 +1515,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -1468,7 +1525,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 40
  },
  {
   "source": "Economic Times",
@@ -1478,7 +1535,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Business Standard",
