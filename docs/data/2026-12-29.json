@@ -1,5 +1,143 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Sensex, Nifty end at over 1-month low: What dragged Dalal Street lower today?",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdTVzcm1Pd0l1YWRDejlheGxXald1RnVGOVkxQzBOdXNyNGFIQjRDZ0h5ZnpDNzhPeDdnV3JRcV9nU0xJR1JkdEpRRDZfaVFyQzlnMmxWamYzTUJURzdaYkFaSFY4clFYRnFael81NkR3UEx4eFE4T2txNW8wNF8zMF9sUXFnUG1ZSk9yRzJLVC0zaUxaelJRbG5lQTBXVWNVY3h6REliY3FDay1FMkw5NHNTbW9QTC1FYWRz0gHAAUFVX3lxTE9wVkFYOUVrQmdhcEpuSm5JRUlEQ25QczhvMjVBZkJYSzFsX01kTkJqVG4xc3g5ZnR3TV95cFdvWlpOeUN4cWNHYm5RT09NemxJakVzMlZLdVpieDhjMmc0dTA5MmZ6RElsZzM5bHlNZVNmYVdUZFpzS292YmxiaTNPeXdGNGxmVy1TQjM2cXJ3ZFNPMVZiZUNGRWR6YU9CTXhvV003Z3ZiWXI0cTVldUVoSzc1VTBWNDFJdWdHd0J3SA?oc=5",
+  "published": "2026-12-29T15:52+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Market Highlights: Sensex Falls Over 450 Points, Nifty 50 Ends Below 25,300; BEL, Tata Consumer, Cipla Top Losers",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORnk3VVA0bjY2Z18xVFdWb0RNS1labEhNb1l0Y0h3NnNsMURkb0Z6VXotSG0yX1dMYVBNbV91NGdySzNmT1FMbTQ5bVpsMzdlWjlMbUFOdmJfVkdyT3RxU1FMMkZyZkItX0p4S2I4cHVYVHFnazBhRE5ta2dzNVplRndUSTVOX1NFZEJSUHRzeV9hX2pTSlJiM2RqZUlWXzJTb1dlOFh2NmttT1ZBV3h0MV9iWVhVbkNudFpsNnhSakwydXJoN0xXR29VbXRKVEd0aFNGLVBIcUFqbXl6Z3hIVVhjS3doclAwMFRGN1N0VHMwV2_SAfsBQVVfeXFMTU9iU3dPOFYtcHFEU0dmU3ZtcHlIQ01XTGpmRC1mRzVLY3pneWN1RTZSQkxBYm9qQTdPS2FCcjl0Y2phc3dPeFNuSHRtRnVHOEx3MG5EZm9IcXZrNVJSVVJ6aFhuYlhLT2JjV0JpdVFnUm1zTmUzYklCbklLQTZSSlpTUXBGVDVIUUR1UUZGekZ3cUt3TUhjLTJoVE96U3BESmVQMWM2X2dhSC01TklTcHF0T0Z6azZkSTR0Rl9BMDJwTjZiX3F3Ni1Gc1ZBZzRZOE5NNXRZbjNYY2Z6emlVWXRkanZhVWZpZHRfcU5CVU5hRzE3ekdJVjdwMjg?oc=5",
+  "published": "2026-12-29T15:40+05:30",
+  "fno": [
+   {
+    "symbol": "CIPLA",
+    "name": "Cipla Ltd"
+   },
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "India\u2019s options trading rebounds 86% after CAS disruption, says Motilal Oswal; brokerage bullish on NSE,...",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNnZBdktpMVlqUDlxZUZuR0R6SjM5Q0psNHd3SnR1OXFwcHpPakFNaXJSN3l4LUxDM2FUbEMwWld4bkNDejlRSk54NHVqOGhFS1dJQ19lMFgzZmRuU1lGLUhzeHdBcVRidFhpUlN6aVZmQ2MzSkcteEVHVm1UTGtmWFk2VkxKWkQzLXE3UUxsN2dfc1NuMVZST3htUUtodXlZM0NJa0FuUWxSNzVvLWo5ekVxQVMzZ20tT2pOenctaHJEeHVwSGxsM3dBZno0RVRCTjdkazBwRjMwbTFKMUlpUU4ySjItNERqNXJMdzRERDAwRHV0ekx2dE1lY3BudGQtN0pXb012SEZrcXPSAZACQVVfeXFMT3ZmTDNMbHhZZDhKaWJnSmZpdkYxVXl4MmJDdE9oU1dibENDZzBncW5CNmVWNWJUdk5fLW1ZVFdsYWY5UUVpQ21fTVd0bDRSdkRySlFYRFNTWlpJZ3k2djB5QWdfQnBVOWYyMzJLU2kxbUR1R002TXNDbWxYa18yQUtiTkY2aGt5OHJPangtTWZVTzF3eEd1b3J3aUg1LW5EclVHendVM1Q0V2k0VXo1X2tKT2Z3c2o1NkxXOGtJRGtPTzBiZmJRN2VFQ1E4U3A1SWFkVVc5R21HSzBvTVhpczZVQnRiX3BCZTh4Q3lOVVA0SjZQc2d4V2RaaHhGTXZPdGxMZC1fMFJ5RW5tWjJhVWg?oc=5",
+  "published": "2026-12-29T15:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 72
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Closing Bell: Sensex, Nifty fall as profit booking weighs on D-Street \u2013 Why did stock market fall? Anil Singhvi explains",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVHlqU21OZElkZjU2VjRJS1RnNy1sbjhTRzBYVEZRMndmeTZ6M1J2Y0hfSzRIN1VBZ1Z6ZVhzdW1lVVhvZWswTDJXQnNtU2U2V1VDdVNpRFFpTlhyaF9rbFY0NHpFYTBuWWQ3Y1VkV3pwSFNtTmVCeFZIQXIyZWdOalQ0bWRUeHZBUm1vNEdxdWdKUzNYV0xWM19TbDd0S25qY2Q3Snh3NlZlU0JVckFlZnJDLXBrQVR1X0NNcC1ZTHZFYVdJd2ozTEp3akV1YUgtUVRLUVZKOG1adFRWeFJZYkN6RzFZT0lGRFMzcFgwcGRSeFYt?oc=5",
+  "published": "2026-12-29T15:35+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Ashok Leyland, Tata Motors PV, Indus Tower, Coal India hit 52-week lows",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFdYSHlYRENaV1FOQlY0Rkt4WlUxeTNhdkJ1OXJvemo1MzJMY1R1WW91Mm1aaFpyakdIYkRuQWtaX2pQX0pmdmhyWGROWktrMDYzdkhOVVRia1o2M3l6eXdyMW9uXzgtNVVVUjdXOFZzQ3MySGJ6dWhxamZQQXpRbUo3cTk0MU02S2pTRnpGaFhKM1hpanZjZGJBOUI3cHVvaFkzQi1jVVVCamZEMUtLWU9ZUkdDcXh2ZVJUT2J5RE5CZ0NUbmNVb2RMT2NKNTJy0gHWAUFVX3lxTE92TWVFUUtWQ3hWaTBnZzgzTTZSbVlrVkJCSjdUUjZuSHgtbF9UYk1FYk9qTzhqUDFFOEdsSlctMWpqVzh0UDMzZ3Y2c1NjNjdxWmtXa1dsSGJHdjZBX1VBVzk3YkFfaGhKWU1LX3FJOFJwN1RSZC1iSjJiOHJMbnNoemJnUm95OGdWTXljOTB5RGxTc2czMEdSZHMtNDNsR3hNcU4xam93VmVUVk5GbTYzZEJTdkVWeEJ4dXYyRUFFUlYwdUhFTG1QMkxKNmVMSnViQkpJYUE?oc=5",
+  "published": "2026-12-29T15:30+05:30",
+  "fno": [
+   {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland Ltd"
+   },
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 28
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "BSE announces 15% additional margin on select F&O stocks; what it means for traders",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3FnUnIxT0FlUUFaVTlzNEZaMG9EUW9rQnd5amVhai1ma3NiOE9ZTGQtVlF4a2lyV1gtdEdvczdDbS1YNmNhclVSYXU1WG42VGZ4aE5ud3E0VVlvdU4wckRHX1JBMmNNQlRDMWRSR01YMUxwYVdua3llVVVudDhqVTc3T1hkSGpmVE5ZOFJGaGM0NlNIWWJKYlZXakxfTGpPUVJUeHdtN2QxbS1HY2I2TkRWNzVPUWE1WWtRNW16ci1QLXFnNEE?oc=5",
+  "published": "2026-12-29T15:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "BSE to levy 15% additional exposure margin on select F&O stocks from January 1",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZU5MeG83TVpuaFZCNVV2cDQxajg3TlBKem1ab1pES0paM3U3bDRVTUhqY1lMTkw2YW41SHRILXhLTlZ5VUstM3pPWFZmZE8zV2FiZVVNTDFzRWJzZWpWb01LMUhEMTR5UnFQRjcwSWJWOU5jUndmWkMzYXNUNGFkRURpZUZieERfcEtqMlVMNEQtSWI1aUh6SDZxYW5ZZkpuM04xREhHRU9TcHRZcHZkOUM1RlBraVllTzVVWG5fbGkzdw?oc=5",
+  "published": "2026-12-29T15:10+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "CAMS",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSzhJaU52Ry1SdVFsWUYweGYyaElzQXdlNU5NYlBWeGZNRmZPNzZGREtwMUxYeFZTZjVXSGhJWWhJelJFV2o1NzIwVGxuZ2ZtMlJFNFFRYXhyazVYbVJRczd0enRjcXpzUVlnd01WUDhRQmdNWlBiV1lTcF9IUXJ5aFNLMG1NbWFZbnUxMXplcTZTb1U?oc=5",
+  "published": "2026-12-29T15:08+05:30",
+  "fno": [
+   {
+    "symbol": "CAMS",
+    "name": "Computer Age Mngt Ser Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 94
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Bank Stocks: Nifty Bank falls 4% from 52-week high in 1 month; 5 trends investors should watch",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVi1DSDZJd2dGNElOTFVBRENaa3Q1ekFfN3ZYVHhjYUQ2T1ljY3JWYTcteGlzM2t2MW5KdUpYeTIxY2JFbjd1SGRBbkNlNVZfRF9zeXRRRHlhc1hxREFVeHczbUloT1llWGFkY1RyRkhtazZHYUVJUTdpVDBpc3RJWmxLLUdRYkktbS1jbmVYLVZmWGl4V3lqWV9RMjJEenVXTUo3MXV2dG5PTzNTQzhSMTdZQW4yeV9KeHg5R3ZYMFRzVTl4alE?oc=5",
+  "published": "2026-12-29T15:06+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Petronet LNG Ltd",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3TUNYamMwanNRTUI0c0U0LURjZkpNRFA5TjFHeFVqekVGVU94bHd6X3JBVTJsdVNjdjMzNU0xdmNEUjZMZzlycXc1bnZqQ01DUFA1YmJidjRBaWJ4c2RLT0ctWkJyblMwekpvR0NLc2ZabXFOMmdfTldmMl9BQQ?oc=5",
+  "published": "2026-12-29T15:03+05:30",
+  "fno": [
+   {
+    "symbol": "PETRONET",
+    "name": "Petronet Lng Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 97
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Nifty decisively trades below 25,200: What lies ahead for benchmark index? Check key trading levels",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU3ZwaFo3bG5ZS3Roel8tZXU4SVNXckRXQ3A3Uko3SUNXOGhNbnljbl9Ra2VrOW9vNDNiZ3h2RFh3R0ZMVjNLdkxkYUx6cWVoTWFTcl83Y2FUdkNoY0o5Y0xONE5FWU1XaFY1aFlQSDRrU0NsQVVBVkRUMk96eEI3R0QzeGJzcEVLUDI1d3VXTThYVFZXLTRmSnNjZnN1a2ZzZlk5QUZYRjgzbkN6eDh1SUktS1RYSFo2d05lTzlGQk9wVFBoTDBmTGJISzVUZTRfMlNwd3ZsZUJyaHd4bG1IRFRhRGVkOVZoUmxfX2h2RThYVmRj0gH6AUFVX3lxTE5VbkU2VFlMTUotQmEwWmwwUXB5X1BISmhjU3E1X2Y1RFN1VEFWWWozcGJMcnoxbWVPcnY3V1hNdXVMOXJDc0hyTHJXeHVDeTBuMnpyXzdwVXNHaEQ4RlVyNWZXcllsQ0N0MHdZTkphVG0wZDdOOEtMemVoQkFvYTkxRWtQZFk1OGstN1J6ZmczSmZ3cTQ0c1VoaUMzYVFGdlQwd1NsdExDb1lYNDR4X3F6ZjV5Nkl5VDhFMDhBWWVCSXZnYktsYzVLbjFuMHU3MnNVaGpMLS1Sak1rSHgwSlJIaWo4cmpsSEVkWUxuOHBWYlM3OUpnRS1wZGc?oc=5",
+  "published": "2026-12-29T14:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Zydus Lifesciences arm inks settlement pact in US antitrust litigation",
@@ -12,7 +150,17 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 77
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "HDFC Nifty 1D Rate Liquid ETF - Growth",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzF5UmpOS3UtNUVSVjJLSG5YbDZ5QXJUQTdtZHRvTXdWSzIybTVCNDNYbUlmUnlnaGhURjR3dGtjQlUxeXR0c2phRmM2OVJHcHN5bFNBVWlyN3p2Nl9YUWxNVTBmQVVWLVlVY1ZYaUU4M0FmNEdTaTRtY3BIZTYtYWJYRU5JUkhDaUF1bzd5Ry1vaF9iMTVWU2l3SQ?oc=5",
+  "published": "2026-12-29T14:42+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -30,6 +178,21 @@
   "rank": 96
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Godrej Properties Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1BIdUdDeTg4d0ItamlwS0JQaGR2ck51S3ZIcUF3Vkk1NWhnamtiMnlQUUlMTE9wQjB2amRHTmJtSC1POGY3X1dDRFpUYk9XSm5kY2xscWpNOEhsSHh5bjl0UkZqS1hCUlQ2YUN4Vmx0ZHdaVXNtY1JxaTNJTVRzd2g0VnUzdnRUTnpoVWlacWMxWWRvVy01N3F0cGF5Ni1BU3RFeVFYRVFmSFhD?oc=5",
+  "published": "2026-12-29T14:11+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJPROP",
+    "name": "Godrej Properties Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 46
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook",
@@ -37,7 +200,17 @@
   "published": "2026-12-29T14:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Anil Singhvi breaks down historical data as Nifty50 approaches F&O expiry",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHBGNWIyMjM1dE5Hb2tNVjBFNmc4dWY2NDhHRXYyTHQxYzcyMkoxQnJfUjk1V2MtcE9uZzdfcW54amh1LV85R2taZ2o5Uzk2Q0VUZnF2NnNOLXo0eXdmN2tfSnU0QlJnc1pjLTNjUzd1MldYdngyV181ZFlLcWQ1TlNxZFh2aGpvbmgtU3R4VzdkRnRmQTBkZS12U0hIWG1pbWZWV215RDFOQzZmNDA2WQ?oc=5",
+  "published": "2026-12-29T14:00+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -47,7 +220,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +230,7 @@
   "published": "2026-12-29T13:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -76,7 +249,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -91,22 +264,12 @@
  {
   "source": "Zee Business",
   "kind": "news",
-  "title": "BSE announces 15% additional margin on select F&O stocks; what it means for traders",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3FnUnIxT0FlUUFaVTlzNEZaMG9EUW9rQnd5amVhai1ma3NiOE9ZTGQtVlF4a2lyV1gtdEdvczdDbS1YNmNhclVSYXU1WG42VGZ4aE5ud3E0VVlvdU4wckRHX1JBMmNNQlRDMWRSR01YMUxwYVdua3llVVVudDhqVTc3T1hkSGpmVE5ZOFJGaGM0NlNIWWJKYlZXakxfTGpPUVJUeHdtN2QxbS1HY2I2TkRWNzVPUWE1WWtRNW16ci1QLXFnNEE?oc=5",
-  "published": "2026-12-29T13:41+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 3
- },
- {
-  "source": "Zee Business",
-  "kind": "news",
   "title": "market strategy dec 29 last monthly expiry fii nifty levels",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd084TlJSSU9Gc0RHOEtEcEpyRXZabDdWSV9jRERnUlJGMkFJcHdPM25YZVNEd25zWk5oRFlvb1RVN1B4S3hmOUh1SGJ4UHhsSmpyTkx2Z0xPRWRkSDBGT0ZWaGRTZE1ZTU81eFU4UFUxMkdzeGtacWVxYjFhcGs0VU9SNmVTUnVxdWtiNm5wXzhrdnozNXRsclFfejJLcWFkeVNOV3BadjZIM2k2X0xuVXNCbWhvQQ?oc=5",
   "published": "2026-12-29T13:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -116,7 +279,7 @@
   "published": "2026-12-29T13:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +294,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 94
  },
  {
   "source": "Business Standard",
@@ -165,7 +328,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -195,7 +358,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -229,7 +392,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "Zee Business",
@@ -248,7 +411,22 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 58
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Central Bank of India",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHdBeFRPd2hyMWpRMTEwakd6YWMxQzgyNmcyOWlyUnVUNVZ4YzMzSVdGX1I3TTNPWVRVU2ZoQkVNSjl1UnFFQXhyS3FBazRvbWJ6dHQ1dzJyRTllTHlpd3BUTjhYbXRlcGtkQzVfa0ZLMlVWMGE5M1RVN05kTlBkZl9saUlPNnZSSnd3UDdGQ2Q3am91NGlUdA?oc=5",
+  "published": "2026-12-29T11:56+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 28
  },
  {
   "source": "Zee Business",
@@ -263,7 +441,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -293,7 +471,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 30
  },
  {
   "source": "Economic Times",
@@ -323,21 +501,6 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Central Bank of India",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHdBeFRPd2hyMWpRMTEwakd6YWMxQzgyNmcyOWlyUnVUNVZ4YzMzSVdGX1I3TTNPWVRVU2ZoQkVNSjl1UnFFQXhyS3FBazRvbWJ6dHQ1dzJyRTllTHlpd3BUTjhYbXRlcGtkQzVfa0ZLMlVWMGE5M1RVN05kTlBkZl9saUlPNnZSSnd3UDdGQ2Q3am91NGlUdA?oc=5",
-  "published": "2026-12-29T11:29+05:30",
-  "fno": [
-   {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India"
-   }
-  ],
-  "read_body": false,
-  "rank": 29
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Cupid shares rise 4.5% a day ahead of F&O inclusion: Should you buy, sell, or hold?",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdi1pYzBIWXJrc19qclRnMTZNd0ZfZnlDX1BxSzNjd09nUE5NdWRmRjdWcHBYN2ZJcUpid244bHI0ZVZGMHQ2RzF5NkJ1X0ZuQzZVMFdvTk54YVhWTG1ueUtEWV9wS3ptWTBuY2JyTV9xZW10aFAtMlpIc3dXX2VRdDVZejVSNUlTSXNvRDJjbWlTNGJhSnVTb3ZnelgwSUF1REpGS0NkMTUzY20wcmVWNG9mazFrV2JZSHFkZGpadEVPcm1WdTBBVUQtVk5yd3J0aFQwRExPZHZ2VjTSAeABQVVfeXFMT3JkeHFkNlR2RU9NdlJ2WXUzSXJfS0lwMFA1TnNkOHlndkYxbFlZM19wYldDRjdWRzB0WVRSX3ljdTc3X09WalIxX18wSVJZUWlOSTNzT1NNZlN4VjVQZDVBRkMzRlBhdW1ZRmVhdWw2UjZVd3ZxaUw1Mi1tV0dOdkllLTNPQ3dPRDAyUXVuR3AzaU5pOFd5S0RRcTBjTVNYRC11dXA5bmY1SGVRT3hHTXNvc1JwcEJaQjd0V1RnQUxic3FlWDBsbUhkWnpJajNCWGRXSmlFVGxkdG85Z3BkOGs?oc=5",
   "published": "2026-12-29T11:03+05:30",
@@ -353,7 +516,7 @@
   "published": "2026-12-29T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -373,7 +536,7 @@
   "published": "2026-12-29T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -398,7 +561,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -408,7 +571,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -443,7 +606,7 @@
   "published": "2026-12-29T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -473,7 +636,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -483,7 +646,7 @@
   "published": "2026-12-29T10:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 32
  },
  {
   "source": "Business Standard",
@@ -513,7 +676,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -523,7 +686,7 @@
   "published": "2026-12-29T10:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -573,7 +736,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -618,7 +781,7 @@
   "published": "2026-12-29T09:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -652,7 +815,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "Zee Business",
@@ -662,7 +825,7 @@
   "published": "2026-12-29T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -720,21 +883,6 @@
   "rank": 86
  },
  {
-  "source": "Zee Business",
-  "kind": "news",
-  "title": "Petronet LNG Ltd",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3TUNYamMwanNRTUI0c0U0LURjZkpNRFA5TjFHeFVqekVGVU94bHd6X3JBVTJsdVNjdjMzNU0xdmNEUjZMZzlycXc1bnZqQ01DUFA1YmJidjRBaWJ4c2RLT0ctWkJyblMwekpvR0NLc2ZabXFOMmdfTldmMl9BQQ?oc=5",
-  "published": "2026-12-29T09:03+05:30",
-  "fno": [
-   {
-    "symbol": "PETRONET",
-    "name": "Petronet Lng Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 89
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Syrma SGS Technology among 6 stocks closing above VWAP",
@@ -766,7 +914,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "CNBC-TV18",
@@ -776,7 +924,7 @@
   "published": "2026-12-29T08:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -786,27 +934,7 @@
   "published": "2026-12-29T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "GIFT Nifty flat, signals cautious start for Sensex, Nifty; Asian markets rally, December F&O expiry in focus",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSlM3RXZoNXNKMjF1UVRBdUxYLWY3UHhheTBWbXE1eGJPcmlIU0JxclA3NUQxMVp4TUU0NmhuZUhSd3VXYnpjcnVRczAwbERCZ29Pd2sxdnV2OXZsZDNaWWNTN0tOTU5vTjEySUU5TmhQcHNoc1VUTUR3UC1OZ2s4NnB1Ty1NdUttUG1Ec3FaUWdqd0R2WU9ORjVNaV83Mkw4Y2lwYU9zV3l6Sl9QdjdCZGYtdTlBTGxCMVFOSnF1c25rNmx3T1RXTHBDejRfWnhGaUlLaWw3Y0dKSi1BcW12d1E3NzhWZ2FuYnh4RC1FMmo5NVY0U0NKY1R0eHhpdw?oc=5",
-  "published": "2026-12-29T08:23+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "GIFT Nifty flat, signals cautious start for Sensex, Nifty; Asian markets rally, December F&O expiry in...",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSlM3RXZoNXNKMjF1UVRBdUxYLWY3UHhheTBWbXE1eGJPcmlIU0JxclA3NUQxMVp4TUU0NmhuZUhSd3VXYnpjcnVRczAwbERCZ29Pd2sxdnV2OXZsZDNaWWNTN0tOTU5vTjEySUU5TmhQcHNoc1VUTUR3UC1OZ2s4NnB1Ty1NdUttUG1Ec3FaUWdqd0R2WU9ORjVNaV83Mkw4Y2lwYU9zV3l6Sl9QdjdCZGYtdTlBTGxCMVFOSnF1c25rNmx3T1RXTHBDejRfWnhGaUlLaWw3Y0dKSi1BcW12d1E3NzhWZ2FuYnh4RC1FMmo5NVY0U0NKY1R0eHhpd9IBgwJBVV95cUxQYUpYVTltWHF5RFpVMExYd0tieEpKTVM4ME85djZqMTZwMkV3WmFBbEN5eHBRR0tVYjBKZk1NMHBvb3FFT2JtR2ktWUhDNDREOUs0X2VUVGNvOGZra2x0QXhlTlYwMGNvQ3pHdVhxUFJFdDhORkg0OXJXaWo3TmkxTGcyVlhsY21KRGdSZEJqN0w0NzVDdjNtZlFDT2ZhR2U1NWdyZFdRSWwwN05OY0p1YW1NV3hCR29qLXhUQjFhNk1qOUVWaEg2U0dycGdhRm9XdkVIRlk2dGZKNjJrbzI0RFBTT0FQLWd3cElkSC1GcjVuNzNmS19uWVRlMHg4R3ZJZkw4?oc=5",
-  "published": "2026-12-29T08:23+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 2
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -829,27 +957,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Trading Plan: Will Nifty 50 reclaim 25,400, Bank Nifty defend 63,200 on F&O expiry day?",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlVlVW5ybWFoQldZOGdtaDAwWkFCY2JISUdQbzRtQ0tHRmg0RXpyV3p0V2NuQ0o1eHhEV1RJWUFKSUhfUWJlWFY1cVBubER4emtmYzE3QzE5UnMzOTF2NG9ZdTNoUzlDSFVIcHpmbUdUOWxDbXNqaVFwZktEYl9nODJxNzdnV2FGZUpJd056cXVYUW1NdXQyRVpIMHlhUWFyZ2xxRVROdVZzWUM0YVNjSWtucjZQZkx4SW1CU2psWWZ0UVd6Yl9aWERZSGx3QV9qaUNjcFlleC1QVnFSMzREU3JiUdIB6AFBVV95cUxQa1dLUDJMN0xWRU5wcUwyQnJ5Z0haUmJQRjVHZ1ZKR3JXUlFLVDFJYnFpX0hwSGRvRGhhUHRQRHRTdk5fX01rZi1jclNWZVhqUTFWYVhKbC0tdV8tZ1pEOS11dDdKc0djYmZ1dTlVdk14SERhdGJOX1p0WWwzMVpTZG13dEdFUVhKaVlkUllPUXE0TzMxSjloSG9aRFhVaDZrTDZrY2RiTGVQTk9LLVM5TjJkN2pSb0FYNEt0VjdBWFJ6cWxrdGlfQW9WR21TcjZtTE5EMTF2UHhpUVVHbm95ZWlWRDFSRllH?oc=5",
-  "published": "2026-12-29T08:18+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Stock Market Live: Sensex, Nifty, GIFT Nifty updates today",
-  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
-  "published": "2026-12-29T08:07+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 20
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -942,7 +1050,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -957,7 +1065,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -972,7 +1080,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1054,6 +1162,21 @@
   "rank": 7
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+  "published": "2026-12-29T07:03+05:30",
+  "fno": [
+   {
+    "symbol": "CIPLA",
+    "name": "Cipla Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 7
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "TCS, Infosys, Wipro: Trump Turns Focus To Offshoring Of US Jobs, Kotak Warns Of Fresh Policy Risk",
@@ -1074,7 +1197,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -1154,10 +1277,20 @@
   "kind": "news",
   "title": "BSE Quality Live | NSE BSE Quality Index Today - S&P CNX BSE Quality | The Economic Times",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkakUzLXBtVmdGSWRDVEY5UFVvZHVCdUxwekFJS19oakJQWjkwejRJeWhUYk41UnZ6Z3ZZMWhTZWl6QlQ2ZVJUbUs4a1NUbnhsT3ZnbVRKbUx2dW15VlZWSm9hUjBjLTZ2aEZFTWg1ZXI3dw?oc=5",
-  "published": "2026-12-29T01:25+05:30",
+  "published": "2026-12-29T02:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 33
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "BSE Low Volatility Live | NSE BSE Low Volatility Index Today - S&P CNX BSE Low Volatility | The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFd3p2N0FGc29SXzB2dW5weE1faXhEdkpCdkFRYW0wblFWWW9XeGFoRFRxNzNCTlE3Vno2M1VmT0xRZ2xlYmppZURSRElRU0VGQ3o2TUNJOGFDdV8tbks5NEZjS2hqUEdXRExfLV9kUEJzUVYxcTltNXNVZw?oc=5",
+  "published": "2026-12-29T02:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -1167,7 +1300,7 @@
   "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -1204,6 +1337,6 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  }
 ]
