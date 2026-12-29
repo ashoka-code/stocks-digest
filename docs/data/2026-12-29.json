@@ -1,5 +1,20 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "CFOs of Vedanta Oil and Gas, Aluminium Metal resign from their positions",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVNUaFI4U19wUHVHU2hMUkVHRUNRZ016SXVvZG9XczVkd2FnYUYyTFJoNk8yVVZBOHFzQ2VUNUNIdzNaTjZycWEyUGc0U1VEMDM4d2cxcVA1X0hOcmxxUUZHaVdvV0ZvOURrXzNPV0JzLW4tcU1zOW93YXE4WEt1b1BQVEdQY2NqNFUwMXlEN1Y5N0VMWmtqVVNSUEEtazViU1lwOVhEQTl0MHlNMDY1bzZwZk1ra0hsZ21pY2hqNHFFZng3MnFzYk4xTmtGb1BWWUpJempISTg5MTYwaTJMbVlFdjjSAeoBQVVfeXFMUGwyZ1ZrVXJCUkIzdnZLcERmcFdyd09aLW1MbnJqQUc5YUxyR1ladjdjYXc5YzI0cEJPU1NZWWpqVjlLa3NRWjVENnhFaFFFeDF5ck4zOHExb085TThwdVhpS3d6WEVaa2UtcmxncUowY0dkM1Nfb1g3b1Zvd2otd1AyVFhqQW9Pand6NEZBYU9aVWhJeEJveXNlS3RuNVJwMVpFNTJEbExiZm5DVGY1T3dSdnlzaVFlY1dIMmVfS3lDMWx2cG1GT3RtV0U3NkZQWEFKQVRPRWhtdU1ZMGxsMkF5ZmdLU0hKcER3?oc=5",
+  "published": "2026-12-29T16:04+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 28
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Sensex, Nifty end at over 1-month low: What dragged Dalal Street lower today?",
@@ -8,6 +23,31 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Budget 2027: Drone And Defence Electronics Small Cap Stocks To Watch",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONExNY0t6akIwby03U1ZGVVdXWUN2dV9IQUdRcW15eG1VU1F1YUVQSE56UGZoNXBSZmRxaS1LejhWUHE0VTZ3eEtQbmFkN3VOMWVDZk9FTndGYkcxOEo2VkNqVV9sZGFPU1FQMUkxb29iMUdVZ1E3enhVeGFIZV8xUEVWLXlIMWV0V0xoODZPMDZ0RkxfZjNPV1hxMHdIcVcwSHRSV0ZnNmpaUXZSRXJ6MFBR0gG6AUFVX3lxTE90RUROR25kUEF5N2xzTlJiRktwS3BzUVVjV2o1cFVrMThibUZ5dkxydnF6eXhLeDI0cUp5SG9XSDdPdWtYZm54UmZZYmROZHVHZldkVHR2QkdHZ01vZ2Z6SlduQWpPLWZYWlg4b1FvWEE3eEQ2cGtjc09LMVRGTVdFZHVzSTVpWXJVSEp2WWdwVlFDeWpBYk12ejhqb2ctRjdTNnJyQXBoYWpZZk1hcWRQUUFOQ1hfU2k0UQ?oc=5",
+  "published": "2026-12-29T15:51+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 34
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Steel Authority of India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGk0ajA3UGFhckF5bV80bkRubl92b2J0cGYxLTNlQzQ1aDY2RzBQLWhyc0xrRkMzYlVjX18wM3VTQlhpdkdJcFZJTUxPMGtITGIxLTVMS2YybER0Mm5UclRlTmRnVFU4eTNpU3Rob0FvMjR3SlZhVkNFcXp1UFZtQW9KRno4NFV2TXQwWUdqNA?oc=5",
+  "published": "2026-12-29T15:46+05:30",
+  "fno": [
+   {
+    "symbol": "SAIL",
+    "name": "Steel Authority Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 92
  },
  {
   "source": "NDTV Profit",
@@ -36,7 +76,22 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 57
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NHPC Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORktURDZiVjFYcVBOWjI3ZXNoekNoRVY3XzRSaksyOFFBMEJTMTJweWQyR0RGZXVhaEgzMVBKN0xDOW8zY0RScU9wbnJJb0NDQVktRUdjNFBpeHB2cTMxMEFyMXlqc05Fd1FBVHBQcnQwYU1MbVRicmVVblpVN1RRM2RaR3d6Ukw5cnh5aXJVQmpvUQ?oc=5",
+  "published": "2026-12-29T15:37+05:30",
+  "fno": [
+   {
+    "symbol": "NHPC",
+    "name": "Nhpc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 78
  },
  {
   "source": "Zee Business",
@@ -100,7 +155,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 95
  },
  {
   "source": "Zee Business",
@@ -125,7 +180,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -141,7 +196,7 @@
   "source": "Business Standard",
   "kind": "news",
   "title": "Zydus Lifesciences arm inks settlement pact in US antitrust litigation",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTlERVppZGtJaEhWUGVpYTRzLUI0MmFCYmNjMWlWUHp0OVEyNmpSVHNITVBYTVRNSm1RbUx4QkNSSjlUalZoME1fbnZ3Nl9TeHBTSl9Nc3E0bzhqQ0hRWWl4bmstZHp5RktUT1VZZm0zcDl6NHhNME1kWnRpaXd4bVdtSFZNYURIT1NtXzdIeW9aU0NZNlZ3TVZnTXVFV0NRWTdHY3p3TGtmdzJQckM2U2tlWklLTXZfWHpkbW1ja0dwMTU4RS1TN3Y0VDhIaDQxZnBZb2Z3?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTlERVppZGtJaEhWUGVpYTRzLUI0MmFCYmNjMWlWUHp0OVEyNmpSVHNITVBYTVRNSm1RbUx4QkNSSjlUalZoME1fbnZ3Nl9TeHBTSl9Nc3E0bzhqQ0hRWWl4bmstZHp5RktUT1VZZm0zcDl6NHhNME1kWnRpaXd4bVdtSFZNYURIT1NtXzdIeW9aU0NZNlZ3TVZnTXVFV0NRWTdHY3p3TGtmdzJQckM2U2tlWklLTXZfWHpkbW1ja0dwMTU4RS1TN3Y0VDhIaDQxZnBZb2Z30gHbAUFVX3lxTE9pOUJ3ZnJKUjF3REhLcTZ6TF9sSnlZZFd2N0tlTDUwbWZfREx3UVgtbjBDZEtJd1dORXZVVU14dkxHSUlCcXVNY1dHbVVqM25uRFlvRXJ2ZlFyYy0ycUdFOTJxQUc1XzE2Q194MHBwYkNNbU4xWFR0MkowZTVtRm1WbjJuUHpIT0ZxWll5Xy01QnNWRlA4VWFrR0REaTRJbDkxSlEwQU1fdFJtbGpkV0ppOWExejdGWXRUS0tISXhMR0tsVW9sMUZKaVZFTHprZ253Tk9uVlk2NVVNOA?oc=5",
   "published": "2026-12-29T14:43+05:30",
   "fno": [
    {
@@ -150,7 +205,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -175,7 +230,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -193,6 +248,21 @@
   "rank": 46
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Coal India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPczhHT09hZXBiZ1FQdU94OWFoSERBczBUNFAtTUJ1bGItZVF6enE1a2lPUVdPUWVHOVdhLVU5bXFtTFJQUEZFMk1qci1Ob3d4NGJMQ0t4aEtMZ0xROW5weTMwS2NzYVVkTGYtb21WOC1jb3V6UHNkQWREb0FKZkhVaGE4T0lvMnc?oc=5",
+  "published": "2026-12-29T14:11+05:30",
+  "fno": [
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 11
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook",
@@ -200,7 +270,7 @@
   "published": "2026-12-29T14:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -210,7 +280,7 @@
   "published": "2026-12-29T14:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -220,7 +290,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -249,7 +319,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -269,7 +339,7 @@
   "published": "2026-12-29T13:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -284,6 +354,21 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-29T13:19+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 67
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "GAIL India Ltd.",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0xjUFFMMGVsRGx5OEw1ZlpyLWFHN09LSjlYdEZVaDBPMVdXb2p3Z3pTbHA3aUNVQ1hZa2FuVmNzcXdaNzZBN3VGT19uQkJzTnBRQnBzc0pyUy1wdGNLckluaVByZnRocFpocV82TUs2bm1SNWpmY2dDbXdaTTdvdUpMeGwtVEJ4cDJ4SlZRM0NIQQ?oc=5",
   "published": "2026-12-29T13:03+05:30",
@@ -294,7 +379,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 93
  },
  {
   "source": "Business Standard",
@@ -328,7 +413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 48
  },
  {
   "source": "Business Standard",
@@ -344,21 +429,6 @@
   ],
   "read_body": false,
   "rank": 5
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NHPC Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORktURDZiVjFYcVBOWjI3ZXNoekNoRVY3XzRSaksyOFFBMEJTMTJweWQyR0RGZXVhaEgzMVBKN0xDOW8zY0RScU9wbnJJb0NDQVktRUdjNFBpeHB2cTMxMEFyMXlqc05Fd1FBVHBQcnQwYU1MbVRicmVVblpVN1RRM2RaR3d6Ukw5cnh5aXJVQmpvUQ?oc=5",
-  "published": "2026-12-29T12:45+05:30",
-  "fno": [
-   {
-    "symbol": "NHPC",
-    "name": "Nhpc Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -392,7 +462,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "Zee Business",
@@ -426,7 +496,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "Zee Business",
@@ -471,7 +541,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 29
  },
  {
   "source": "Economic Times",
@@ -481,7 +551,7 @@
   "published": "2026-12-29T11:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -506,7 +576,7 @@
   "published": "2026-12-29T11:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "CNBC-TV18",
@@ -536,7 +606,7 @@
   "published": "2026-12-29T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -561,7 +631,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -572,21 +642,6 @@
   "fno": [],
   "read_body": false,
   "rank": 18
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Vedanta Oil and Gas Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
-  "published": "2026-12-29T10:18+05:30",
-  "fno": [
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -606,7 +661,7 @@
   "published": "2026-12-29T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -621,7 +676,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -636,7 +691,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -676,7 +731,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -706,7 +761,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -736,7 +791,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -781,7 +836,7 @@
   "published": "2026-12-29T09:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -800,7 +855,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -815,7 +870,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -858,16 +913,6 @@
   "rank": 0
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2tTMVBYY3M5VWtYUWktbUlCZ3lhNDFFOV9TVFBjd2hnTVNQejM0eWZGaVBEcm15d2pGc3hQaU16NEJ4Q2pmeGN5WjdhVW9sb2JnREpyaXFCQkN5MFZPbzByTmMzbkUwVlZkR3hOcWh0UlFpNkJDaTNYVlp5RFJHLWdITkJBemJ3Y1I2MUNranEyQ3ZBb1RVdmNleVRadw?oc=5",
-  "published": "2026-12-29T09:15+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 14
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "JINDALSTEL",
@@ -895,26 +940,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing...",
-  "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc0h3TElTamxwS1VUTUtxMEtqbTM2SDBYeER0N3lFT0lDZ2pBajd3aDg0a2FKUmpYUjVkT3hOMXB4UXp1Vkk3Ty1fYnRrV2VncmpQWXFPblhRM3lCWUh0b0tVV0JwRGF6ZS1Ib0Y5ejRBVzljbXJFMVVqdy1BSTBHOXZaa3N5MXFTMFltUmxVLXM1OGpZU2t5QXIxSlNfdWdiU2t0UkhZZFVLZDhxSTBIaE5jWTRZV0xDVXRtSHpfSTFvUEJyc2dGZDdzNm54eUFDbWZzaDFOTmRGRXIzeG1OaGFwQVdBWkJqeTVVZ3pzbGRYeTZqR0FtQUlMVm5TTW1Yd3RvOE1VcERfdXh0S1VVWGNPVE5ESmExNXNuRDhqVFFXSlRCYlpUOE9tWXlFMjZVQmRF0gG4AkFVX3lxTE95VjVLdWJ6aE1LemN5bDJyNzdjdnE3VDZjeXQ5MHB5dWhvMGZrUHdOdU44NVhibzd3YWdOdy1PMTNUaDJJRXVzSjBTWjJzaXkydXpucC1yZTdqeTVuVFMyYWZ2YTcybFEyTmY0a0NYY01UdVN1WHBib3V0bmI3TlpaX3dtbFlWV00wY3dTWmpmcUpZalFmZW5UWndiYm1Zd1g5dElMMjgxQU9NTTE4ZVA1UEphVWVYZnBhbW4wa2N1NVhtVUtoY3U4ZkUzTlV4UjYzaDJoWmtKMXVhMFZNNEEzei1tamlPODZlSTVfR2tERU1jcXdoa0dlSUhiU3Jud0Y0YTlwbGJtY3B2TTZtbk1Wc3Q5SHVrN1NhWHptMzJtQTFyRERtS1ZIbkFGcElDM2x3QTRVUDkwdA?oc=5",
-  "published": "2026-12-29T08:40+05:30",
-  "fno": [
-   {
-    "symbol": "KOTAKBANK",
-    "name": "Kotak Mahindra Bank Ltd"
-   },
-   {
-    "symbol": "PNB",
-    "name": "Punjab National Bank"
-   }
-  ],
-  "read_body": false,
-  "rank": 97
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
@@ -957,7 +983,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -967,7 +993,7 @@
   "published": "2026-12-29T07:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -1080,7 +1106,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -1174,7 +1200,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -1216,7 +1242,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 76
  },
  {
   "source": "NDTV Profit",
@@ -1250,7 +1276,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1270,7 +1296,27 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "BSE Low Volatility Live | NSE BSE Low Volatility Index Today - S&P CNX BSE Low Volatility | The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFd3p2N0FGc29SXzB2dW5weE1faXhEdkpCdkFRYW0wblFWWW9XeGFoRFRxNzNCTlE3Vno2M1VmT0xRZ2xlYmppZURSRElRU0VGQ3o2TUNJOGFDdV8tbks5NEZjS2hqUEdXRExfLV9kUEJzUVYxcTltNXNVZw?oc=5",
+  "published": "2026-12-29T02:45+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 31
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "BSE India Defence Live | NSE BSE India Defence Index Today - S&P CNX BSE India Defence | The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10TmFkWHR4eXEzb0ZqNE5DR2RhOExfZWlUX2hkYWk4aGFGZWNmZ1hiN0ptTzJDcnV3OFNWOTcyaWlGcVVMMFJDTHh0eThwdG1mSlhXNmh0andLdVlxV0YwSnhsVkxhV3NwUkxNQmlwX0lFMXRkUkpESXBB?oc=5",
+  "published": "2026-12-29T02:44+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 34
  },
  {
   "source": "Economic Times",
@@ -1283,16 +1329,6 @@
   "rank": 33
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE Low Volatility Live | NSE BSE Low Volatility Index Today - S&P CNX BSE Low Volatility | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFd3p2N0FGc29SXzB2dW5weE1faXhEdkpCdkFRYW0wblFWWW9XeGFoRFRxNzNCTlE3Vno2M1VmT0xRZ2xlYmppZURSRElRU0VGQ3o2TUNJOGFDdV8tbks5NEZjS2hqUEdXRExfLV9kUEJzUVYxcTltNXNVZw?oc=5",
-  "published": "2026-12-29T02:20+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 31
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
@@ -1300,7 +1336,7 @@
   "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 85
  },
  {
   "source": "Economic Times",
