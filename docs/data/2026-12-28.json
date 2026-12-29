@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -27,7 +27,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -45,6 +45,21 @@
   "rank": 26
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sbi+securities",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03enFrNGJPdElKNzhwU0RQN1VLc2Vxd19jQ0FvbHNTNFkzSng3YWgweExDSDFlNEg5M0sxUXpqSmQxMEtfUDVoeFY1bUpVQ1ZkWGQ0N2c5MXZ2dDY1YTY3U0VVNkREYURiSnJJU1dVeDhqUTA?oc=5",
+  "published": "2026-12-28T23:38+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 66
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "IPO mopup hits record \u20b91.98 trillion in 2026, led by Jio Platforms, NSE",
@@ -52,7 +67,7 @@
   "published": "2026-12-28T23:31+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -62,7 +77,7 @@
   "published": "2026-12-28T23:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -72,7 +87,17 @@
   "published": "2026-12-28T23:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 99
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty Midcap 150 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZkljSDQwVlBoTFcwQmJES0tOSWZQN2J2bk1od0Z0Y1hJdjduQXppLWpxR0lIaG5qSlFraVhiWjMxWU9lT211Mk0tQTE0UDBwYU9sWHVDYTgxX25XaExvbldGek9ldm9MdHBabDBfbFhzc2lKeTFvbG9MZ0xlX1hfXzVYYzVHZUdTZEpr?oc=5",
+  "published": "2026-12-28T23:16+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -82,17 +107,17 @@
   "published": "2026-12-28T23:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Trade Setup for December 29: Top 15 things to know before the opening bell ahead of F&O expiry",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNckJhVFhOVHJkTXdkYWxCOG5zd0ltdTRoRW1JMWhPVjhSWFFLdmJfa3BkRTdMTWZIQ0NrcUZHMmFEUzdBNGRYS0s2cVhNNUE4Uk02NEtMQ1psX0hKSWo2UUUzZG50amtKb1NlN1MxX2t2QXM5N01iYkNMeVpNUmZKV3pfakx4NTFkLXZDSGNGRmRVTm94R1Vybm1QbGRFbFRLSVhRZV9EQ3V6c25DTk9KUkl1SWVwSGFOVU8xSlNIcXBXYnpZbHJETmNYaFNfX0VHQTNOZF9ySXRvWlVtc2RobWJVeFVmdEFkTHlBSVYySQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNckJhVFhOVHJkTXdkYWxCOG5zd0ltdTRoRW1JMWhPVjhSWFFLdmJfa3BkRTdMTWZIQ0NrcUZHMmFEUzdBNGRYS0s2cVhNNUE4Uk02NEtMQ1psX0hKSWo2UUUzZG50amtKb1NlN1MxX2t2QXM5N01iYkNMeVpNUmZKV3pfakx4NTFkLXZDSGNGRmRVTm94R1Vybm1QbGRFbFRLSVhRZV9EQ3V6c25DTk9KUkl1SWVwSGFOVU8xSlNIcXBXYnpZbHJETmNYaFNfX0VHQTNOZF9ySXRvWlVtc2RobWJVeFVmdEFkTHlBSVYySdIB9AFBVV95cUxOYk1INkdwM1RVZ2lfRjA3bklsTUZBOHFxaExqUW8waUljRFFlTVdnU19weGxscVJHMUlPQ2N6eUl6VWhwTXNNWkNIUER1THA0cVYxVng5ejNhd1RiTENKWjZ0bXVLT3pmR0F5bm1fcTRBaVJLN2dvN0t4NE1fdzd0M1k1QUlZSUo4d1JzWWM1MFNaa01UN1VvZlN5SWw2a3ZpdllEZHYxY2QzNU1KdXp0WFBaS3UwVUxSLWtKaTZrRXhRdUFrZml5SUdrT0dqYkNyYi1ydWpUaER2MnliaUZUZzM1djZFZ3FtV3plWWhyb1NTekEx?oc=5",
   "published": "2026-12-28T23:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -102,7 +127,7 @@
   "published": "2026-12-28T22:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -157,7 +182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -217,7 +242,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 86
  },
  {
   "source": "CNBC-TV18",
@@ -295,7 +320,7 @@
   "published": "2026-12-28T20:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 96
  },
  {
   "source": "CNBC-TV18",
@@ -325,7 +350,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 94
  },
  {
   "source": "CNBC-TV18",
@@ -348,7 +373,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "CNBC-TV18",
@@ -382,7 +407,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 68
  },
  {
   "source": "Economic Times",
@@ -402,7 +427,7 @@
   "published": "2026-12-28T19:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -437,7 +462,7 @@
   "published": "2026-12-28T18:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 47
  },
  {
   "source": "CNBC-TV18",
@@ -447,7 +472,7 @@
   "published": "2026-12-28T18:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -482,7 +507,7 @@
   "published": "2026-12-28T18:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -492,7 +517,7 @@
   "published": "2026-12-28T18:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -502,7 +527,7 @@
   "published": "2026-12-28T18:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -527,7 +552,7 @@
   "published": "2026-12-28T18:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 88
  },
  {
   "source": "Zee Business",
@@ -542,7 +567,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 29
  },
  {
   "source": "Moneycontrol",
@@ -572,6 +597,21 @@
    }
   ],
   "read_body": false,
+  "rank": 50
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "BANKINDIA",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfSXdIanR5cFJEczhtVk1BNEUzOGVwTC1HdHpGV2MzenhJcFg2bWlHdkl1a1FuUV9OQ01hbFpsc2R0UUFTMTc5TkxxbU91VnZ4OTZQSWpFT0NIZ2VPSlRHdEV0ZEV6QmhDRXRPZGRpWGR6R1F1SXJUU3BXZw?oc=5",
+  "published": "2026-12-28T18:04+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
   "rank": 89
  },
  {
@@ -587,7 +627,22 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 60
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "UNITDSPR",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUo1eVFDQU9sbkRDYTFrZEpwS2ZrSlp3SjltQ2ZWd0JqV3drZ01tZVdIcDF4MVN0cW1pdHB1aFFVT2NrOUdCWTByVkNfSFhRQktVa1BoajA1ZTRiemtBa3hsNWYtakF4VXhPSXRZLWxrZXpfMkdXOEx0a2Y5SmZtVA?oc=5",
+  "published": "2026-12-28T18:03+05:30",
+  "fno": [
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -602,7 +657,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -612,7 +667,7 @@
   "published": "2026-12-28T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -632,7 +687,7 @@
   "published": "2026-12-28T17:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 7
  },
  {
   "source": "Zee Business",
@@ -647,7 +702,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 56
  },
  {
   "source": "Zee Business",
@@ -686,7 +741,7 @@
   "published": "2026-12-28T16:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -711,7 +766,7 @@
   "published": "2026-12-28T16:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Zee Business",
@@ -726,7 +781,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 14
  },
  {
   "source": "CNBC-TV18",
@@ -736,7 +791,7 @@
   "published": "2026-12-28T15:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -751,12 +806,22 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Harit Industries > Company History > Textiles > Company History of Harit Industries - BSE: , NSE: HARITIND",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0aUt4MWZqSFZOR1YzaHhsaTBRYVFEcjhDM09wMnQzeWVuYjFCS0xna2lMaFIwNnU1T3NjZGl1VG5JU0hybEtFLWdaR1NYYWpEZnVYVGZ3LW42OERFZlZRUkx1OGhSMXBiektKZ0Z3WEJoUW1fbTF6bG9SQnU?oc=5",
+  "published": "2026-12-28T15:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 76
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "> Company History > > Company History of - BSE: , NSE:",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LX0FoTThwbUk3UzYxdGduTGZlbzFJZ2NmeFgxN21MRlpmTVRINk9uMEpfQm1yU3RPeGozRnhjVF9scW02czlwYk5QVHlyTWRmaDBVckt5ZVFScjRGamc5TmtoVE4xbmFJYkJsS0dNY1A4WWxBTUhZcUl1SnNnRG8?oc=5",
   "published": "2026-12-28T15:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -766,7 +831,7 @@
   "published": "2026-12-28T15:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 36
  },
  {
   "source": "NDTV Profit",
@@ -781,7 +846,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -831,16 +896,6 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Zerodha CASE Nifty Midcap 150 ETF",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFZ4enZoY0pjQ0gtcXJHMUp5S0tVUFNIbnhhZnZxQ0dpdmd1TndYVHc1eWJxUnVMMmRsZ1NfRjVaM3o2NFI1YTktN2tzRmZMNkhYYWQtaWhmZ3ZHb2J0U1ViRE5wNmR3NTduTFhTUC1Ia2o3X2hmNmlLY09ZMjcwN3F1d241N1Q2aXBtcw?oc=5",
-  "published": "2026-12-28T14:58+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 96
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Harit Industries Company Background :- Textiles, Company Background of Harit Industries - BSE: , NSE: HARITIND",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFJxclk1bnEteFljYzNBb1pWb0VWSEszUFhtTW9mMlZvV25pR2N5Z2pzeElhNmZZRlRRVEt5YkswY3Vkd3Q2dWloV3FGdTJFdjlxTG5zNlV5M3lHZGZqM05aWk5FTUxzMWtfWmdKZ1k2T2RaRHpwRU1XMVRhQTVIYQ?oc=5",
   "published": "2026-12-28T14:57+05:30",
@@ -861,7 +916,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Zee Business",
@@ -872,21 +927,6 @@
   "fno": [],
   "read_body": false,
   "rank": 4
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "INDUS TOWERS Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
-  "published": "2026-12-28T14:28+05:30",
-  "fno": [
-   {
-    "symbol": "INDUSTOWER",
-    "name": "Indus Towers Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 17
  },
  {
   "source": "Business Standard",
@@ -901,7 +941,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -956,7 +996,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 88
  },
  {
   "source": "Business Standard",
@@ -971,7 +1011,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 88
  },
  {
   "source": "CNBC-TV18",
@@ -981,7 +1021,7 @@
   "published": "2026-12-28T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",
@@ -996,7 +1036,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "NDTV Profit",
@@ -1011,7 +1051,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 35
  },
  {
   "source": "Zee Business",
@@ -1031,7 +1071,7 @@
   "published": "2026-12-28T12:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -1046,7 +1086,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 15
  },
  {
   "source": "Business Standard",
@@ -1061,7 +1101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -1076,7 +1116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 64
  },
  {
   "source": "Business Standard",
@@ -1125,7 +1165,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -1154,7 +1194,7 @@
   "published": "2026-12-28T10:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -1169,7 +1209,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -1184,7 +1224,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "CNBC-TV18",
@@ -1229,7 +1269,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -1248,7 +1288,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -1283,7 +1323,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -1298,7 +1338,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1313,7 +1353,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -1328,7 +1368,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -1402,7 +1442,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -1430,36 +1470,6 @@
   ],
   "read_body": false,
   "rank": 97
- },
- {
-  "source": "Zee Business",
-  "kind": "news",
-  "title": "BANKINDIA",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfSXdIanR5cFJEczhtVk1BNEUzOGVwTC1HdHpGV2MzenhJcFg2bWlHdkl1a1FuUV9OQ01hbFpsc2R0UUFTMTc5TkxxbU91VnZ4OTZQSWpFT0NIZ2VPSlRHdEV0ZEV6QmhDRXRPZGRpWGR6R1F1SXJUU3BXZw?oc=5",
-  "published": "2026-12-28T09:09+05:30",
-  "fno": [
-   {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India"
-   }
-  ],
-  "read_body": false,
-  "rank": 51
- },
- {
-  "source": "Zee Business",
-  "kind": "news",
-  "title": "UNITDSPR",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUo1eVFDQU9sbkRDYTFrZEpwS2ZrSlp3SjltQ2ZWd0JqV3drZ01tZVdIcDF4MVN0cW1pdHB1aFFVT2NrOUdCWTByVkNfSFhRQktVa1BoajA1ZTRiemtBa3hsNWYtakF4VXhPSXRZLWxrZXpfMkdXOEx0a2Y5SmZtVA?oc=5",
-  "published": "2026-12-28T09:03+05:30",
-  "fno": [
-   {
-    "symbol": "UNITDSPR",
-    "name": "United Spirits Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -1499,7 +1509,7 @@
   "published": "2026-12-28T08:40+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -1533,7 +1543,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 73
  },
  {
   "source": "Business Standard",
@@ -1579,7 +1589,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -1598,7 +1608,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -1673,7 +1683,7 @@
   "published": "2026-12-28T07:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -1688,7 +1698,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -1718,7 +1728,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 99
  },
  {
   "source": "Economic Times",
@@ -1743,7 +1753,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -1835,16 +1845,6 @@
   "rank": 5
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
-  "published": "2026-12-28T07:18+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 8
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "SBI, Bank Of Baroda, PNB: Jefferies Sees FPI Inflow Potential As Govt Plans 49% Foreign Ownership Cap",
@@ -1888,7 +1888,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -1898,7 +1898,7 @@
   "published": "2026-12-28T06:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -1913,7 +1913,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "NDTV Profit",
@@ -1928,7 +1928,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 56
  },
  {
   "source": "CNBC-TV18",
@@ -1953,7 +1953,7 @@
   "published": "2026-12-28T01:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -1968,7 +1968,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "NDTV Profit",
@@ -2003,6 +2003,6 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  }
 ]

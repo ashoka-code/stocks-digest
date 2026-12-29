@@ -1,5 +1,88 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "New F&O inclusions: 7 new stocks join the January series; check the full list",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZkpYRUlJZF9MMTZ4MFo4UU9VTl9JN2F0RkxvcHZ6b1NWNTFhcTFiSFVRZ0hHWl90bWh1WmNKNUxFYkhmdkZ4b3RJdmFaTl81bDBmRTQ4UE0yZEg3Rnk2UU53NF8tRnFvUEc3LXcxTUdvVzUzWUJWME90S2QxZkRaTjBlUS03VHVsY2MyclZIbTg0VTlQdGVLVExnV245ZUctckVxc2tzYUpKc2tCVEJBbzBsci1LZTJucTJXU1FBZDY3Ym51RzJ5Sk5lSWpSbUZ5NDdPNEVRRWJROWNTVGZ6VXEwXzVtaFpzWVN4cEYzaVU1SEtrT3JYdHUzcjFGTzlw0gGGAkFVX3lxTE0wb1hZRTIwOHB1bERZZTlra0wxbEJXQUdQWFprU0YxNURTR0h4b192ZEZFU0VnLUtSbUhHQ1kxWDNVWnI3OWJYN0U0S29ybFdWbHFTaEJXSmstZ1ZoWWZtQ2NmMmMwUFBxbW5tanNjNzZ1WlhvWF9sd295eTA2MVJVNldxYVNoR21WQU9XbXBnMGh0aXRtTkdoSi1pWHFDRnNGUzlmelNhb0RkSDJVZ0FPc2pfVFVERUFVazF6NklTUVJvMVZGSHBHZHlqUUpRMlpzdUt5aEhaUHp1OHlKdVV3RnlsMC1Yb0FUVmM0eE52N3d6cjB3NDRvdkdYb0p6Zl9BR1pIZ2c?oc=5",
+  "published": "2026-12-29T08:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Anil Singhvi Market Strategy: Nifty50 strong buy zone at 25,025-25,175, Nifty Bank sell area at 25,525-25,635\u2014See details",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVndwcDhkYVg5X0ZUUXd6NVdfZDdYZFJyTHVVNFFnMHlMaXBYYm1xOUF5V0hhSTJ3NGtsYlJ5UnhNOWhWanFJSDVPU2k2bUZTd0pHdjlhY0RuTGVSY2M1dFpURVlGM2F5VTQ0TU55MzFxZkN2RUI0VjdpRjFwY0tNMVAzMTNITXRHejhYeXpvSXZmWC1ONzlLMnAzckpDREdhQzR3alJYc0lTOEc1eWlpWEJPbmhCdV93NWd3QVpn?oc=5",
+  "published": "2026-12-29T08:38+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "GIFT Nifty flat, signals cautious start for Sensex, Nifty; Asian markets rally, December F&O expiry in focus",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSlM3RXZoNXNKMjF1UVRBdUxYLWY3UHhheTBWbXE1eGJPcmlIU0JxclA3NUQxMVp4TUU0NmhuZUhSd3VXYnpjcnVRczAwbERCZ29Pd2sxdnV2OXZsZDNaWWNTN0tOTU5vTjEySUU5TmhQcHNoc1VUTUR3UC1OZ2s4NnB1Ty1NdUttUG1Ec3FaUWdqd0R2WU9ORjVNaV83Mkw4Y2lwYU9zV3l6Sl9QdjdCZGYtdTlBTGxCMVFOSnF1c25rNmx3T1RXTHBDejRfWnhGaUlLaWw3Y0dKSi1BcW12d1E3NzhWZ2FuYnh4RC1FMmo5NVY0U0NKY1R0eHhpdw?oc=5",
+  "published": "2026-12-29T08:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Zee Business",
+  "kind": "watch",
+  "title": "Stocks to Watch Today (29 Dec): Inox Wind, Premier Explosives, HCC, RVNL, Bharat Forge, Nykaa and more",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb3RXbUYzeGw3MzZNbEJJSzg5UjZndUxxX2lUMEMtY1RaUFhUWm43eWM4bVRxUTRDdGY0RVB5Z2VEYjkwQmhCZ0J5bXp2WXUzNFYtVXdIVWcxNkYwemhTQllUVURlRTZfdno3dm9XVjJ4RG9DSTg3M29vUHlha3V6aTdUN0dnVmZRdlVZeFoxM3NHV1VkelI3bVU5elo5V2pRM0M4YkZBLV9ONkxYZHNRLUdyZks5OGpLQllGdGFISGJCaXdhRHFqRUpPM1FZdkFSVWh5UWlVX3c?oc=5",
+  "published": "2026-12-29T08:21+05:30",
+  "fno": [
+   {
+    "symbol": "BHARATFORG",
+    "name": "Bharat Forge Ltd"
+   },
+   {
+    "symbol": "INOXWIND",
+    "name": "Inox Wind Limited"
+   },
+   {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 21
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Trading Plan: Will Nifty 50 reclaim 25,400, Bank Nifty defend 63,200 on F&O expiry day?",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlVlVW5ybWFoQldZOGdtaDAwWkFCY2JISUdQbzRtQ0tHRmg0RXpyV3p0V2NuQ0o1eHhEV1RJWUFKSUhfUWJlWFY1cVBubER4emtmYzE3QzE5UnMzOTF2NG9ZdTNoUzlDSFVIcHpmbUdUOWxDbXNqaVFwZktEYl9nODJxNzdnV2FGZUpJd056cXVYUW1NdXQyRVpIMHlhUWFyZ2xxRVROdVZzWUM0YVNjSWtucjZQZkx4SW1CU2psWWZ0UVd6Yl9aWERZSGx3QV9qaUNjcFlleC1QVnFSMzREU3JiUQ?oc=5",
+  "published": "2026-12-29T08:18+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Nifty below short-term averages, resistance at 25,400; Dec expiry in focus",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0JlU2ZTMi1NNHVrTHFwVHEwVzZNWWJPdUVzcDZra3hhZVJ5Y3R3c1ZybS1XSzNHeG93dHhRZnhzZlN2WnJnVUV0WXAtOTAtQjl2SHhBNXR4ZUM4M29zR2ZacWdDMWRfT2lfSDlhRnFoQi1HcFNBWUxRalRhelJ5RFE4TEFCa3phc3RyVS1TdTNWVFBOcE0yN2RxbGlhVXVMNW1jb2J5WVFRQWp6YzFCV1VjcFVKZjRRZER2bXVtX1E3X0R6bkN0VFBzdHEteHNmN1NXZm5uZVDSAd4BQVVfeXFMTmdUNmk3bmJMT3YxX0xBLURYbHM3SGFPMXJLYmJwS1hULTVnQ3VQQUpMSW5YYjRtYUNjNVA0R1VtX0dEby1samVYMjdpd290M2JIWExVQm0tVm5NdFp0b3hfRnQyYzVDUFdDbW4xblZuUjlkc2NfWk1DRXctVmpfcko1MF9FcGw5c0xKZkV0YzJaS1RYeXNYZWFfZG0zYXA0RVVTbGxBekxhemlqaTVHR253YzVTSXVRYWFpdkRVWVYtTWNTVDRma3hWQ3NSWHR1UVdUVDItX1hqeGx1X0tR?oc=5",
+  "published": "2026-12-29T07:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Stock Market LIVE: GIFT Nifty signals muted open; Asia markets rise despite US-Cuba tension",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+  "published": "2026-12-29T07:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
+ },
+ {
   "source": "Business Standard",
   "kind": "watch",
   "title": "Stocks to watch: RVNL, Bharat Forge, PC Jeweller, HCC, Nykaa, Indian Bank",
@@ -20,13 +103,13 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "Business Standard",
   "kind": "news",
   "title": "Havells, Uno Minda among three stock trading ideas by Geojit's Anand James",
-  "url": "https://www.business-standard.com/markets/news/stocks-to-buy-havells-uno-minda-among-three-stock-trading-ideas-by-geojit-s-anand-james-126122900057_1.html",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVElzdmVkbF94cTgwellUUVlyU2RJODUxWUhXS09MbGcxemdSNl9FOFdtbm1Pa1NMRFZMU1d1LWRLQjljTkhMWE1zb2V0bkhST0RCd1d3RU81a1hvcTZYVDNBdlgyR3BaRFJiSFgwdWRRZVJOTzZBZWhYdkhOQkNBNVg3ZzdIOVdZSnI5bmpqdGNiZUdyR0pxOHEtdE10bGFfQ1Z4MjV5Q2x3U0s2REJVNjFjZEROQXdRWkcwUW1FeXBQWS1XWXFBNnNqSlhIRDIybXVydTJ6bHFhZklBYnhFSUtDaUptOThYNmfSAe8BQVVfeXFMUG1ldVlEZnlCaDB5YXdTQkhwYW11eXlrVEJYekxxN3dKTHZjQU5DckNxZ2VEaTEzQjlaVExoOU1DQWdLY0lzYVYyaVdhazVfczNMZ3FVdWVzdlJkNDFPSGdqbWlrVTN6WHhBVkRQMGI4WWlMT25aNWRwbGNLX20zRUhESGgwenBMS1R6azNXeG1WSW53dllUbmFUbDlpQXJKeEo0LXFRWXIzQTJrTW9yT1llVWFLUV9yOS00U0RFYkx1VFBUTTFxbFhGTXdscUlUQmtuNmVXSExYdExseFFvS243Q3h3QUlRNlhVdHgtMDA?oc=5",
   "published": "2026-12-29T07:48+05:30",
   "fno": [
    {
@@ -35,7 +118,22 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 31
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "The Tata Power Company Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTc2WkRsUm9PdDgzU3F3RjZkSGMwaGxvVjBTWUFuZDRtYWZnQzdhaU9ZOTFvRlJWQXhwZ1hkbjhUa2kwaDFzdnVnaGdxOVR4aHplQ0kzeGlMbjF4SkdsdjhkSFk2cHp4VklDNENlMHN4emJHYW5RQlBxWVVPdExTSUtnRS1sc2ZncVFTSXl3TFRWWHlBU0s4Ul9KcU8xSlVKdEFhMTVB?oc=5",
+  "published": "2026-12-29T07:47+05:30",
+  "fno": [
+   {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -53,6 +151,16 @@
   "rank": 61
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex Today | Stock Market Live: GIFT Nifty flat, Sensex, Nifty likely to open on a muted note; Asian markets gain, crude rises; monthly expiry today",
+  "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQ1pLQi1lR2VfNzk5TktNZ1FuQkRzUk9RUDVqR1FkdkVabVBIMENYZkNEblFqNnpjY25TM3BqblFqNURMeGs1ZXlsd0FJOFpfd1MxZ0FaX2s1aS1JdjRiN2F5ejg5QlRrS3ZuRnFHSTBaTTRfYUtyUWQxdV9Zb1A2RWtqajJwX2JCS3FaMGtsa2VvSTI3SEx4RzNhQWFlb1owQ1R3Z0NwRTNESVh6cnI2M1ZXZzhJZDJadXZyUUJkd3ota2NDX0ozTjlhTjZyNzhrZHpFa2lWVGlMa1gzTUpzZU00eEk3V1p1dk5XMVdxaVM3QTAtUUlhY1JsazcxYm5WZEM5V1dUdHJSa1J6a0l2M3pLMFlYa2x5RkljazVwM19qVm9HaVNR0gGsAkFVX3lxTE43Q25sR1NnWHo3WEhtMzROcDRNamlkSlV1Z2RZY0VVenZoNGNaQlZuWFVqSEhPQXJET2htSkF4OTNGcFU5bVdQd09QZUdadUF0QnEzSnY0THk1TkpwbUxPbWRoVkV0VWhwNm1Vc0VxbFkzMWt4QXBhWjhXVzZMREVFdTNaTGdrLURjZnhLeG1NYmo1UXN2cVdNeGZ5SlUtRFpSNmM2bUFWR0QzYzRRT2lkM0s4M0hEQ0xWOGIyTXV3NU8xdG9VS3MxRFRJMEdvZXpFNjhZY05tZzVCMlpwVWRhNjJEZ2hydHMxOFlwUFVyWDM3aWxaTU9Fd1prVWlmSTlFZm5rcmFLcFVDR3lwUHRaXzF4NTFOSzRyazlhbEVqVmJJeWdERlRiRmZTNw?oc=5",
+  "published": "2026-12-29T07:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
@@ -60,7 +168,7 @@
   "published": "2026-12-29T07:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -79,7 +187,37 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 0
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bandhan Bank Reports Cyber Incident, Takes Number Of Affected Indian Lenders To Nine; Jeevansathi, Zwayam Flag Data Breach",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX25BOGVIOG5WZUctVm54aTBad3ZyamJEd0NPY3NTazJaU1VjbjVhbGozZmhwQ3NpRFlkQlVlc29BcEViT05rWFZOcFI5YXBjdmJGdWFNQnRaUG1hN3lsYWs4UmEzVGZYR0ZkY2ZMNlNmX0xrSVFjSFBDWWEtT1BsM3ZfQ0NUVzVsQWRlSV80NHFMQlRRUVJycmFaRzRHVWplX2E1X2U0UGVpdE96UzJaLTdGRFhHVWRJSVY2VDJxOVM1SFNRT09fSURpd1lxMDRCamRFb21Ea3Q3anZ3WENqSDFCcGxqTnRTZGFHbkw5enNtZVlXYkRLU183NnNUamV5ZGt3WEhzOWrSAZACQVVfeXFMT2RKZF9aZG9FNjA4NlQzRlNFYjl3STFuX0YxQXNueWlkbVZRd3MwZGhlVllNUDBHXzhtcThKZDZQODNjRi1HbjctajlrUEo0dEtkTVNIRGZpbXFSbUk2eHFGVVF4X2NfdTJZMG1IeExvc2ZCTkVMdG1QWm1zUWN5STl1aUpmMVNzYlpXOC1ucUtoa1NJdVlCc3FCeEQwb1ZzeDJjSlZmdXFQRWpRc1EzRjJsM21pbVRNczdyUUpzRUd6TWdrNmNZUjdiZS1hRXloN0xsYU01aTR4OHdQZmRaTkF6bkxLWk5kRDdnOWE1bDg1VFkxLVU1R2ZZcEpMM0R5dDF1Q3p5Y3RORlhUS0Myd1o?oc=5",
+  "published": "2026-12-29T06:50+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 91
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "City Union Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzYtRXdXa211UmstMVhrb3U5MFBBRjVhY0ZHR1hIejhqZVhBamxLTkd3NlkwcUhKVTJVVG9VWUhWbkZ3VVktVWtrVmo4NHVUWWVxdFI5QkVtYlhOQ29GS3R3eVhZQlZ3MWUwSXhKZXhRTVZNS0hUMkw3RndDZEdVcGNKN0R4ZFFDM1lMdlRiYWlVQ3c?oc=5",
+  "published": "2026-12-29T06:33+05:30",
+  "fno": [
+   {
+    "symbol": "CUB",
+    "name": "City Union Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 64
  },
  {
   "source": "NDTV Profit",
@@ -108,7 +246,7 @@
   "published": "2026-12-29T04:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -118,7 +256,7 @@
   "published": "2026-12-29T04:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -128,7 +266,7 @@
   "published": "2026-12-29T04:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 60
  },
  {
   "source": "Moneycontrol",
@@ -138,7 +276,7 @@
   "published": "2026-12-29T04:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -158,7 +296,7 @@
   "published": "2026-12-29T03:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 31
  },
  {
   "source": "Economic Times",
@@ -173,7 +311,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -183,7 +321,7 @@
   "published": "2026-12-29T02:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 91
  },
  {
   "source": "Business Standard",
@@ -193,7 +331,7 @@
   "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 63
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -218,7 +356,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 94
  },
  {
   "source": "Economic Times",
@@ -243,7 +381,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 43
  },
  {
   "source": "Moneycontrol",
@@ -310,21 +448,6 @@
    }
   ],
   "read_body": false,
-  "rank": 8
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "The Tata Power Company Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTc2WkRsUm9PdDgzU3F3RjZkSGMwaGxvVjBTWUFuZDRtYWZnQzdhaU9ZOTFvRlJWQXhwZ1hkbjhUa2kwaDFzdnVnaGdxOVR4aHplQ0kzeGlMbjF4SkdsdjhkSFk2cHp4VklDNENlMHN4emJHYW5RQlBxWVVPdExTSUtnRS1sc2ZncVFTSXl3TFRWWHlBU0s4Ul9KcU8xSlVKdEFhMTVB?oc=5",
-  "published": "2026-12-29T00:00+05:30",
-  "fno": [
-   {
-    "symbol": "TATAPOWER",
-    "name": "Tata Power Co Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 59
+  "rank": 10
  }
 ]
