@@ -17,12 +17,17 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0F4ZFRmTFpOY1RYUFpxdUpRMmJOOTU4MGpSdEVwYlhYcnpqLWVKVHFOM2l5YWRybU1ZZW03Z2NEc05XdHFxYXp5ajZxX3lQY2lPbGtFZk5PMG9xdk9oTHBUdmJJanh3OG9BbWdZcFhiRlUtcTRaQjFjU1BMNlBkM2d4dE1JdUxmbWc?oc=5",
-  "published": "2026-12-30T02:17+05:30",
-  "fno": [],
+  "title": "United Spirits Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzVQb3NJQW9LOHFGSUN3eFhUUE5jQUFmZlRLWV9rOEF2M0FNelNFRlQyN1I4d0FuZjEyWGNCeDU5bE9DZTVaVk1MN3FHei1NUlcyTko4V19ZbUltUmpCRi05ZUsyc3N1SVYwamJBeERYcy11RVNrcFF6LXRBOHFDMkwxOHFQd0FnQzVlSzhYYkpsVnM?oc=5",
+  "published": "2026-12-30T03:23+05:30",
+  "fno": [
+   {
+    "symbol": "UNITDSPR",
+    "name": "United Spirits Limited"
+   }
+  ],
   "read_body": false,
-  "rank": 20
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -37,7 +42,17 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 60
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOTFQQVJ0QUVLUDZNVzFYbFp1aERYdnRUOGt2TExJODJXeXUxSWQyUmxIZndZeUpVMk9PMUxncm50WVFJRHN6bko1VFJuNl9xQ1dYb2k2a3pEbnRNT0VqS2xMR3pHOEZZdnFmZ1QwUXRpQnJlaFNHZjZ1akRYSkJ5YVJTVFMzUGZoRHV0djViRVJJWVh6dkQxZ0tLZUREdm9XbWRnZ1N5eXNocFJOLWNoTmlYT3hPdjNxeVJCeHNSVWFxUlpaYkJPaERacXBTcndTRGZ5S1d2ZUw?oc=5",
+  "published": "2026-12-30T01:44+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 39
  },
  {
   "source": "Moneycontrol",
@@ -47,7 +62,17 @@
   "published": "2026-12-30T01:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 19
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXpIb2pjaGYzQzBDU1Brczd4bmtEb0pEeEtqWTZqRkFKXzR6ZEkzc0UxcHFrWHV0S0lMZHowXzFVSldxVWpYMXJtLTNUYzhZaEhzVXVacEtEWmVMbXUwWnRyQVVJUFJqVXpBVVRrVXphZVh6ZDF0ejdUZjRhMlJPcFpB?oc=5",
+  "published": "2026-12-30T01:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -62,7 +87,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Business Standard",
@@ -95,6 +120,6 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 54
  }
 ]
