@@ -1,5 +1,59 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "watch",
+  "title": "Stocks to Watch for December 30: RBL Bank, GE Shipping, IndiGo, IRFC, and more",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW1QLXJmbHdPaDhPNkZRQ0NsZEhWYWpJTmpwRmtoUV9DSWw1SGdZaExSNmN4bWFSVkhuRDhhRmJzam56WVVrODNrMTJwTXdXUVc2TnBwdktScGhmY0tQOTF6T3M3TFMyQmRsWmlmZTYzVVhpbHRMa0V1ci03QjZZRnhNcFktcTdBbmY3Wnc5cndnYnF1Wm92NXBDM2JXQmV6SmRVNTRlUTFoSUhFR3ZFbTAxS3FCZmxwWTl5Tk96VHdUZ9IBxwFBVV95cUxPdlJ4anppZExLUWpiQV9LWE00Z3pZNU04d2x6bmhRZDQyOXlmT1daQnBEaUtveTRLWGJmb0wxUUZmNG1TN21HNFBZaFRSRW9xZ2NIU3ZZU2VyYkkzOVdEZWdMbXRBUURpSGJTUEhKbmZqV3QydzFQTjk0MUJzT0hHNU5yZW5wakd2alhvX3lINmxnVFVpelBJUS04Z25wVTFIbDJlaWJYYVVLeEM5amdQelhtNktrTUlMRWFhb0xjRWQ5R0Zwd0Q0?oc=5",
+  "published": "2026-12-29T19:18+05:30",
+  "fno": [
+   {
+    "symbol": "IRFC",
+    "name": "Indian Railway Fin Corp L"
+   },
+   {
+    "symbol": "RBLBANK",
+    "name": "Rbl Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 37
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Nifty Outlook for December 30: Higher levels remain a concern as banking volatility weighs",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM2xmdFNrY1Q3WHY4cEpvRHBfY1l5LS1lUm5rem5NeFVwMEJaT1pQLUprVk54YVI3QjFNeDhwWFZSXzhrTld0dHBKRzFKdEdSbjJJX3ZLZmlPRmNOZGN1d25FQ3BGOTBtUk9mZ0RJWkdoUTJpcy1OZVdva0RMdDg0TGh5OFlWWlNsZG5QSElHS3d0RmE3S2RQVll4QVhVbzJXTy14cEI5S3lTaURvdFRMQkVOOXI2bURpa2VZOTZtSDFzZnlfekdhM0lHZy04ODk5R2NRU25rV0pFZjlva2fSAeMBQVVfeXFMTW54Yjg5STFVa0t4ZFd1QnY4Q042bmtsdm1QWTZSZE9XVE9CanhQWmtDUldRc09QVFZ0TTJmSnJMYkxvUDdpQnRjOTlIQ3gyVDZ1MlVuYXdtQkhacUZJbWtlS0VoUFlEejFrckhDZ1ZHcHlXbzctaGZ1T3RES19CdGNwd3N1TmVOb1JtY0NSdThQa3h6WUZfMVd0ZUtPbG5za0VfV3A2bzNOaHlGOVFLb3RDbi1xSi1NejhmZ3I2aVBiRlBqMjRRVGpndmlWeTNZX3U1UFRzcUFvQnFlNC1FT0NyazQ?oc=5",
+  "published": "2026-12-29T18:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Netizens react to Infosys salary hike: \u20184% in this economy\u2026 God, please save us\u2019",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGZwTEdUbGNYbjM4WXJIamtURGhkZEZ1eGVFaFVJajNGT2FfaUVsTEFmZVRnbHNhZjh5elFES2lZQnpoUU1zOGppMFZGUE1uanJTNnd0Q0VoSzVlT1FoeHdLZW5tZXVuRHJ3Vnk4TFlDcE4wWENRYmJHYXBmb1ZTZHhUZmx2Wi0yZFBNckphWkVpSEdKYy1LakZnRzdIVjhaZGZ5dmYyUS16Z1JOckIyOEo1VkRJZUZ3eGJyZmx1akpHRGRSdTdfNdIBzgFBVV95cUxPeGRLU2VfREhxZFNBQkp5LW9FUjZtNndlbV9EU0dXNTNON3BKdHhpOVAxNHZCX28tLU9WRWtMbFdheWVoYWdtMjlhcGNRUkZ1MW94ZzhWUlhLU1VvRGhLZkJSUnptdmxzUDZpLTZEYnQ0Qi10QUlmT0tYemJrUmp5cG9ObW9yWXFvbEczdjdEcW1JR2V6NGM4UHRBTTgzNWZObkxBOEtOQ1pnbG5EOWVPajA3YjRULXVkaFNZMEdTdXhGeGhlSl9DSnVfcWcydw?oc=5",
+  "published": "2026-12-29T18:53+05:30",
+  "fno": [
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 4
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
+  "published": "2026-12-29T18:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "INDUS TOWERS Ltd.",
@@ -12,7 +66,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -77,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -97,12 +151,17 @@
  {
   "source": "Business Standard",
   "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMTJqaDJYSTk5bVNxV3hFRldaNFNxb2ExSldfY1VTbXA5ajRvYjR0dXA2b3ZZTGVCSHc4a0cxSTFSMXAtSHRVdmZydko1NmZZdWN0Mk04YWNuVlRLMEs0SjlMa200alE0Q2ZQQzhRRkJXX3IxTHRlSTFXd3V1T3JxMHVWdkozR3N2bWxFdEozUHRzeG9KRUl5R2JLUVFEc2VfcEo2ZmVwZUZkbmNQQmhjTWNMRWwtbDRxandCLVJZb05JcUdVdlNMY2w0aE02dnpHRVZEb0xFNFF2YVRzbUVZa2lULWdMUktDY25BQTE5cjl6WWta?oc=5",
+  "title": "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLVBablQ1Sm40elZVczZ2Z1FSUEZ4dGFNdFBoREdHRnlDVC1rdkRWa0RZc3liMS05a3Bla2R1V3BxbHI2cERfd2FvU0R0dlg3WnczT0cxWnZVWlpyTGJCdHZVZVpVYzA4N0x6bW9KY2dScDhkWTZBYXRSLTh2QjBjbm9qQ0pjb2w3cEEtOTY1dm94YTN1OHNOV2FoLUFiYVhXVGFlbUFtZS1XaFVBeVVkSjJZeFEyOHlsRUR5aG80MlRydzBCN2RRejRwUlNBTURFcVY0b0tPM0kyeFBZV2VZTGRMYWpvZ191dUHSAe8BQVVfeXFMT2JYS2Mzc0ttVUFfT1NmTUJSNjlVZnEyT3J2TUdGcVhoc1F6YlgtSklLamNlaWl4NmdDd3BXQjJaVHRWM2F5R1hBTVY3UFc5Q0laT1ZvZFhnWi1HUmNlLTJRZEFsWVowTzdIeVl2QjNqTW40aDRHeTcxZndEQVlzYVRkeW1RRWFRaGdZYlVnM3ZuZ2xJYzVTWUhnWXhkSW04aFg0TE5QMFdEUWV3c0Nta1hIN29TOXdfcldaQ1dURmM0VlBaallzb1Q1YlBUQTBHRFAzeUZRM2t6Ym9EQ0p5Tk9FZVlDeVJ5ZWE3SEU1c3M?oc=5",
   "published": "2026-12-29T15:59+05:30",
-  "fno": [],
+  "fno": [
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
   "read_body": false,
-  "rank": 6
+  "rank": 68
  },
  {
   "source": "CNBC-TV18",
@@ -112,7 +171,7 @@
   "published": "2026-12-29T15:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -122,7 +181,7 @@
   "published": "2026-12-29T15:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -147,7 +206,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 90
  },
  {
   "source": "NDTV Profit",
@@ -176,7 +235,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -191,7 +250,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 81
  },
  {
   "source": "Zee Business",
@@ -223,6 +282,29 @@
   "rank": 25
  },
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Ashok Leyland, Tata Motors PV, Indus Towers, Coal India hit 52-week lows",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFdYSHlYRENaV1FOQlY0Rkt4WlUxeTNhdkJ1OXJvemo1MzJMY1R1WW91Mm1aaFpyakdIYkRuQWtaX2pQX0pmdmhyWGROWktrMDYzdkhOVVRia1o2M3l6eXdyMW9uXzgtNVVVUjdXOFZzQ3MySGJ6dWhxamZQQXpRbUo3cTk0MU02S2pTRnpGaFhKM1hpanZjZGJBOUI3cHVvaFkzQi1jVVVCamZEMUtLWU9ZUkdDcXh2ZVJUT2J5RE5CZ0NUbmNVb2RMT2NKNTJy0gHWAUFVX3lxTE92TWVFUUtWQ3hWaTBnZzgzTTZSbVlrVkJCSjdUUjZuSHgtbF9UYk1FYk9qTzhqUDFFOEdsSlctMWpqVzh0UDMzZ3Y2c1NjNjdxWmtXa1dsSGJHdjZBX1VBVzk3YkFfaGhKWU1LX3FJOFJwN1RSZC1iSjJiOHJMbnNoemJnUm95OGdWTXljOTB5RGxTc2czMEdSZHMtNDNsR3hNcU4xam93VmVUVk5GbTYzZEJTdkVWeEJ4dXYyRUFFUlYwdUhFTG1QMkxKNmVMSnViQkpJYUE?oc=5",
+  "published": "2026-12-29T15:30+05:30",
+  "fno": [
+   {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland Ltd"
+   },
+   {
+    "symbol": "INDUSTOWER",
+    "name": "Indus Towers Limited"
+   },
+   {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 34
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "BSE to levy 15% additional exposure margin on select F&O stocks from January 1",
@@ -230,7 +312,7 @@
   "published": "2026-12-29T15:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -280,7 +362,7 @@
   "published": "2026-12-29T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -310,7 +392,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -365,7 +447,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -591,7 +673,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -701,7 +783,7 @@
   "published": "2026-12-29T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -759,16 +841,6 @@
   "rank": 18
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Ola Electric, Himadri shares jump up to 8% on inclusion in F&O segment",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcEFzUDFaaU1qRVpIaHRCdGY3OEdlMVpLeFVuY2p2RXZaaFhNakEyTHpaeHp0aVVsYW0ySmNIa1JFQ2p2TXVYT3JIdElCNkRyOVcxa2xza0NqZjUwQmU1VXFlMS1TOXNleFdwVU4xVVItSExlemRKbTdEWVVZZERKVmg1Z1lmVl8wZWIxTjg2T1ZRQmdzMXFXcV82Y1VOZktwSU42dENCczVHaDdsUWU5M1dVNVBYUUNKUDZqQUdsTl9PQlc1V3dtUnJWbEhZd9IB0wFBVV95cUxORU1EVFE1NGNvUjNpbTNTMDA0VV9iR3dCSEo2RUZUNlV1Y2lUV09Sck9ydWRqZEYzdFJMTkMyaU9YMWl0eDZhMHBYTFgyRUNIaUZkWVVOYURHeW9FWllZeXQyWnJiZXBXWnB4V2ZERmhpdmxaZi1yMzZha0d3T0ZLek5LSTNkSzJ6N3ZfZDBGdGxQa1pkTElaRVJXbTc5U0tncjdUY2lGNXBaakFjdWV2YjNrNDY5MTFkMV94dHQyWVkta0RiWkZvajRoMEpqWFI2TENv?oc=5",
-  "published": "2026-12-29T10:14+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 11
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
@@ -796,7 +868,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 80
  },
  {
   "source": "Business Standard",
@@ -821,7 +893,7 @@
   "published": "2026-12-29T10:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -856,7 +928,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 96
  },
  {
   "source": "Zee Business",
@@ -920,7 +992,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -1015,7 +1087,7 @@
   "published": "2026-12-29T08:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -1141,7 +1213,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -1171,7 +1243,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 35
  },
  {
   "source": "Economic Times",
@@ -1322,7 +1394,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 93
  },
  {
   "source": "NDTV Profit",
@@ -1341,7 +1413,17 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 32
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nse+++ipo+subscription+status | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJQVQxRkdQTWtCZW1zanZrZ0p3ZEtmSjlxTXV1VGhIdDMxMHUzMHhDRUNEZnlJSzRiM0p1RGNPUGdvQjBnUmZsNnhFUF9MLVIxSXlISUEzczNmOXF0THJMeVJhMmdXaFpUOUVTX1pjZ19EcHBuVjNqbWJDdW5QVUU?oc=5",
+  "published": "2026-12-29T05:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -1361,7 +1443,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -1371,7 +1453,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -1381,7 +1463,7 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -1391,17 +1473,17 @@
   "published": "2026-12-29T02:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 38
  },
  {
-  "source": "Economic Times",
+  "source": "Business Standard",
   "kind": "news",
-  "title": "Ola+electric+mobility+f&o | Tag | legal",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lQTlFTmlMMXpDMXc1MVByVDZ0bDdwN29FWWx3NWxrUzVfaHNURmloLU4tM3pwS09Ma21CX2VqUy1QVzdyVmNLZzVNcmhqakZMVFhrNmo3TGhzV2RyeXVkSWF2MjFsbmlkaEEzZnpMVFhRa0dzOTI1OHJacGFSbWM?oc=5",
-  "published": "2026-12-29T00:46+05:30",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2RGa0l3QmtDbnZ2UVFqMzJYQlFCZ3czMlVBdUJLQm4zWHlHaXYzcUdoZTBINEk1akFuLVRpM3RkREJ5b08waS1zME12SW8yY2NVakZDQTk4R3NXWk5Cbkl0ejJjdHlnZlNwc3BHbWNuYnJRTUpsV1BkUlVJMm1iX2J1bnFRa1FiNEJKZU9CbTZBN3ZIZ2pTOV9BMHBMOTYwLUlIMUdXWjBxV3dsVzNlSlZGaTQtUQ?oc=5",
+  "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 86
  },
  {
   "source": "NDTV Profit",
