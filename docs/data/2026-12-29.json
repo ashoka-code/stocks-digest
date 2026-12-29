@@ -1,5 +1,92 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "South Korea eases visa rules for Indians with HDFC, ICICI, SBI credit cards",
+  "url": "https://www.business-standard.com/immigration/south-korea-eases-visa-rules-for-indians-with-hdfc-icici-sbi-credit-cards-126122900402_1.html",
+  "published": "2026-12-29T12:48+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Why are SBI, PNB & other PSU Bank stocks falling? Rs 87,000 crore in mcap wiped out in 1 month",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTWFHWVhvN3R4T1Y3Q0xZcGNLUlAwQ0RSWWV2TFl1UWo4Z3Mtb29JT0d3VF9UMl9nWXBodEdkOG9HOGx0SHhPS0VrbV9zMjFvNHB0VFZCekFUQmxXYnVkZWs3WXYwWmd3TGFnSWN2THctVUVENHFBblJiZUQtQ3lwU3VDWGpCU2ItZVNoSHVKWldPM0ZEYlpfdVhrV0drbmo3S2ZHbndJUFlvVkNPdjJiZEdMUW5jTXczdDlMeDZaWS1Ud0hnbTFIX2psaTgyMWxKU3c?oc=5",
+  "published": "2026-12-29T12:47+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 29
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Vedanta Group sees 2 senior-level exits as CFOs of oil, aluminium arms quit",
+  "url": "https://www.business-standard.com/companies/news/vedanta-group-sees-2-senior-level-exits-as-cfos-of-oil-aluminium-arms-quit-126122900400_1.html",
+  "published": "2026-12-29T12:46+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Today: Sensex Tanks 500 Points, Nifty 50 Near 25,200; Tata Consumer, BEL, SBI Top Losers",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORnk3VVA0bjY2Z18xVFdWb0RNS1labEhNb1l0Y0h3NnNsMURkb0Z6VXotSG0yX1dMYVBNbV91NGdySzNmT1FMbTQ5bVpsMzdlWjlMbUFOdmJfVkdyT3RxU1FMMkZyZkItX0p4S2I4cHVYVHFnazBhRE5ta2dzNVplRndUSTVOX1NFZEJSUHRzeV9hX2pTSlJiM2RqZUlWXzJTb1dlOFh2NmttT1ZBV3h0MV9iWVhVbkNudFpsNnhSakwydXJoN0xXR29VbXRKVEd0aFNGLVBIcUFqbXl6Z3hIVVhjS3doclAwMFRGN1N0VHMwV2_SAfsBQVVfeXFMTU9iU3dPOFYtcHFEU0dmU3ZtcHlIQ01XTGpmRC1mRzVLY3pneWN1RTZSQkxBYm9qQTdPS2FCcjl0Y2phc3dPeFNuSHRtRnVHOEx3MG5EZm9IcXZrNVJSVVJ6aFhuYlhLT2JjV0JpdVFnUm1zTmUzYklCbklLQTZSSlpTUXBGVDVIUUR1UUZGekZ3cUt3TUhjLTJoVE96U3BESmVQMWM2X2dhSC01TklTcHF0T0Z6azZkSTR0Rl9BMDJwTjZiX3F3Ni1Gc1ZBZzRZOE5NNXRZbjNYY2Z6emlVWXRkanZhVWZpZHRfcU5CVU5hRzE3ekdJVjdwMjg?oc=5",
+  "published": "2026-12-29T12:37+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   },
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Why Bandhan Bank, Info Edge, RVNL stocks are in news",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JzazFMVGJTbVE1M1BUTE10UW1kRTFtckx4QldudmtKdno3bjFydFlFWTYwVlJxM2dkRFhSdE5mbjJtenIzMkEtRE1zNUpzdzRxVDBMUDA4c0Y0Nmg4QnRXYkljNVVwR1FpazhDcFdybTlOdVgwQXdvVlAwckktRVRyeVdHeEp5SVoxVnFYTktlbUpJSzlwR25UUmpvQzQ?oc=5",
+  "published": "2026-12-29T11:57+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   },
+   {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 15
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "NSE, BSE, Groww and Angel One: Motilal Oswal shares latest outlook, revises target prices",
@@ -12,7 +99,42 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 1
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Bandhan Bank reports cybersecurity incident; banking services remain unaffected",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnZoRGxVam1CRE93azVCVk1EbVQ2bEc2ZGRDWjhlTk95UVluUWNESTJGLU1uMzNzQ1RXOVE1UDdZU1o1alg0c3EwNGpNTnI1VnBlbnNYeUM3RDdtMUtXOWZjMTNpWHZad2ZSSnBlWGJHLWo0cFBKeUZuNGdfYzF6R1JaaWE4OEZNdjZSX1lDQURZMkZzUXB4MDMyUlBUNHJDTGc?oc=5",
+  "published": "2026-12-29T11:54+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 21
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 50 ETF",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX293dlY4RzA2Z3lpME81blV1UjBxUG1SMGlHWHFTSzZTbW10YzVXV3d4NVlqbVRHQUhpYTdqejA4UFNNel8xSFVxckF1Z05MbE9WTVNkd1V1cE1tekZtM1NXa0JPSVNWRVFnWkZ0Z2N2UTJUVVNaNVdDMDRveDVLZkRB?oc=5",
+  "published": "2026-12-29T11:50+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 97
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+  "published": "2026-12-29T11:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -27,7 +149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +179,17 @@
   "published": "2026-12-29T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRGkzcl85bWk0TVpnNlFZUG9OUHlnSHRYcDBfTTdRdWlpOExHOWNvNk9CU25FUU9OMVRHYjBZcWxsYWV2NnZNbnlTeE9HQVlESzRNTUU2N0Y5ODVwSnJsYUY3TTRXVXhfV0dXTXNlN3hORU1HbUp5V294enU2alY0SWZSbGY2QkNpT0ZoZElPSmtWd1AyMXFRY1RFZkFacXBtQTdVZUpaMmlGZVNvUlJ1OVpTTW5NS0JGMlM2RjUtc3VIdE1PUm5RY0hFNjZyNXZLU0RIYTBRdG84aXdKVWfSAeMBQVVfeXFMUHFCUmExNWJKV1ZKbjV3VFB3N3pSTWFBVWprRDFoWmRtUE5Dc0tla01nUXBLdzMtTEVQYU1SVGZkNlUwemRYZ29nWV9HWU45VEtFblItSjNveWxoNFFUdDdnZi1hYUg1UEVYMFJzeWh0WWZTUkJuZmp6aFRDREVIRmlvdmtub2Iwcy1NTDg2Tk9qbEhzeGsweGtpa3BTN25SQzFaTm9iNnVFdlo5bUNVUjhTUEE5TlZueDhibEV4OTRid1RFT2pad0dCOXUtbm5Vb1oyZGp2clZaNlBZVnViR2ZCaTg?oc=5",
+  "published": "2026-12-29T10:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -82,7 +214,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -97,7 +229,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -117,7 +249,7 @@
   "published": "2026-12-29T10:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -132,7 +264,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -147,7 +279,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 59
  },
  {
   "source": "Moneycontrol",
@@ -157,7 +289,7 @@
   "published": "2026-12-29T10:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -197,7 +329,7 @@
   "published": "2026-12-29T10:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -217,7 +349,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -232,7 +364,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -247,7 +379,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -262,7 +394,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -287,16 +419,6 @@
  {
   "source": "Economic Times",
   "kind": "news",
-  "title": "Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcUJSYTE1YkpXVkpuNXdUUHc3elJNYUFVamtEMWhaZG1QTkNzS2VrTWdRcEt3My1MRVBhTVJUZmQ2VTB6ZFhnb2dZX0dZTjlUS0VuUi1KM295bGg0UVR0N2dmLWFhSDVQRVgwUnN5aHRZZlNSQm5manpoVENERUhGaW92a25vYjBzLU1MODZOT2psSHN4azB4a2lrcFM3blJDMVpOb2I2dUV2WjltQ1VSOFNQQTlOVm54OGJsRXg5NGJ3VEVPalp3R0I5dS1ublVvWjJkanZyVlo2UFlWdWJHZkJpONIB4wFBVV95cUxQcUJSYTE1YkpXVkpuNXdUUHc3elJNYUFVamtEMWhaZG1QTkNzS2VrTWdRcEt3My1MRVBhTVJUZmQ2VTB6ZFhnb2dZX0dZTjlUS0VuUi1KM295bGg0UVR0N2dmLWFhSDVQRVgwUnN5aHRZZlNSQm5manpoVENERUhGaW92a25vYjBzLU1MODZOT2psSHN4azB4a2lrcFM3blJDMVpOb2I2dUV2WjltQ1VSOFNQQTlOVm54OGJsRXg5NGJ3VEVPalp3R0I5dS1ublVvWjJkanZyVlo2UFlWdWJHZkJpOA?oc=5",
-  "published": "2026-12-29T09:45+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 4
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
   "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
   "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
   "published": "2026-12-29T09:21+05:30",
@@ -311,7 +433,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -321,7 +443,7 @@
   "published": "2026-12-29T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -376,7 +498,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 86
  },
  {
   "source": "Zee Business",
@@ -391,7 +513,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 85
  },
  {
   "source": "Economic Times",
@@ -406,7 +528,26 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 5
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing...",
+  "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc0h3TElTamxwS1VUTUtxMEtqbTM2SDBYeER0N3lFT0lDZ2pBajd3aDg0a2FKUmpYUjVkT3hOMXB4UXp1Vkk3Ty1fYnRrV2VncmpQWXFPblhRM3lCWUh0b0tVV0JwRGF6ZS1Ib0Y5ejRBVzljbXJFMVVqdy1BSTBHOXZaa3N5MXFTMFltUmxVLXM1OGpZU2t5QXIxSlNfdWdiU2t0UkhZZFVLZDhxSTBIaE5jWTRZV0xDVXRtSHpfSTFvUEJyc2dGZDdzNm54eUFDbWZzaDFOTmRGRXIzeG1OaGFwQVdBWkJqeTVVZ3pzbGRYeTZqR0FtQUlMVm5TTW1Yd3RvOE1VcERfdXh0S1VVWGNPVE5ESmExNXNuRDhqVFFXSlRCYlpUOE9tWXlFMjZVQmRF0gG4AkFVX3lxTE95VjVLdWJ6aE1LemN5bDJyNzdjdnE3VDZjeXQ5MHB5dWhvMGZrUHdOdU44NVhibzd3YWdOdy1PMTNUaDJJRXVzSjBTWjJzaXkydXpucC1yZTdqeTVuVFMyYWZ2YTcybFEyTmY0a0NYY01UdVN1WHBib3V0bmI3TlpaX3dtbFlWV00wY3dTWmpmcUpZalFmZW5UWndiYm1Zd1g5dElMMjgxQU9NTTE4ZVA1UEphVWVYZnBhbW4wa2N1NVhtVUtoY3U4ZkUzTlV4UjYzaDJoWmtKMXVhMFZNNEEzei1tamlPODZlSTVfR2tERU1jcXdoa0dlSUhiU3Jud0Y0YTlwbGJtY3B2TTZtbk1Wc3Q5SHVrN1NhWHptMzJtQTFyRERtS1ZIbkFGcElDM2x3QTRVUDkwdA?oc=5",
+  "published": "2026-12-29T08:40+05:30",
+  "fno": [
+   {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd"
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 95
  },
  {
   "source": "CNBC-TV18",
@@ -416,7 +557,7 @@
   "published": "2026-12-29T08:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -426,7 +567,7 @@
   "published": "2026-12-29T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -459,7 +600,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -523,6 +664,16 @@
  },
  {
   "source": "Business Standard",
+  "kind": "news",
+  "title": "Stock Market LIVE: Sensex drops 500 pts, Nifty tests 25,200; Nifty India Defence down 2%",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+  "published": "2026-12-29T07:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 55
+ },
+ {
+  "source": "Business Standard",
   "kind": "watch",
   "title": "Stocks to watch: RVNL, Bharat Forge, PC Jeweller, HCC, Nykaa, Indian Bank",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1R0NlZESFV0RFU2MXBqWmZkSFhoM3VaQmQ2TzlOeHpfdDV2SXk2djdsdXB6di1QRjlZalJOb0RHWEpCdUNRTmVmUGUzY01Tb1owSE02VlJ4T04tRXBvQ1ktZWdQS2tpTGI1NVRXSmM5ZjVmQ0xmOEtuSFVXZjJHRVlNVHZqeDBnSnN5RF9ILXhnNENKUDhvU2hxMnRlYUhDOWtPRldSNjdlc1d5Wlh2dEY0THdnNVB4eDEzVDByZmNUdG1rbDNZWmF5UEZuUlF0S3Z5dkdieUZCMDVTaFdr0gHkAUFVX3lxTE9ySDZOSElCdzRUS3pWRjhqZFhMR3Rnd1RiUnlKcGNwQ2lMMzg0TXJaZ3RweEZmQ0hISUpYMzctb2E4VC1DTTNpRzh2N2tzV0NKSVpCZTY4YThUZzBuVWFlcjF4NVhVTVoxaXNjQ2FDMms4OHRfVjh5TV9NS1hKZDl5Wk4tVXo3MlFqeFNGV194RUpNNmV2TW45ek1tOUJFdzlqNzJmRkZla01pR3ZXMFZkQzZtdmIyTzFaZ0tXRlNvaWNyZl9iNVpRRHVHeXNXcTRHUWZoWTNfcjJ6NVF0ajZUVVpjYQ?oc=5",
@@ -542,7 +693,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 32
  },
  {
   "source": "Business Standard",
@@ -557,7 +708,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "Moneycontrol",
@@ -587,7 +738,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -657,6 +808,16 @@
   "fno": [],
   "read_body": false,
   "rank": 5
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex sinks over 700 pts from day's high, Nifty below 25,250; PSU bank stocks drop",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+  "published": "2026-12-29T07:03+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -797,7 +958,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -807,17 +968,7 @@
   "published": "2026-12-29T03:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX293dlY4RzA2Z3lpME81blV1UjBxUG1SMGlHWHFTSzZTbW10YzVXV3d4NVlqbVRHQUhpYTdqejA4UFNNel8xSFVxckF1Z05MbE9WTVNkd1V1cE1tekZtM1NXa0JPSVNWRVFnWkZ0Z2N2UTJUVVNaNVdDMDRveDVLZkRB?oc=5",
-  "published": "2026-12-29T02:36+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 98
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -827,7 +978,7 @@
   "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 82
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -862,7 +1013,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -877,22 +1028,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Coal India Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPczhHT09hZXBiZ1FQdU94OWFoSERBczBUNFAtTUJ1bGItZVF6enE1a2lPUVdPUWVHOVdhLVU5bXFtTFJQUEZFMk1qci1Ob3d4NGJMQ0t4aEtMZ0xROW5weTMwS2NzYVVkTGYtb21WOC1jb3V6UHNkQWREb0FKZkhVaGE4T0lvMnc?oc=5",
-  "published": "2026-12-29T00:17+05:30",
-  "fno": [
-   {
-    "symbol": "COALINDIA",
-    "name": "Coal India Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 15
+  "rank": 24
  },
  {
   "source": "NDTV Profit",
@@ -919,6 +1055,6 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  }
 ]
