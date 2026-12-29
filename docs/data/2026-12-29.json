@@ -17,7 +17,7 @@
   "published": "2026-12-29T23:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 44
  },
  {
   "source": "NDTV Profit",
@@ -67,7 +67,7 @@
   "published": "2026-12-29T21:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 42
  },
  {
   "source": "NDTV Profit",
@@ -96,7 +96,17 @@
   "published": "2026-12-29T20:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 95
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Hotel+polo+towers+share+listing+nse+bse",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFhOWXRCcm9xLW44ajRqZnFsWW5zZzlCa3h0cm1lNHpuVWVCdU1lclVIcTdIbFJValVLOFR1T0JXZThTcTdySURrZDZfa0hfdHpYeGp5X3lITWViOW1QMXpJYlBHQlBUUG1hdVBkS2lVcktiZW12QjZCMFVzRGpySkM4aXJMa21KVFFWMmdjamk0QU1BV0ZJ?oc=5",
+  "published": "2026-12-29T20:33+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -249,6 +259,16 @@
   "rank": 99
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Letter to NSE",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXJidHV6Zk1tenlqUGtNaU92a2Z1N2FnVnZSQkZsY3RreUV4eHl5bFJhYnpZQU1qX3pNOHdDYlY4VWViZy1jcnI2NERpZkR3RkpRckdUUzBwSHJYYjIxQVJzX09LM1RWbXQ0am1iYkhkWmRIenUyekVWbHRwUDZhRjMybw?oc=5",
+  "published": "2026-12-29T18:44+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 87
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
@@ -271,7 +291,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 87
  },
  {
   "source": "Moneycontrol",
@@ -361,7 +381,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 73
  },
  {
   "source": "Business Standard",
@@ -480,7 +500,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -532,7 +552,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 32
  },
  {
   "source": "Moneycontrol",
@@ -707,7 +727,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 57
  },
  {
   "source": "Moneycontrol",
@@ -881,21 +901,6 @@
   "rank": 56
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Central Bank of India",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHdBeFRPd2hyMWpRMTEwakd6YWMxQzgyNmcyOWlyUnVUNVZ4YzMzSVdGX1I3TTNPWVRVU2ZoQkVNSjl1UnFFQXhyS3FBazRvbWJ6dHQ1dzJyRTllTHlpd3BUTjhYbXRlcGtkQzVfa0ZLMlVWMGE5M1RVN05kTlBkZl9saUlPNnZSSnd3UDdGQ2Q3am91NGlUdA?oc=5",
-  "published": "2026-12-29T11:56+05:30",
-  "fno": [
-   {
-    "symbol": "BANKINDIA",
-    "name": "Bank Of India"
-   }
-  ],
-  "read_body": false,
-  "rank": 31
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "NSE, BSE, Groww and Angel One: Motilal Oswal shares latest outlook, revises target prices",
@@ -948,7 +953,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -1003,7 +1008,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Economic Times",
@@ -1037,7 +1042,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 61
  },
  {
   "source": "Zee Business",
@@ -1067,7 +1072,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -1077,7 +1082,7 @@
   "published": "2026-12-29T10:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -1122,7 +1127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Zee Business",
@@ -1393,7 +1398,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -1408,7 +1413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 50
  },
  {
   "source": "NDTV Profit",
@@ -1559,7 +1564,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "NDTV Profit",
@@ -1613,17 +1618,7 @@
   "published": "2026-12-29T03:45+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nse+f&o+contracts | Tag | legal",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PQnhCUU1kTEtpbXRRd3FVV3pzWEVXWFJqQ1RDOWFUZDlQTFZyNkFzV1pkanBfbVROUHIyYVF0M0ljNmhhTzNXTjNkMC1wSXUzYV9TZ1hzSDJEcnFFclo1WFprV2ltLVdTNExLTmkzaW1BaW5H?oc=5",
-  "published": "2026-12-29T03:45+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 4
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
