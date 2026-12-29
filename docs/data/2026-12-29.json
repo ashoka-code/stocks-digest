@@ -1,5 +1,30 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "F&O expiry-day blues: Bank stocks drag markets amid rising cyber fears",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSVQwOURLdFNwN1Rjd3hKYzBudmc2UzJwUHZMSTMwcC1FX25WZXZtVzJMQU9HTDh5b1hEYlZJNEVMY2RqX0JhQ2pMY01JVmtOU3dHdE96TE14UlZOeTZ4c1BYVGNfNWRELXNVdVdtRzA2V3VxRHR4SVFyZWdHeEM1NnY0UmhuT1RDSFZxTzRPZzZqWkxTdmpBS05fLW5FM2xGazBGOF9CX0JHYURlTzFid3pJcEhVaXhWdWkxTXl0Q1dvaWhrMnRRUEVxT01xM1MyY3fSAdcBQVVfeXFMTWRGaFZoUlNrY0FoOG1HN2JTdmo2a2JVSUVHeGk5NlNCUS1OMm9FWEhSNUx0VlZJbXBhaURYWVpOUDFYb1VIakJyeDRxSGdpaVJXczA5RHFLQ0diR0Y3TXhXY04zeXFhU19rTGVmMGg0dUhqWHRFYVpYRmdGaXBpXy1LM1BaVm5nZ1ViSDhOc2w1aTZzN2hIQTk0SmNpUW5pMDBpLW5CMmgxcHBScmJhOHNsYllJbTYwZnIzZDVXc1cyanE4ZVFiY1FUSl9KcHNqdDZ0QWtCbjA?oc=5",
+  "published": "2026-12-29T23:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Tata Steel Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqaXJmVjRpeGd2UlZBcVVHd19kTTZPRF8tcGQ4YzBaWlFCM2R6OV9MaVNhTVZvRFJ0YmlLeXJmS3ZnZzNZdk54bmhadS1hNG8tZUdDeXo5N08yaW5YUS1mLURkaXhpazN1aDIyNkMtQ1NtLUpOSXhGa0FFR1hTTTQ?oc=5",
+  "published": "2026-12-29T23:06+05:30",
+  "fno": [
+   {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 67
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Company Background :- , Company Background of - BSE: , NSE:",
@@ -36,7 +61,7 @@
   "published": "2026-12-29T20:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 96
  },
  {
   "source": "CNBC-TV18",
@@ -89,7 +114,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -127,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -241,7 +266,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -279,21 +304,6 @@
   "rank": 7
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Vedanta Oil and Gas Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
-  "published": "2026-12-29T16:48+05:30",
-  "fno": [
-   {
-    "symbol": "VEDL",
-    "name": "Vedanta Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 75
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Sensex falls 337 points, Nifty settles below 25,300 as PSU bank, realty stocks drag",
@@ -301,7 +311,22 @@
   "published": "2026-12-29T16:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Vedanta Oil and Gas Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9xN1piQUFYQ3plQWgyY3hCVFR0cC1TZjB4Ymttcm5TaHRIWHhGY1RxdVJqN3lkenZLbXV2QkVfdDBOOEFuTm43SjE1Ymx0LUh4bmpRR3ZadVhHSEtsdkUyS3QtNmkyWHlkNTl5M3ZNVFlzTlc4RUgxeG5iQlVJbGRETGFMdjQ?oc=5",
+  "published": "2026-12-29T16:28+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 76
  },
  {
   "source": "Business Standard",
@@ -316,7 +341,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -332,6 +357,16 @@
   ],
   "read_body": false,
   "rank": 99
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sebi+nse+ipo+approval",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJUUtnbE9feFh3cHI2eDgzdlA5b214OUVSc3ZsOGl3dklRajNybXB4NllrU2FjdFdOVXhIeXgyUG9wVnJtR3Rfem9aUWthcHEtT05ZamM1dkthT25sX012UTIwakE0OVJodldwNzVuY2c3Q0F0RF9LTTB3?oc=5",
+  "published": "2026-12-29T16:03+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -361,7 +396,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 76
  },
  {
   "source": "CNBC-TV18",
@@ -381,7 +416,7 @@
   "published": "2026-12-29T15:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 37
  },
  {
   "source": "NDTV Profit",
@@ -410,7 +445,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Zee Business",
@@ -462,7 +497,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 37
  },
  {
   "source": "CNBC-TV18",
@@ -537,7 +572,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 87
  },
  {
   "source": "Moneycontrol",
@@ -547,7 +582,7 @@
   "published": "2026-12-29T14:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -607,7 +642,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -627,7 +662,7 @@
   "published": "2026-12-29T13:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 54
  },
  {
   "source": "Moneycontrol",
@@ -656,7 +691,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -798,7 +833,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -813,7 +848,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 33
  },
  {
   "source": "Zee Business",
@@ -843,7 +878,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "Economic Times",
@@ -868,7 +903,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -898,7 +933,7 @@
   "published": "2026-12-29T11:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -926,16 +961,6 @@
   "rank": 4
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex falls 350 pts from day's high, Nifty near 25,300: 3 key reasons behind market decline",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUHdzeTh2RU9NQUpaemc0NTZDQkFnMENNbVRZcllGaUZLRXdTV2ZNYVVQX3dxY3hxVHE0ZHFrcjFlUnRCUm10el8wbmwySmdkYS1GYUVoV3lpeUxSUUxRblhmaVJybUFVbkVfbnNRZUpBNkdMYlc4X3hVb0s5MHc5akZibVl1N2JydlcwWEdrNmNpbjZWQ0hnODBmV0lsTlR6WXdEM2JUbGNncmJ5SDhlQUcwN2dtcGdhMm82ZE81M1BVTDJwU005VmJVOWVYa0VXVG5VMFpINUpTRmhFUXU5MjF1eldYUGNUQ3FJ0gHwAUFVX3lxTE5ZUnA5S1hXc3BRckJWWG0wRE1MUVc1MHRjX1dIQkZwaUlKWDFHTFQ0RXRkZnFZMFBZcGdUcnNIb0VsYVZUWlM4UFIyOFdVRmdWZHVXZDhvalpOTExPMVVjWC01R0V1bElFb2VPMlpRa1RWSm9EbjJxSG5zUjBoSU5yb2VOWHVQaG5yRnJrRWlNNWozYzRlM0VSUEFwNmkzTnFpWVpRX0U2U25FMHIyUWlOaHNGN3FVREVuWkd0dG1yemRmVmRjdlNCNlgzS0toYkMzOUJMM0NpS1EzNlRwcnlXb0NyTklmcGM0bXdKZDFIOQ?oc=5",
-  "published": "2026-12-29T10:58+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 3
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "BEL, Eicher among 38 Nifty 500 stocks on 6-yr winning run; Pidilite hits 15",
@@ -948,7 +973,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -958,7 +983,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -1007,7 +1032,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -1022,7 +1047,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -1052,7 +1077,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -1067,7 +1092,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "Zee Business",
@@ -1082,7 +1107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -1255,7 +1280,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Business Standard",
@@ -1265,7 +1290,7 @@
   "published": "2026-12-29T07:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -1348,22 +1373,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Havells, Uno Minda among three stock trading ideas by Geojit's Anand James",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVElzdmVkbF94cTgwellUUVlyU2RJODUxWUhXS09MbGcxemdSNl9FOFdtbm1Pa1NMRFZMU1d1LWRLQjljTkhMWE1zb2V0bkhST0RCd1d3RU81a1hvcTZYVDNBdlgyR3BaRFJiSFgwdWRRZVJOTzZBZWhYdkhOQkNBNVg3ZzdIOVdZSnI5bmpqdGNiZUdyR0pxOHEtdE10bGFfQ1Z4MjV5Q2x3U0s2REJVNjFjZEROQXdRWkcwUW1FeXBQWS1XWXFBNnNqSlhIRDIybXVydTJ6bHFhZklBYnhFSUtDaUptOThYNmfSAe8BQVVfeXFMUG1ldVlEZnlCaDB5YXdTQkhwYW11eXlrVEJYekxxN3dKTHZjQU5DckNxZ2VEaTEzQjlaVExoOU1DQWdLY0lzYVYyaVdhazVfczNMZ3FVdWVzdlJkNDFPSGdqbWlrVTN6WHhBVkRQMGI4WWlMT25aNWRwbGNLX20zRUhESGgwenBMS1R6azNXeG1WSW53dllUbmFUbDlpQXJKeEo0LXFRWXIzQTJrTW9yT1llVWFLUV9yOS00U0RFYkx1VFBUTTFxbFhGTXdscUlUQmtuNmVXSExYdExseFFvS243Q3h3QUlRNlhVdHgtMDA?oc=5",
-  "published": "2026-12-29T07:48+05:30",
-  "fno": [
-   {
-    "symbol": "UNOMINDA",
-    "name": "Uno Minda Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 48
+  "rank": 36
  },
  {
   "source": "NDTV Profit",
@@ -1378,7 +1388,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -1514,7 +1524,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -1529,7 +1539,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 90
  },
  {
   "source": "NDTV Profit",
@@ -1589,16 +1599,6 @@
   "fno": [],
   "read_body": false,
   "rank": 36
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE India Defence Live | NSE BSE India Defence Index Today - S&P CNX BSE India Defence | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10TmFkWHR4eXEzb0ZqNE5DR2RhOExfZWlUX2hkYWk4aGFGZWNmZ1hiN0ptTzJDcnV3OFNWOTcyaWlGcVVMMFJDTHh0eThwdG1mSlhXNmh0andLdVlxV0YwSnhsVkxhV3NwUkxNQmlwX0lFMXRkUkpESXBB?oc=5",
-  "published": "2026-12-29T02:45+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 38
  },
  {
   "source": "NDTV Profit",
