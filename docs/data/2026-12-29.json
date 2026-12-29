@@ -1,5 +1,35 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "NSE, BSE, Groww and Angel One: Motilal Oswal shares latest outlook, revises target prices",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd09Sck1lV1JaRHhTS2s3VmFJbHhSSjNXTnQ0SnN0ekV5X0NSNXB6OFhCelBzOWk3cjlYWHdtWmQ3UHJLVEhaUTNHOHZFUm56ZnhWSTNoMXY3Q0V1RkNkbHFhcWhoNmJ4a2cyS1BvdUVVSzR4SzdMNTFVVHl1bXhwdFpEN3NMTVFyM3hzSF9JcGVoZ1NuSTBTTlg0eUpTT09JZVVSVmkzbGo4aXZ6RDVBelJSQzc2UDFqanhVcW5INXVtWkptX1NmeHhjUXc?oc=5",
+  "published": "2026-12-29T11:55+05:30",
+  "fno": [
+   {
+    "symbol": "ANGELONE",
+    "name": "Angel One Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 10
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Bandhan Bank shares plunge over 2% after cybersecurity incident disclosure",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUWIyTU1uZkR0QVhGQXNrdm5ETEFzS3ZFZlRka1AwWkZyLTlZR3dYb19ycDhhTGdVbGFBR0tVdGNqMWNnY3p1WHpCYVNxZFJpeE12eXljTWtfLTJNWF9YUXpUX1R5NG9lTWNMRzRicE95WGQ3SG5KMUhhUE9TekFvX0hFZTJRaEVzY3oxY01zQ1IzMVc1NnhLbXg3a1cwS3NJaGNpUllqNEFpRXVsRkN6ejRabi1VVmZJcGJtQy1udkUtTGhYeVRzaFpXeHRvUHk3Znlvb2lxNNIB3AFBVV95cUxQQzFNcUpsRnAzZXJrN1d5T2k0Vk1UcWdiYWwta0wwRHN1SXVvTlhfSG56WHkxaVNFRmRscE93U0s5ZDI4SnRIX3lPdjFNQlFTd0VXdFhRbWcyTDc3NHktUGFINTUtbjRteklXZGVOMWlMb2pnb0hMZEpJMEsyUlVWYnRiWkFldUdhdUNnWHF1OXBaS2JaY3k4OVJCY3lIX0NWQUxaSU8tb3pLXzdIV3VpRkRvUWxtQ0V5QW1lZ2M1eHJ5M2NYUzRwNllqcnV6OW9VM2RZV2dtS2dMUTlK?oc=5",
+  "published": "2026-12-29T11:45+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 14
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Cupid shares rise 4.5% a day ahead of F&O inclusion: Should you buy, sell, or hold?",
@@ -18,6 +48,16 @@
   "fno": [],
   "read_body": false,
   "rank": 5
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex falls 350 pts from day's high, Nifty near 25,300: 3 key reasons behind market decline",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUHdzeTh2RU9NQUpaemc0NTZDQkFnMENNbVRZcllGaUZLRXdTV2ZNYVVQX3dxY3hxVHE0ZHFrcjFlUnRCUm10el8wbmwySmdkYS1GYUVoV3lpeUxSUUxRblhmaVJybUFVbkVfbnNRZUpBNkdMYlc4X3hVb0s5MHc5akZibVl1N2JydlcwWEdrNmNpbjZWQ0hnODBmV0lsTlR6WXdEM2JUbGNncmJ5SDhlQUcwN2dtcGdhMm82ZE81M1BVTDJwU005VmJVOWVYa0VXVG5VMFpINUpTRmhFUXU5MjF1eldYUGNUQ3FJ0gHwAUFVX3lxTE5ZUnA5S1hXc3BRckJWWG0wRE1MUVc1MHRjX1dIQkZwaUlKWDFHTFQ0RXRkZnFZMFBZcGdUcnNIb0VsYVZUWlM4UFIyOFdVRmdWZHVXZDhvalpOTExPMVVjWC01R0V1bElFb2VPMlpRa1RWSm9EbjJxSG5zUjBoSU5yb2VOWHVQaG5yRnJrRWlNNWozYzRlM0VSUEFwNmkzTnFpWVpRX0U2U25FMHIyUWlOaHNGN3FVREVuWkd0dG1yemRmVmRjdlNCNlgzS0toYkMzOUJMM0NpS1EzNlRwcnlXb0NyTklmcGM0bXdKZDFIOQ?oc=5",
+  "published": "2026-12-29T10:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -42,7 +82,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -68,6 +108,16 @@
   "fno": [],
   "read_body": false,
   "rank": 11
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Ola Electric, Himadri Speciality Chemical shares jump up to 8% on inclusion in F&O segment",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcEFzUDFaaU1qRVpIaHRCdGY3OEdlMVpLeFVuY2p2RXZaaFhNakEyTHpaeHp0aVVsYW0ySmNIa1JFQ2p2TXVYT3JIdElCNkRyOVcxa2xza0NqZjUwQmU1VXFlMS1TOXNleFdwVU4xVVItSExlemRKbTdEWVVZZERKVmg1Z1lmVl8wZWIxTjg2T1ZRQmdzMXFXcV82Y1VOZktwSU42dENCczVHaDdsUWU5M1dVNVBYUUNKUDZqQUdsTl9PQlc1V3dtUnJWbEhZd9IB0wFBVV95cUxORU1EVFE1NGNvUjNpbTNTMDA0VV9iR3dCSEo2RUZUNlV1Y2lUV09Sck9ydWRqZEYzdFJMTkMyaU9YMWl0eDZhMHBYTFgyRUNIaUZkWVVOYURHeW9FWllZeXQyWnJiZXBXWnB4V2ZERmhpdmxaZi1yMzZha0d3T0ZLek5LSTNkSzJ6N3ZfZDBGdGxQa1pkTElaRVJXbTc5U0tncjdUY2lGNXBaakFjdWV2YjNrNDY5MTFkMV94dHQyWVkta0RiWkZvajRoMEpqWFI2TENv?oc=5",
+  "published": "2026-12-29T10:14+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -97,7 +147,17 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 54
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Lippi System > Listing Details > Miscellaneous > Listing Details of Lippi System - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XSEZ4R1FoTHhPcFlHMEFINWhXWHU3YmlmSWxUUllwcEJJWFMtZ2ZFR0lCSTFGaDNGWk9oazUwYnljVVNzeTNXMmx3MXE3QnpERXRXNW4xRExiY1dNQzdjRzN3WWQ4azh3YnNILU5oWDdQZE9YcXNoOVUta0JkZw?oc=5",
+  "published": "2026-12-29T10:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -157,7 +217,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 23
  },
  {
   "source": "Business Standard",
@@ -172,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -187,12 +247,37 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 23
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty stays under pressure as SBI Securities flags Engineers India and Astra Microwave for buying",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYk1hSVljTWRiUG9sWHV0RkhJOU84SWlBX0tCX0hEMDdaOTl4dFBuaDF5dTZVb3NlblRaMzh6MFNjbmVKWHllTlEwNVdNc3JnQ1NsRElsRTVvdFBCcGJsRmVyYzUweHF2VkVrcGQwcE5CMVh1TENXSWF4ZzVRS0prUVk0V3o4SlB3TUZfY1d3aXM4UVRvSnJEdFVlVXZfQUNCNjc0OVVrNW9CMXROWGkxS29DUmJ3VGtkWXZ0WGM4MmJWRkN6eWpXa1IyR2VYVDk1WmtGM25kUGJKNzdCX09jWmZwajU3X3NjUEszUXpGQmIxMHEtbWxyUDlxbVBDcGRiRExWTEVUYW_SAY4CQVVfeXFMT2NlbGgtR0V3NnVWOWUwS2YzMW9vYWVpQVlhTVVUNGcxYWcyaUQ1bmQ1NFk5N0UzdHhXOWdTNk5BbElaQ3FKSnFYN3lnWHZPYTNOSFRjYzRIR2R1bzRJdzFMbEFmWkowTk1sUFRPa0d3VC00UEdyb1VpMWI3bnZGNFgxTktOc3pxLXRkZXlDTXE3T3hweFNuNGc4VnczQTUxY0VUVTgzQTNpVUh3ZV8xeE1rRU40RjhjTWpXSUsyLWpRZXRNZUJHekswTWsza0RmRXBZS2JJUk11SWVoeUxSYUJvSERvaTNtY3hOQldTTjBnc2IzZ2FTS2h4VG1NbzBsaFlFdkp2WG50RXI0bG9R?oc=5",
+  "published": "2026-12-29T09:54+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Sensex rises 300 pts from day\u2019s low, Nifty near 25,400: Positive global cues among key factors behind...",
+  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMzI1a1pFYkREOEc0MkR5SnZlSU4wUVJEVDV6b0lRNjVEZTBFeXlsdWZOVGkwNjJyd1BYcHhiQ3dMSklMUjg5a0E1cDVidzNQVmVPSUlTUW9GV0NGdlItS3pfdjJ3RGZQWENOS2NQemVOVXpQbkltN3NyVGk1YThBekxpamhpeU1jZmtfUDFTVE1Ea3puLUpURVAycDAwd1drNDF6aTIzYzlxMzdrSDg1OFFwbzNPQ3ZXRWxTR3pCbkZqYVlhRnRWTXItU3BjZVF2Z1hUTXFvdTVfcDNQZ1Z0Ylc2T1NIVXlHU2o2SzVGWk1KU2VtejdEYVg4dkpoa3BzSnpZSFg1bnlOMTNyQ1dWTkFHQdIBmAJBVV95cUxPUUZmeTd3U3BwcDl3RnZKaFM3elNsaDAwVkxPVUpJbU8yd2FVellNV3hacHB4b1h1NW52bjVIT2FmZnFjQko2cm0xbGpCZFMwc1loVG1SMzEzSzBkV044RTJmSjgwMDI2WmlvS19iQ3Eta2FNa2E1Rmt6Zlp2QzFza2RiMnFwWVR1X2drSzlPNnpneUlodGgwYjFvRkJ6c0xmSlY0Rkt2NThhUi1qX244Q2ZKMERxdjhYNkRzZG1FdXI4Zmstb3lnR2M4ZTdLMjc0NEdnX05odDFZTGNKWGNlMzRXbVo2LWNBTzBoWTRMd05uRzJTb2Y0bEpHZXh2M1BPOFZIMmM0TXhuMTZmdnFLbkZRRmNBM2V5?oc=5",
+  "published": "2026-12-29T09:47+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex rises 400 pts from day\u2019s low, Nifty reclaims 25,400: Positive global cues among key factors...",
   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMzI1a1pFYkREOEc0MkR5SnZlSU4wUVJEVDV6b0lRNjVEZTBFeXlsdWZOVGkwNjJyd1BYcHhiQ3dMSklMUjg5a0E1cDVidzNQVmVPSUlTUW9GV0NGdlItS3pfdjJ3RGZQWENOS2NQemVOVXpQbkltN3NyVGk1YThBekxpamhpeU1jZmtfUDFTVE1Ea3puLUpURVAycDAwd1drNDF6aTIzYzlxMzdrSDg1OFFwbzNPQ3ZXRWxTR3pCbkZqYVlhRnRWTXItU3BjZVF2Z1hUTXFvdTVfcDNQZ1Z0Ylc2T1NIVXlHU2o2SzVGWk1KU2VtejdEYVg4dkpoa3BzSnpZSFg1bnlOMTNyQ1dWTkFHQdIBmAJBVV95cUxPUUZmeTd3U3BwcDl3RnZKaFM3elNsaDAwVkxPVUpJbU8yd2FVellNV3hacHB4b1h1NW52bjVIT2FmZnFjQko2cm0xbGpCZFMwc1loVG1SMzEzSzBkV044RTJmSjgwMDI2WmlvS19iQ3Eta2FNa2E1Rmt6Zlp2QzFza2RiMnFwWVR1X2drSzlPNnpneUlodGgwYjFvRkJ6c0xmSlY0Rkt2NThhUi1qX244Q2ZKMERxdjhYNkRzZG1FdXI4Zmstb3lnR2M4ZTdLMjc0NEdnX05odDFZTGNKWGNlMzRXbVo2LWNBTzBoWTRMd05uRzJTb2Y0bEpHZXh2M1BPOFZIMmM0TXhuMTZmdnFLbkZRRmNBM2V5?oc=5",
   "published": "2026-12-29T09:47+05:30",
   "fno": [],
@@ -251,7 +336,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -291,7 +376,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 75
  },
  {
   "source": "Zee Business",
@@ -306,7 +391,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 79
  },
  {
   "source": "Economic Times",
@@ -341,7 +426,7 @@
   "published": "2026-12-29T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -374,13 +459,13 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 27
  },
  {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Trading Plan: Will Nifty 50 reclaim 25,400, Bank Nifty defend 63,200 on F&O expiry day?",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlVlVW5ybWFoQldZOGdtaDAwWkFCY2JISUdQbzRtQ0tHRmg0RXpyV3p0V2NuQ0o1eHhEV1RJWUFKSUhfUWJlWFY1cVBubER4emtmYzE3QzE5UnMzOTF2NG9ZdTNoUzlDSFVIcHpmbUdUOWxDbXNqaVFwZktEYl9nODJxNzdnV2FGZUpJd056cXVYUW1NdXQyRVpIMHlhUWFyZ2xxRVROdVZzWUM0YVNjSWtucjZQZkx4SW1CU2psWWZ0UVd6Yl9aWERZSGx3QV9qaUNjcFlleC1QVnFSMzREU3JiUQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlVlVW5ybWFoQldZOGdtaDAwWkFCY2JISUdQbzRtQ0tHRmg0RXpyV3p0V2NuQ0o1eHhEV1RJWUFKSUhfUWJlWFY1cVBubER4emtmYzE3QzE5UnMzOTF2NG9ZdTNoUzlDSFVIcHpmbUdUOWxDbXNqaVFwZktEYl9nODJxNzdnV2FGZUpJd056cXVYUW1NdXQyRVpIMHlhUWFyZ2xxRVROdVZzWUM0YVNjSWtucjZQZkx4SW1CU2psWWZ0UVd6Yl9aWERZSGx3QV9qaUNjcFlleC1QVnFSMzREU3JiUdIB6AFBVV95cUxQa1dLUDJMN0xWRU5wcUwyQnJ5Z0haUmJQRjVHZ1ZKR3JXUlFLVDFJYnFpX0hwSGRvRGhhUHRQRHRTdk5fX01rZi1jclNWZVhqUTFWYVhKbC0tdV8tZ1pEOS11dDdKc0djYmZ1dTlVdk14SERhdGJOX1p0WWwzMVpTZG13dEdFUVhKaVlkUllPUXE0TzMxSjloSG9aRFhVaDZrTDZrY2RiTGVQTk9LLVM5TjJkN2pSb0FYNEt0VjdBWFJ6cWxrdGlfQW9WR21TcjZtTE5EMTF2UHhpUVVHbm95ZWlWRDFSRllH?oc=5",
   "published": "2026-12-29T08:18+05:30",
   "fno": [],
   "read_body": false,
@@ -428,6 +513,16 @@
  },
  {
   "source": "Business Standard",
+  "kind": "news",
+  "title": "Stock Market LIVE: Sensex falls 200 pts, Nifty tests 25,300; SMIDs trade mixed",
+  "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+  "published": "2026-12-29T07:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 41
+ },
+ {
+  "source": "Business Standard",
   "kind": "watch",
   "title": "Stocks to watch: RVNL, Bharat Forge, PC Jeweller, HCC, Nykaa, Indian Bank",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1R0NlZESFV0RFU2MXBqWmZkSFhoM3VaQmQ2TzlOeHpfdDV2SXk2djdsdXB6di1QRjlZalJOb0RHWEpCdUNRTmVmUGUzY01Tb1owSE02VlJ4T04tRXBvQ1ktZWdQS2tpTGI1NVRXSmM5ZjVmQ0xmOEtuSFVXZjJHRVlNVHZqeDBnSnN5RF9ILXhnNENKUDhvU2hxMnRlYUhDOWtPRldSNjdlc1d5Wlh2dEY0THdnNVB4eDEzVDByZmNUdG1rbDNZWmF5UEZuUlF0S3Z5dkdieUZCMDVTaFdr0gHkAUFVX3lxTE9ySDZOSElCdzRUS3pWRjhqZFhMR3Rnd1RiUnlKcGNwQ2lMMzg0TXJaZ3RweEZmQ0hISUpYMzctb2E4VC1DTTNpRzh2N2tzV0NKSVpCZTY4YThUZzBuVWFlcjF4NVhVTVoxaXNjQ2FDMms4OHRfVjh5TV9NS1hKZDl5Wk4tVXo3MlFqeFNGV194RUpNNmV2TW45ek1tOUJFdzlqNzJmRkZla01pR3ZXMFZkQzZtdmIyTzFaZ0tXRlNvaWNyZl9iNVpRRHVHeXNXcTRHUWZoWTNfcjJ6NVF0ajZUVVpjYQ?oc=5",
@@ -447,7 +542,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -462,7 +557,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -492,7 +587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 41
  },
  {
   "source": "Moneycontrol",
@@ -554,6 +649,16 @@
   "rank": 5
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex falls 250 points, Nifty below 25,300; PSU bank stocks slide",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+  "published": "2026-12-29T07:03+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "TCS, Infosys, Wipro: Trump Turns Focus To Offshoring Of US Jobs, Kotak Warns Of Fresh Policy Risk",
@@ -574,7 +679,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -593,7 +698,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 70
  },
  {
   "source": "NDTV Profit",
@@ -608,7 +713,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 68
  },
  {
   "source": "Moneycontrol",
@@ -652,7 +757,7 @@
   "published": "2026-12-29T04:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 30
+  "rank": 33
  },
  {
   "source": "Moneycontrol",
@@ -662,7 +767,7 @@
   "published": "2026-12-29T04:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -672,7 +777,7 @@
   "published": "2026-12-29T04:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
@@ -702,22 +807,7 @@
   "published": "2026-12-29T03:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Nifty stays under pressure as SBI Securities flags Engineers India and Astra Microwave for buying",
-  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYk1hSVljTWRiUG9sWHV0RkhJOU84SWlBX0tCX0hEMDdaOTl4dFBuaDF5dTZVb3NlblRaMzh6MFNjbmVKWHllTlEwNVdNc3JnQ1NsRElsRTVvdFBCcGJsRmVyYzUweHF2VkVrcGQwcE5CMVh1TENXSWF4ZzVRS0prUVk0V3o4SlB3TUZfY1d3aXM4UVRvSnJEdFVlVXZfQUNCNjc0OVVrNW9CMXROWGkxS29DUmJ3VGtkWXZ0WGM4MmJWRkN6eWpXa1IyR2VYVDk1WmtGM25kUGJKNzdCX09jWmZwajU3X3NjUEszUXpGQmIxMHEtbWxyUDlxbVBDcGRiRExWTEVUYW_SAY4CQVVfeXFMT2NlbGgtR0V3NnVWOWUwS2YzMW9vYWVpQVlhTVVUNGcxYWcyaUQ1bmQ1NFk5N0UzdHhXOWdTNk5BbElaQ3FKSnFYN3lnWHZPYTNOSFRjYzRIR2R1bzRJdzFMbEFmWkowTk1sUFRPa0d3VC00UEdyb1VpMWI3bnZGNFgxTktOc3pxLXRkZXlDTXE3T3hweFNuNGc4VnczQTUxY0VUVTgzQTNpVUh3ZV8xeE1rRU40RjhjTWpXSUsyLWpRZXRNZUJHekswTWsza0RmRXBZS2JJUk11SWVoeUxSYUJvSERvaTNtY3hOQldTTjBnc2IzZ2FTS2h4VG1NbzBsaFlFdkp2WG50RXI0bG9R?oc=5",
-  "published": "2026-12-29T02:39+05:30",
-  "fno": [
-   {
-    "symbol": "SBIN",
-    "name": "State Bank Of India"
-   }
-  ],
-  "read_body": false,
-  "rank": 6
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -727,7 +817,7 @@
   "published": "2026-12-29T02:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 98
  },
  {
   "source": "Business Standard",
@@ -737,7 +827,7 @@
   "published": "2026-12-29T01:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 79
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -747,7 +837,7 @@
   "published": "2026-12-29T00:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 23
  },
  {
   "source": "Economic Times",
@@ -772,7 +862,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -787,7 +877,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -803,16 +893,6 @@
   ],
   "read_body": false,
   "rank": 15
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Zerodha CASE Nifty 100 ETF",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWRxc0I1alRGQldhVjBCRVd0SkFXWEs3WThhVFcyZmJJTF9BOVZIa25nY2t1bWdROGRiazBIalRuSl9pQUFqLU9SbWI2Y2cwRE5TTDFqZl9OTTA2NVFkY09uTTlLT3hORkJSTy0wejlVTDd4R0txNkFhdEpGRGdkRW1tWQ?oc=5",
-  "published": "2026-12-29T00:13+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 99
  },
  {
   "source": "NDTV Profit",
