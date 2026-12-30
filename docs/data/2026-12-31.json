@@ -2,6 +2,36 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Tata Steel Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqaXJmVjRpeGd2UlZBcVVHd19kTTZPRF8tcGQ4YzBaWlFCM2R6OV9MaVNhTVZvRFJ0YmlLeXJmS3ZnZzNZdk54bmhadS1hNG8tZUdDeXo5N08yaW5YUS1mLURkaXhpazN1aDIyNkMtQ1NtLUpOSXhGa0FFR1hTTTQ?oc=5",
+  "published": "2026-12-31T02:10+05:30",
+  "fno": [
+   {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 76
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Yes Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmhJOEtpT0FVcTBPZ3lEWldvU3pmSVlPWE1fZWF1Z21ZVHh6d0gwcXpvdVYwVHlmbWpsMlZidnhfNk5CWkZuTzNwU2NOLTUxQnlzR011N25ZM2NDYzRUaWN0R0tMa29rZUdXeUlCX1doNFJkOUZNX283YXVRa2stbjNVU2tvRF9wdkE?oc=5",
+  "published": "2026-12-31T01:13+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 34
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "ICICI Life Insurance Ltd.",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamd4MFdMWTJndWNFR1NwT1BvMDNqd1hBenhVUzdRVUJpUDdRelVJQUg1ZlQ2V0NyUUowUzBRQUFzZGFSMEZTTThSSW13am1Kdjh6X3hDMVdtT2MxWXU1eUlvSWRrb3psNUFWeTFCSldIU0U4WnptODhTeU5mZzI5TmtJTWJxVGtDSXZiYUpQVW8yTHNjQUFLNXZNYm4?oc=5",
   "published": "2026-12-31T00:55+05:30",
@@ -13,6 +43,51 @@
   ],
   "read_body": false,
   "rank": 20
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Godrej Consumer Products Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
+  "published": "2026-12-31T00:36+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJCP",
+    "name": "Godrej Consumer Products"
+   }
+  ],
+  "read_body": false,
+  "rank": 93
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Wipro Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2plQjktRWpyelIyWFBVWDdfOUZUdm5zbDRRTS1YYlNmaUhTSXdtLXd6Y2xFRktMYklaYVhoRXV0aW9ndXhzUFRwUVBvdUxPM0xwWUIzR0xHUDRub3NpOHRiVUZoZ1VpY0xuYUt0UVBEYmNFdWpuTlBGNWpmLTRiQ1FKNA?oc=5",
+  "published": "2026-12-31T00:27+05:30",
+  "fno": [
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 80
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NBCC (India) Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
+  "published": "2026-12-31T00:16+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 38
  },
  {
   "source": "NDTV Profit",
@@ -43,6 +118,6 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 65
  }
 ]
