@@ -1,5 +1,49 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Closing Bell: Nifty falls below 25,150 as mid-smallcap stocks drag markets; What lies ahead? Anil Singhvi explains",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWNxYXFTNmk3Wmt2NlRRZV9UeUJ3eWxCWi1LcE0tR0FCRmYzSlVnZnBEZlVGSXdpYUdpRmRQemFWWU1IanhDNFNka250b3FJSzR1a3ZXQ1pxLXNDdHpEMTFwcFBJckk1bDhMbk9JSVB0VHJFQm0yR1B4RDgtb0FJSmIzUU1HSzhiUlBXTFFnYTl6a055bFFyVFlOc1RTZFN6NS1CYzlKaUVvVjBZSDZYX18zdlU0NVlrcHNkNmJBMVVYRHlJTlVSd1pZT2x6SUs3bzJZRGp0WVk5WEl6QjdZelRoWDlGN1hVTDdITmVn?oc=5",
+  "published": "2026-12-30T15:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Waaree Energies shares hit 52-week low; What does Rs 3,900 crore capex rollback mean for Investors?",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdXdPRkppZ0dpM1VZanU4NEdoeFlxQmxEU05NMEhoM09Ic1paNnlmc2VWVzg2NEhSQ09KR3ZKU29qT1g3ZGJLM2VFbTAxdW5hdmdBLWxWSG9QZWQtY0twS3Y3TE50Wnp3YWQtOGRvNG5sRDJ0TWxEN1I1SVFyZXB0ejluSkl1TWZXYXFGNXFfNVR4R21zR0dMUndWbVRIQ0xmRzBkU0ZRclcxdXhMZ2w1Q0xadGVTV1JObFBCcVlRZFJNWTFLcjR2RzV0TUlicWlBdzdtNm5wV0hZdk9jb0o4?oc=5",
+  "published": "2026-12-30T15:43+05:30",
+  "fno": [
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 38
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Today: Sensex Drops 311 Points, Nifty 50 Ends Below 25,200; BSE, Tata Steel Top Losers; Yes Bank Gains",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTXBBN0dOY2VOVnU2WlR6MkFnc3pZaHJ2Mkt0M0k4dkduczdweE1BUDRjOXROM2h4UjN1WGVxVXJrN25rcjRORW9IQ1paYkZZb21hR0RJOXBVX05wOVRHOF85Z2dJd3A4N1dIOUx0aWRJUUxmS1pvZTBDX1ZWcnRjUVpPM0FZRk5VZl9mT2MxeEVEUzg1RmN4aDJVbEJEWTNNWXBoZ1pLc1dBckdlYUFuTUhuSlRxMm0yZnl4UmFLU3NYWkhPOGQtVGNoN0ticGcwQWVqZDdkaUl4ak5IRWlZTE80WnVkY0ZULXFVRFpQMVhWWkxIcm5fMTlpaTE3QdIBhgJBVV95cUxQYWNfQlk0XzM3YWVZM1dkZnNDY2JmUk1QNmdnM083WVdjVFVVMVk2QVlha3M4Q0dWS3R5Qk9DY2xuSXQwM05yUU9wU1Mzc2J3WEYwYkRhWXhSLWhDR0c2cHJNc3NXRDdnNkZiZTdLb2FwZ0U1TEtsUTg2ZUNUWU91MW1GMF80dnQ3US1iSTQ5VVBCX2ItMkNiekQ4WHRYbnRDMFkxQ2lUdTVCeExmVzF5Q3pMTTNDU2JsckdFSGcweHUtOW83bmxLR2lzNzBvQzQxcGcyUl9MZzhUeWlYV2pjeEx2c0h6ZHQyYjg1VzRmRXItU3QzQy02Nl9ZX0Vyak8yVE1JYm5B?oc=5",
+  "published": "2026-12-30T15:40+05:30",
+  "fno": [
+   {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Limited"
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "NALCO to Hindustan Copper: Nifty Metal tanks 2.5%; what's driving it lower?",
@@ -61,7 +105,22 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 63
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Godrej Consumer Products Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
+  "published": "2026-12-30T14:57+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJCP",
+    "name": "Godrej Consumer Products"
+   }
+  ],
+  "read_body": false,
+  "rank": 90
  },
  {
   "source": "CNBC-TV18",
@@ -86,7 +145,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -111,7 +170,7 @@
   "published": "2026-12-30T14:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -185,7 +244,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -260,16 +319,6 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis & more by Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VN2dmX0ktX3hURFo1Z0o4RldFQ25Kd1J1anBvWERqQWJBVzNJbGwwa2tVZVBmc0c1YmFweGI5MDc5SGkzZVphUENHOWNac3dBWVc5Y09FdVpIZG1QR2xLOG1RenJfaXd4MGc?oc=5",
-  "published": "2026-12-30T12:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 31
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Interglobe Aviation Ltd.",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlB5dHk0dlNwZzN6VkwyRGo1TnVoclA3dkU0WjQ2bzVHTnRGcmR3c1c1ZVJ4bl9BWWRRYnU4MEFheE91TzA3Rk1QMkVYMldhdk9EOWRBS3d6X3ZPajZ6X05qTENrYVliSklmLWd3ejRhckpueEVXRkxXbjVZQ1ZfSXhQV1VPMXhsRm1LOXlrSWdvSGl3anlGYQ?oc=5",
   "published": "2026-12-30T12:45+05:30",
@@ -280,7 +329,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -290,7 +339,7 @@
   "published": "2026-12-30T12:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -305,7 +354,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "CNBC-TV18",
@@ -330,7 +379,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "Zee Business",
@@ -345,7 +394,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -360,7 +409,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 39
  },
  {
   "source": "Business Standard",
@@ -445,7 +494,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -510,7 +559,7 @@
   "published": "2026-12-30T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -560,7 +609,7 @@
   "published": "2026-12-30T10:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -575,7 +624,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -625,7 +674,7 @@
   "published": "2026-12-30T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -653,6 +702,16 @@
   "rank": 97
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis & more by Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LQmlKTFN1Rkg5Q1MyRkYyU0Q5THU4SXlCMGV5d2plNmNyY1YzWGpmV3hiUFRFWk12RFZKMXk3MVRGdUdiRVlmSW5BWnIwNkFVaVdjZ2czUjFOSXlQNm9peFFn?oc=5",
+  "published": "2026-12-30T09:38+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 34
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Stock Market Today: Sensex rises 350 points, Nifty above 25,300; Realty, cement stocks shine",
@@ -660,7 +719,7 @@
   "published": "2026-12-30T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -720,7 +779,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 35
  },
  {
   "source": "Zee Business",
@@ -730,7 +789,7 @@
   "published": "2026-12-30T09:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "Business Standard",
@@ -773,7 +832,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -798,7 +857,7 @@
   "published": "2026-12-30T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -818,7 +877,7 @@
   "published": "2026-12-30T08:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -843,7 +902,7 @@
   "published": "2026-12-30T08:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -878,7 +937,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -918,16 +977,6 @@
   "fno": [],
   "read_body": false,
   "rank": 0
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "GIFT Nifty gains today, signals mildly positive start for Sensex, Nifty; crude oil eases, Asian markets...",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU2pGeFlGV21NNFlYM2NQWnRXR3pURGpRUjNlRzc5ZlhYX2JxYndKb2l3ZWsyYjNZTW9sRnUzRjNPVzFZdzlkd1lGV2FTbGgwaE9xUno1dDk2YUJXdjFzUHRSM2NnMmE0X2IyR0s5WHBmakhQeFE4RDdLeGFmU3dWeDRmby1nR0FPbGxTSW1sS3dHMmh5MWczMUt5NFBHczNjNkN3UzNXclNIeUQ2ejF6dHJFMlNBU0wxYVJmdzRFNFE4SUpHbFR1ekVvbzN6dm1YT0prZ0I5SUFDZjRGSURRa2JBLU1wb1puNXJkR1NGQmdTeEpvM0xLQTdYc29Ud9IBgwJBVV95cUxNU0MwVDl4Y245LU91ektRQXl5MGxaUGQ0SHNIQ2NJOHdfLTBIUXJmbTNSWmNQTlFFOVRBRVUtNkVJNkNIUjczWmpSQng5RjFVSlpvcXVDam9MOUkwNGNlNkxJWndqLW9KRndXdVZMVmozTkVmMG9zdG90MWlYTEFqZjNGaFhwOGVNTmRxRjNaOURVRy1DYlQwTkFlcC1Pa2p6Rm11c3pVUjFjMXhCMnFhaGZKSFpzVkdzeTZPdWpCbTRiZENSaExyeGhhMC10QUxMUXVSRnVUU0lQSEtoVklPX2czOTRFVXVCcndMS1p1QkRLM3FxVnl0dkpwZ0h5NWNaQ1lB?oc=5",
-  "published": "2026-12-30T07:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -1117,6 +1166,21 @@
   "rank": 8
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates | Closing Bell: Sensex ends volatile trade 311 pts lower; Nifty below 25,150; HDFC, ICICI Bank top drags",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+  "published": "2026-12-30T07:03+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 8
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Stock Picks Today: Infosys, Paytm, Vinati Organics, Apollo Tyres And More On Brokerages' Radar",
@@ -1144,7 +1208,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -1194,7 +1258,7 @@
   "published": "2026-12-30T01:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 47
  },
  {
   "source": "Economic Times",
