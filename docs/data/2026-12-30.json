@@ -1,5 +1,15 @@
 [
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Trade Setup For Dec 31: Bears Tighten Grip As Nifty Slips Below 25,200; Can Bulls Defend Crucial Support?",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTW5KNWJLQ3BvaFA2WS13dmZ3d25IMnNvV3hScHpqWGRCYUJMUXlqbTY0UVJQdTExdnNOVVJzNUdCMklSVUR3OWVFZFU0LXljbWl4Q3ZXRExNRmM3UHc2TDBKS3Q0ZUlici04OVhJTkRnZ0xITzU1cURfMTFZX0F3LVFPc2NGWjZHX3BPLXl1dlZuZ1N4elFreUgyeU9ReEdvNXJPVnJ1ZFVWbV9fZzVIbG8xMWs0UGp3d1VCMDhSanAyVjFqcTF0ZHhpRlQ4bUNRNEE0UDk5dmdUU1BQQVM40gHnAUFVX3lxTE1CM1pPZDF4VTREUTBObUtWZkx0TGI4UWlDSHJuRWVyUEduWThsS2dyNlMyVWdYZmJjbUkzYV9ZNWxqYUpiQVNmTnNzbWNSN0RMZkVuc1dnSUpfRFJmTGJaVUtmcG9vVWJpOGFlbFFmUzZTcElPelRWMlkybTNVOXJBSTUxelQyaWNJdTR2N0pnUExJS0FjMFdVcjMxRWdkUGduMmZhTjlBN1FucmszNFphZHh6WkxQYW9wTUYxV3hYRlpCU0RwSjFGeENQY2lXeVpNQzBRS0hhZkZBUmVYLThrVVNKZXJ0Yw?oc=5",
+  "published": "2026-12-30T23:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "F&O debut, buyback limbo drag Cupid, Patanjali Foods shares down 23%",
@@ -115,7 +125,7 @@
   "published": "2026-12-30T20:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "Business Standard",
@@ -125,7 +135,7 @@
   "published": "2026-12-30T20:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -169,7 +179,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 83
  },
  {
   "source": "CNBC-TV18",
@@ -189,7 +199,7 @@
   "published": "2026-12-30T18:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -230,6 +240,29 @@
  },
  {
   "source": "CNBC-TV18",
+  "kind": "watch",
+  "title": "Stocks to Watch for December 31: YES Bank, Adani Group stocks, BHEL, ICICI Bank and more",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTFuallSUXNITlZBOEMwN2g2a1ltMm4wczQzWGJNZlJ2T1BkMUJjS0ZqMFNUTTd0b0RyN1FPa2NzYTl3Z3Z5Vm9BeXpSWTA3NFZCNmI0MnR3REs5S3FsUUxpT0VLeWZkU0FpYlJWWk5LSHBFLWpHcThDLUlJU1Q4Z3gtUVVTQWF0cFVDOWxnVkJVNUtjTG9MX19pWVE1T2xoRTA2c2ZrU0tKRzRCbS02RnA0ZkRhT1VWeTJMZFYtV3F3d19I0gHKAUFVX3lxTE9Ncmk4ZDRiNzFtcnJLY3BhdGpQRlZrRFFuWXloR0xEWEV0UDg1dWdra0QycXJidXNSZGI4b2lBNjFtQk5nSXNEY05jSHpyczZLeVRWVDB2cjNlZmNVRE5DTFFVWWJtVUNvVUUySWpJMFVORWhzY2FaN3UydTBnX0t3NTYzU0llNGUzYVdmdUVYd2oxeVhLNGhwZldJcW5LT2tjdnlWckFfbUJlMEdPQ21HQ1ZWTVk3U000MGN2UHpIazd4MWRoU0pJMnc?oc=5",
+  "published": "2026-12-30T18:45+05:30",
+  "fno": [
+   {
+    "symbol": "BHEL",
+    "name": "Bhel"
+   },
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 80
+ },
+ {
+  "source": "CNBC-TV18",
   "kind": "news",
   "title": "Business News Today - Read Business News, India News, LIVE Share Market News Updates, Economy, Sensex, NIFTY News",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aakRKNkU3ZmtfNHRFcld4OTJYZHp1Q0gybDNjQXVKUmxKNW95U2w1c0JlQlNXcWEwcV9UcFpXd25EaTJ0cGl0QjhYc080Nk5UQ0xKdmZFTXZ4MjlycjdGY3Rwdw?oc=5",
@@ -247,6 +280,21 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Bank Of India Cyber Fraud: Rs 5.22 Crore Stolen From 67 Accounts Despite OTP Checks, Says Report",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakhBZl9fdVFOYWhvYXpXazhPN2Flb01IY3RKb25tTGktekJqMkJLdmZWVDZWSERkYXMwT1hTRmRwcERPS28zRy0xdHFkLUJUVGJ2SHF5VVBLTDNHdHZYaGQ4YXozdUtNa0ZHZUQzc0o2QkpONlZzVnczajlwT0tCYVhfX0hDRWotQnFMTmZpLVhyVE5QWmJ0ZFc0VkJDNmlMY2txbGVySkFWRlpDa2RtU2ZwdzhJZUMzS1EwSFg3SmYtelpkSGdUTDh5bHhrZk5Cd1U4YUFB0gHeAUFVX3lxTE9ueHlJV21WdHVjaHFfSENxYnRFdmtXYjYwb2dmVnB4N1lmcXJmMUdnUzN3c2tMUnhGV1pVOG5qa0tYTDhSdUJCb3RoNWN1bll6OWc5UlBSUk9VSFd6VWdzN2tKemtuZklCVUowVlJWZk1DTVdVdU4wcWxxTnRKUkxoSEVPazQtRS1BT2JEM2dwT3JHSTEyMUJ2ZTNMZUNfNmM1VDJxdS1pS3pyd1U1ZFl4UkpzYzAxcFd2bzI1VFpjZnJoMDR2bThralVRcFgxaXhaYWJ5UmY1VURRU0lMUQ?oc=5",
+  "published": "2026-12-30T18:25+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -276,7 +324,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "CNBC-TV18",
@@ -326,7 +374,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 94
  },
  {
   "source": "Economic Times",
@@ -356,7 +404,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 87
  },
  {
   "source": "NDTV Profit",
@@ -371,7 +419,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -431,7 +479,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -510,7 +558,7 @@
   "published": "2026-12-30T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -520,7 +568,7 @@
   "published": "2026-12-30T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "Business Standard",
@@ -540,7 +588,7 @@
   "published": "2026-12-30T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -570,7 +618,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -614,7 +662,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -669,7 +717,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -718,7 +766,7 @@
   "published": "2026-12-30T13:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -733,7 +781,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -748,7 +796,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -777,7 +825,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Economic Times",
@@ -847,7 +895,7 @@
   "published": "2026-12-30T12:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -857,7 +905,7 @@
   "published": "2026-12-30T12:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -897,7 +945,17 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 68
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORDZiY3FKMmhSYldxX2NmNUd5VmlQeWNtRVI1Z19xTUdJdGo1SC1fTzFPVDkyRWVWbDhxaWU1NEowVXRjQVkzQ0F3c19TbDRFbXhqVGxXcUM2M1V1b0hGR3ZfZ3NNZE9Na2RmWXdEZkxYNkZjR3k1eDR0dDFUbGtIMk5FRkNKYjhyUzcwaVZaOXNndlZRMFUxcUNtbEE2bWVEMnMwTDBNV0tfLWctdXhST3lkM2tVVXJBMlZzT3NCU0M1R1QycTQ1Sy13alhmRE5yZDV4MDZ3Y1pKMzhLQU5sTWRvY0RkQWRBS25iaEwtdHpBeDM4ckIzRXp4TjVMRnBJelBqVUkwbkJaZ3ZXczBubHhCSkZ1TWctcmE1NNIB2gFBVV95cUxPQUdaRVZwOTU0YTBpcnZrTnJXUFhIdmF2YW9JanI3N3R3Y05nUDl4UldmVGdiWGsyU0NnMjZNUDR0UWkzbWhVODd2YWotSWFlZ2h2cDZMUVl6d1laRktJeEkwcmtCa3VRSkhNSnR3akdKclBZbXFhMzUxSjdEQzZvSjNlYVY3UVNkSnkyallXQ3lEQ2VsSTNUWm5Yc1pyUklkSXhlS0ZLZGtiem5FMGNZSlctWS1rbGhXQ2IyeVVaVVNsSWhtZ2dOX1I0cUphVVN1Nld0TDc0b1oxUQ?oc=5",
+  "published": "2026-12-30T12:03+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -922,7 +980,7 @@
   "published": "2026-12-30T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 88
  },
  {
   "source": "Business Standard",
@@ -1010,16 +1068,6 @@
   "rank": 36
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbVdzY0NqTFNHWU1vbUY3b1RWRVhJb2djUHJtUy1pQmUwdmZhZmMtYTZpbXJOTjFpd1BWUFFWOTNCX2FsSmpTSDAwREprNlVZT0JOODJRbnNRd19ha05COEhiclQzQlVCODhNUFVKaC1YRXRRUElUeUVINHpLWndORmhiVWZxVVpJaTdYMFZfNzRUb3RQR3BPRWlVTE8zMDdyNm1zblB2TUdnRVQ0R2plMDhHcVZvMFg1T0VxZjJLWWdFNEhRWWZ5OVZURUhBWEdTUnBCbjBVM0xjNmPSAeABQVVfeXFMUFJSajFJNzVXZnBZSGswa0JDVEpGNXZ5TUcxckdSc2F0YTVncFl4d05yTmlnczgxUm5ZZkF3X1FFTzBhaUQ1QUtzZ3EzSHMwT2pIREZNQ2RJUHVOR3R2d0QzZnlUeDVudEwzRnBMZjJKZFRHZVExS2MwdDVFQ2lvdjk4R2I1UE9yeGFDTzIwME1BTTAxZXRGUGdYaHZzMzltNUNVYlBvU0Zpd2pTR1pxWEpLRzVid0o4OEExaER1MTFNaHZtZ2FrWkhiNndqSjNoX0FzS1VyNWJmRkM1UC00Zjk?oc=5",
-  "published": "2026-12-30T11:01+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
- },
- {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Cupid hits 28% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
@@ -1032,7 +1080,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -1062,7 +1110,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -1072,7 +1120,7 @@
   "published": "2026-12-30T10:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -1127,7 +1175,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Zee Business",
@@ -1167,7 +1215,7 @@
   "published": "2026-12-30T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -1192,7 +1240,7 @@
   "published": "2026-12-30T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "NDTV Profit",
@@ -1221,7 +1269,7 @@
   "published": "2026-12-30T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -1284,7 +1332,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -1354,7 +1402,17 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 53
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnJiZGFsb2phMC1HNU9IbWR6RGl1a2ZiUlVYZ19xakpmS1k2M25sX0FmYlFFMjV6aHhUVW5lbFhNR0p6enYwU1RGekpxVU9aRFRPd1I3OW5XTEg2dGFWYzNhYXZ5RGFrRUdGTF9UNkdRQS1mQTE0WVAtRVkySmt3WVYyVWs1S1JHb1RHNktXODgtaE45dlQ4QVMzTFFOU2RYNXVnYXdaSzltMXQ0?oc=5",
+  "published": "2026-12-30T08:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1374,16 +1432,6 @@
   ],
   "read_body": false,
   "rank": 79
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUJ6RmVrZ2J5MEFGWFpDSEdUV2dOcldoZGxmR3VDUi1VUjNRdldNZ2lXaWRGMlhXUmhtbHFOMjhWS3lHVExLVFEtQXR3SmdBRDN3X3VsalFYSjhfaVF1T1JpaGFBdEs4TUtBZ0o4VS13a2c0d0ttVFRYd0FfTlgtZEVqSHpidUtDTFdoWGIyaTlJWmZRbE9wUjNhVnJFVUtMQ2I1aXZoZkRzN0Rz?oc=5",
-  "published": "2026-12-30T07:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -1420,7 +1468,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -1460,7 +1508,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 51
  },
  {
   "source": "CNBC-TV18",
@@ -1585,7 +1633,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 71
  },
  {
   "source": "Moneycontrol",

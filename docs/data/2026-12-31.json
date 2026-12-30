@@ -1,5 +1,20 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ICICI Life Insurance Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamd4MFdMWTJndWNFR1NwT1BvMDNqd1hBenhVUzdRVUJpUDdRelVJQUg1ZlQ2V0NyUUowUzBRQUFzZGFSMEZTTThSSW13am1Kdjh6X3hDMVdtT2MxWXU1eUlvSWRrb3psNUFWeTFCSldIU0U4WnptODhTeU5mZzI5TmtJTWJxVGtDSXZiYUpQVW8yTHNjQUFLNXZNYm4?oc=5",
+  "published": "2026-12-31T00:55+05:30",
+  "fno": [
+   {
+    "symbol": "ICICILIFE",
+    "name": "Icici Life Insurance Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 20
+ },
+ {
   "source": "NDTV Profit",
   "kind": "watch",
   "title": "Stocks To Watch Today: Yes Bank, BHEL, IRFC, JSW Energy And NTPC Green",
@@ -28,6 +43,6 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 50
  }
 ]
