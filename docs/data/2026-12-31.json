@@ -1,0 +1,33 @@
+[
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch Today: Yes Bank, BHEL, IRFC, JSW Energy And NTPC Green",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlItcF9uNVRmTVZvemYwS2JpMlhiaHVmaEtWWEY5cDVfVUhVZGtPY3llMG1WOVV5SFo2VmJiaVhPOGRFZ1lGWkpISWJXUERfUEx5X3E0R1AxN0pmWjNfbXM0TkVHcHJnTkVpUmdjdERjOFliUG15a0E3NW1lT3ZjNnVPRXNvbGNrTFowbXl2ZTJpWC12OFVOdFFkWWVFZEhpZmd2amtmdThQMkFTdXVr0gG3AUFVX3lxTE96a1FHbXlzc0tIc1ZNc2ZNaURnZVpTajhlMTJuaUFBMHpFMEJPY25Fak9EakpBNHFCUDBuVGtwNGRrZkVrSWJZMlpOQmpPOGlOM0FWd0FQLVI0Vm5JQ0RHN3lLUkVmS0tLN2lMNGVPQXJPOU1rc0xmY3NZcDd5Ym9iQnBqXzlIRFFrS05INEFYd0VmcEtMeVVURFBJV0g2OUd0N1RRRWZjQjFpenEtLVF6VU9Ja3h6UQ?oc=5",
+  "published": "2026-12-31T00:00+05:30",
+  "fno": [
+   {
+    "symbol": "BHEL",
+    "name": "Bhel"
+   },
+   {
+    "symbol": "JSWENERGY",
+    "name": "Jsw Energy Limited"
+   },
+   {
+    "symbol": "NTPC",
+    "name": "Ntpc Ltd"
+   },
+   {
+    "symbol": "IRFC",
+    "name": "Indian Railway Fin Corp L"
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 41
+ }
+]
