@@ -136,7 +136,7 @@
   "published": "2026-12-29T20:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "CNBC-TV18",
@@ -151,7 +151,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "NDTV Profit",
@@ -174,7 +174,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -364,6 +364,16 @@
   "rank": 34
  },
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYTlvZFF3aGtqaGxHM2gyTUVaRGl0WUFzMkw4UHNrSUFudXczUXFFNUFMdzZVZWVlWDlVdTVCdFpaMEs4NHFsSnZTTW94SmRneWFkQ2w5em9iNGJQQi1Cak5YQ1dLblVxMG4zcUFqVFk0dWVqemRwTTVYbkdaN2hYWktKUGU4MjczdnlXenZ5NndJZ21lQ09yMFEzQnNjdU9ycjVNMEM1cTdqWC1VX3Z5a0dRbXVwVlZnM0VpSzl4SUQ?oc=5",
+  "published": "2026-12-29T17:49+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 14
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
@@ -421,7 +431,7 @@
   "published": "2026-12-29T16:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -476,7 +486,7 @@
   "published": "2026-12-29T16:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -526,7 +536,7 @@
   "published": "2026-12-29T15:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 65
  },
  {
   "source": "NDTV Profit",
@@ -555,7 +565,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 54
  },
  {
   "source": "Zee Business",
@@ -607,7 +617,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -627,7 +637,7 @@
   "published": "2026-12-29T15:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -637,7 +647,7 @@
   "published": "2026-12-29T15:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -647,7 +657,7 @@
   "published": "2026-12-29T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -742,7 +752,7 @@
   "published": "2026-12-29T14:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -802,7 +812,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -915,7 +925,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 69
  },
  {
   "source": "Business Standard",
@@ -977,16 +987,6 @@
   "rank": 57
  },
  {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlpRMHdHSWRGdFFFWlhyLXRiNHM5ZGhEV3VGQVhwcFZxbUx0WWZodDRwN3Y4UHg4MXVKSE91ZFY5OGJJdUVkSWkxYXRPS2tLRF8tTmdYOHFZOHhvOGFXRFJOYk00NU8tZTlzRU1Kd00xRzJGNG1BSjFoWlNTbjZQTlZfNVl5WjVMMDFYaElWSURtRm5aTDBHbzBHTmsyekprMHpQLS1LYy02b2E3M3hhTWJRMk9hU3pwSi1HSkJwTnZwRnB2dEVVcg?oc=5",
-  "published": "2026-12-29T12:09+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 29
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Why Bandhan Bank, Info Edge, RVNL stocks are in news",
@@ -1003,7 +1003,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Zee Business",
@@ -1058,7 +1058,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -1068,7 +1068,7 @@
   "published": "2026-12-29T11:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "CNBC-TV18",
@@ -1093,7 +1093,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -1137,7 +1137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -1177,7 +1177,7 @@
   "published": "2026-12-29T10:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "CNBC-TV18",
@@ -1207,7 +1207,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 31
  },
  {
   "source": "Business Standard",
@@ -1237,7 +1237,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -1252,7 +1252,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "NDTV Profit",
@@ -1341,7 +1341,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Zee Business",
@@ -1410,7 +1410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 58
  },
  {
   "source": "Business Standard",
@@ -1420,7 +1420,7 @@
   "published": "2026-12-29T07:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 37
  },
  {
   "source": "Business Standard",
@@ -1493,7 +1493,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 69
  },
  {
   "source": "NDTV Profit",
@@ -1508,7 +1508,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 79
  },
  {
   "source": "Economic Times",
@@ -1609,7 +1609,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "NDTV Profit",
@@ -1643,7 +1643,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 68
  },
  {
   "source": "NDTV Profit",

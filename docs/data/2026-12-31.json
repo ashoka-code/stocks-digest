@@ -2,6 +2,16 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82alZWLTg4MjZSOUtvaDB2NHptVGFETVh2Z0tHajEwaHBud0dtbXpBcnIzQXF3cG4yaFdqVDBBMHZCQnppLTA1VTZYcmtlV05lTjItamhreXRiNk1jT0pmVXRYcWtCMXV5OE5FQndiRFNyOVZkWVJBWmtPYTNBYkE?oc=5",
+  "published": "2026-12-31T03:04+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 33
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Interglobe Aviation Ltd.",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlB5dHk0dlNwZzN6VkwyRGo1TnVoclA3dkU0WjQ2bzVHTnRGcmR3c1c1ZVJ4bl9BWWRRYnU4MEFheE91TzA3Rk1QMkVYMldhdk9EOWRBS3d6X3ZPajZ6X05qTENrYVliSklmLWd3ejRhckpueEVXRkxXbjVZQ1ZfSXhQV1VPMXhsRm1LOXlrSWdvSGl3anlGYQ?oc=5",
   "published": "2026-12-31T03:00+05:30",
@@ -27,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -57,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -87,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -102,7 +112,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 40
  },
  {
   "source": "NDTV Profit",
@@ -133,6 +143,6 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 69
  }
 ]
