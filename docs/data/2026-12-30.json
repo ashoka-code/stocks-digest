@@ -1,5 +1,34 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "IRFC expands beyond railways, signs Rs 8,000 crore loan deals with NTPC firms",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaGNMY3hmbHgxMzRuR0l0ZnZGeThEaDItMnhzTWhsYXNOelVlNWVnWVdlSHhaSnhaekdmV2JxM0JqdXpYVkVYVUtGNHFuby1QdldVMmhxSG9TV2tORTVjeWhuam5MS3hZRnlPUWVXVFJZc1M3cGtWWkMzanY0elJHMGRGSG1hSXl5VzRDM2xWZk4yNF8xcGtvVktXVjFLQkFMcXdnQ0UtM0hCUzN0NHZ5am9Kc1dRcFVTaTBndQ?oc=5",
+  "published": "2026-12-30T19:38+05:30",
+  "fno": [
+   {
+    "symbol": "NTPC",
+    "name": "Ntpc Ltd"
+   },
+   {
+    "symbol": "IRFC",
+    "name": "Indian Railway Fin Corp L"
+   }
+  ],
+  "read_body": false,
+  "rank": 57
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Nifty outlook for December 31: Bulls aim to defend 25,000 on final day of 2026 as cues, volumes dwindle",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQanBQNU1hNTc1ZjdXeF9NZ1BhUjJGdll2UTEtUEk5bzJPbG9yNWxZVC1vOFBLU1FnV2Rtb0E4YWxnM2wzUFhJdjRLdHROUXBSd3Juc3JXcjhVczRQNjBIMXlPMEl6Yk9EVGdQbEdVYmpBblZzOExETFg3ZlFFTGt3NVVCMHplazVHbHFtOG9DdzRVOVN6VDAzcXdEbUZJTlY3d05aelVVSm91NmRza0hNWTdmcHFKeXFNcF9ROE84RlZYUWttM3BreGw5bUNBcWZlWEJidUQ1eTZlQUpZMnFzdGVyZFZLcjRxLTRKa1RUU2RHVWdsaU9EUHJab9IBgAJBVV95cUxQQlRNRDdvamlKM1VET2pjcUtGWVhrSVdmWEJHSEZRZWhUZTFTUUJxWHZrWVB0Tzh4VWo1R1UxM0prZjVuVnkybFgyeFY0c1E3NG9RVHVPUnQxcEJpTWhaMjBjM0E1R28yR0ZhWnhESHA1UEZQcGktYTJQU2pLay1NZ2YxOTNtNTJpSlE0YXhOdDY2ZnhoQlVOS3ROZDFPRTlVVms1R1BWNGJTUG1PR0xJYV9xMzlIZVp5azNYT2ZHZ21DdmZVN1FuRzZ0cWZkaUJjU1oycE9lYTlhOXpibVpQRG51cVBVcmtJaWZickdvd1gyR3FlTnZST0pqOFZlQTBZ?oc=5",
+  "published": "2026-12-30T19:02+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "AIMS-IBS strengthens financial market education through initiatives with NSE Academy and NISM",
@@ -35,6 +64,26 @@
   ],
   "read_body": false,
   "rank": 47
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Business News Today - Read Business News, India News, LIVE Share Market News Updates, Economy, Sensex, NIFTY News",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aakRKNkU3ZmtfNHRFcld4OTJYZHp1Q0gybDNjQXVKUmxKNW95U2w1c0JlQlNXcWEwcV9UcFpXd25EaTJ0cGl0QjhYc080Nk5UQ0xKdmZFTXZ4MjlycjdGY3Rwdw?oc=5",
+  "published": "2026-12-30T18:37+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 65
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "US Stock Market live: Nasdaq, S&amp;P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
+  "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+  "published": "2026-12-30T18:36+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -77,6 +126,26 @@
   "rank": 0
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWFMc1VfXzRqY0EtaW11SVVTYlFIMTAtMUdwVm9LMzN3dnNyd0lob0xXaXNrbmZPWVRlZXRUTDZ0WEtmdEpoQU9aYlo5NTg5R3VMT1RCMzFaMi1LSnRYUHhObGVvMDZ1dzdSWU9FNk1XXzRHTnVOeFh2RFg3Q3VLM0NMam9sMVBJ?oc=5",
+  "published": "2026-12-30T17:28+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 97
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Technical View: Nifty may retest 24,700 breakout zone if key support of 25,000 is breached, analysts say",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcjJjeDFTb3g4R0QyZWM5UDRUdFpFSEE4NTZhXzFSbWQta0VtUEY0aUtVODlxQjdjVjc4dmR6bG9ob29yYTdSdWlsSFA1MjlzY3psUUNSbFpuT0o1cDR4TUs3SlU3RmwyQWFXMEl5S1BvVkgyRUF2b1NfSHVuLWwwT3pIMng1dnNNRGRUUkxGTVAxNHBDblZwQmsyckgxR3RJSGotdVhRUDdmejNHQ0FGVnktX0lGNkk2M3FXaVZ5TGszTDBNODVoaFBmcURTQUh3MDd2bWRRLU5Ba3VCejBxVko5elZNWFXSAewBQVVfeXFMTmZXTU1RczIxaFFZOUtvVkVZTWNITmdNempXNUZFYldaajhxRGNkWVVyM1RJc3BjWHJ0U1NuWlFuWFBCY2R1dTF0ODU0UEtDU1hBSTZySnpWQnNoaUc2enlVVjZUcS16YU80VGFUNVNyZnFQTWFzbUoyUmtnMkM2cGtHZ19GV0MyT0lZaGxZX1NrNkhuUl95WVZfWnduSXpEcGk4MzVUNEVYOEZDMVFwWG8tcFAzY1NmalZFNURONnNCOW5seVlKYXFZWjRkcFdFNHJFai1oRHJHTkdFMjRDV2xZem1aTExGMUpaaHg?oc=5",
+  "published": "2026-12-30T17:21+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
@@ -104,7 +173,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -134,7 +203,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -189,7 +258,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -199,7 +268,7 @@
   "published": "2026-12-30T15:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -214,7 +283,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 79
  },
  {
   "source": "NDTV Profit",
@@ -253,7 +322,7 @@
   "published": "2026-12-30T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -268,7 +337,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 94
  },
  {
   "source": "Business Standard",
@@ -283,7 +352,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -352,7 +421,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -382,7 +451,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -421,7 +490,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 43
  },
  {
   "source": "NDTV Profit",
@@ -446,7 +515,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -461,7 +530,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -480,7 +549,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -490,7 +559,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
+  "rank": 42
  },
  {
   "source": "Economic Times",
@@ -535,7 +604,7 @@
   "published": "2026-12-30T13:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -570,7 +639,7 @@
   "published": "2026-12-30T12:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -610,7 +679,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -635,7 +704,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -680,7 +749,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -690,7 +759,7 @@
   "published": "2026-12-30T11:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -720,7 +789,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -750,7 +819,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 88
  },
  {
   "source": "Moneycontrol",
@@ -810,7 +879,7 @@
   "published": "2026-12-30T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -825,7 +894,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -860,7 +929,7 @@
   "published": "2026-12-30T10:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -875,7 +944,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -890,7 +959,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -920,17 +989,7 @@
   "published": "2026-12-30T10:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Supreet Chemicals shares debut at 9% premium over IPO issue; check listing price on BSE, NSE",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbTdacUV6U2VLVVlwT0lfd0xEWmQ5bEQyUGduQjFTdnBiVVpZYjk2T0tremtpYXVPZmUxeEtycE1aQnBEY0lURUZCazRyakRFbkROU3ByRHRtcGliWmtna1NLWmZOaTVSV0hxdnJzQ29VLVBLeEhTTDBSLUlqM3VVenlSNHBiUG9yd2pEalljSzdzRmEzZU0wT1o3SERRRTFkLXhON21fYk8tRWEwV0pBYnFRNXJHMXNYZEJ4WjQzUUlkZkhnb1dTLVJEQmstSE9ZcjJfSUJNck1XODhXMWRuejBqOVDSAeoBQVVfeXFMUFRZWTltZnA4R0dxOThZZ1dZb0pSY2hQSkpHZWRLXzJ1akEzRjE1VHZRTXJlaHpkNUw3NmozcHAteHIxaFFWazgxbWp4TGRzSEN3T1JlbldLeHAxQnl6eVdpcWJXTzg3dmxLVXp3SGh2cFFyakZoNW1leU5YbGZfaXFJRGlURWZHOXNEOW1zSER2c0trYUVGZElFTXV3Rnk3M0JVekt2NFNfek1McnFfNTJvemJPeF9VZUl2MjRZSmdJU2w4d2J5eFRyNzlJcEZZOHgwdWlNbm5qc3ZoSXR1UWhmU1hNb2tBdl93?oc=5",
-  "published": "2026-12-30T09:58+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 18
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -941,16 +1000,6 @@
   "fno": [],
   "read_body": false,
   "rank": 5
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex rises 700 pts, Nifty above 25,450: Easing crude prices among key factors behind market gain",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWnAxSnFaZGdjQmllSGFwdmVCWTF3TjNuX1JoR0VWRzd0cXRBRTZPbFdXOTFIV3pDQTJKalBNRC1DaXJMMmxERF91cUJscUxUVTN3V05vaXJfMmdzUDlXRlNBLW1rQ0dIUkZ3eGJIczdza2N0ajBsTVU5U1BRZ1pRVFpldHRBYURQa2dseDBkWUtWS3pZRW4zNVlrcU96SFA4ZzFhOEtKczAwR0ZtMVNEdk9aQzdLR1libXpEQU54Vl9qb0l5c1lfWk1sdTdsVDl3R1NkV2xhTlhYNmk5aVUwWExtOVk0Tm9hRmlmVW45TTU4b03SAfgBQVVfeXFMTjRSVlo5emNXYlhxWHBLU2Vhclljd1lzMXNCR0VVS0dwZGRUQ1BiTHZ6NkoyNDVqc3ZzaEJaZlZCTDRUckpXN3Q3TEpWM2d3alg2V3B6NXBqbUlUblFBdl9wQUZ1LXBmQWk4bTAxZzJ0dEhld0doaVBVZUJNTWtHc1NFRmtrRXJveTlUajdJbkNKYmZDMXptOWd5TC1WbW1LMWpsb1IxYXRmdWg1MXByVEpZaXpPRFF0MFJPZmpteHZtakZMbkNheXdTTElXUmlLRjZsaHZaeHl0MzFBbEFZQmF4bFFYMVQ3U3R6d2lvdkFXakRXbDh3WE0?oc=5",
-  "published": "2026-12-30T09:39+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -1004,7 +1053,7 @@
   "published": "2026-12-30T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -1137,7 +1186,17 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 53
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnJiZGFsb2phMC1HNU9IbWR6RGl1a2ZiUlVYZ19xakpmS1k2M25sX0FmYlFFMjV6aHhUVW5lbFhNR0p6enYwU1RGekpxVU9aRFRPd1I3OW5XTEg2dGFWYzNhYXZ5RGFrRUdGTF9UNkdRQS1mQTE0WVAtRVkySmt3WVYyVWs1S1JHb1RHNktXODgtaE45dlQ4QVMzTFFOU2RYNXVnYXdaSzltMXQ0?oc=5",
+  "published": "2026-12-30T08:08+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1156,17 +1215,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUJ6RmVrZ2J5MEFGWFpDSEdUV2dOcldoZGxmR3VDUi1VUjNRdldNZ2lXaWRGMlhXUmhtbHFOMjhWS3lHVExLVFEtQXR3SmdBRDN3X3VsalFYSjhfaVF1T1JpaGFBdEs4TUtBZ0o4VS13a2c0d0ttVFRYd0FfTlgtZEVqSHpidUtDTFdoWGIyaTlJWmZRbE9wUjNhVnJFVUtMQ2I1aXZoZkRzN0Rz?oc=5",
-  "published": "2026-12-30T07:56+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 11
+  "rank": 86
  },
  {
   "source": "Business Standard",
@@ -1228,7 +1277,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "CNBC-TV18",
@@ -1243,7 +1292,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -1253,7 +1302,7 @@
   "published": "2026-12-30T07:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -1381,21 +1430,6 @@
   "rank": 8
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
-  "published": "2026-12-30T07:03+05:30",
-  "fno": [
-   {
-    "symbol": "ICICIBANK",
-    "name": "Icici Bank Ltd."
-   }
-  ],
-  "read_body": false,
-  "rank": 10
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Stock Picks Today: Infosys, Paytm, Vinati Organics, Apollo Tyres And More On Brokerages' Radar",
@@ -1423,7 +1457,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -1496,6 +1530,6 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 17
  }
 ]
