@@ -2,6 +2,21 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Interglobe Aviation Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlB5dHk0dlNwZzN6VkwyRGo1TnVoclA3dkU0WjQ2bzVHTnRGcmR3c1c1ZVJ4bl9BWWRRYnU4MEFheE91TzA3Rk1QMkVYMldhdk9EOWRBS3d6X3ZPajZ6X05qTENrYVliSklmLWd3ejRhckpueEVXRkxXbjVZQ1ZfSXhQV1VPMXhsRm1LOXlrSWdvSGl3anlGYQ?oc=5",
+  "published": "2026-12-31T03:00+05:30",
+  "fno": [
+   {
+    "symbol": "INDIGO",
+    "name": "Interglobe Aviation Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 91
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Tata Steel Ltd.",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqaXJmVjRpeGd2UlZBcVVHd19kTTZPRF8tcGQ4YzBaWlFCM2R6OV9MaVNhTVZvRFJ0YmlLeXJmS3ZnZzNZdk54bmhadS1hNG8tZUdDeXo5N08yaW5YUS1mLURkaXhpazN1aDIyNkMtQ1NtLUpOSXhGa0FFR1hTTTQ?oc=5",
   "published": "2026-12-31T02:10+05:30",
@@ -27,7 +42,22 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Godrej Consumer Products Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
+  "published": "2026-12-31T01:09+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJCP",
+    "name": "Godrej Consumer Products"
+   }
+  ],
+  "read_body": false,
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -43,21 +73,6 @@
   ],
   "read_body": false,
   "rank": 20
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Godrej Consumer Products Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
-  "published": "2026-12-31T00:36+05:30",
-  "fno": [
-   {
-    "symbol": "GODREJCP",
-    "name": "Godrej Consumer Products"
-   }
-  ],
-  "read_body": false,
-  "rank": 93
  },
  {
   "source": "Moneycontrol",
