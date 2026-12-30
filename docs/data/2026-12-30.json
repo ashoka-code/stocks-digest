@@ -1,5 +1,57 @@
 [
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "AIMS-IBS strengthens financial market education through initiatives with NSE Academy and NISM",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTDNHUmVUMTlYa0hBcmV5TTVfamJWRngteWxIaXdOX1dJZHAtUXlIclFaR0dsTWRYZ285VkJjWHUtWTVRcm4zRXJJWmVmSEJwS2xsWXB6QkdzbHh0eTBNaERWazJ4bVBseGdCM1VmY0RUbGdfOEdCemhDUW5CYmEyNnRKOTY2VjU5WTc3MUxnalZoZUNaOVVaTG5ZU21yRU4zMGlhUlZKYlhhWFNjc1dIc1RQb0ExamUwYmFKQWF3YndTUjJ1NHh1MGx1VGF5R2cxeTM5TXFIZ0g0ZkNhRTNsUXV1R3FHWjhXaFdGXzhkVkFsWDRuYlhJ0gH8AUFVX3lxTE5iMWFEdmpaakhQbEZjQnNCXy1pbk5NOGFlTV9IZEhid2VNSzJIWl9aSzRkclRIWTg3bW1ZWGdsR2tPUE9hbVJQaHdHTm9UMldQY0JvRWNLNFVNTXNNZVV2S2ZSNkhqUFNVdnFRV0FxRnlLS1FQQ1QzZnhLdFdrbGVFMG9ld1o2aGljZ1BUZHlIVjNqdjRSamxWa3ZkQlI1bVd3SkVkd0wyQzVudEtDaElLVHdTUlZOR1JEQ2NTUTI0SjlnYWhoR0lZOV9ONVE2aXYtQkdQMFlzbm5tTzJCbGpic3NTWnBWa1l5YXZkbU9jUXl6cjJBTG9BNkx5RA?oc=5",
+  "published": "2026-12-30T18:46+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "watch",
+  "title": "Stocks to Watch for December 31: YES Bank, BHEL, RBL Bank, ICICI Bank and more",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTFuallSUXNITlZBOEMwN2g2a1ltMm4wczQzWGJNZlJ2T1BkMUJjS0ZqMFNUTTd0b0RyN1FPa2NzYTl3Z3Z5Vm9BeXpSWTA3NFZCNmI0MnR3REs5S3FsUUxpT0VLeWZkU0FpYlJWWk5LSHBFLWpHcThDLUlJU1Q4Z3gtUVVTQWF0cFVDOWxnVkJVNUtjTG9MX19pWVE1T2xoRTA2c2ZrU0tKRzRCbS02RnA0ZkRhT1VWeTJMZFYtV3F3d19I0gHKAUFVX3lxTE9Ncmk4ZDRiNzFtcnJLY3BhdGpQRlZrRFFuWXloR0xEWEV0UDg1dWdra0QycXJidXNSZGI4b2lBNjFtQk5nSXNEY05jSHpyczZLeVRWVDB2cjNlZmNVRE5DTFFVWWJtVUNvVUUySWpJMFVORWhzY2FaN3UydTBnX0t3NTYzU0llNGUzYVdmdUVYd2oxeVhLNGhwZldJcW5LT2tjdnlWckFfbUJlMEdPQ21HQ1ZWTVk3U000MGN2UHpIazd4MWRoU0pJMnc?oc=5",
+  "published": "2026-12-30T18:45+05:30",
+  "fno": [
+   {
+    "symbol": "BHEL",
+    "name": "Bhel"
+   },
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   },
+   {
+    "symbol": "RBLBANK",
+    "name": "Rbl Bank Limited"
+   },
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 47
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "'Our Revenue Will Reach $50 Billion': Anil Agarwal on Vedanta's big growth ambition",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLWlIRk43bnZZaS1jbVN4clF2c1BQeFhxZEVrcjRNMEc1Sl9FMHBlWFVZZlR1bGRqdmZoMDB5ZTFMYWYzVUFhUXBEZFhYdHBTZjIxdDRrQVNmanBCdW9nMEdrd1VvcFBfSTltb0dIYTJXOUdySzgxWVFQVmI2Rlo1b1h4aUJpLUxlaHRrUjhTTTJqUkxQdFMzQk14dEY2ZkRhcEJyd1BCUUxzVjFLVWxwMzA4S2hHS2lvdTFPRVVMSGE?oc=5",
+  "published": "2026-12-30T18:11+05:30",
+  "fno": [
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 94
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "No central data on SC representation among CEOs, Nifty 50 directors, unicorn founders: Centre",
@@ -8,6 +60,21 @@
   "fno": [],
   "read_body": false,
   "rank": 2
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+  "published": "2026-12-30T17:49+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -22,7 +89,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -52,7 +119,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -67,7 +134,22 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 11
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "IndusInd Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
+  "published": "2026-12-30T15:57+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSINDBK",
+    "name": "Indusind Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 85
  },
  {
   "source": "Zee Business",
@@ -107,7 +189,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -191,12 +273,27 @@
  {
   "source": "Business Standard",
   "kind": "news",
+  "title": "Patanjali crashes 26%; ONGC, TaMo PV among 57 BSE 500 stocks at 52-wk lows",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzlmWXRjMlBIUlVFMExpYlNRSTJkMm9FSEdNVmNzQ0RpV0trUGQtT1ZHeW9LdDg3OUZQZTNZUjc4cVpsSWptTE80Qk45MWNVN0U5UjlwcC05ZWRFb2xLNzNfUzNPbXpNYzR3QW8yd2lmcHRLYTFlYmtpd2Y5SHhsOXZMN3FuS2RHbThqQmRtVHVDUFhMZE9SekxuTnoxV1N4bXBLWHlPZ094MDR1WHZseEN1bVJ0TnJ4ZWVEOU9NZnRJZE53STJjYUZEX3hzclJIM0NTTkp30gHbAUFVX3lxTE1oLXVBMEV6cmUxTjRPU0lvR2RNZVdVOTFjaFU2eklKYmQ4ZklwTngyMXVOenVsbzBnRThLU2lPRkJOOGVVVk52ZnllbTY2aVllMFdNU3FDZTVvc1RkbEdSVEY2aUVtaVR3WHFnZXd0eXFnczB5NlpoSHI2Y2pRS3dpQVgyaVpYZy1oZDJoQmwtN2dXYXFxYldsZ1FlS0haS0x1aGZBVERFeWl4ajU0U1NuRG5XYzNMVV8wdU5iV01vMXNTQzZ2WXExdHdGYlVoLWcwN0VNSHRkVUtjUQ?oc=5",
+  "published": "2026-12-30T15:04+05:30",
+  "fno": [
+   {
+    "symbol": "ONGC",
+    "name": "Oil And Natural Gas Corp."
+   }
+  ],
+  "read_body": false,
+  "rank": 33
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
   "title": "F&O trading gives rewards but it's risky: Essential factors to consider",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVA2S2tIS1RrOUNlZ0xJSXFYRkxmVXVVSWgzbTZjVDdvUVZob0pkUEdPTUdrVEt4cmJOd0hzUi1BckV3Y05oVkJSVU9NQi16WS1uTzNxbXl6ZTB6NThIZWhqX0l3LW54UlFSMmVKckJKd2hTRFZNMEdCX1BOZnRNbzBQdzNFNl9Ibm9kZ285aUZPdzNDQkFSSk5Xb2hYYzVNamlHQzlfbTh3ekZ6QmlBaW9VUUdqN2VNQjFDajlobnJlLWpFTEdxNnRFcGdScTA3dEQ5OFg3ZXRrZ0J0S2dmYWpUa9IB6AFBVV95cUxQYjFFSERZVlFtSFpRYVZVSFlRYzJkT0wwaUVDR0Q2Nko1RVRVTGtIV1otZl85S1JhU2dNbnFFRVl1VDdzeVJqQUdQc1EzZjNwcmJ4MV9fY3MxdjhOdEVVTUhfcHJIc2Npd2pRMkNZQk13bTYyWkVud252T3JPQjNuLUd6dkg4ckFWTVBEUk9PNWVfSnhEMlhCbWV1YVdVd3kyY2ZrYnN3VUE2U2NoQ2Roci10bkUxZ3dtM1dhQThwX2RQSTFGZGNBRWRFQzYyVHlCUkdZazhzQmNPYkZnN2NQbXhnMGkybWp6?oc=5",
   "published": "2026-12-30T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -215,7 +312,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -230,7 +327,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 93
  },
  {
   "source": "CNBC-TV18",
@@ -255,7 +352,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -270,7 +367,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 95
  },
  {
   "source": "Business Standard",
@@ -285,7 +382,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 40
  },
  {
   "source": "Zee Business",
@@ -324,7 +421,17 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 42
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Rs 6,36,00,00,00,000 Gone: Sensex Crashes 1,300 Points From Day's High, Nifty Below 25,100",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmo3Q3RHZXZ1bjNkWkdMa296RjY4WjlYd1VURkFlMkRMWnV4TjVRNk93eWVZbFgtcl9JMWNLcVNyMk1GNmNaQ3NRNWFocFZFX19naGNRaF9DTDhVVzVxRVZFdTFHZUt1aE9VVy1URzRBRldiN2lQaGJPbFpQSGppaVVobzBKb2htd2JHakFCUFpLZk9CZlkxeTJtR3ZTZW90VGNoV0ZSNFVXOW05SDNPRjdHb3hkTnFzTGU3N1BxVEV2V2RMbVBiQU5GTDQ3YVoyTHhUNzk1ek7SAeABQVVfeXFMT1pOZlZVQS01TF9DNHprS1pDUzR3bklVRXFoX1ZpdVpPZ0FMR2MzM2NUSWpQQTNQbnc0YnZsTUFmcERpdUFIdkxuUVczZzlKVGlQMElKSVhsOEVVdVp1S3dXVHB4MGdwMjlOV1NSMHVFWlh5RWxLN0NVX1d2eFczRUNLRmtqd2k3Ul9uY2Q3WEZYRlBTaEttYmgySi1oaTJSS0dlUFdTemVGSkN1bW5NQnFfSGVvRjJaUmdpdWNSVjljaktCSTd5bzNXRHQ5ZjVhTTRTQk9wOUtyMXh1bVFBclg?oc=5",
+  "published": "2026-12-30T13:41+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -339,7 +446,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Moneycontrol",
@@ -383,7 +490,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 41
  },
  {
   "source": "Economic Times",
@@ -398,7 +505,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -453,7 +560,7 @@
   "published": "2026-12-30T12:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -463,7 +570,7 @@
   "published": "2026-12-30T12:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -528,7 +635,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
@@ -613,7 +720,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -643,7 +750,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 89
  },
  {
   "source": "Moneycontrol",
@@ -673,7 +780,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -703,7 +810,7 @@
   "published": "2026-12-30T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -783,7 +890,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -823,7 +930,7 @@
   "published": "2026-12-30T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "NDTV Profit",
@@ -833,7 +940,7 @@
   "published": "2026-12-30T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -897,22 +1004,7 @@
   "published": "2026-12-30T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "IndusInd Bank Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWdiV3ZXSGdqMmc2RlV6RWxsenBOaExqY0hyaHFpMFU0NmlPWV93bURJa1dJMTg0VG5abDZkdEEzd1pKZFl4UnJoM2s3R3FpMkU4Qy01cktJb0EzWFJlaDhLU3o4aVFpcDdKVkY1d2Y4SUhQTTF2bFI5Z1JGamNPQlB0TWdmQ1ljanZucWwxcVMxQQ?oc=5",
-  "published": "2026-12-30T09:10+05:30",
-  "fno": [
-   {
-    "symbol": "INDUSINDBK",
-    "name": "Indusind Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 29
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -922,7 +1014,7 @@
   "published": "2026-12-30T09:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -952,7 +1044,7 @@
   "published": "2026-12-30T08:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -975,7 +1067,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -985,7 +1077,7 @@
   "published": "2026-12-30T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -1020,7 +1112,7 @@
   "published": "2026-12-30T08:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -1045,17 +1137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
- },
- {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnJiZGFsb2phMC1HNU9IbWR6RGl1a2ZiUlVYZ19xakpmS1k2M25sX0FmYlFFMjV6aHhUVW5lbFhNR0p6enYwU1RGekpxVU9aRFRPd1I3OW5XTEg2dGFWYzNhYXZ5RGFrRUdGTF9UNkdRQS1mQTE0WVAtRVkySmt3WVYyVWs1S1JHb1RHNktXODgtaE45dlQ4QVMzTFFOU2RYNXVnYXdaSzltMXQ0?oc=5",
-  "published": "2026-12-30T08:08+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -1074,7 +1156,17 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 89
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUJ6RmVrZ2J5MEFGWFpDSEdUV2dOcldoZGxmR3VDUi1VUjNRdldNZ2lXaWRGMlhXUmhtbHFOMjhWS3lHVExLVFEtQXR3SmdBRDN3X3VsalFYSjhfaVF1T1JpaGFBdEs4TUtBZ0o4VS13a2c0d0ttVFRYd0FfTlgtZEVqSHpidUtDTFdoWGIyaTlJWmZRbE9wUjNhVnJFVUtMQ2I1aXZoZkRzN0Rz?oc=5",
+  "published": "2026-12-30T07:56+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -1301,7 +1393,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1331,7 +1423,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -1374,26 +1466,6 @@
   "rank": 5
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE India Defence Live | NSE BSE India Defence Index Today - S&P CNX BSE India Defence | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10TmFkWHR4eXEzb0ZqNE5DR2RhOExfZWlUX2hkYWk4aGFGZWNmZ1hiN0ptTzJDcnV3OFNWOTcyaWlGcVVMMFJDTHh0eThwdG1mSlhXNmh0andLdVlxV0YwSnhsVkxhV3NwUkxNQmlwX0lFMXRkUkpESXBB?oc=5",
-  "published": "2026-12-30T01:51+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 47
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE Low Volatility Live | NSE BSE Low Volatility Index Today - S&P CNX BSE Low Volatility | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFd3p2N0FGc29SXzB2dW5weE1faXhEdkpCdkFRYW0wblFWWW9XeGFoRFRxNzNCTlE3Vno2M1VmT0xRZ2xlYmppZURSRElRU0VGQ3o2TUNJOGFDdV8tbks5NEZjS2hqUEdXRExfLV9kUEJzUVYxcTltNXNVZw?oc=5",
-  "published": "2026-12-30T01:42+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 45
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Crude oil and Nifty break 26-year pattern as supply shock hits equities",
@@ -1424,6 +1496,6 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  }
 ]
