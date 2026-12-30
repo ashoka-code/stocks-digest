@@ -19,6 +19,36 @@
   "rank": 0
  },
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Top Stories: SMBC's Yes Bank deal, RBI's banking concerns, Tata Trusts row and more",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaHQ0OWlWZldwcTJZTlFGMENMWXNrQms0V0M5UV9POXVDcVFUTllSQk1mWTRIQ0FDQlN4bnA5VnIwb3VnaGJoaDNoRGJXaUlrYThjZmxQd2tCU0NCTk9rUXhRRW1EUlM5Ml8yVEJva0E4cGZYT2JIQ0RLcXBTQVEzbzN6RnlZd1JYNmRTSTdLVVJjX2lPdEdWZ2hyaHU4S0M2M0RhanJack52ZEdHZEFWa1hHVk9yMFpXX1ZnVm930gHDAUFVX3lxTE1yV1dUX3FybVo4WkZia01DaUNSWF9EblR2QmtqemRoQ0pTYzZmeXNTaEl1VnFnWV9VQ19JX055eHVMNkJrME1HSE0wZDNmdXpZenU4bVZVTGNRMkpWT0VtcHZleGVzYmxEZUZhejdZZmg5MENoQ1pxLTczamJoR0pWNTdmUVhfUGY4Um1YU1ZBZENJd2Ixb1dSS0R1WnJvUnFXU3NNUEdjaU5HNVNFc2hOei1ab1Z2dS1Sc1RoLWFEdmVSRQ?oc=5",
+  "published": "2026-12-30T22:28+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 89
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXA3LVJGbWtkZ3V4Z3JHVjlab3JmYjRPdVRYQ0R5WENnZEVUbGhKZ2xyMW85UWM5bHNXVnpTVklwczdIRkFiRXB2RTFhYkV0bU9CVXlvNVQ5TnBSRUVQWUxNaVg0LXpzX2E4amZBN2sybjNyNkJ2STFtMHFIdlZGMklueGF0NTg0YkdqR0k0emE3Ykp2dFpmQkFzUm9WU1FUZkRtcXVBeXBRSFZFVEJZQ1ZhTnhTZVhicDFCTTJ2enpzbVp3RUF2dDBn0gHPAUFVX3lxTE1qbTVzd19wUzRzSnRLaUhTOUwwMFZzNFB6LXlhdlNCVVVXRmwxMlhISTBhdkpyQmZsWmxOdWVRUlh1Qjhab0pzVmpKMTNFWWFNNlpxYmRPQlpkSDlQUkJrYVRsejhCMHBiR1p3Z0dHbVB2Yk9PdTdOdzdOam9RTGRCTE9Za25ldmtfZnJlZXFpYWZ2U2thanFNb0QzaE1oRmtkdXJSWUtYdDZ6MjM3a1lacmw5QlVPUEFVdnc2Q3ZXU2lSU0MtVjZVMzBhZUtwVQ?oc=5",
+  "published": "2026-12-30T22:05+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 29
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Vedanta Oil and Gas Ltd.",
@@ -31,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 81
  },
  {
   "source": "Economic Times",
@@ -65,7 +95,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 73
  },
  {
   "source": "Economic Times",
@@ -76,6 +106,16 @@
   "fno": [],
   "read_body": false,
   "rank": 7
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVm44UFo1V0pHUmxxVkRwMXBFNmF5bDVTQ0NqQmU3QlM3SHNyTnV3QTJ1WlZ3SmRLSWctbU15RTRXZ1haTDVBZVhxczJIV0pSQmpHMmhpNlU1aVJ6SERtOTdYeXFOTHZxMTExQWJIWFkxb0U1SjlucjEzYS1NbXd4VzlIbnNmZw?oc=5",
+  "published": "2026-12-30T20:11+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -129,7 +169,7 @@
   "published": "2026-12-30T19:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -139,7 +179,7 @@
   "published": "2026-12-30T18:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Economic Times",
@@ -186,7 +226,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 48
  },
  {
   "source": "CNBC-TV18",
@@ -196,7 +236,7 @@
   "published": "2026-12-30T18:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 70
  },
  {
   "source": "Economic Times",
@@ -246,7 +286,7 @@
   "published": "2026-12-30T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -271,7 +311,7 @@
   "published": "2026-12-30T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -316,7 +356,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 87
  },
  {
   "source": "NDTV Profit",
@@ -331,7 +371,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 35
  },
  {
   "source": "Moneycontrol",
@@ -346,7 +386,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -376,7 +416,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -448,6 +488,16 @@
   "rank": 1
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Mirae Asset Nifty Bank ETF",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWlxaHdsRU5tNFcydkFHaWlnRjQ0cUE0V3k0RlpfaEV6anZ0VFRCR0dFZU1WT1JlaTg0VTNUVWkxT3lwMjZHZ2J3bmJmUXRpd2tIVWJyVS1NVmtqekNJMkVFVjJlZTRzLTFHNjJyTkVSdllXY05nLTlkcUExdG90ZHYwdDA3ZDBfeVdLempwZmo?oc=5",
+  "published": "2026-12-30T15:24+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 25
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "NALCO to Hindustan Copper: Nifty Metal tanks 2.5%; what's driving it lower?",
@@ -465,7 +515,7 @@
   "published": "2026-12-30T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -524,7 +574,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -539,7 +589,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -673,7 +723,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -692,7 +742,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -702,7 +752,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 43
  },
  {
   "source": "Economic Times",
@@ -747,7 +797,7 @@
   "published": "2026-12-30T13:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -768,7 +818,7 @@
   "source": "Moneycontrol",
   "kind": "news",
   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis & more by Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VN2dmX0ktX3hURFo1Z0o4RldFQ25Kd1J1anBvWERqQWJBVzNJbGwwa2tVZVBmc0c1YmFweGI5MDc5SGkzZVphUENHOWNac3dBWVc5Y09FdVpIZG1QR2xLOG1RenJfaXd4MGc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORkFsSmZyVXlOMW1xdlRJMDV0LU5HeV9NdWRBcGlwcGF5Q2RGLUpNS2NEaEpxa1ZURXFoQnpKOVZHUUp2UUhoUmFfdGdRZnk1QTdtNUVUSHktUUtGa0hYY3ptNmZCWHBHczcwNXVqUUFMMlpQMmRJaGd5eE9kY0xmbGJNRC1xUQ?oc=5",
   "published": "2026-12-30T12:46+05:30",
   "fno": [],
   "read_body": false,
@@ -840,6 +890,16 @@
   "rank": 39
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Zerodha CASE Nifty 100 ETF",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMGVjZTFtendHcFFaT3pwMFpVQzYwOXNKcTB0ZzdHNkFVZTZmdVVmczluUW93VU16dG9wVWxOd1NmbG5PeV8xM19sb1V4TVZsdDFfZ1d2VVpDOHM2dkctZF80VTZXYjYwZTJ3a3NCaDFhQTZNb21mQWdFcHR6d0ZlQS10OA?oc=5",
+  "published": "2026-12-30T11:55+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 86
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Bandhan Bank shares surges over 5% as lender reports no operational impact",
@@ -907,7 +967,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -947,7 +1007,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -977,7 +1037,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -988,26 +1048,6 @@
   "fno": [],
   "read_body": false,
   "rank": 2
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex crashes 1,300 pts from day\u2019s high, Nifty below 25,100: 3 key reasons behind market decline",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTmpQUjJkVEVNLWhuNXRjM0hfR1FBOEJCc2lGNlh1LVREWkhfM1YwVFVVY0RtcV9RTmdNWC1PT2ROdFJlMjlsSG1iMFBkVm9mMlg0V3RDbnR6WWpXdlg2QWMzSXFHdndidkxqNUhwLWI2MWRqLTR1bDBrNS16SG5faEh5dWdoZXR3d3dkbFZueU5BZy1XRGlxc3MyLWtrTDJzbjFsOGxzWHFXNHc3ZGV6b0dqTkZJVW1wWjNfWXZseXd6YkhzcnlfM2JfODMyQlpKRmJfM0tBdEE4WXBqZmY1MFUzRTNMRlgwSXlxUHlKVEswTEXSAfgBQVVfeXFMT05WdUxSNkFKVVlTRXNQcDRVTFd5c2RrSjBLVjA1cEYzRl8xWjgyUExmdmpsenpUT2JONXRydmpnYzY2OVZvZE1HdkE3MnNyQ1E2Zkh3dTROQUlFOTJKVHNFNGdJbDFZOVpYOWtFRnA2YzlRcHBrVzFBN29wb1VLWFNaVkJXUXFpR193RVBWYTA5R0F4UWpVUGdtSDRwaWg4SHJqejhoYlk3V0tfVDEzUUpTNVcxemZCam5YRWJyWk9LUlhqMWtBT0E5UkUyVzFNM1JYQndORjRSV0ZoOGVsRXF0clRVZk1KeVF1bG1VLUE0MzNQeDlaTVI?oc=5",
-  "published": "2026-12-30T11:00+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 4
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex settles 1,400 pts lower from day\u2019s high, Nifty ends below 25,100: 3 key reasons behind market...",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTmpQUjJkVEVNLWhuNXRjM0hfR1FBOEJCc2lGNlh1LVREWkhfM1YwVFVVY0RtcV9RTmdNWC1PT2ROdFJlMjlsSG1iMFBkVm9mMlg0V3RDbnR6WWpXdlg2QWMzSXFHdndidkxqNUhwLWI2MWRqLTR1bDBrNS16SG5faEh5dWdoZXR3d3dkbFZueU5BZy1XRGlxc3MyLWtrTDJzbjFsOGxzWHFXNHc3ZGV6b0dqTkZJVW1wWjNfWXZseXd6YkhzcnlfM2JfODMyQlpKRmJfM0tBdEE4WXBqZmY1MFUzRTNMRlgwSXlxUHlKVEswTEXSAfgBQVVfeXFMT05WdUxSNkFKVVlTRXNQcDRVTFd5c2RrSjBLVjA1cEYzRl8xWjgyUExmdmpsenpUT2JONXRydmpnYzY2OVZvZE1HdkE3MnNyQ1E2Zkh3dTROQUlFOTJKVHNFNGdJbDFZOVpYOWtFRnA2YzlRcHBrVzFBN29wb1VLWFNaVkJXUXFpR193RVBWYTA5R0F4UWpVUGdtSDRwaWg4SHJqejhoYlk3V0tfVDEzUUpTNVcxemZCam5YRWJyWk9LUlhqMWtBT0E5UkUyVzFNM1JYQndORjRSV0ZoOGVsRXF0clRVZk1KeVF1bG1VLUE0MzNQeDlaTVI?oc=5",
-  "published": "2026-12-30T11:00+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 0
  },
  {
   "source": "NDTV Profit",
@@ -1032,7 +1072,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -1060,14 +1100,19 @@
   "rank": 4
  },
  {
-  "source": "Moneycontrol",
+  "source": "NDTV Profit",
   "kind": "news",
-  "title": "Motilal Oswal Nifty Midcap150 Momentum 50 ETF",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3hwVEV6Z3d6cXJLdm95bG9ocmlJZE1MbGFIQndEekxJNXhrbTBGTlhSbGRHX2dFT1hxbmFSU3JxQ2doS2xud0xUVkRjQ3dIVG0yQ2p3YnZGWXpGSHV4Wnk3Qjc2TTRLTHhUYnF6NmVfR1VKWldjczFkekFhaGJPckFYY3pSVnBtYzRKSUk3RmVaN0I3aTRvUUR6RkdXaDFLZUFqbm5B?oc=5",
-  "published": "2026-12-30T10:26+05:30",
-  "fno": [],
+  "title": "Bank Of Maharashtra Cyber Heist: What We Know So Far, From Arrests To Rs 92.54 Crore Money Trail",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZjVUVmpmblBEdWVqNG1LM0dWWDlrTFZnSnJmYURvOWZjY24zNlhUaWN5TnFJNjJqSHhGaVpFRjFpeWJ6WGJWU2gzWWlGdTFtTTI4emotQi1ua3hQbHdjelFsT05JcElNSmN6dHhiejFEaFlPLTZTSjIwMUJ3TEJCQTI1RjMzMXdSY1FlNG5uaVNJTEdpZjhoSnRJV1UwcEVZNUxFOUFXSHVkOWJxdG9wZlVuZzQ0MmY3aFotVXdUdkQ4bm0xT3FNSGZqV01mTkVXbFNoS01B0gHeAUFVX3lxTE0yMGhzS3ZRdWJoNWJORnBQRDYwWHpVYTdFbFh5UjY4TXZ6Nng1Nk5KVlY0VE9UQ1pHcFNlRTZkUUhDMG1Bc0FkZ0JQUk5aY3RyUGJrX3JIYWZ0OWh1QkJvNWxUcU0wTVBsVVFoZVhWSXc0VDZvQ3R4N2Z1YXA5aG1uWTl2NWhsUkhmalh2eUtKc3ByNWNqUzQzT0VtT1BSMU9Vb2xtUG94dEpDRW51emtFRlpWX044ajdwTmdyeVVLSFU4MXV1ZG4tNW1EZjRUdkNLVEZGeU9Qd2hXb09SUQ?oc=5",
+  "published": "2026-12-30T10:12+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
   "read_body": false,
-  "rank": 95
+  "rank": 28
  },
  {
   "source": "Zee Business",
@@ -1097,7 +1142,7 @@
   "published": "2026-12-30T10:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1161,7 +1206,7 @@
   "published": "2026-12-30T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -1191,7 +1236,7 @@
   "published": "2026-12-30T08:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -1269,7 +1314,7 @@
   "published": "2026-12-30T08:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -1360,7 +1405,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Economic Times",
@@ -1385,7 +1430,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "CNBC-TV18",
@@ -1410,7 +1455,7 @@
   "published": "2026-12-30T07:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1510,7 +1555,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 65
  },
  {
   "source": "Moneycontrol",
