@@ -1,5 +1,50 @@
 [
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
+  "published": "2026-12-30T16:48+05:30",
+  "fno": [
+   {
+    "symbol": "SUZLON",
+    "name": "Suzlon Energy Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdDBnTUFaTkExX0c1TzN1WnR1MlZtbjdnZWtlZUlaVjBnREs0LVN4R1ktOTAyc09LZ3RLbzVXcnVWNXBrX29uTVZYR0xZcm5KS1lFR3ZyRmJyY2tUSldCYVk0c3BaMDlyNHA4YXJTcUZTT2xmQzAtczR5cUJrRUxMWlg5STNfUlVndGpIb3BHVGlTN282NHhOd0NjU19MTmdDOVZZcFE3QVBxWG9sb2VoT3VfeXpFZDVmUUJ6WERwWmtjNkQ2VkNqd0t4eHJKeVQ1V1hnUE4yQUdLMVBBdWJTdUFwY9IB6AFBVV95cUxOVTNWSzNzRzNmclJQQng2bDNzSHNvV3BHbFV5Y0gwOUlfWmpldUFfRlVxdE5tN095RjBnVlBtdEtwcUtBaWtqa2FObElYT0NuMmgxOXdfU0V2NkRUVUxXajVidTdUNXpiQ3dlZ3FLelJNQzlaM09mTDFRWDFXRWxjWDJhcjZLUlBhMm5EdUk0UXFoamd4cWhqZ0hHWE43MDJobnpQckY2OVZSOTFSUEpVR1JWSk1Semk3SVk3LWVVUzRkX1QxNzdXWEhjaDdFNG1McWdIaTRHMVg3T2F6c1hmZTQ4Tm9mdml2?oc=5",
+  "published": "2026-12-30T16:00+05:30",
+  "fno": [
+   {
+    "symbol": "SAIL",
+    "name": "Steel Authority Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Cupid hits 28% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlJwbU9ESEdpak9ZczB6WE84eHo0UVk5YVEtQ0xFekI5YTMzMVZyMU9EUnRaZWJ6eFhSa1R5bzVOYXFoYk44TktFSl9jeXlxRjlpNnlsVXZyWklZOFJtS0tPNXh0QjlfM3NDVU9pSk1INktQcmRWUmZYS0dzcndFd3NJdFJULVliUTF6d3N6RHRMTWdyYnRKOXpkeXRrRDk0dVBpLV9wWmhJTG5UbDUwNjliTGlseVJCd0dMaXoyMHVtUU9Jc2JxRGpkVDF2ODFLOUVsVzdYN3FodkJ2cndVaHBIYmUwQnBFeEVV0gHwAUFVX3lxTE1MOVR2M3dQQmtiUnBybnFRemFEWVMwTndJMGlmUXJIX0pYX3Fwa3pEUzVOUzM1eUtjMzVQMFhzWDBscDg2QXJWT0hzRl9jaW9ub05sSGtjbG5qdEFVVXNEWUJKWjN6Y2FkaWxzaXdaZ0lEdTVaZnp5aUJWeXdTSFBpdGE2VXpXTDR6ZlRhU1JGZkk3V0c1RTJjanQ1OUZKQUdKS2ZTeUdWcUxsRFVWb3YwX0ZlYkhvSkE4LWgzRGNYeGdJc0NvNlVsZUVEZlhGeXZxZ3pYc2VvM3c1WGdLNXpzNmpuRERPZV91Uk41TTJhUA?oc=5",
+  "published": "2026-12-30T15:48+05:30",
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 96
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Closing Bell: Nifty falls below 25,150 as mid-smallcap stocks drag markets; What lies ahead? Anil Singhvi explains",
@@ -22,7 +67,32 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 42
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Closing Bell: Nifty slips below 25,100, Sensex falls 636 points as mid-smallcaps drag markets \u2013 What's driving selloff?",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWNxYXFTNmk3Wmt2NlRRZV9UeUJ3eWxCWi1LcE0tR0FCRmYzSlVnZnBEZlVGSXdpYUdpRmRQemFWWU1IanhDNFNka250b3FJSzR1a3ZXQ1pxLXNDdHpEMTFwcFBJckk1bDhMbk9JSVB0VHJFQm0yR1B4RDgtb0FJSmIzUU1HSzhiUlBXTFFnYTl6a055bFFyVFlOc1RTZFN6NS1CYzlKaUVvVjBZSDZYX18zdlU0NVlrcHNkNmJBMVVYRHlJTlVSd1pZT2x6SUs3bzJZRGp0WVk5WEl6QjdZelRoWDlGN1hVTDdITmVn?oc=5",
+  "published": "2026-12-30T15:43+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "SMBC to acquire 62% stake in YES Bank in landmark $7.5 billion deal",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT3hVT0ViYndqbjlUVDVYQ05PNjFza2xoVDFmc1dWS0MwU09PMFNtVVNIb0hyd0x6cE5pRzJDUGJuMjhCMG55dzJIVU5vSjJJRHhuRFczWVJsUU5JRjh0T3o4dWNtSnkyYXlFc0lJbTNwQW1iR0xfTUZFTVhpWklqemtHanpMbGR0TTdwRURHeF8xdmdQV2Y2NGQ2eU1IZXZYM0MzUERxQkVULVFjMmRKMVZfWHhUQ2dhQnNEcDZlUHNPQ1hUNktxaERZY0ZUdnhNdzZSQjVRWVdqaUxFNTBNTVlFMWQ5RTgxUVFDR2FwZFlYZ9IB9wFBVV95cUxPNjQ5MG4yRGZZNldTY0RwamZVbVBUa01zem1ya3VOd29NM093RVVYRmEwdkFDdE5PZUVzY2dROG1HMGpwcUhiTDE4Y1pfUl9rSEQ5Ylk5Ri1NVHR4cjloOVItcEoteHhvZ2ppUkJ4RWxnbkdpbHdLZkFnQTJkTWI2OW42akJseEJBeFVMdmsyOHFOc01JZzRSSXdCR3BhMFpHSFY5WDhCdHlPT2MzUE5FMVNQQjdNS2gtMUQzd0RZSDRIR3FGc2Q3RkpfWDlRaS1QeGdWdkpObEJ2RWs2Nm1oNGdQNnl2UEIzSEUxMUdOYWM1ZHNYZzNJ?oc=5",
+  "published": "2026-12-30T15:42+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -61,7 +131,7 @@
   "published": "2026-12-30T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -76,7 +146,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -105,7 +175,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -145,7 +215,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 50
+  "rank": 23
  },
  {
   "source": "Business Standard",
@@ -160,7 +230,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Zee Business",
@@ -183,6 +253,25 @@
   "rank": 0
  },
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "stock insights 7 fo entries groww biocon hdfc bank dec 30",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkhOdWZYVENkS0xNUU1NckFUR2NvSU1DSk9kUHE4Z2RZcWp0NHY4VlF0cUVLMGtTUGNVck5FZElfSFIxVm52eFN0anB1TGFhOGF4V0s4WnhJUFZmcDhuRWREUGRpZVNyQ1puMGtidHlOLWF2TjhNN2dDLWZRTVYtYy0xWjJmc2VITndxYlhGZTNFa2JRSHlIdUVNYXZSSnR1TTFRSlFxVG5wNkhORUNQQmhZNA?oc=5",
+  "published": "2026-12-30T13:42+05:30",
+  "fno": [
+   {
+    "symbol": "BIOCON",
+    "name": "Biocon Limited."
+   },
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 26
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
@@ -195,7 +284,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -210,7 +299,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -234,17 +323,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Cupid shares hit 28% lower circuit on F&O debut",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2lIOUo3N2tVZjc4U1BOb1kyckVtejB6amtRQmZJYl9KVjlLVnBvZl8yMm9ZZGFaR1RhcTNFSVBJQWoyX2RwWXJpNml0bnlFX00yWGZuUEMxSWxqVElBazFab1RZY3dBU1Q0cFFOMXQzajNPYl9sdHR3UXpHOUVSSS1ZUEYtdDUxU1FMZFdOOUpObjFkT3VraHZjZHBoYkNlTFRLaURoMkNXRkYwWVlKc9IBtgFBVV95cUxPeTkzaVhpcUVLRUw0MFhpSUpiRUlLMEtnRVFEbFRBbGRwMTZxNnBqTkFzSjJDMHRzUzRLbl9mdUM0aUZJempFc2xTckwzUGdDN0t0TXprWG9VekQ3dlQxUmVTS1p6ZHRxMGVEZlNtcXRRZURLVE5LWE9aeUFtdFR5bWg2VWxmMWJDSkx5bDZIWktYMkNkMTUwN2psaktYVFVseG9wY19BUkpNSDUyZ3FSbTRqcHA1Zw?oc=5",
-  "published": "2026-12-30T13:25+05:30",
-  "fno": [
-   {
-    "symbol": "CUPID",
-    "name": "Cupid Limited"
-   }
-  ],
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmtQM3pTQmlGYk1sNEFuLXJzc1NpR1NYZWltOWk3UUUtRDAwVjJDbUJHRWZQVjVwQUtKd2c2eVBHdU1HZGJHNEhXbV9KRURZWDcxQV9oN1lZWE9vTWpiNmU3dE5sODYxcm5zTlhMZ0hEdEUxRFF2dDVlT1F6aWpyZ1hnUWJNbXdOdE01anJNdUdOQm8?oc=5",
+  "published": "2026-12-30T13:30+05:30",
+  "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 39
  },
  {
   "source": "Economic Times",
@@ -259,7 +343,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -329,7 +413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 92
  },
  {
   "source": "Zee Business",
@@ -339,7 +423,7 @@
   "published": "2026-12-30T12:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -354,7 +438,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 80
  },
  {
   "source": "CNBC-TV18",
@@ -394,7 +478,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -449,7 +533,7 @@
   "published": "2026-12-30T11:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "CNBC-TV18",
@@ -479,7 +563,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 49
  },
  {
   "source": "Moneycontrol",
@@ -494,7 +578,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -512,21 +596,6 @@
   "rank": 82
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Cupid hits 28% lower circuit: TFCI, Baazar Style, other Aditya Halwasiya stocks crash up to 20%",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlJwbU9ESEdpak9ZczB6WE84eHo0UVk5YVEtQ0xFekI5YTMzMVZyMU9EUnRaZWJ6eFhSa1R5bzVOYXFoYk44TktFSl9jeXlxRjlpNnlsVXZyWklZOFJtS0tPNXh0QjlfM3NDVU9pSk1INktQcmRWUmZYS0dzcndFd3NJdFJULVliUTF6d3N6RHRMTWdyYnRKOXpkeXRrRDk0dVBpLV9wWmhJTG5UbDUwNjliTGlseVJCd0dMaXoyMHVtUU9Jc2JxRGpkVDF2ODFLOUVsVzdYN3FodkJ2cndVaHBIYmUwQnBFeEVV0gHwAUFVX3lxTE1MOVR2M3dQQmtiUnBybnFRemFEWVMwTndJMGlmUXJIX0pYX3Fwa3pEUzVOUzM1eUtjMzVQMFhzWDBscDg2QXJWT0hzRl9jaW9ub05sSGtjbG5qdEFVVXNEWUJKWjN6Y2FkaWxzaXdaZ0lEdTVaZnp5aUJWeXdTSFBpdGE2VXpXTDR6ZlRhU1JGZkk3V0c1RTJjanQ1OUZKQUdKS2ZTeUdWcUxsRFVWb3YwX0ZlYkhvSkE4LWgzRGNYeGdJc0NvNlVsZUVEZlhGeXZxZ3pYc2VvM3c1WGdLNXpzNmpuRERPZV91Uk41TTJhUA?oc=5",
-  "published": "2026-12-30T11:01+05:30",
-  "fno": [
-   {
-    "symbol": "CUPID",
-    "name": "Cupid Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 97
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "11:11 | US dollar strengthens, Cupid shares crash, Aadhaar App crosses 10 crore downloads and much more",
@@ -539,7 +608,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -560,6 +629,16 @@
   "fno": [],
   "read_body": false,
   "rank": 4
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex settles 1,400 pts lower from day\u2019s high, Nifty ends below 25,100: 3 key reasons behind market...",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTmpQUjJkVEVNLWhuNXRjM0hfR1FBOEJCc2lGNlh1LVREWkhfM1YwVFVVY0RtcV9RTmdNWC1PT2ROdFJlMjlsSG1iMFBkVm9mMlg0V3RDbnR6WWpXdlg2QWMzSXFHdndidkxqNUhwLWI2MWRqLTR1bDBrNS16SG5faEh5dWdoZXR3d3dkbFZueU5BZy1XRGlxc3MyLWtrTDJzbjFsOGxzWHFXNHc3ZGV6b0dqTkZJVW1wWjNfWXZseXd6YkhzcnlfM2JfODMyQlpKRmJfM0tBdEE4WXBqZmY1MFUzRTNMRlgwSXlxUHlKVEswTEXSAfgBQVVfeXFMT05WdUxSNkFKVVlTRXNQcDRVTFd5c2RrSjBLVjA1cEYzRl8xWjgyUExmdmpsenpUT2JONXRydmpnYzY2OVZvZE1HdkE3MnNyQ1E2Zkh3dTROQUlFOTJKVHNFNGdJbDFZOVpYOWtFRnA2YzlRcHBrVzFBN29wb1VLWFNaVkJXUXFpR193RVBWYTA5R0F4UWpVUGdtSDRwaWg4SHJqejhoYlk3V0tfVDEzUUpTNVcxemZCam5YRWJyWk9LUlhqMWtBT0E5UkUyVzFNM1JYQndORjRSV0ZoOGVsRXF0clRVZk1KeVF1bG1VLUE0MzNQeDlaTVI?oc=5",
+  "published": "2026-12-30T11:00+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -609,7 +688,22 @@
   "published": "2026-12-30T10:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 94
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Cupid shares hit 28% lower circuit on F&O debut",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2lIOUo3N2tVZjc4U1BOb1kyckVtejB6amtRQmZJYl9KVjlLVnBvZl8yMm9ZZGFaR1RhcTNFSVBJQWoyX2RwWXJpNml0bnlFX00yWGZuUEMxSWxqVElBazFab1RZY3dBU1Q0cFFOMXQzajNPYl9sdHR3UXpHOUVSSS1ZUEYtdDUxU1FMZFdOOUpObjFkT3VraHZjZHBoYkNlTFRLaURoMkNXRkYwWVlKc9IBtgFBVV95cUxPeTkzaVhpcUVLRUw0MFhpSUpiRUlLMEtnRVFEbFRBbGRwMTZxNnBqTkFzSjJDMHRzUzRLbl9mdUM0aUZJempFc2xTckwzUGdDN0t0TXprWG9VekQ3dlQxUmVTS1p6ZHRxMGVEZlNtcXRRZURLVE5LWE9aeUFtdFR5bWg2VWxmMWJDSkx5bDZIWktYMkNkMTUwN2psaktYVFVseG9wY19BUkpNSDUyZ3FSbTRqcHA1Zw?oc=5",
+  "published": "2026-12-30T10:14+05:30",
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -624,7 +718,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -664,7 +758,7 @@
   "published": "2026-12-30T09:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "NDTV Profit",
@@ -674,7 +768,7 @@
   "published": "2026-12-30T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -684,7 +778,7 @@
   "published": "2026-12-30T09:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -709,7 +803,7 @@
   "published": "2026-12-30T09:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 38
  },
  {
   "source": "Zee Business",
@@ -729,7 +823,7 @@
   "published": "2026-12-30T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -764,7 +858,7 @@
   "published": "2026-12-30T09:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -779,7 +873,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Zee Business",
@@ -789,7 +883,7 @@
   "published": "2026-12-30T09:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 29
  },
  {
   "source": "Business Standard",
@@ -809,7 +903,7 @@
   "published": "2026-12-30T08:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -835,36 +929,11 @@
   "rank": 2
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton...",
-  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPRHVzaU53M2MxR1N1N0JHcVktbzFpc3pnV2pEU1AwVlhFWGlfSkdvblNGb3VVdF9KZmdDeFVPSnZMT3pOR2lxX19jb3BNalZuNnBSUWZoWGE0Y0NxVURxUm5vdFNSTGFuemhacUdLb3J1anFOS1p4akQ0blFZenZ6SzhEejMyLXhsTjlVRkhaVk85Um5QWFhxMlRtOEJjUFVjRFVXVnp6SXRSMG1jbzREYlhzclA3WW5OMEhPelM2NmNzeGNVdnY0MnkxbHNoVVQ0aEoyOVpYd1JWUjg2LTZWUmZBbEw1RURUNXExRDFXM2J2S293SWg4NGM0U2pUcXpUZTFtclhvNUlSdUtEQkJnOWhJTHJwM3haMVVEc2tIZEF0NGpIU2fSAasCQVVfeXFMTUxrRGw3UC1leGZVVmRVeEpVT01UMEFxRm1KVEM2LVNXbmxJRWRjTWZzLWJXQXA0dm1zajBRX3AtMG5FelM2YWttdDJrbnRGeGdzVFVMdXZ1QjhQYmdoZndETFgyWkJDQi1yb0tYV1d2R3g3TmVrLVR2ZlhvcGpCd2RuMFlFbUFNNW1CMlpDYkU5WnVFYWJzcnJHdWxRdDRiaFNlNmh1ekJQd2xWUVB2YS11VlRfWWpCd2lhSG5OVThJOHFTTzFPbmU3M3ExV1I2UmVPUUpXckItRGotdXhVVXhUUV9rcmZfUl90T0FHS21HcWprdmE1eDRaVkNXMXlhM0RrQU5qalNLNmVvNS10WU14TWRKU3ZWU3IwbHZnU1Q3VmN4ZXNiQWY0bG8?oc=5",
-  "published": "2026-12-30T08:40+05:30",
-  "fno": [
-   {
-    "symbol": "360ONE",
-    "name": "360 One Wam Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 93
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Gold vs Nifty: Bullion lags equities in 2026; trend to repeat next year?",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3RQelVBaVBiUDZMYTFXZzFmS1VXWVNaTUF5Q0ZqQVQ2TXlsSTlkQmZqOUJpTWFvV0pTQ0tVc29IdldqYjdRTGRNNFFHazFndVpGMS1OMEVWSTBadWtacUVCUzl2WlRKUXRiVjFnQWFOS3lyODZOR2ZuUjJ0M1VJMmdVUnoxTlFmS0VnOTlhLTVFajlSTDFtUGpQQ3RIeWp4QlRRN0ZDZzNwR1dWOTlyNzF6eE03enpRYjAyRUlMWnFNRTlOU05Gem9fYVlzczd1NWfSAdcBQVVfeXFMUE1TNXBpOVZ5clM2MHBSQV91WDVoYUtEMEJDOC0wbEZqd3ZUZlpJaVp4cm9ScnE1N0VBUVNXalZZczF6NGd4VzF1Z2VrYTcwMHZISXlpb1dyZXBwc0pNVXhaVnNCd0J1ZThSbTJLWm1hamV6cllQeWlaYnVTQXljTXNObHA4cnQwbVF5aGxVdG95X3lINUZWQTRkUjk0ZXpaQ1JFODE3ZUpmYnRoenRuQVBKZGVUZDk2aVlkNmJaRW5fVEFtbExFX2NTSzRqMWNCMUE4M1NUZEU?oc=5",
   "published": "2026-12-30T08:37+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 6
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Can Nifty defy tepid global markets? 7 new stocks in F&O segment in Jan series | Opening Bell",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM2NnUjZ5RDZWZXhmaDlCNzVBUmFTZnhJVVJIaWJVbnhGemhyV3FDRmZhbjZqVWktaUJiYUJSVTVSbnBaRm1WNjFqcVlyY3ZaRzN0UktEd0U0bm1rMjdGSnBBaUpROXdDX0I1VDk5YVB6ZnlvWjZYM29SNExhOFR1ZnZIRGhNQ1pOUUpWZlNvVlBUT1JSSFdwV0Fnd1RMNUhvXy00ZjdzbENHWEd1ckJsbTBfODE0ckJhMm05a1ZDNHc4SjR5RWRjQkNXb0F2ZWpkbWlsVlhXemh6MUtGcndmVmVVNE9tWE1Zd0J6VEw1SjVYeWVWdnfSAfsBQVVfeXFMTUNRa1hmYlRHeV90YXpyWWxfeUs2cjZ2RVZOZWFHRUFvSVpKLWx6dHYxZVNjSEt3ZWdVQ1lkSGVENG11RWo0UUJhMjZ1MFdSTVVHcUE5YUJhWnhMek9yX2xLdkEwLWt4aTNjWmJGRGpxSXoyeUEwMlZPZGdtYWkwSFduRGZnTFAxdTJ2emhnMlpJUjN0R05ackY1TC00OW5WSFl4N2xSZW5hUDNhTUx5dm9SeHJNcGNpNTFQV05lZVNLcEZYMUlEbUF5WGRzTU9oUERaTGVTZWQ2Nm1LZlFfbGp3Z1RHOVJvRDRYYTI4UTEwdzJVZTFGTHpPVjg?oc=5",
-  "published": "2026-12-30T08:32+05:30",
   "fno": [],
   "read_body": false,
   "rank": 6
@@ -915,16 +984,6 @@
   "rank": 65
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Trading Plan: Can Nifty 50, Bank Nifty stage a rebound on the first day of the January F&O series?",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdTBKdWZISEwyRlkzZnFicFVQdEJwT05QZkNnU3dSWDExcE9sT0J0QnRMSWR0RzluUmxZSk1kc1AwMTdjU0x3RWUtUXV5STA0RDR2am5ZTUNhWEZXd2hCWW44RHBRdnFoVXRzQmk3UWh3Nmp1aDBDT0cyWHd1R1Y4THZST2NfWlJtNUNaM3BHNjJMYWtNRHF4cUhoTEZHQ1hERV9McUN6T0Z6ajBKVU43OUpKeDhVZlVSV1c1RXdmS0UwYWdKVG1EQm04Z0MtcTZxYUZIaWpVVVRHQzF3RHZITjMxUzJlS0ZBM25aaVR5SjdvUdIB9wFBVV95cUxNa1ZtV2IwSzNxdVJ1RzJEckFwMVNLRlk1T0N4WEVDeW9GbVprRjV3ZzhCRzZNcDBZSWJxWFB6UWQycmx6VVFNUjhmRGU5dnN4Um80ZHRfQzdTaEowT3VzbmJYT1lvWS1DeVpuNnFPTTVhZGU1TUFqM1dubmoteW9ka0ZTOThWdEpOMGVCUnV2c2Z6eXgtZEVra2piMDJNMTdlNWZNSUpibmhzZmhnTmYzMzBmNGVoTU9sbDhMcUJwYVY5NGZaS0UyRElIS2d4U3dTZnN0V000Snc2a3ZPTjh0dHNOalFKVmtyVXd5QmhTWE4xcFJMYVZN?oc=5",
-  "published": "2026-12-30T08:09+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 9
- },
- {
   "source": "Zee Business",
   "kind": "watch",
   "title": "Stocks to Watch Today (Dec 30): Waaree Energies, PhysicsWallah, Ashoka Buildcon, SpiceJet and more",
@@ -937,7 +996,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 52
  },
  {
   "source": "Business Standard",
@@ -966,7 +1025,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -1013,7 +1072,7 @@
   "published": "2026-12-30T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -1028,7 +1087,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "CNBC-TV18",
@@ -1181,6 +1240,21 @@
   "rank": 8
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+  "published": "2026-12-30T07:03+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 9
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Stock Picks Today: Infosys, Paytm, Vinati Organics, Apollo Tyres And More On Brokerages' Radar",
@@ -1208,7 +1282,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -1269,26 +1343,6 @@
   "fno": [],
   "read_body": false,
   "rank": 45
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE Quality Live | NSE BSE Quality Index Today - S&P CNX BSE Quality | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkakUzLXBtVmdGSWRDVEY5UFVvZHVCdUxwekFJS19oakJQWjkwejRJeWhUYk41UnZ6Z3ZZMWhTZWl6QlQ2ZVJUbUs4a1NUbnhsT3ZnbVRKbUx2dW15VlZWSm9hUjBjLTZ2aEZFTWg1ZXI3dw?oc=5",
-  "published": "2026-12-30T01:38+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 44
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "BSE Select IPO Live | NSE BSE Select IPO Index Today - S&P CNX BSE Select IPO | The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGdnbUtGMmRCTFZzWF9VN3ZiMHBVcWRJbEh5ejB2TDF4ZVhIYTRVd3llZ2V5Rk9RMUh5Y0dkLXFORlFNQlRjMUMweVp0Wkc3bHdURU5ZcEYzbzRuNzgzYmJWSG9oUkNXNkRzTFpnbkVxQmRXbmc?oc=5",
-  "published": "2026-12-30T00:54+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 39
  },
  {
   "source": "Business Standard",
