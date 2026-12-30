@@ -1,5 +1,30 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Cupid shares begin trading with futures and options contracts today; Details here",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYkM5M2VqSHRfS1JBdmppc2dya1hxY0dDa1RDZ3hrZ1B5RVg4Vm1uUlotTk14M096MFNJdkpQOFJKLUh4Mng2ZmFNSHJ4V3BTQmxYUE5fZWtJMWFQVFlmNFdWeXpFbldva21tQl9hbzZrN05Id2hPRWtQM3Z3TXNfYndUck9DVU5JUGNlNWpXODEyWng1eUxrMUFuNUFoQ3QwVm5QZm94cHRHMERwSTgtOE84S1RoUWFGMFV0ZVJSenZ6ZEZuN2lucFdfdkRxZW5rTkJXN9IB2gFBVV95cUxNTF85UnVUT1pvUHlxTnBzbHlIbGc2OFZjRDFPWUdzVm5lbm1DRUoyMUo3dDZNZ0hFQTlUQ1JvUlBpek5HdjlmWGgzMktMajhKc1IycDRrdEp2X1B2OUdqZHNJWGJYb3Y1VVc4RXA5WmdRZU9PQmJWM0RJTDVuYWNNQXgxcXlSRUNpT3hYQ296VW1rbXUyTGE3QWdtNGpBeTJNaTFERmQyQWoxLXR3SHFZMlg0VGJqTnh2Ym5scGU5NDgtQzdFcWtXeGdvc3hWTzdORDB6VUtod3g0Zw?oc=5",
+  "published": "2026-12-30T06:23+05:30",
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 16
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Inox Wind Ltd. Futures: Live Inox Wind Ltd. Futures Contract Prices",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tQzJjUjVrbVkzbzE4VTlWdVgybzdHdTF5djBsOTR5SWdtckV6VjNVRUd5QjdhZElYTkE4dTB2SXUtX2V3Z3B5TjRPRjFBVTg0VzdUX09zUUNUTWpQUllJRTQxaGZhdWNpdFE?oc=5",
+  "published": "2026-12-30T06:17+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 90
+ },
+ {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Acutaas Chemicals Futures: Live Acutaas Chemicals Futures Contract Prices",
@@ -12,7 +37,32 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 83
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ITC Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVBTS1FKSmptUllRUzl1Zi1fckp3d2NLOFVkYTRZU1dvZ21zeHp5QTZGWGctQk1qc0FKR3Jxd1o1VENHNlBVdmxhTjRVM0pYd0loV3hKbWVJTU1vMUF5WjNrTGViWGxBUjljWTlBbHl5d0FJSlF0V0dYYlRUOFdROVV3?oc=5",
+  "published": "2026-12-30T05:01+05:30",
+  "fno": [
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 28
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblNFZDEwOEdqOWppb29uVUx4MW9SV0NJWkNlZzUyRk5YUWJNenMzZDhIOThiNTRIVmpPeTIzYVZxZGRVS3Nrak16VFQtR0g3OXExV29WSzd6OVZsdmxOOVNvZE05YkpxMjNXTjNfQ3ZmcktIdVBKb01LUGRPOTU0OE9mOFFWb3hYMi1xUXVNUjRHcUlOREhkU195QQ?oc=5",
+  "published": "2026-12-30T03:31+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -27,7 +77,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -42,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 63
  },
  {
   "source": "Moneycontrol",
@@ -52,17 +102,7 @@
   "published": "2026-12-30T01:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 41
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSDNzSGFHbDZ3VUpsMllpRE95QmdidU5nVW5BMWp0SEVPenhQX0ZEd1lVWF8tMXMtZ3F2anYyVzRIU0k3SkFHVXBZMWxfMlN6LXZLbHRTUlZ6aE9PbVFzS0pFWXdPc3RleUNwSjNRSkc3bXJ5b3lkM2VFUEgwd3NtR01nb0JKZw?oc=5",
-  "published": "2026-12-30T01:43+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 18
+  "rank": 40
  },
  {
   "source": "Moneycontrol",
@@ -72,7 +112,7 @@
   "published": "2026-12-30T01:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 97
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -87,7 +127,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 79
  },
  {
   "source": "Business Standard",
@@ -97,7 +137,7 @@
   "published": "2026-12-30T00:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -120,6 +160,6 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 15
  }
 ]
