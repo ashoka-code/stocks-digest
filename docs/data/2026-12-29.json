@@ -47,7 +47,7 @@
   "published": "2026-12-29T23:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -83,6 +83,21 @@
   "fno": [],
   "read_body": false,
   "rank": 2
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "SBI Selects 1,501 Probationary Officers To Strengthen Workforce",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmZPRWRQYTBmaGxlR0NNbzZiNnJmNk9QdDFrU0gyZXc5TXhmNENjbENLcWxXM1F5T2pBQ01rTUVBckxPdTZIVDFEX0ZPTHB5emJpRUZkeTBsY0dHLTEzMzBQcWtuZzMxOHNFdF9lUGp6WG9aRHVoQ3ZfNE9lMjR4YTU4R3h6Yk9LcWNnV2JmZ0dHTHZaaTU3SUVvOXQ2ZmsxME94VXdLNGNLZlZt0gG0AUFVX3lxTE94QTdJS081Z21Tbk1Hakd4ZlQ4RWJXQjducXA2MDk2OV9vdG44NFB2X0VEZ1cwNE9VNWdET09IY0o0S2ZxZWZYeEtkMnVIRXl2V1FkYnBIWDFnbTZTZTZ6Nkg5d09FNmZFTHhsVU41eTZwbWNkOXN6ZEd5c25ubzlFVGM1Z25jU18zTHZ4RFhhWl91R0NQbzZ4azVoYWFCeFg4ZGFTeXJBVm1COG56RjMya1BUWg?oc=5",
+  "published": "2026-12-29T21:42+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 45
  },
  {
   "source": "NDTV Profit",
@@ -151,7 +166,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "NDTV Profit",
@@ -174,7 +189,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -246,7 +261,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 56
  },
  {
   "source": "CNBC-TV18",
@@ -296,7 +311,7 @@
   "published": "2026-12-29T18:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 89
  },
  {
   "source": "Economic Times",
@@ -364,16 +379,6 @@
   "rank": 34
  },
  {
-  "source": "Business Standard",
-  "kind": "news",
-  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYTlvZFF3aGtqaGxHM2gyTUVaRGl0WUFzMkw4UHNrSUFudXczUXFFNUFMdzZVZWVlWDlVdTVCdFpaMEs4NHFsSnZTTW94SmRneWFkQ2w5em9iNGJQQi1Cak5YQ1dLblVxMG4zcUFqVFk0dWVqemRwTTVYbkdaN2hYWktKUGU4MjczdnlXenZ5NndJZ21lQ09yMFEzQnNjdU9ycjVNMEM1cTdqWC1VX3Z5a0dRbXVwVlZnM0VpSzl4SUQ?oc=5",
-  "published": "2026-12-29T17:49+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 24
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
@@ -386,7 +391,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -411,7 +416,7 @@
   "published": "2026-12-29T17:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -461,7 +466,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -536,7 +541,7 @@
   "published": "2026-12-29T15:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -565,7 +570,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 62
+  "rank": 60
  },
  {
   "source": "Zee Business",
@@ -575,7 +580,7 @@
   "published": "2026-12-29T15:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -617,7 +622,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -657,7 +662,7 @@
   "published": "2026-12-29T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -677,7 +682,7 @@
   "published": "2026-12-29T15:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Zee Business",
@@ -702,7 +707,7 @@
   "published": "2026-12-29T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -712,7 +717,7 @@
   "published": "2026-12-29T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -742,7 +747,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -752,7 +757,7 @@
   "published": "2026-12-29T14:42+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 54
  },
  {
   "source": "Moneycontrol",
@@ -822,7 +827,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 32
  },
  {
   "source": "Zee Business",
@@ -832,7 +837,7 @@
   "published": "2026-12-29T14:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -851,7 +856,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 34
  },
  {
   "source": "Economic Times",
@@ -871,7 +876,7 @@
   "published": "2026-12-29T13:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -881,7 +886,7 @@
   "published": "2026-12-29T13:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 11
  },
  {
   "source": "Zee Business",
@@ -891,7 +896,7 @@
   "published": "2026-12-29T13:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -925,7 +930,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 71
  },
  {
   "source": "Business Standard",
@@ -987,6 +992,16 @@
   "rank": 57
  },
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlpRMHdHSWRGdFFFWlhyLXRiNHM5ZGhEV3VGQVhwcFZxbUx0WWZodDRwN3Y4UHg4MXVKSE91ZFY5OGJJdUVkSWkxYXRPS2tLRF8tTmdYOHFZOHhvOGFXRFJOYk00NU8tZTlzRU1Kd00xRzJGNG1BSjFoWlNTbjZQTlZfNVl5WjVMMDFYaElWSURtRm5aTDBHbzBHTmsyekprMHpQLS1LYy02b2E3M3hhTWJRMk9hU3pwSi1HSkJwTnZwRnB2dEVVcg?oc=5",
+  "published": "2026-12-29T12:09+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 44
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Why Bandhan Bank, Info Edge, RVNL stocks are in news",
@@ -1018,7 +1033,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -1033,7 +1048,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -1043,7 +1058,7 @@
   "published": "2026-12-29T11:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -1058,7 +1073,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 66
  },
  {
   "source": "Economic Times",
@@ -1078,7 +1093,7 @@
   "published": "2026-12-29T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -1103,7 +1118,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 65
+  "rank": 69
  },
  {
   "source": "Economic Times",
@@ -1118,7 +1133,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1137,7 +1152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 98
  },
  {
   "source": "Zee Business",
@@ -1167,7 +1182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 53
  },
  {
   "source": "Economic Times",
@@ -1177,7 +1192,7 @@
   "published": "2026-12-29T10:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "CNBC-TV18",
@@ -1187,7 +1202,7 @@
   "published": "2026-12-29T10:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -1207,7 +1222,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 45
  },
  {
   "source": "Business Standard",
@@ -1222,7 +1237,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 72
  },
  {
   "source": "Zee Business",
@@ -1237,7 +1252,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 61
  },
  {
   "source": "Economic Times",
@@ -1267,7 +1282,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -1296,7 +1311,7 @@
   "published": "2026-12-29T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1341,7 +1356,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -1371,7 +1386,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 28
  },
  {
   "source": "CNBC-TV18",
@@ -1391,7 +1406,7 @@
   "published": "2026-12-29T08:38+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -1410,7 +1425,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 60
  },
  {
   "source": "Business Standard",
@@ -1420,7 +1435,7 @@
   "published": "2026-12-29T07:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -1493,7 +1508,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 78
  },
  {
   "source": "NDTV Profit",
@@ -1508,7 +1523,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -1590,7 +1605,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -1609,7 +1624,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -1619,7 +1634,7 @@
   "published": "2026-12-29T06:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 22
  },
  {
   "source": "NDTV Profit",
@@ -1634,7 +1649,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -1653,7 +1668,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -1680,6 +1695,6 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  }
 ]
