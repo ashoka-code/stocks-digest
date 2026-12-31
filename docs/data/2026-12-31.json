@@ -1,5 +1,24 @@
 [
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Seven Stocks To Buy Today, December 31: IRCTC, Coforge, Biocon, TVS Motors, And More",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaDhwOTlqY3A3YUtMcjdTQUN0cnlLaDR5VmJ2em5zaFNrWHNMbkMwY1k2ZkJSNkh2Q1JUV3l5RENEYWZ5RWJLeXhrZEJiem1lRTRIbUp4aFRJS0tWUlItWUV6am5hYlZtXzFEY3N0NHh0X20xZDh2ZzAxRXRkZWhEaTFfUlFpVm1NVHNPS0o5RjZBX1BrbWc0VXNYS0tncFNRdEdhRDR3cWlIWWxQX2VscjlEQnZwSWVUT3YwR2ZpQTBvVkRvTEx3WjVuUEk4aS1laUZSb0wxdzh6ZVI5YWtseHdVS2NtY3lQUGJFV3lYRVEwQnk5MFFLbWMxUEZLWGpqeXfSAYoCQVVfeXFMTThKdEhfdmRxclM3cUVVeEJKdnpsUXhVSDRsem1LM3NEV1ZHYUFiZ0x1MjVUdkRIdFpmVm50aXVhUjV4Vm9ILTh3Y1dHNkYyM0t1QTM4NWJsaGFVOHI5Zm55aDloNnYydklyRy1nZzdhVk4tNEdVTjRwNHFBRm9HY1gxLWZyX3VkMmZLN1kwOWFzMGtzOUNqbloyeU94NmJjWmxHU0NPNm5ZQm54ZHVLcW5OUF9RbndhOGdlV0tHM0Z3dXlrcTdZTWdmMVhmOTlrQ3lUSFNXaVcxdnNXTnV2Y1ZldmJtVlBCaVlVWVZrWE5JZ21kakRZa2ZPeXlZQ1VkYUZhSW02ZWJBT0E?oc=5",
+  "published": "2026-12-31T05:20+05:30",
+  "fno": [
+   {
+    "symbol": "BIOCON",
+    "name": "Biocon Limited."
+   },
+   {
+    "symbol": "COFORGE",
+    "name": "Coforge Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 76
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Yes Bank Ltd.",
@@ -12,7 +31,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -37,7 +56,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -52,7 +71,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -67,7 +86,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -97,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -112,7 +131,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 39
  },
  {
   "source": "NDTV Profit",
@@ -143,6 +162,6 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 78
  }
 ]
