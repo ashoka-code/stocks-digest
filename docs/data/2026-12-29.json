@@ -7,7 +7,7 @@
   "published": "2026-12-29T23:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 34
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -97,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 52
  },
  {
   "source": "NDTV Profit",
@@ -176,7 +176,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 24
  },
  {
   "source": "NDTV Profit",
@@ -199,7 +199,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 43
  },
  {
   "source": "Moneycontrol",
@@ -281,7 +281,7 @@
   "published": "2026-12-29T18:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -321,7 +321,7 @@
   "published": "2026-12-29T18:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  },
  {
   "source": "Economic Times",
@@ -426,7 +426,7 @@
   "published": "2026-12-29T17:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -436,7 +436,7 @@
   "published": "2026-12-29T17:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Economic Times",
@@ -541,7 +541,7 @@
   "published": "2026-12-29T15:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -580,7 +580,7 @@
   "published": "2026-12-29T15:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 77
  },
  {
   "source": "Zee Business",
@@ -590,7 +590,7 @@
   "published": "2026-12-29T15:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -682,7 +682,7 @@
   "published": "2026-12-29T15:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Zee Business",
@@ -717,7 +717,7 @@
   "published": "2026-12-29T14:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -768,6 +768,21 @@
   "fno": [],
   "read_body": false,
   "rank": 95
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Bandhan Bank News - Bandhan Bank Announcement, Latest News on Bandhan Bank",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOUROTnI4eUduUVgwbVdPeVlZYmdJeG40ZFN4eWd5S0hkeTN0UVFpTlJjQm5QM1F5VldxLWY0UXdPYjVwOFJFMUdqU2Ixc1M4RGRDUmhXc1Y0WWdMMGhNXzdvZWlzTGdaYUgtWVVHWlZJUGlYeHlZdGhTTC15NVJWRS00dlRFWUJINENteTExRQ?oc=5",
+  "published": "2026-12-29T14:28+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -827,7 +842,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 71
  },
  {
   "source": "Zee Business",
@@ -856,7 +871,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 73
  },
  {
   "source": "Economic Times",
@@ -1009,7 +1024,7 @@
   "published": "2026-12-29T12:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 85
  },
  {
   "source": "Zee Business",
@@ -1083,7 +1098,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  },
  {
   "source": "Economic Times",
@@ -1103,7 +1118,7 @@
   "published": "2026-12-29T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Business Standard",
@@ -1118,7 +1133,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 84
  },
  {
   "source": "Business Standard",
@@ -1128,7 +1143,7 @@
   "published": "2026-12-29T10:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -1162,7 +1177,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 51
  },
  {
   "source": "Zee Business",
@@ -1192,7 +1207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -1202,7 +1217,7 @@
   "published": "2026-12-29T10:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "CNBC-TV18",
@@ -1212,7 +1227,7 @@
   "published": "2026-12-29T10:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Business Standard",
@@ -1232,7 +1247,7 @@
   "published": "2026-12-29T09:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 86
  },
  {
   "source": "Business Standard",
@@ -1292,7 +1307,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -1366,7 +1381,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1421,7 +1436,7 @@
   "published": "2026-12-29T08:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -1460,7 +1475,7 @@
   "published": "2026-12-29T07:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -1548,7 +1563,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 60
  },
  {
   "source": "Economic Times",
@@ -1600,16 +1615,6 @@
   "rank": 5
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Live Updates: Sensex falls 250 points, Nifty below 25,300; PSU bank stocks slide",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
-  "published": "2026-12-29T07:03+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 5
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "TCS, Infosys, Wipro: Trump Turns Focus To Offshoring Of US Jobs, Kotak Warns Of Fresh Policy Risk",
@@ -1630,7 +1635,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -1659,7 +1664,7 @@
   "published": "2026-12-29T06:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 32
  },
  {
   "source": "NDTV Profit",
@@ -1720,6 +1725,6 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 45
  }
 ]

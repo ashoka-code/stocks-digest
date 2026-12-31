@@ -1,5 +1,50 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Cakes beat biryani in early New Year's Eve searches on Swiggy",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEdUdXdWMDY0d3lMbnBmTG05bDdZYmlibUpiZXpoS1lvVjNyd0VYa1pHclRvWURYRzhOOG1hVEJhdHJhZjVsc2VUelUyV0dTRERsRDNBSjF2YTRzQW1udnA2MUJYMDhfQzUtV1hXOU1aTWM1dW5RU1J5MG1EWnRESGNiUmxHNk91OTByT0pkOG5QLVBZRHE5cmxBN3kzT0pNQlRsMG1BTGtCS0hORmFGeGZXQ2plb1dR0gG-AUFVX3lxTE1HNlkzYTJQc2JGR1BUcGZDMGVBa1dxSE8yMWxNWUc0d2tNaVBaNFlsN0RhV0UxamUtTlZRc2p0eGIwdEcxOF81eHNTY194ZTNWbHpCQlFFa3NyRGxINDFLemZuMU5fR183eHMtb1Y2d2hPbXlUUTB2a21MbnpseUVmU3FHYVg5VTZzWVdMMS1abnc1NnNhVnVfRU9YQWFMbDJ3UTY2X1c5dHVwRnI4MDRGdXNJd1pNcHNGeHlSbGc?oc=5",
+  "published": "2026-12-31T22:04+05:30",
+  "fno": [
+   {
+    "symbol": "SWIGGY",
+    "name": "Swiggy Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 31
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Top10@10: Nifty breaks 10-year winning streak, Yes Bank falls 8%, RBI flags multiple-loan risks",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeVhrcWdKcFV4LURWUUpGSXh6Q1lsVGg3VERfYUd6MnlmQlF1ZVpPODdLenRrY0ZJeDJTYmc3VmM2RGpuUHRRMWM5dTlHU2JVeWRZVUd2WU1DVjFzRksyc3pEOG8zWnFyZ3hMTGwxY1hLbXpSVGVQbDVxTmtTQlA1YnJsTFVWRWNhYlJrRnlTc3pyZDNpZ3hmQjZzeVhhYVgwN28wMFNkeWd6WUpxWFVKLThUT2dPb1BtNWlkcDNHcWhQSDFoUjZEdktjbDR5WnRpWXJITGhB0gHbAUFVX3lxTE9kUXN2MHpULWZWQmFYc2JvbVBDN1VWcTdYTnlfYVRUNk1UYkM4WWVzSG0wSi1sZXQ5dzlZMDZKMUVBd0gyYTFNUHFlZW9hZmUzcTE1ZjJ6Sk9qWjdoYTBTME1LSklsTW1tUHJSSjNqWnhveHRyQkk0bXNvcE45OHNBVGV3a2tlVDlMaTExMjdjZzZtaGk2bDUtbkZqN0dNS3pjVGdKbVpoLW1EQ1J2dHVZMEQ3WF84ZUJhXzM1TFRsS05SRkJsSG81dV9oZ3lGREU0U0NBVkxsRmNNdw?oc=5",
+  "published": "2026-12-31T22:00+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "ICICI Bank clarifies digital banking outage was due to technical glitch, rules out cyber breach",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdGZoM2JfNkVDYWM0U1c5ZjBlUVk5ZkEteHhnQ3pYVDY2VVpyRC00VHl6VVRjMzNlMmRBWUV3a3BzNzNVNkxoaXJWbjZhRVNJQ3Y3NWtIWldaNTlSbkNJaTQ1QlZPV3BIQ005d0E2WVJHQXpUaHF5T2RqdVZvVFZrNkRNbW1iMHZST3VKZDhTQXVOdXBrN3M2NTFqLVlkYmdnODZQeTNYcXltUkE2Q2tQeEVHOW1wYlVrYUlzakZ5MmYzTlhEajdaLWRDZUllMWtDcDVsMmlZN2xPTllvaGhpTU1ISdIB6AFBVV95cUxONzVYcmhUdTJjNEVmdW9TVUNfRlVNREowMllPVGtHQUt1amF1SWpiS0phVUotYVZ0dmFtb1hGbTNUV1AxMjdmcG1US0cwT3UtSTNYV25mSHQ2VFMxaGw1aGNGTmdQNl8ya3lTb3hWdm9scVpiNUxwSW1RTWVhTDFLLURZNlVoWFl5N1BPQV9LTUItMTFOb2VKYnJja0MtNlZDWVRHMXJhVE9lR3RmbGZlSWJTOGhoWFNiV2JYSlMyeWs4cWJPNW5laVNaRk82VWZNNG9LcWhxUVppM2tPQTBWejRaRjBfNDdm?oc=5",
+  "published": "2026-12-31T19:41+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 84
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "December Auto Sales: Royal Enfield, M&M, Tata Motors, Maruti and others \u2014 who will lead the race?",
@@ -22,7 +67,7 @@
   "published": "2026-12-31T19:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -56,7 +101,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 44
  },
  {
   "source": "Economic Times",
@@ -100,7 +145,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 61
  },
  {
   "source": "NDTV Profit",
@@ -165,7 +210,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -175,7 +220,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Zee Business",
@@ -240,16 +285,6 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "> Location Details > > Location Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWi1venBpbEZMUElmWTFvZEVfdmNrSlR1c1ZiRXducGJkWHgtUnNJUGt6ZlhsSGp1WU1JcUgzY3RYSHJZemJuUjQ5dFNzT2dFYVNicU1YUmdLNTV0ekEzWk0yend4dS1PVXpxMUt0QWJCNjFjY3ZXZlMydGFVUmE2YjNTOUdyaWpUVUtGRV90T0VxM1R4SmIw?oc=5",
-  "published": "2026-12-31T16:54+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 24
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "INDUS TOWERS Ltd.",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
   "published": "2026-12-31T16:46+05:30",
@@ -270,7 +305,7 @@
   "published": "2026-12-31T16:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 87
  },
  {
   "source": "Moneycontrol",
@@ -342,7 +377,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Zee Business",
@@ -352,7 +387,7 @@
   "published": "2026-12-31T15:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -395,6 +430,16 @@
   "rank": 1
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnlRSHcwNFQ5ZlhLUUQ0QU83al9MZFNidlpXM25MQ1ItUEJVWVVFWmM5VnBBNWt6QXV4QklzWE9lN05WQ0FhWGxNRmo3SUpDZjZLLU53UnBhYkc2V2FhdGhWOFNCS2FvNlYtd3N1QjVtV2Y3VjN5SFNLenl2SmJoTG91RV9ySmc?oc=5",
+  "published": "2026-12-31T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 57
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Markets In 2026: Nifty breaks 10-year winning streak; BSE, Pharma shine while IT drags",
@@ -402,7 +447,17 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Edelweiss Nifty LargeMidcap 250 ETF",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkdEeVVjVHVKczN0OUlqbTlrMG9vcEJhb3h0eXBXd0ExMkhwNkZ3cXc1TXpDNnRpVDVZRVMyMDhFVmpKdVR4WFI4ZWctM01haGtPQ0FESjFRNWlsU0VYU3RoZElVV2Z5SEVaamRrRWxybEhKenFHZGt6M1ZaMnRWanhEd3JxdDVaWU44ZlhrdzM2NDg?oc=5",
+  "published": "2026-12-31T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -412,7 +467,7 @@
   "published": "2026-12-31T15:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -462,7 +517,7 @@
   "published": "2026-12-31T14:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",
@@ -477,7 +532,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -502,7 +557,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "CNBC-TV18",
@@ -536,7 +591,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -610,7 +665,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -620,7 +675,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -635,7 +690,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 89
  },
  {
   "source": "Business Standard",
@@ -654,7 +709,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -768,7 +823,7 @@
   "published": "2026-12-31T12:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -783,7 +838,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -803,7 +858,7 @@
   "published": "2026-12-31T11:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -870,21 +925,6 @@
   "rank": 18
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Cupid shares hit 30% lower circuit for second day, multibagger stock plunges 46% in just two sessions",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVRTbnNBeGZZYnlaT28tWFBpLXJ3MVJSXzZYN29JTmhqVkVFQ3VXMjlfcWJram9EVWpyYXYyZl9hNGk4ZjhzSjB0VEJlMzV3dlI4VFFWRThOLWREV0ItbkRoajVrbEIxd253UUhzb0w0RjI2ZHN6THduRHJUVXkzdmZZa0RSNkVfYWJIbjdHR2tpTk1uZzk0OU14QzZSN2l1dUx6UjU3TWRYN3RJcjlFRTl5MDVpNWVSOE42bGlxUXJYZkZhWkNDWVdWS2pSWEFOb1JBajNsLVJtR2lsMUtGUmF3REZWNmFNcFNyb2JDMHRDdEFBcnfSAfsBQVVfeXFMTkhqSlYxSloyamNwd3BTYmVCTWp2SU5way1ZekZSeVVuQmEwMmZaZUNtYmZTM1pPZm5yOTRYQUotODBqbGhhUEJtcFRZNUJZTU4yTFF5VzlyRjUxS0xxMlpHbDMwME5TdnF4ejRub0JlTjgzNjRRX1NodVZTLUpxU3B4a3Ztc2NGb0x3b2tJN1Y0MkRqQm1NTTAzVWY4VzFNblJWUkhpX0dkYjg1SmNmTnFJSFQzSkNWSEVfbUdtaWVWQmZaN1YxTDFGZHFvaWtpR3VNbC1YUjhUeEthSXE1Tm9Td1E2YVZxMXl1NWdLaC12MW5vcFBPczF6ODQ?oc=5",
-  "published": "2026-12-31T11:32+05:30",
-  "fno": [
-   {
-    "symbol": "CUPID",
-    "name": "Cupid Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 17
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty Bank corrects 3.5% in a month; Are HDFC Bank, ICICI Bank and Kotak Bank worth buying?",
@@ -938,7 +978,7 @@
   "published": "2026-12-31T11:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1022,7 +1062,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -1042,7 +1082,7 @@
   "published": "2026-12-31T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -1057,7 +1097,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 50
  },
  {
   "source": "NDTV Profit",
@@ -1072,7 +1112,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -1127,7 +1167,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Zee Business",
@@ -1152,7 +1192,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1162,7 +1202,7 @@
   "published": "2026-12-31T09:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -1192,7 +1232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 96
  },
  {
   "source": "NDTV Profit",
@@ -1208,6 +1248,16 @@
   ],
   "read_body": false,
   "rank": 15
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "sensex nifty fall news",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByeGJyR19rSWdUaV92Tll2ajZtYTE0VDVNM0lqZThucy1wMDltSER6RUNXYjFUMC1HM01rY3M3QVYtMW9aQ2ZYWW1BZUQtZkc1cUE1T2pUMG41dXpsT2pmWFVxWEJNNERhOEp2X1BSdGt3dlpXNmVz?oc=5",
+  "published": "2026-12-31T09:00+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -1237,7 +1287,7 @@
   "published": "2026-12-31T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 43
  },
  {
   "source": "Zee Business",
@@ -1385,7 +1435,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -1487,16 +1537,6 @@
   "rank": 15
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Live Updates | Closing Bell: Sensex ends 609 points higher on final trading day of 2026; Nifty above 25,250",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
-  "published": "2026-12-31T07:05+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 8
- },
- {
   "source": "Moneycontrol",
   "kind": "watch",
   "title": "Stocks to Watch Today: Gallantt Ispat, JSW Energy, Tejas Networks, Stove Kraft, Zydus Lifesciences,...",
@@ -1570,7 +1610,7 @@
   "published": "2026-12-31T06:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 66
  },
  {
   "source": "NDTV Profit",
@@ -1589,7 +1629,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 74
  },
  {
   "source": "NDTV Profit",
@@ -1620,6 +1660,6 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 44
  }
 ]
