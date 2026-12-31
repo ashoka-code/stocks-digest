@@ -1,5 +1,40 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Kotak Nifty Infrastructure Index Fund - Reg (G), Index Fund , Kotak Mahindra Mutual Fund, Aum(Rs Cr) - 9.98",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONVcxN1J3b3dkXzVsWDdFRzlsNUFLeG5MaXBSbW1qTUdxdGxFc3FYOVdlRm5wOWQ0Q1V2YldscUpFd1dWVXRRYUNfOXhFaWNma0d3TXYyYTZqRlI1MmlxOEw2VDF5N2hMSmE2TEJMNmhXMDlueHFZZTVwRVlfMzZkel9RcFE1WXo3b0hXWkxVa1BPUHFLWkF5NXZ1Z3F0bVZfREtPWThn?oc=5",
+  "published": "2027-01-01T01:36+05:30",
+  "fno": [
+   {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDNRLXkwU3A0QlNIdS1FWTFRQnBpaFV2emtzb0E2U0lvOWlRb2xSS0NzXzJrVFd3Um9jRUx5dS1jMkRwSjBOVmF2LUFzWFNSdkJIZklIVHZMaXNqcjFwaUFzSnQxYVRjaEJrS2Q3SVVjdU95d19PUkRSS3F6VDRuZ0xHMkJzb0RPWGFyM3piQlF0MnlCNGxxbEx1V2NLNFBNQW10SlFvQVBCVFgwSWFfMmRFY1lRbXlNYU13YWV1OULSAcgBQVVfeXFMUDQtNi1fNkpoUlZyYU5iQTBkM0ZzLVRWVmdNcHl0S25CM1ZCLXpNU1c3VXpkWEEtTjEzaXprWGt6b3Yya0hQS24ta1BDVVkxLWhRSzg5Z2x1ZHpFWG5XMGJWaVhBM1ZkV1g5TWJ2Mnl0SnBRQmNVVm9HXzVUYlZFZHZJZWV5T3pHRTFQR3hHWE5sXzQ3eWNuN1oxclZKR08zcTVNRURWaGk4TkZ5RWZzaE5mRUtISGttS1otM2RyVDFtYVhBM0xOQmU?oc=5",
+  "published": "2027-01-01T01:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "nifty-annual-performance",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQcDhRTEpyTlFzeEdtTVJyaUFzZXdOamI5X1gzVEhmZDRaUUtMNktqTXdfd2Y0dXpNRTdJT1Vxai14bGZwS1VmOExmRlJiU213QzV4cG9yem9hcG5kY3lSYlBIc3o?oc=5",
+  "published": "2027-01-01T00:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
   "source": "NDTV Profit",
   "kind": "watch",
   "title": "Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And Punjab National Bank",
@@ -24,6 +59,6 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 37
  }
 ]
