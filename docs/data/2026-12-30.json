@@ -42,7 +42,7 @@
   "published": "2026-12-30T23:23+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -76,7 +76,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 94
  },
  {
   "source": "CNBC-TV18",
@@ -190,7 +190,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -263,7 +263,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 76
  },
  {
   "source": "CNBC-TV18",
@@ -286,6 +286,21 @@
   "rank": 96
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Interglobe Aviation Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlB5dHk0dlNwZzN6VkwyRGo1TnVoclA3dkU0WjQ2bzVHTnRGcmR3c1c1ZVJ4bl9BWWRRYnU4MEFheE91TzA3Rk1QMkVYMldhdk9EOWRBS3d6X3ZPajZ6X05qTENrYVliSklmLWd3ejRhckpueEVXRkxXbjVZQ1ZfSXhQV1VPMXhsRm1LOXlrSWdvSGl3anlGYQ?oc=5",
+  "published": "2026-12-30T18:55+05:30",
+  "fno": [
+   {
+    "symbol": "INDIGO",
+    "name": "Interglobe Aviation Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 96
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Nse+academy+ltd",
@@ -293,7 +308,7 @@
   "published": "2026-12-30T18:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -378,7 +393,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 58
  },
  {
   "source": "Zee Business",
@@ -443,7 +458,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  },
  {
   "source": "Economic Times",
@@ -488,7 +503,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -503,7 +518,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -534,21 +549,6 @@
   ],
   "read_body": false,
   "rank": 80
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Interglobe Aviation Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlB5dHk0dlNwZzN6VkwyRGo1TnVoclA3dkU0WjQ2bzVHTnRGcmR3c1c1ZVJ4bl9BWWRRYnU4MEFheE91TzA3Rk1QMkVYMldhdk9EOWRBS3d6X3ZPajZ6X05qTENrYVliSklmLWd3ejRhckpueEVXRkxXbjVZQ1ZfSXhQV1VPMXhsRm1LOXlrSWdvSGl3anlGYQ?oc=5",
-  "published": "2026-12-30T15:50+05:30",
-  "fno": [
-   {
-    "symbol": "INDIGO",
-    "name": "Interglobe Aviation Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 95
  },
  {
   "source": "Zee Business",
@@ -627,7 +627,7 @@
   "published": "2026-12-30T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 31
  },
  {
   "source": "Moneycontrol",
@@ -637,7 +637,7 @@
   "published": "2026-12-30T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Moneycontrol",
@@ -657,7 +657,7 @@
   "published": "2026-12-30T15:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -667,7 +667,7 @@
   "published": "2026-12-30T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -697,7 +697,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -766,7 +766,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -796,7 +796,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -919,7 +919,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -1024,7 +1024,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 92
  },
  {
   "source": "Zee Business",
@@ -1079,7 +1079,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -1164,7 +1164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "CNBC-TV18",
@@ -1179,7 +1179,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -1189,7 +1189,7 @@
   "published": "2026-12-30T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "NDTV Profit",
@@ -1214,7 +1214,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1338,7 +1338,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Zee Business",
@@ -1378,7 +1378,7 @@
   "published": "2026-12-30T08:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -1411,7 +1411,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -1421,7 +1421,7 @@
   "published": "2026-12-30T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -1431,7 +1431,7 @@
   "published": "2026-12-30T08:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -1456,7 +1456,7 @@
   "published": "2026-12-30T08:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "NDTV Profit",
@@ -1510,7 +1510,7 @@
   "published": "2026-12-30T07:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -1547,7 +1547,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 65
  },
  {
   "source": "Economic Times",
@@ -1572,7 +1572,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 30
  },
  {
   "source": "NDTV Profit",
@@ -1587,7 +1587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 81
  },
  {
   "source": "CNBC-TV18",
@@ -1772,7 +1772,7 @@
   "published": "2026-12-30T00:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 28
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
