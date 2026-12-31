@@ -61,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 87
  },
  {
   "source": "CNBC-TV18",
@@ -125,7 +125,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "Economic Times",
@@ -145,7 +145,7 @@
   "published": "2026-12-30T20:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "Business Standard",
@@ -170,7 +170,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -234,7 +234,7 @@
   "published": "2026-12-30T18:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "Economic Times",
@@ -294,7 +294,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 76
  },
  {
   "source": "CNBC-TV18",
@@ -304,7 +304,7 @@
   "published": "2026-12-30T18:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 68
  },
  {
   "source": "Economic Times",
@@ -409,7 +409,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 89
  },
  {
   "source": "Economic Times",
@@ -682,7 +682,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -768,7 +768,7 @@
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb2pBb000R0dMOUdLS2hhOEdDdkdrTFl2bW1zRFJzZFZuX2dzckxmajlEbHUyYjBoMHdOS21SQVNEQmtiQ0thWkJjZk1WZ3NaN0VtVHNPb1hFdTczajFFSUNOY1BBS21aOFhtSGJaLXJKaHBvUWRsVk5KRC1GY3p1OHc0b3haOXdfdG1lYXhjYmJZZ3R3eU40OVFSbmwtSDd6TFN2VmpZYjVUb1FtLVp6Skw5RE1YOWQ5a1JzQzg1Rmk2RlcyUUlNNUNFRVd1bHRJZDdrYkIybV81d2IxdHRNeDJBaXpBcVpORk5J?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb2pBb000R0dMOUdLS2hhOEdDdkdrTFl2bW1zRFJzZFZuX2dzckxmajlEbHUyYjBoMHdOS21SQVNEQmtiQ0thWkJjZk1WZ3NaN0VtVHNPb1hFdTczajFFSUNOY1BBS21aOFhtSGJaLXJKaHBvUWRsVk5KRC1GY3p1OHc0b3haOXdfdG1lYXhjYmJZZ3R3eU40OVFSbmwtSDd6TFN2VmpZYjVUb1FtLVp6Skw5RE1YOWQ5a1JzQzg1Rmk2RlcyUUlNNUNFRVd1bHRJZDdrYkIybV81d2IxdHRNeDJBaXpBcVpORk5J0gHwAUFVX3lxTE5HbXNaVGVCbVRPMmgzOTlYOVRfOEs3a2xtcTk3S2JMZHhzcWQxS2NYSUxUcFpQS1dIWlh5dkhOMHJ4ZUcyTGoyVXA3NVlTWS03dnhabkgtTTZKUDVBaUhIN0cydHVBZGhGX3RwTENsUzZlLVZ2OXlsRkxSdWt3TWtEek1oRlNYQkdwOHlqOW8tc3ltejFaNkhuQUlDM1N2ekYwZFB5SWhnMHhBLXZURVMzYW5UWnRld2FiUDlXVGF3NkFpeDJZU05JTlRnUTBtdVhYR1JRTGVOU09sbGFPUU1iTElySFBjOGxvS0FxbWhucg?oc=5",
   "published": "2026-12-30T13:52+05:30",
   "fno": [],
   "read_body": false,
@@ -1015,7 +1015,7 @@
   "published": "2026-12-30T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -1085,7 +1085,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -1115,7 +1115,7 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -1145,7 +1145,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 71
  },
  {
   "source": "NDTV Profit",
@@ -1543,7 +1543,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 69
  },
  {
   "source": "CNBC-TV18",
@@ -1746,6 +1746,6 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  }
 ]

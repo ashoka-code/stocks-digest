@@ -2,12 +2,27 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "Yes Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmhJOEtpT0FVcTBPZ3lEWldvU3pmSVlPWE1fZWF1Z21ZVHh6d0gwcXpvdVYwVHlmbWpsMlZidnhfNk5CWkZuTzNwU2NOLTUxQnlzR011N25ZM2NDYzRUaWN0R0tMa29rZUdXeUlCX1doNFJkOUZNX283YXVRa2stbjNVU2tvRF9wdkE?oc=5",
+  "published": "2026-12-31T04:11+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 35
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82alZWLTg4MjZSOUtvaDB2NHptVGFETVh2Z0tHajEwaHBud0dtbXpBcnIzQXF3cG4yaFdqVDBBMHZCQnppLTA1VTZYcmtlV05lTjItamhreXRiNk1jT0pmVXRYcWtCMXV5OE5FQndiRFNyOVZkWVJBWmtPYTNBYkE?oc=5",
   "published": "2026-12-31T03:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -22,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -37,22 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Yes Bank Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmhJOEtpT0FVcTBPZ3lEWldvU3pmSVlPWE1fZWF1Z21ZVHh6d0gwcXpvdVYwVHlmbWpsMlZidnhfNk5CWkZuTzNwU2NOLTUxQnlzR011N25ZM2NDYzRUaWN0R0tMa29rZUdXeUlCX1doNFJkOUZNX283YXVRa2stbjNVU2tvRF9wdkE?oc=5",
-  "published": "2026-12-31T01:13+05:30",
-  "fno": [
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 35
+  "rank": 81
  },
  {
   "source": "Moneycontrol",
@@ -67,7 +67,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -97,7 +97,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -143,6 +143,6 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 72
  }
 ]
