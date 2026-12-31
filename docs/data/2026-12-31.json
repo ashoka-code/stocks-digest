@@ -1,5 +1,30 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Nifty's 2026 report card reveals sharp divide between winners and losers",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3BsMGJuSnNwRW1SZkw5RGVmSmVGTDRPVGw2amxjMmRRVDJDanlYdHRBN1lDWnU3NThhbm1MN18yU05zMi03UUkwTHFodFJNVFNVTHpHalp4aXN4eUVBVnlYM3BaSUNLcFphYmlxR3RBd3FVUWJBcFRFdHdvUW5rd2RfTGY0YmlhcFpHUm5GM294d01hakkzTlhjTVhzek1aa1p4aDNwQnUtR2F5QjBEdjhQMmNDUQ?oc=5",
+  "published": "2026-12-31T14:47+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Stock Crash: Cupid shares extend losses with another 26% fall after biggest drop on record",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYkM5M2VqSHRfS1JBdmppc2dya1hxY0dDa1RDZ3hrZ1B5RVg4Vm1uUlotTk14M096MFNJdkpQOFJKLUh4Mng2ZmFNSHJ4V3BTQmxYUE5fZWtJMWFQVFlmNFdWeXpFbldva21tQl9hbzZrN05Id2hPRWtQM3Z3TXNfYndUck9DVU5JUGNlNWpXODEyWng1eUxrMUFuNUFoQ3QwVm5QZm94cHRHMERwSTgtOE84S1RoUWFGMFV0ZVJSenZ6ZEZuN2lucFdfdkRxZW5rTkJXN9IB2gFBVV95cUxNTF85UnVUT1pvUHlxTnBzbHlIbGc2OFZjRDFPWUdzVm5lbm1DRUoyMUo3dDZNZ0hFQTlUQ1JvUlBpek5HdjlmWGgzMktMajhKc1IycDRrdEp2X1B2OUdqZHNJWGJYb3Y1VVc4RXA5WmdRZU9PQmJWM0RJTDVuYWNNQXgxcXlSRUNpT3hYQ296VW1rbXUyTGE3QWdtNGpBeTJNaTFERmQyQWoxLXR3SHFZMlg0VGJqTnh2Ym5scGU5NDgtQzdFcWtXeGdvc3hWTzdORDB6VUtod3g0Zw?oc=5",
+  "published": "2026-12-31T14:17+05:30",
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 10
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Sensex rebounds 400 points from day\u2019s low, Nifty above 25,150: 3 key reasons behind markets paring...",
@@ -55,7 +80,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -84,7 +109,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -109,7 +134,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 78
  },
  {
   "source": "Business Standard",
@@ -124,7 +149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -149,7 +174,22 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 99
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NBCC (India) Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
+  "published": "2026-12-31T11:55+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -164,7 +204,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 22
  },
  {
   "source": "Moneycontrol",
@@ -305,7 +345,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -355,7 +395,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -400,7 +440,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -455,7 +495,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -520,7 +560,7 @@
   "published": "2026-12-31T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -626,7 +666,7 @@
   "published": "2026-12-31T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 10
  },
  {
   "source": "Business Standard",
@@ -657,7 +697,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -672,7 +712,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 77
  },
  {
   "source": "Zee Business",
@@ -705,7 +745,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -780,6 +820,16 @@
   "source": "Economic Times",
   "kind": "news",
   "title": "Stock Market Live Updates: Sensex gains over 450 pts, Nifty above 25,200; metals, FMCG shine",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
+  "published": "2026-12-31T07:05+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex gains over 350 pts, Nifty above 25,150; metals, FMCG shine",
   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms",
   "published": "2026-12-31T07:05+05:30",
   "fno": [],
@@ -870,7 +920,7 @@
   "published": "2026-12-31T06:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 62
  },
  {
   "source": "NDTV Profit",
@@ -889,7 +939,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -947,21 +997,6 @@
   "rank": 80
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "ICICI Life Insurance Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamd4MFdMWTJndWNFR1NwT1BvMDNqd1hBenhVUzdRVUJpUDdRelVJQUg1ZlQ2V0NyUUowUzBRQUFzZGFSMEZTTThSSW13am1Kdjh6X3hDMVdtT2MxWXU1eUlvSWRrb3psNUFWeTFCSldIU0U4WnptODhTeU5mZzI5TmtJTWJxVGtDSXZiYUpQVW8yTHNjQUFLNXZNYm4?oc=5",
-  "published": "2026-12-31T00:55+05:30",
-  "fno": [
-   {
-    "symbol": "ICICILIFE",
-    "name": "Icici Life Insurance Ltd"
-   }
-  ],
-  "read_body": false,
-  "rank": 23
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "Options+trade | Tag | bfsi",
@@ -969,7 +1004,7 @@
   "published": "2026-12-31T00:26+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "NDTV Profit",
@@ -1000,6 +1035,6 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 28
  }
 ]
