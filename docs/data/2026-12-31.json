@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 45
  },
  {
   "source": "CNBC-TV18",
@@ -52,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 90
  },
  {
   "source": "Economic Times",
@@ -102,7 +102,42 @@
   "published": "2026-12-31T21:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 68
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Buy, Sell Or Hold: Varun Beverages, Bosch, Hyundai Motor India, Waaree Energies, IRFC And Suzlon Energy \u2014 Ask Profit",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNalhDdUJxbDQ0WmRnejJVZW9tUzVqakdnbHllazBOWkgxWC10Y2ptWHZxTUJtblAyTDBBb1Fnc21hcjZjeUw4N3c1TEIwanpPWjctanJmYms0SDgwMTBiNW9nR1huTzZfS1V5anE3QTYxZDZTM3NkcWRVbXVtaFFHLUtCSk5YbEZvTURNNF9WWkExTzAxR0s3WTFOeng5dzZPN3VNMnJKeDR6bTJUd0QzcHBCOHlzb1ZoenRLaXVLRF9sYm1CV2pyRkM0N005SjlaUXdkMTRQcFE4OEZLZnhWa0pmT19nQknSAe8BQVVfeXFMT0cyejNEQzR6Q3VCMTdUSHZ5MS1aOGtWbkhXLWZjaFB0ZmVSTkR6Qnh6dWhjMlJ4TElOSXc2V0ZhMVM5Tks2TmNRNWtlaFpZekszbDBVTlZkUFFzTkRadllWeFluVlpaSEpTTG9LSEsxc05KbExycUExUlEybDFMYjdKa0FIakJGX1Jjb0JtMjRuTFp0eW5lNTZ5aVFGbjF3QnRZeDBBMkVFamR4RHFDUWdiTjgtemlMeEoyTVZLN2pvcGVnZFp6TWFmRkZUY3AyZkh2TFYyU3k1UjR3M05BckpOUUhGc21uX0VvdWJNeWs?oc=5",
+  "published": "2026-12-31T21:10+05:30",
+  "fno": [
+   {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch Limited"
+   },
+   {
+    "symbol": "HYUNDAI",
+    "name": "Hyundai Motor India Ltd"
+   },
+   {
+    "symbol": "VBL",
+    "name": "Varun Beverages Limited"
+   },
+   {
+    "symbol": "IRFC",
+    "name": "Indian Railway Fin Corp L"
+   },
+   {
+    "symbol": "WAAREEENER",
+    "name": "Waaree Energies Limited"
+   },
+   {
+    "symbol": "SUZLON",
+    "name": "Suzlon Energy Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -127,7 +162,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 82
  },
  {
   "source": "Zee Business",
@@ -167,7 +202,22 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 80
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Bandhan Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczhsTlJmY0tJTXo0TjZiRDNSeGY1Zk91RHpKYmE5bzdyME9Tcy1LT3NFdEtlaW9SSk1FbUVLdUVaU010cG1qQ2ZoS1pUaHZ2LWVKYWpZUkp1Y19KQjlQdjh3WFFaWnF4WG9VUlU4cFdOdFFPNy1kU1lSZmZxU3NmdjI4OVpDNjlVYUEzMW5HenJtQQ?oc=5",
+  "published": "2026-12-31T18:54+05:30",
+  "fno": [
+   {
+    "symbol": "BANDHANBNK",
+    "name": "Bandhan Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "CNBC-TV18",
@@ -186,7 +236,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -240,7 +290,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 57
  },
  {
   "source": "NDTV Profit",
@@ -255,7 +305,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 71
  },
  {
   "source": "Economic Times",
@@ -315,7 +365,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -352,7 +402,7 @@
   "kind": "news",
   "title": "ICICI Bank customers face digital banking disruptions, app and login issues reported",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUJBdnlxR0JlU3RVSTJLU2RSVmh5Y3oyQTBTR1hWbnNLd1BhS1lwbzFKYmpjaTU1cUVVeE5LTTB1U29tWGJXTFF2M1FOYTJ5RGRfa2JDWWQ1cVRfMTFPUlk0TnhpMXV0UHFzci1sWWhvd3FfTjBfREdzeW9YWFVuNU92U3BZaHduWGlrRkhWeTJHZWRvYjlQa3BOUUJacU1pdnFRWWpQMHdoYTRadFd5RXRQQXd1eTFXOUEtd1RUbU15UC1Yd21WaGhrN1dsOHFHZ2o3U1pR0gHbAUFVX3lxTE1iajA3WHNvOTRqR09rZ3VqbEVOdFdqcUszQUprMTNwOEtaN1RwY216UmFwU0wwRDhYTGxRZjRCS3R1VV9EdWsyYXppbkhfQlFOTUVkZHZsZlh6UEY2Z01WVHNZNUMyQ2RZWkMzRlQ5Ym9EZ3JlbDc5b1kxRGVyZTdQbDZmaTc3Mk5OSVREZ2l6ZVB6OVpvMzU0bTE1eDYtTldXUXlZeGlCazk4Qkp5cnBDdGRTdE1yZjVwZFJtdXBOVUdWS2tMZnQtXzI4UlRaVElpMUU2VXFtMUVDSQ?oc=5",
-  "published": "2026-12-31T16:57+05:30",
+  "published": "2026-12-31T17:02+05:30",
   "fno": [
    {
     "symbol": "ICICIBANK",
@@ -360,7 +410,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -375,7 +425,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 78
  },
  {
   "source": "Moneycontrol",
@@ -390,7 +440,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -400,7 +450,7 @@
   "published": "2026-12-31T16:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 88
  },
  {
   "source": "Moneycontrol",
@@ -532,7 +582,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 59
  },
  {
   "source": "CNBC-TV18",
@@ -552,7 +602,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -562,7 +612,7 @@
   "published": "2026-12-31T15:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -587,7 +637,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -602,7 +652,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 97
  },
  {
   "source": "CNBC-TV18",
@@ -706,7 +756,7 @@
   "published": "2026-12-31T13:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -770,7 +820,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 93
+  "rank": 97
  },
  {
   "source": "NDTV Profit",
@@ -933,7 +983,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -953,7 +1003,7 @@
   "published": "2026-12-31T11:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -972,7 +1022,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -988,21 +1038,6 @@
   ],
   "read_body": false,
   "rank": 35
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Cupid shares hit 20% lower circuit for second day, multibagger stock plunges 38% in just two sessions",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVRTbnNBeGZZYnlaT28tWFBpLXJ3MVJSXzZYN29JTmhqVkVFQ3VXMjlfcWJram9EVWpyYXYyZl9hNGk4ZjhzSjB0VEJlMzV3dlI4VFFWRThOLWREV0ItbkRoajVrbEIxd253UUhzb0w0RjI2ZHN6THduRHJUVXkzdmZZa0RSNkVfYWJIbjdHR2tpTk1uZzk0OU14QzZSN2l1dUx6UjU3TWRYN3RJcjlFRTl5MDVpNWVSOE42bGlxUXJYZkZhWkNDWVdWS2pSWEFOb1JBajNsLVJtR2lsMUtGUmF3REZWNmFNcFNyb2JDMHRDdEFBcnfSAfsBQVVfeXFMTkhqSlYxSloyamNwd3BTYmVCTWp2SU5way1ZekZSeVVuQmEwMmZaZUNtYmZTM1pPZm5yOTRYQUotODBqbGhhUEJtcFRZNUJZTU4yTFF5VzlyRjUxS0xxMlpHbDMwME5TdnF4ejRub0JlTjgzNjRRX1NodVZTLUpxU3B4a3Ztc2NGb0x3b2tJN1Y0MkRqQm1NTTAzVWY4VzFNblJWUkhpX0dkYjg1SmNmTnFJSFQzSkNWSEVfbUdtaWVWQmZaN1YxTDFGZHFvaWtpR3VNbC1YUjhUeEthSXE1Tm9Td1E2YVZxMXl1NWdLaC12MW5vcFBPczF6ODQ?oc=5",
-  "published": "2026-12-31T11:32+05:30",
-  "fno": [
-   {
-    "symbol": "CUPID",
-    "name": "Cupid Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 23
  },
  {
   "source": "Zee Business",
@@ -1177,7 +1212,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -1192,7 +1227,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -1312,7 +1347,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 95
  },
  {
   "source": "NDTV Profit",
@@ -1367,7 +1402,7 @@
   "published": "2026-12-31T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 46
+  "rank": 45
  },
  {
   "source": "Zee Business",
@@ -1515,7 +1550,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1670,7 +1705,7 @@
   "published": "2026-12-31T06:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 66
  },
  {
   "source": "NDTV Profit",
@@ -1689,7 +1724,7 @@
    }
   ],
   "read_body": false,
-  "rank": 76
+  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -1720,6 +1755,6 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 54
  }
 ]

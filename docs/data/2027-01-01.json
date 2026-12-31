@@ -25,6 +25,16 @@
   "rank": 2
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVm1jc3pYNHR5U3lmeG42eWJzeC1wanRWMVR0NEpGaC1ZalhjUE5EeHlMSGh0ZXd3Z0l1NUhtR1RsV3o3a1VtWHZOXzNnemJxYUNablFVZDdyTHV1TlptdWZIeDFORl94NERNTTBOQ2ZGSlE3aU0xRDhhMXdPVzNyc1I3Wk9pRWs?oc=5",
+  "published": "2027-01-01T00:23+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 26
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "nifty-annual-performance",
@@ -59,6 +69,6 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 55
  }
 ]
