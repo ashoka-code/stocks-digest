@@ -46,7 +46,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -61,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 87
  },
  {
   "source": "CNBC-TV18",
@@ -110,7 +110,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -135,7 +135,7 @@
   "published": "2026-12-30T20:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -155,7 +155,7 @@
   "published": "2026-12-30T20:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 94
+  "rank": 95
  },
  {
   "source": "NDTV Profit",
@@ -170,7 +170,26 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 89
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Why Global Giants Are Selling Their India Tech Centres To TCS, Wipro And HCLTech",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXpyTkpiSUpuR0tRYmltQ3FjbFk1ZkM4UXptNmZVRElLMlo2OHpVdFltYVFPR1NtazZjenZQODctak4xd2hqOGM5OU5CdEpFc1lzT3Zwc0hUejlmRkZwOHE1Q1VleTNVcHRlVlR5V0VDLWctMi1Da0xoQ29ONUhTdVh0Ukx2RjBXcWpXS0RyT21QVW4tV1BEU1BPZWtTZG9VcGhJZFlzQWd4YVVPZkk1T0hLay1RcXNqVDFha0JBRHfSAcgBQVVfeXFMUHdUQXF1NXcteWJ0VDcxd1pJZm9OZGNOaFcyaWx4X25nb0dtMU9mQnJ3UVFSczdBWmpFbUxTUFFBMllYQlBwRWQ5eGY4S2tZMW04djQ5OENNcmhSNHozNzNQMmVOMER4RDYxZHl5T2JsVXBrN1pkN0xTM0VJVkJvMEM0NzY5YW5pbmh4bC1vTzVvYUg0UUhuM09qczFLSnFtMW9nS0VKd2RpMmRPWS1BdFdVdk1maVpRbmJDTTNKZFFXaDZSN1V3dEg?oc=5",
+  "published": "2026-12-30T19:41+05:30",
+  "fno": [
+   {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd"
+   },
+   {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Serv Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -199,7 +218,7 @@
   "published": "2026-12-30T19:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -214,7 +233,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 76
  },
  {
   "source": "CNBC-TV18",
@@ -224,7 +243,7 @@
   "published": "2026-12-30T19:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -234,7 +253,7 @@
   "published": "2026-12-30T18:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 96
  },
  {
   "source": "Economic Times",
@@ -294,7 +313,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 76
  },
  {
   "source": "CNBC-TV18",
@@ -369,7 +388,7 @@
   "published": "2026-12-30T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -384,7 +403,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -409,7 +428,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 85
  },
  {
   "source": "Economic Times",
@@ -424,7 +443,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -593,7 +612,7 @@
   "published": "2026-12-30T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 24
  },
  {
   "source": "Moneycontrol",
@@ -613,7 +632,7 @@
   "published": "2026-12-30T15:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -623,7 +642,7 @@
   "published": "2026-12-30T15:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -653,7 +672,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 38
  },
  {
   "source": "Business Standard",
@@ -663,7 +682,7 @@
   "published": "2026-12-30T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
@@ -682,7 +701,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 83
  },
  {
   "source": "Moneycontrol",
@@ -722,7 +741,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -752,7 +771,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -816,7 +835,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 99
  },
  {
   "source": "Business Standard",
@@ -831,7 +850,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -890,7 +909,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -920,7 +939,7 @@
   "published": "2026-12-30T13:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "CNBC-TV18",
@@ -936,16 +955,6 @@
   ],
   "read_body": false,
   "rank": 96
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis & more by Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORkFsSmZyVXlOMW1xdlRJMDV0LU5HeV9NdWRBcGlwcGF5Q2RGLUpNS2NEaEpxa1ZURXFoQnpKOVZHUUp2UUhoUmFfdGdRZnk1QTdtNUVUSHktUUtGa0hYY3ptNmZCWHBHczcwNXVqUUFMMlpQMmRJaGd5eE9kY0xmbGJNRC1xUQ?oc=5",
-  "published": "2026-12-30T12:46+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -965,7 +974,7 @@
   "published": "2026-12-30T12:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -995,7 +1004,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "Economic Times",
@@ -1030,7 +1039,7 @@
   "published": "2026-12-30T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 92
  },
  {
   "source": "Business Standard",
@@ -1060,7 +1069,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -1100,7 +1109,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -1130,7 +1139,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
  },
  {
   "source": "CNBC-TV18",
@@ -1145,7 +1154,17 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 70
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex settles 1,400 pts lower from day\u2019s high, Nifty ends below 25,100: 3 key reasons behind market...",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTmpQUjJkVEVNLWhuNXRjM0hfR1FBOEJCc2lGNlh1LVREWkhfM1YwVFVVY0RtcV9RTmdNWC1PT2ROdFJlMjlsSG1iMFBkVm9mMlg0V3RDbnR6WWpXdlg2QWMzSXFHdndidkxqNUhwLWI2MWRqLTR1bDBrNS16SG5faEh5dWdoZXR3d3dkbFZueU5BZy1XRGlxc3MyLWtrTDJzbjFsOGxzWHFXNHc3ZGV6b0dqTkZJVW1wWjNfWXZseXd6YkhzcnlfM2JfODMyQlpKRmJfM0tBdEE4WXBqZmY1MFUzRTNMRlgwSXlxUHlKVEswTEXSAfgBQVVfeXFMT05WdUxSNkFKVVlTRXNQcDRVTFd5c2RrSjBLVjA1cEYzRl8xWjgyUExmdmpsenpUT2JONXRydmpnYzY2OVZvZE1HdkE3MnNyQ1E2Zkh3dTROQUlFOTJKVHNFNGdJbDFZOVpYOWtFRnA2YzlRcHBrVzFBN29wb1VLWFNaVkJXUXFpR193RVBWYTA5R0F4UWpVUGdtSDRwaWg4SHJqejhoYlk3V0tfVDEzUUpTNVcxemZCam5YRWJyWk9LUlhqMWtBT0E5UkUyVzFNM1JYQndORjRSV0ZoOGVsRXF0clRVZk1KeVF1bG1VLUE0MzNQeDlaTVI?oc=5",
+  "published": "2026-12-30T11:00+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "NDTV Profit",
@@ -1170,7 +1189,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -1210,7 +1229,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 29
  },
  {
   "source": "Zee Business",
@@ -1240,7 +1259,7 @@
   "published": "2026-12-30T10:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "NDTV Profit",
@@ -1314,7 +1333,7 @@
   "published": "2026-12-30T09:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -1334,7 +1353,7 @@
   "published": "2026-12-30T08:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1344,7 +1363,7 @@
   "published": "2026-12-30T08:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "NDTV Profit",
@@ -1377,7 +1396,7 @@
   "published": "2026-12-30T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -1387,7 +1406,7 @@
   "published": "2026-12-30T08:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1412,7 +1431,7 @@
   "published": "2026-12-30T08:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1447,7 +1466,7 @@
   "published": "2026-12-30T08:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1466,7 +1485,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 68
  },
  {
   "source": "Business Standard",
@@ -1503,7 +1522,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -1513,7 +1532,7 @@
   "published": "2026-12-30T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -1528,7 +1547,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "NDTV Profit",
@@ -1558,7 +1577,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -1568,7 +1587,7 @@
   "published": "2026-12-30T07:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -1658,7 +1677,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -1683,7 +1702,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -1723,7 +1742,7 @@
   "published": "2026-12-30T00:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "NDTV Profit",
@@ -1746,6 +1765,6 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  }
 ]
