@@ -12,7 +12,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 44
  },
  {
   "source": "CNBC-TV18",
@@ -52,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 96
  },
  {
   "source": "Economic Times",
@@ -102,7 +102,7 @@
   "published": "2026-12-31T21:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 69
  },
  {
   "source": "NDTV Profit",
@@ -137,7 +137,22 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 76
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Improving business indicators, better asset quality bode well for SBI Cards",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT0lHSkloS2s1TlNJWXUtaWNtMkZPWEtBazJFaDJmdXpPLUFheDZNdjNqejNTanRjekJGb3JhQ0Z0STNjYl9nNFZuWVpXdTdfdHpaeS13RXRtTktkRjM4NmkwMW1QeHkwaDhoMlZ1ajJTX2NpLVZhVklJSy1pYW1fcW8ydXVDX0doS3hkWE9aU09uamNSekJkSEFHVE1EcnE5dnFXRzBKUy1WTDBMdnZZMDVxWUhGUWx3U0lmeExwUkFNVE94TThlSS1HdHFROUpjSWtGLXRJSlTSAd4BQVVfeXFMTVAtODhxYU5xZDlWYlpqdU5BRV9JT0J4aVNaLVM2M056MjdBbDlwY0dQTi1Fb3FUUlNHWWUzZDFXWmE5NDZabzFpd0oyMWFPM2MzN190OExRRlBZOEU0X001MVhXS0tEaHh6cnAtbm50cy0wYmwtSWFoVVE4UU0zcHk3NEhySk83VncwVmJaSzBzMF8yMmc0OG83VlJkNHYzdVZwa3RsejFTWlRNckVnSDBINmZaVThmLW4zeV91Y0EwZTdoV1p3cVRxVmFTZlNVTmNZald1SUlRbkxXNjRn?oc=5",
+  "published": "2026-12-31T20:40+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -177,7 +192,22 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "1.65 Lakh Lose Jobs In Mass Layoffs In 2026: Amazon, Oracle Led Global Cuts; Flipkart, Swiggy Among Indian Names",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcWg1bnEwSHY3aDFENDJXRy1jbWNJYThva2V6WWlDNGlNa2k3S1d5dnVWMWNOaTFkcjlpX1VjLXB3clkxSkJVcmVSVERvcFJPV2FwOUhkUFhrU1k5NHJYT1JtcVltcGZFejhkX2EzWU13cEM2T0FUVVlENkx4RE4zeUJKbXBFYWt6bmdldzk3T3FFUWVqZWd5UjBpWUFadUtodG5rM3hkZmhJaXF5V0ZaR1VIY1FmaUxTQUhyeU1zdlU3SDZXSzZSSlB2VkUxQmUxSmhSR0VHOG5VQ2szZFZiekw0WjlwUnZsZEh4YVRySGzSAfgBQVVfeXFMUE9vZ28ydmQ1WWI4ak50T2ZkVEtYNGlrc1h1M1VNS2U1U0JNcXZrRFVwSVd5RWpaN3hVUVdLeklkTXZ2clZoR01PQllKdnhjZFQyTmk0YlQ3cm9CYmwxSmRaaU9DMGcyQUhwam80Y21Wc1MtM3pMTG5NTlhxWmtQZ3FTRnQ3eENYNmNYdjZlcmZkSFJUbHNDNzRGR3lMNHA2RGJINmVEMm5UX1JLemwyN0FFUHVqVjMwWGxNX2dkVUtQZUE4bWdQZC1lNTVxY1lVdjc1dmYyNlRQbm9qX2JZd01IX3F4eS1mZnZSaUV0T3VPdURoSmFwOVg?oc=5",
+  "published": "2026-12-31T19:21+05:30",
+  "fno": [
+   {
+    "symbol": "SWIGGY",
+    "name": "Swiggy Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 78
  },
  {
   "source": "CNBC-TV18",
@@ -202,7 +232,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -217,7 +247,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 98
  },
  {
   "source": "CNBC-TV18",
@@ -236,7 +266,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 46
  },
  {
   "source": "Economic Times",
@@ -290,7 +320,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 57
  },
  {
   "source": "NDTV Profit",
@@ -305,7 +335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 75
  },
  {
   "source": "Economic Times",
@@ -355,7 +385,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -365,7 +395,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -402,7 +432,7 @@
   "kind": "news",
   "title": "ICICI Bank customers face digital banking disruptions, app and login issues reported",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUJBdnlxR0JlU3RVSTJLU2RSVmh5Y3oyQTBTR1hWbnNLd1BhS1lwbzFKYmpjaTU1cUVVeE5LTTB1U29tWGJXTFF2M1FOYTJ5RGRfa2JDWWQ1cVRfMTFPUlk0TnhpMXV0UHFzci1sWWhvd3FfTjBfREdzeW9YWFVuNU92U3BZaHduWGlrRkhWeTJHZWRvYjlQa3BOUUJacU1pdnFRWWpQMHdoYTRadFd5RXRQQXd1eTFXOUEtd1RUbU15UC1Yd21WaGhrN1dsOHFHZ2o3U1pR0gHbAUFVX3lxTE1iajA3WHNvOTRqR09rZ3VqbEVOdFdqcUszQUprMTNwOEtaN1RwY216UmFwU0wwRDhYTGxRZjRCS3R1VV9EdWsyYXppbkhfQlFOTUVkZHZsZlh6UEY2Z01WVHNZNUMyQ2RZWkMzRlQ5Ym9EZ3JlbDc5b1kxRGVyZTdQbDZmaTc3Mk5OSVREZ2l6ZVB6OVpvMzU0bTE1eDYtTldXUXlZeGlCazk4Qkp5cnBDdGRTdE1yZjVwZFJtdXBOVUdWS2tMZnQtXzI4UlRaVElpMUU2VXFtMUVDSQ?oc=5",
-  "published": "2026-12-31T16:57+05:30",
+  "published": "2026-12-31T17:02+05:30",
   "fno": [
    {
     "symbol": "ICICIBANK",
@@ -410,7 +440,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 93
  },
  {
   "source": "Moneycontrol",
@@ -425,7 +455,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -450,7 +480,7 @@
   "published": "2026-12-31T16:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -582,7 +612,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 58
+  "rank": 57
  },
  {
   "source": "CNBC-TV18",
@@ -602,7 +632,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -637,7 +667,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 36
  },
  {
   "source": "Economic Times",
@@ -652,7 +682,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 94
  },
  {
   "source": "CNBC-TV18",
@@ -677,7 +707,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -810,7 +840,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Moneycontrol",
@@ -820,7 +850,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 93
  },
  {
   "source": "NDTV Profit",
@@ -854,7 +884,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 82
  },
  {
   "source": "Zee Business",
@@ -943,7 +973,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 69
  },
  {
   "source": "Business Standard",
@@ -983,7 +1013,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -993,7 +1023,7 @@
   "published": "2026-12-31T12:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -1003,7 +1033,7 @@
   "published": "2026-12-31T11:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -1022,7 +1052,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 88
  },
  {
   "source": "Moneycontrol",
@@ -1083,7 +1113,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -1177,7 +1207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -1212,7 +1242,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 45
  },
  {
   "source": "NDTV Profit",
@@ -1257,7 +1287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "NDTV Profit",
@@ -1292,7 +1322,7 @@
   "published": "2026-12-31T09:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1392,7 +1422,7 @@
   "published": "2026-12-31T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -1402,7 +1432,7 @@
   "published": "2026-12-31T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 44
+  "rank": 45
  },
  {
   "source": "Zee Business",
@@ -1422,7 +1452,7 @@
   "published": "2026-12-31T08:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -1550,7 +1580,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1724,7 +1754,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -1755,6 +1785,6 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 59
  }
 ]

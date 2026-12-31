@@ -1,5 +1,15 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Nifty close",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRUJzYzVmQlBRVHp5OEV6MUdpcHFubkpMQzBDbHBCNXB3cER5T1g4cFdNUEE1SVlSeEpwS2VxWXNUckwwdWlYQXB3a3NNaXRuVXEzSkhwRFJ0ajNHVEFVUHY5TXU?oc=5",
+  "published": "2027-01-01T02:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 16
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Kotak Nifty Infrastructure Index Fund - Reg (G), Index Fund , Kotak Mahindra Mutual Fund, Aum(Rs Cr) - 9.98",
@@ -69,6 +79,6 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 60
  }
 ]
