@@ -1,5 +1,46 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Taking Stock: Bulls return on final day of 2026; Nifty above 25,300, Sensex gains 703 pts",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFJWU1RVQlNzQkRqZllwY3pHS0xoT1JWTUNEcnBWbnFISkJFOHpKUjQyYmJBSzJYOV85ZHdHZGJCS2NQNGprdnZNRHA0aFMtR01JX1BlTWZuT1RKTFg5X2pJZjBQei1CdG1LWnVxV09pS2tjalRETnVmdnVhZTF1SzJiRTFBRTBzendkazJHUlRWR0lXX3MyS2JvRGxBQ0RoVVRrcy1BVUY2WUN6NXVGZks5QjV3ZnFLNWhENUQzUEpHUkpWdWdxZlFtZ3E3bEFJYkU3VWdfdlNWQXlLMEJuWHY5bEN0d9IB6wFBVV95cUxPUDlaQTBNZ2MxamFsaUFOOURKWEJCRHdfMFpoLXBic1FoVnhkUUZVbXlFWjlSdWdzZnI4dl9IcEFNbl8ydWd4UUdZQlBZTm9hd1Y1MHI5OVVOdlEwaTc5czNpV2RQMkxBY2tENjEzQXN6dkRDYmVaamQ2RDktbDRRZFVWNzNwZ2E4Ym9aMGY0TUhQVnlJalYycFJ3b2U2bnZ2a2hiMUxJdVAzY3B0UEdySmVMZUZiT0EtTk9nbU1rUE9CZ292b2dtczN0SjZPQk5NdFBkbFk2MDdrNmQ3Ry1nQkM3NjViNjdGaGFv?oc=5",
+  "published": "2026-12-31T16:22+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Market in 2026: Infosys, TCS, ITC and HDFC Bank struggle as BSE, BEL shine",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOallsZ3lJZzRBQnFjRzBJYlQ2QXNhRmhJVmZWOUxIdkVzUEVXSGU2RGI4UkNYWVpYWk5YbTlYclpwRmRBN05lTkZHUTZlOF9kUU1WWHQyYnNpS2dSWW5ObVktRTFqMGMwNWExN3JuVjRLeVo3eEtucTdyVkxfUUJqYnpWWVJqOTk4a1dTbEJMb2FnR0hpVEVRaDVyTkNpVjFZUmJGTFRDZUFvSVBKa0xRVtIBtgFBVV95cUxQbGVtSHJxZkxVcVBSemppUVVUZy1TejdDcFN5UDE0cXRQQ3VUY3g0S0lXMnpwa0pyRXpDSXdnRnpQVEZZamp2amNaWU9fTFFkRFYtZmlUUzNoLWs3N296YmpSRGM1S2xpNERsdmItTVg3Z0VCaXRaNV81X2F5TGNoZVpQMm5yamF3X2FleUhKb2dnSTdPNmphNjgwRGh6c2UtZ1k5SS0yeWxQZUtzTkNmRGNkS1lIZw?oc=5",
+  "published": "2026-12-31T16:07+05:30",
+  "fno": [
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   },
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   },
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   },
+   {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Serv Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 26
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Stock Market Holiday 2027: Will NSE, BSE and MCX remain open on January 1? Check full calendar",
@@ -7,7 +48,22 @@
   "published": "2026-12-31T15:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 9
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Interglobe Aviation Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlB5dHk0dlNwZzN6VkwyRGo1TnVoclA3dkU0WjQ2bzVHTnRGcmR3c1c1ZVJ4bl9BWWRRYnU4MEFheE91TzA3Rk1QMkVYMldhdk9EOWRBS3d6X3ZPajZ6X05qTENrYVliSklmLWd3ejRhckpueEVXRkxXbjVZQ1ZfSXhQV1VPMXhsRm1LOXlrSWdvSGl3anlGYQ?oc=5",
+  "published": "2026-12-31T15:51+05:30",
+  "fno": [
+   {
+    "symbol": "INDIGO",
+    "name": "Interglobe Aviation Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 89
  },
  {
   "source": "Zee Business",
@@ -37,7 +93,17 @@
   "published": "2026-12-31T15:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 5
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+50+opening+level | Tag | cfo",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRkpNLW1ELWdzVjQyMlZkTGZ6MFJBVF9lYWY4aWVLZEdETVF4b3RmaEt6YWhSc2dMZ2tjT2Q2blVTVG9IWVhnalJFZGI2Q2R1bk5PLWNLaGFFajA5R1NiRHUwZWN4Y09fMVE5U0VTVDk4ckJsV2c?oc=5",
+  "published": "2026-12-31T14:58+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -77,7 +143,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Moneycontrol",
@@ -87,7 +153,22 @@
   "published": "2026-12-31T14:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 86
+  "rank": 88
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "SBI Services Down? Users Report Issue With App, Funds Transfer And Online Banking On Downdetector",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYkVTb19oS0hnQUJocnV0LTBjaEgxTUthTnFUMHNBOXFMaE1tSmJ4eG9FYm5YUmtNWjZHaTJQNUZUeUppN2xVWkt2RUVzX1F4UjMwTFoxSWJZb05LUm5nWENDYk9ncUhQc2RvazV2OWlyZ1NFVmxHY3NNS3dZdERNeE5UNjdndnhRbk9DYVV5TE90ZkdzejNiczNCbVg3YWdWd0hWWkEwdGFLWW9pbUhvemg1MzRNZ2NMdG1XVmc4b1RFSmVCU0xfVVVkZnVCVGdGZmdJN0dhZ9IB3wFBVV95cUxONU40S1J3VUMwdWN1OTQzZTlNd2g1aXpKTWIzUkFFTXFqcmRYdTQ1bzJWZ1JJSmxsSElrdW40MG8xWXNXdThhZlRUaHIxNkxVWl9HbEI3Wk85eVVURnFnYmpkVmpOcnN6aFpJUU5STEVuajJtNjBXT2E1Ql9OVm0yZTBtWmpHbjdTMFd0OWtocUJjbnotSi04YXJ3NTFXeGwwT1c0UUpoekgwNnVhdDlKaVYxQlJsVTEyODRjMXp3SEhEb1QwbHRCTUFBMW5HNDBBMVdNSVYyYXcyZ3dVMi1F?oc=5",
+  "published": "2026-12-31T14:20+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 50
  },
  {
   "source": "CNBC-TV18",
@@ -121,7 +202,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -165,7 +246,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 22
  },
  {
   "source": "Zee Business",
@@ -176,16 +257,6 @@
   "fno": [],
   "read_body": false,
   "rank": 3
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeXJBcUhZd3g5TVc3a0Nnbk1qTERDUlczT3p4NkxQUm1kczVCNUNTdUlEYUxINm93UjRhS0VVM1ZfNmMxQ2NncnJGYnBpR3AzMTVwcDB5OUFYZzIwVlRfZGhlSUM3VlQ1OTVqS3U1bmluQTJJTVRLSmRDbDBHRDd1Q1ZSOW1QdDhkYU1TWmh2Y0pRTzdkamFtcEVFRUx6VFlhUWJRMUxPQTVQdnFfdEJ0cHItZWZxeVhLdVBzQk1zelVxZjhJRzVCaURSZkZZQ0J2YzZsM3NB?oc=5",
-  "published": "2026-12-31T13:19+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 97
  },
  {
   "source": "Zee Business",
@@ -214,7 +285,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 84
  },
  {
   "source": "Zee Business",
@@ -234,7 +305,7 @@
   "published": "2026-12-31T12:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -253,7 +324,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -278,7 +349,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 81
  },
  {
   "source": "Zee Business",
@@ -293,7 +364,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 64
  },
  {
   "source": "Business Standard",
@@ -318,7 +389,7 @@
   "published": "2026-12-31T12:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -333,7 +404,7 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 99
  },
  {
   "source": "Zee Business",
@@ -343,22 +414,7 @@
   "published": "2026-12-31T12:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NBCC (India) Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
-  "published": "2026-12-31T11:55+05:30",
-  "fno": [
-   {
-    "symbol": "NBCC",
-    "name": "Nbcc (India) Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 34
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -368,7 +424,7 @@
   "published": "2026-12-31T11:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 66
  },
  {
   "source": "Moneycontrol",
@@ -387,7 +443,22 @@
    }
   ],
   "read_body": false,
-  "rank": 96
+  "rank": 99
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NBCC (India) Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
+  "published": "2026-12-31T11:45+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 36
  },
  {
   "source": "Moneycontrol",
@@ -417,7 +488,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -484,7 +555,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 86
  },
  {
   "source": "Economic Times",
@@ -494,7 +565,7 @@
   "published": "2026-12-31T11:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -549,7 +620,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 90
  },
  {
   "source": "Moneycontrol",
@@ -569,7 +640,7 @@
   "published": "2026-12-31T10:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -602,6 +673,21 @@
   "rank": 4
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Hindustan Copper, Polycab, KEI Industries Rally Up To 9% As US Copper Tariffs Lift Prices",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX182dXVVOV9GY2xZcTUwQWhja253eFJTU1hJMTBQellaa1RGeVU5NkkwNkRSUnVNYTB1ZE5xWUJTQ1I3enE3Z1E4dVdsUTlaYlVmRTZhRkRzRWk5UnRicENIenY4TUVHRWRheFZJX0VPWXc1NG9ydU9UNGJtb3JRUDRXb0owZmNXWkltQ1RpRTYwaC1jZm54aXotNE9naVVieFk4ZWJJNVhNZEFnalpYbU5La3ExeURTTTMwU3pyNlUwb3Y3OTNhY01R0gHSAUFVX3lxTE1mMUZVeTcxNkV2bGNWTFdjaFFHNzJSRzNCdzNGUU0zVVE5TFZ6Yk5fb01QTDNKZnlBZERKWFh4YlJaWXNzZ29nOTB1dkR0QkhJTnZNMzVZdHNrUmNBVDlfVlExSWV5VVlCRUtRNF9GSlZjZ2NHcDV0OHFSMkpyR3A4V2w5N1JyS0dWY2w1dGlBSDdGb1ptT2lBQ0NUZk91UzBGa2o4RkdoblcyVlVYS09PSV9EUk9UOEpCUHh4UVFqRFV4NFYzT0dreWpyS041S21udw?oc=5",
+  "published": "2026-12-31T09:36+05:30",
+  "fno": [
+   {
+    "symbol": "KEI",
+    "name": "Kei Industries Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 24
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
@@ -614,7 +700,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -629,7 +715,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 92
  },
  {
   "source": "Moneycontrol",
@@ -654,7 +740,17 @@
   "published": "2026-12-31T09:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Trump's Tariff Jolt: MCX Copper Price Futures Jump 6% As Trump Sets 15% Tariff On Refined Imports",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTRiM3RVMHNmYWotVEdrQVpLdDNpckJtRTc2VThOQkRFZnF2cEo2TVJ3UnRpcVVaR29LWG9iMERIc21MYmtCQXBKaThXM3QzUHRLU2lEMVB2TEtTSVdOMFFrQzJvOFA1T2YySU1NcnAyQXduWWZqSkVEdWxaczZRc3RqTktzcTVNX2dzeVR4OW8wRF9YaEdIUmdDakk3WTAwLXN3YjJyNTVrc3NCNFJpUHNUdFR6Z3F2dll0QnF2a1pvQdIBygFBVV95cUxNS1ZYMDhITzVhbXNBbUpKNGxPd1p4VS1JUlVidmZUNXR2emlHVUtVU1MzNTlRSHNtbU5FSnhfSVZUdFdYSWZBQnl6X3l0Y2taS1BHalJsa1luVWw0VVg5T05MZUpfN1FlckZLQVFtcW1QMVJqQ1JmaGNVOUdMQ3RWMHJ0T3RZMTVGU3NmZzJ1U0wzb1A1VEtGTExEWUFBeXF4X0Zucl9IWi16QllDdjdVeE44NzZxb0oyMXI2dlVucUUwN2MtZVJXNjdB?oc=5",
+  "published": "2026-12-31T09:13+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -684,7 +780,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 89
  },
  {
   "source": "NDTV Profit",
@@ -699,7 +795,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -719,7 +815,7 @@
   "published": "2026-12-31T08:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -814,7 +910,7 @@
   "published": "2026-12-31T08:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 11
  },
  {
   "source": "Zee Business",
@@ -886,22 +982,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Jindal Steel Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFVlOWZNdHM0MWN6ZGVHbmxMUUVUMGFnM0dUeF9MTW9RMHNyYzdQektRZzl3Si1ETlZidzU5dFpSQ2J6ZjFJRXl6X28yWFZyUU5NZVlteW1taVhCUlVleFJ2UjdvNk5zWHJkbElPcHFDbE5qU2xVRUN5c2VwYUU1czd3?oc=5",
-  "published": "2026-12-31T07:45+05:30",
-  "fno": [
-   {
-    "symbol": "JINDALSTEL",
-    "name": "Jindal Steel Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 74
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -934,7 +1015,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -1033,7 +1114,7 @@
   "published": "2026-12-31T07:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -1138,7 +1219,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Economic Times",
