@@ -153,16 +153,6 @@
   "rank": 8
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Company Background :- , Company Background of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVm44UFo1V0pHUmxxVkRwMXBFNmF5bDVTQ0NqQmU3QlM3SHNyTnV3QTJ1WlZ3SmRLSWctbU15RTRXZ1haTDVBZVhxczJIV0pSQmpHMmhpNlU1aVJ6SERtOTdYeXFOTHZxMTExQWJIWFkxb0U1SjlucjEzYS1NbXd4VzlIbnNmZw?oc=5",
-  "published": "2026-12-30T20:11+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 26
- },
- {
   "source": "Business Standard",
   "kind": "news",
   "title": "Invesco India Nifty IT ETF, ETFs Fund , Invesco Mutual Fund, Aum(Rs Cr) - 31.83",
@@ -185,7 +175,17 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 20
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "nifty falls nearly 1 per cent",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVhmUWUyaS1hUGJNdkZSdGl2ajZyeU1DblctVjN5VEo0NGNSZG5fcVUybjFFZGFSSUtPOW51T1ExaXA5cHlHVUx5cFcxRVp0Zkx5c1NhMmU4TEpIV2pHMmVjek5WWlZjMU1BaDBGTTl3azdLeU04NklFbFhvNjFwVQ?oc=5",
+  "published": "2026-12-30T20:01+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -223,7 +223,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 49
  },
  {
   "source": "Economic Times",
@@ -233,7 +233,7 @@
   "published": "2026-12-30T19:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -248,7 +248,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 71
  },
  {
   "source": "CNBC-TV18",
@@ -328,7 +328,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -363,7 +363,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -443,7 +443,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -488,7 +488,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 72
  },
  {
   "source": "Moneycontrol",
@@ -503,7 +503,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -533,7 +533,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "Moneycontrol",
@@ -573,7 +573,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 42
  },
  {
   "source": "Zee Business",
@@ -583,7 +583,7 @@
   "published": "2026-12-30T15:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -627,7 +627,17 @@
   "published": "2026-12-30T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Company Background :- , Company Background of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1VieWQ0ci1WRWlIaTNON3NwRXdBVlUyRGQxSzFlSWhHRlRheFdncHdtYWVxZnpuc3V2ODVLbHFhSGlYSURkdThjVlp2R09MT3lqQ1lPY1h1cU9YcWwzbEJBYzB4TjJZRzVYMW54YkM2REdhM3FiLWx6aXlvemlHLUduTlVIYTR1NHFDNTNjOTgxdw?oc=5",
+  "published": "2026-12-30T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -637,7 +647,7 @@
   "published": "2026-12-30T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -687,7 +697,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "Business Standard",
@@ -756,7 +766,7 @@
   "published": "2026-12-30T14:44+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -796,7 +806,7 @@
   "published": "2026-12-30T14:10+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "CNBC-TV18",
@@ -806,7 +816,7 @@
   "published": "2026-12-30T13:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -825,7 +835,7 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 43
  },
  {
   "source": "NDTV Profit",
@@ -909,7 +919,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -1004,7 +1014,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 95
  },
  {
   "source": "Zee Business",
@@ -1019,7 +1029,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "Economic Times",
@@ -1034,27 +1044,12 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
-  "title": "Larsen and Toubro Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWFkdy0xU3BCcUQzNzdsWVhXRXV1YTJ1MkVzRHc3clVTYlBIQlh0bDM5NWxLV3p2Y1QwOU1McE5XZ3pJSm9tSXVjZDRPN09Ea1BtdWRmbDVwYTk1YU10VkFjSHdLWXFNOVFveFN6LW9ZMVJUQnNaX0VxOEdpOUVpN0NhMmJLdF9qRWc2YThKd3hLZEE?oc=5",
-  "published": "2026-12-30T12:01+05:30",
-  "fno": [
-   {
-    "symbol": "LT",
-    "name": "Larsen & Toubro Ltd."
-   }
-  ],
-  "read_body": false,
-  "rank": 39
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
   "title": "Zerodha CASE Nifty 100 ETF",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMGVjZTFtendHcFFaT3pwMFpVQzYwOXNKcTB0ZzdHNkFVZTZmdVVmczluUW93VU16dG9wVWxOd1NmbG5PeV8xM19sb1V4TVZsdDFfZ1d2VVpDOHM2dkctZF80VTZXYjYwZTJ3a3NCaDFhQTZNb21mQWdFcHR6d0ZlQS10OA?oc=5",
   "published": "2026-12-30T11:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 91
+  "rank": 96
  },
  {
   "source": "Business Standard",
@@ -1094,7 +1089,22 @@
   "published": "2026-12-30T11:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Larsen and Toubro Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWFkdy0xU3BCcUQzNzdsWVhXRXV1YTJ1MkVzRHc3clVTYlBIQlh0bDM5NWxLV3p2Y1QwOU1McE5XZ3pJSm9tSXVjZDRPN09Ea1BtdWRmbDVwYTk1YU10VkFjSHdLWXFNOVFveFN6LW9ZMVJUQnNaX0VxOEdpOUVpN0NhMmJLdF9qRWc2YThKd3hLZEE?oc=5",
+  "published": "2026-12-30T11:20+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -1124,7 +1134,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 57
  },
  {
   "source": "Moneycontrol",
@@ -1154,7 +1164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 78
  },
  {
   "source": "CNBC-TV18",
@@ -1169,7 +1179,7 @@
    }
   ],
   "read_body": false,
-  "rank": 73
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
@@ -1179,7 +1189,7 @@
   "published": "2026-12-30T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "NDTV Profit",
@@ -1244,7 +1254,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 44
  },
  {
   "source": "Zee Business",
@@ -1284,7 +1294,7 @@
   "published": "2026-12-30T09:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1309,7 +1319,7 @@
   "published": "2026-12-30T09:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1358,7 +1368,7 @@
   "published": "2026-12-30T09:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "Business Standard",
@@ -1401,7 +1411,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -1471,7 +1481,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 54
  },
  {
   "source": "Economic Times",
@@ -1490,7 +1500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 66
  },
  {
   "source": "Business Standard",
@@ -1547,7 +1557,7 @@
   "published": "2026-12-30T07:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -1562,7 +1572,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -1577,7 +1587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 34
  },
  {
   "source": "CNBC-TV18",
@@ -1655,16 +1665,6 @@
   "rank": 10
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Stock Market Live Updates: Sensex swings between gains and losses; Nifty below 25,300; pharma stocks slip",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
-  "published": "2026-12-30T07:03+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 7
- },
- {
   "source": "NDTV Profit",
   "kind": "news",
   "title": "Stock Picks Today: Infosys, Paytm, Vinati Organics, Apollo Tyres And More On Brokerages' Radar",
@@ -1692,7 +1692,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 97
  },
  {
   "source": "Moneycontrol",
@@ -1757,7 +1757,7 @@
   "published": "2026-12-30T00:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "NDTV Profit",
@@ -1780,6 +1780,6 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 21
  }
 ]
