@@ -1,5 +1,30 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "December Auto Sales: Royal Enfield, M&M, Tata Motors, Maruti and others \u2014 who will lead the race?",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTzFkSWl2ZXBvU2VvZjh2N2tkSFBiZG5LVXhjdUY4YlZFcHd5YTAyS192bm5FSnlEWktobTNUakJVZU1YUVZiZGtTNDJKWGc4cmdUVkJWeDNuTFFiWjREaThJX0hMRTdvbFI3TklQN3Q4MHduQkp1Q2F3NXJXU2E1eFZVb3hxblRGeFhFTG5kVFVtYXFLYjdjWUhqX0x5cEYxOXVCMHpJSDZUT1RVcFhvWU9ZVG1GY09YTXZYMTdjR2E1b3lUQlFwSktlbF9KWjFw?oc=5",
+  "published": "2026-12-31T19:39+05:30",
+  "fno": [
+   {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 59
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Nifty Outlook for January 1: Bulls aim to extend optimism into 2027 as real market test begins",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWxVeFV2OGpyRktCbkpJWHlDa1JaZXAwNl9RcV9zX3F5Z3RrYi1ha2E4dHNmd01LUm5qZTU5QjhyZ3hlNjJsX0RhMktfYVNkazNScldPQUplOU9Hb09kTkpGT0NQMTNoVVBZa2IxVzFjUlBZM2hxVm4xVC02NHVvMHBoRkZZZ1ZsLW1lN1R2ZVpQQi1CSlluVEFBT1hzLWVSamVxMWtHR0xZcUVWOHRSMlhjeDRma3JjRFhRTUdNVDRKTExoY3ExWDBhVF9GMm1vdHhWWEEwYTlwdmtY0gHiAUFVX3lxTE9GYjBXeGJXVkpKLXRpeHd2bUF4NlBZVllURE9HVURGRHZJVC1YbFhQOEh0ZjA5b204allFLUxlc1kxaU1UMjhKaGlwMTY1REtINTRpWFI1UHJ2ZmJGZGoySU5IbUlVTVNHeHg2TG10RGJ0SnFPc1NYV0l5NlZrNHNXQ2VSMzFQTS1NNzM5dHF4ck9Qa2stOVVYNW9BSzk2SDg5OFd5ak50cU9YdUR3dWJTam1iLUJGZ2JZeVVHRGhISHhkOWIwMTNIT3lrQWNIa3l3Z3RrZWlOU0p5Q3R0bzhlT3c?oc=5",
+  "published": "2026-12-31T19:17+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "watch",
   "title": "Stocks to Watch for January 1: Cupid, HDFC Life Insurance, Axis Bank and more",
@@ -16,7 +41,26 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 34
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+  "published": "2026-12-31T18:52+05:30",
+  "fno": [
+   {
+    "symbol": "ADANIPOWER",
+    "name": "Adani Power Ltd"
+   },
+   {
+    "symbol": "ADANIENT",
+    "name": "Adani Enterprises Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Business Standard",
@@ -27,6 +71,21 @@
   "fno": [],
   "read_body": false,
   "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ICICI Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5",
+  "published": "2026-12-31T17:38+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -51,7 +110,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -61,7 +120,17 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "nifty-50-2026-return",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUGJ4SWNSRnV5SlFfa3pENU9NQkN1NGt4eG5qeVhhSU5kLWtadTl1UE96ZU1ST1BvTGNWRkZySmtSR2ROM092WVB1c2hMNGhKZUFDRFhId1RVYlVTMExv?oc=5",
+  "published": "2026-12-31T17:17+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -71,7 +140,7 @@
   "published": "2026-12-31T17:16+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -91,7 +160,22 @@
   "published": "2026-12-31T16:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "ICICI Bank customers face digital banking disruptions, app and login issues reported",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUJBdnlxR0JlU3RVSTJLU2RSVmh5Y3oyQTBTR1hWbnNLd1BhS1lwbzFKYmpjaTU1cUVVeE5LTTB1U29tWGJXTFF2M1FOYTJ5RGRfa2JDWWQ1cVRfMTFPUlk0TnhpMXV0UHFzci1sWWhvd3FfTjBfREdzeW9YWFVuNU92U3BZaHduWGlrRkhWeTJHZWRvYjlQa3BOUUJacU1pdnFRWWpQMHdoYTRadFd5RXRQQXd1eTFXOUEtd1RUbU15UC1Yd21WaGhrN1dsOHFHZ2o3U1pR0gHbAUFVX3lxTE1iajA3WHNvOTRqR09rZ3VqbEVOdFdqcUszQUprMTNwOEtaN1RwY216UmFwU0wwRDhYTGxRZjRCS3R1VV9EdWsyYXppbkhfQlFOTUVkZHZsZlh6UEY2Z01WVHNZNUMyQ2RZWkMzRlQ5Ym9EZ3JlbDc5b1kxRGVyZTdQbDZmaTc3Mk5OSVREZ2l6ZVB6OVpvMzU0bTE1eDYtTldXUXlZeGlCazk4Qkp5cnBDdGRTdE1yZjVwZFJtdXBOVUdWS2tMZnQtXzI4UlRaVElpMUU2VXFtMUVDSQ?oc=5",
+  "published": "2026-12-31T16:57+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -106,7 +190,32 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 84
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWi1venBpbEZMUElmWTFvZEVfdmNrSlR1c1ZiRXducGJkWHgtUnNJUGt6ZlhsSGp1WU1JcUgzY3RYSHJZemJuUjQ5dFNzT2dFYVNicU1YUmdLNTV0ekEzWk0yend4dS1PVXpxMUt0QWJCNjFjY3ZXZlMydGFVUmE2YjNTOUdyaWpUVUtGRV90T0VxM1R4SmIw?oc=5",
+  "published": "2026-12-31T16:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 24
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "INDUS TOWERS Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
+  "published": "2026-12-31T16:46+05:30",
+  "fno": [
+   {
+    "symbol": "INDUSTOWER",
+    "name": "Indus Towers Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -116,7 +225,7 @@
   "published": "2026-12-31T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "CNBC-TV18",
@@ -150,6 +259,37 @@
   "rank": 24
  },
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Market in 2026: Infosys, TCS and ITC struggle while BSE, BEL and Eicher Motors shine",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOallsZ3lJZzRBQnFjRzBJYlQ2QXNhRmhJVmZWOUxIdkVzUEVXSGU2RGI4UkNYWVpYWk5YbTlYclpwRmRBN05lTkZHUTZlOF9kUU1WWHQyYnNpS2dSWW5ObVktRTFqMGMwNWExN3JuVjRLeVo3eEtucTdyVkxfUUJqYnpWWVJqOTk4a1dTbEJMb2FnR0hpVEVRaDVyTkNpVjFZUmJGTFRDZUFvSVBKa0xRVtIBtgFBVV95cUxQbGVtSHJxZkxVcVBSemppUVVUZy1TejdDcFN5UDE0cXRQQ3VUY3g0S0lXMnpwa0pyRXpDSXdnRnpQVEZZamp2amNaWU9fTFFkRFYtZmlUUzNoLWs3N296YmpSRGM1S2xpNERsdmItTVg3Z0VCaXRaNV81X2F5TGNoZVpQMm5yamF3X2FleUhKb2dnSTdPNmphNjgwRGh6c2UtZ1k5SS0yeWxQZUtzTkNmRGNkS1lIZw?oc=5",
+  "published": "2026-12-31T16:07+05:30",
+  "fno": [
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   },
+   {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd"
+   },
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   },
+   {
+    "symbol": "ITC",
+    "name": "Itc Ltd"
+   },
+   {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Serv Lt"
+   }
+  ],
+  "read_body": false,
+  "rank": 25
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Stock Market Holiday 2027: Will NSE, BSE and MCX remain open on January 1? Check full calendar",
@@ -157,7 +297,7 @@
   "published": "2026-12-31T15:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -182,7 +322,7 @@
   "published": "2026-12-31T15:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -207,7 +347,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -217,7 +357,7 @@
   "published": "2026-12-31T15:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -242,7 +382,22 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 43
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Six arrested in Rs 92.54-crore Bank of Maharashtra fraud case; court grants 5-day police custody",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYm5LUWV0cnNMVVJCYzNnZ2MteVd1VFRLLWtyME53Zlp2UVFYWC1oeGVLWmNFa0E4bkVwSjlVRm5NaGhUVnAybVVJbzg5ZHNrMGRqODk5RFQtZ2FyUm51bmk4RXlIZ1VQY0ZCYlo2TmREa2V2M1VNakh6WE9RV0Z6VDBCWFBFa0pzNnVyQ2ZOODk5Zmk3WEx6T3d6WTlCVl9MYnlGaUFYMWRCUnVrX1lhQXI1cF9vWVpqazZIaWdLSkJWYTA4ZklBSFlMZEw1YUVhTVJfYXBDYTU1akF0ODl5TFBzYVRMZ9IB6wFBVV95cUxOWHpReFdRcHFsQzI0N1VXMUZ0Vzg4dnd0enNSanVVWE5ZVWVrLW1FS2pwVWU0c24xUVNYSGRUaVRPLU90OXJwYVV3dW05eHRIaFI1S1p5djRYcFEzYUo0TzNFRi1oMkh6YlpLajIyU1UwcXgyQmJCWVZFRWQ4V2cwSFZhTUlrWC1hcjdiU0g2bUFNUV9xeWpXa0tOd3pTZU5KMlpvYmVMa1ZtdTE4VFB0NjFLeW83WVFveTE2Q2owR0I0RGRTYzZsUkhWd3pVM256SFdYYTd0OHRMcHRCZEJrRlZxSnlZSU9hUTRJ?oc=5",
+  "published": "2026-12-31T14:52+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "CNBC-TV18",
@@ -252,7 +407,7 @@
   "published": "2026-12-31T14:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "CNBC-TV18",
@@ -267,7 +422,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -277,7 +432,7 @@
   "published": "2026-12-31T14:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -292,7 +447,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 93
  },
  {
   "source": "CNBC-TV18",
@@ -326,7 +481,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -346,7 +501,7 @@
   "published": "2026-12-31T13:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -390,7 +545,7 @@
   "published": "2026-12-31T13:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -400,7 +555,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -445,6 +600,16 @@
   "source": "Zee Business",
   "kind": "news",
   "title": "IT Stocks in 2026: Only 3 of 10 Nifty IT shares gain; 7 fell - Check year's biggest gainers & losers",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQURFTnNKdjFyREtoMTRNazV1TnRpdUMteDVFVWYtb0lDV0dOVWxYdE45UGF3UHYzX0dSLWV2TmN6VURVWFF3dXNyMmpXbVNSZldERFplbld1ekZJelBIeVhaYkk4SlE2STBITFVkZkR2UWhHNjNOc1luY2RjVnRKYThNQnduQ3pwRmY3SzFaVGgwZUhLMzZjVHZrMVJtYnpKczZIUlc4YjZLX3FTbmdEc1BxUTQ4Mnc4OGR1cXlQZWtRWmhOQ0hwMm5oZ2U2S1UxWnJOSUlfSE1uZ3lo?oc=5",
+  "published": "2026-12-31T12:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 13
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "IT Stocks in 2026: Only 3 of 10 Nifty IT shares rise, 7 fall\u2014Check out year's biggest gainers & losers",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQURFTnNKdjFyREtoMTRNazV1TnRpdUMteDVFVWYtb0lDV0dOVWxYdE45UGF3UHYzX0dSLWV2TmN6VURVWFF3dXNyMmpXbVNSZldERFplbld1ekZJelBIeVhaYkk4SlE2STBITFVkZkR2UWhHNjNOc1luY2RjVnRKYThNQnduQ3pwRmY3SzFaVGgwZUhLMzZjVHZrMVJtYnpKczZIUlc4YjZLX3FTbmdEc1BxUTQ4Mnc4OGR1cXlQZWtRWmhOQ0hwMm5oZ2U2S1UxWnJOSUlfSE1uZ3lo?oc=5",
   "published": "2026-12-31T12:59+05:30",
   "fno": [],
@@ -508,7 +673,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 68
  },
  {
   "source": "Business Standard",
@@ -533,7 +698,7 @@
   "published": "2026-12-31T12:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -548,7 +713,7 @@
    }
   ],
   "read_body": false,
-  "rank": 93
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -703,7 +868,7 @@
   "published": "2026-12-31T11:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Economic Times",
@@ -722,7 +887,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -747,7 +912,7 @@
   "published": "2026-12-31T11:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "CNBC-TV18",
@@ -787,7 +952,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 58
  },
  {
   "source": "Moneycontrol",
@@ -815,16 +980,6 @@
   "rank": 9
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Sensex falls 300 pts from day's high, Nifty near 25,050: 5 key factors behind markets turning red",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb1FBSk9ZNU52X0xsSHNtTzJndEFfajRCZl9udkZsWjYtbGVOYXRVTjhtM0VFa0I3TnlncFU3bEV2bWJPRmhOOWsxUlh4T05sYmpEVzY2WDhQLXdCLUNxSHZ2OHZRV2NkTHBZVE50dEFsTjJaRmhtN3R1NzZ0UWlmWUdTR0tWSWJ3ZFcxRnhPUnJpLUZwbG9Wd29NTXBQeTAxTEdCMmxLQjZFM3VxZktCeTRyQTRTb0swdUcxY29kZUZISXdhSmFIVU5pVXFfU1o5UWhndHVsRXpENlpRYXc4ajZmUVlHX3JXZzhDbDBJdzZWd9IB9wFBVV95cUxOYkV0THE1RFY1aElLbjZZcEpmemdTbXhnSDRSRjV1Z3Z5a0tWWTJBYmVqWEdhRVI5NE82VDNuQWlSYTN2N3VLalZBVXNycDFZa0JzaHB1YkQ2akRkbmJlWmtWTTZIc0Z4ZURkejI5Qmdoa3FzeVR2cF9YSEQyTDMzdXo1WnRQZU8tN2lFOGVkYldPa1JSLWtYNWc4bG9ScV9TYTlPOUJrdno3aE5HQk1sT1BYRG1rdTB0aXBYS19vdDBQWFZfVnJkakR1NE1HTlZ5Q283b3pJX083NlB2NnpmTk5Fc0VhQ3UxYkdEcEdGUWZyYXVyNmMw?oc=5",
-  "published": "2026-12-31T10:12+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 1
- },
- {
   "source": "Economic Times",
   "kind": "news",
   "title": "investment bankers for nse ipo",
@@ -847,7 +1002,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 48
  },
  {
   "source": "NDTV Profit",
@@ -877,7 +1032,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "NDTV Profit",
@@ -907,37 +1062,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Godrej Consumer Products Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEtCR2RDQjJLdHF3bVVuTEgxbHdNaGhqLXUyQ0pGSlkyZGZDZEM3OTFTVnlqcGJiLUpXWHpZazJXdjhrbV8tRlV6dEo5ZFI2c0VOdExlUnJfb19HVzdMVG93UWVIbmJCaEc1eG1UM0ozTnVaMEhIc05IbjB1NUZPNHdPOFJONzM3dEFPUHJpQTJxVFhZNHc?oc=5",
-  "published": "2026-12-31T09:28+05:30",
-  "fno": [
-   {
-    "symbol": "GODREJCP",
-    "name": "Godrej Consumer Products"
-   }
-  ],
-  "read_body": false,
-  "rank": 95
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Yes Bank shares fall 6% after SMBC's Rs 53,180-crore investment proposal; Nomura flags earnings dilution",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRDN3RzVtcXE5MHZqTm9VdUdIUTlMU0xyVUJ6WEpCWEczUlF3b0lWLWhNREpkUmFXN0NFTjZKSzdmMHdqdG9pZ1lSOXBSd3FVaU1mY2dGcWkxNXZleEZianRDbUlOUXptVEczQXM3YU94eU56dmZtajllNk41bGJUYlNZQnpjSUVOQU5kZzJ6eW5YQXotZnRfZjRlLXBMVjdrRjJGSUNVU2hlYkpBalhzNWkweFhWMW9JZjBvdUdJeTREUXlMc0o4U2hGZEY0SXY3eGJsYTJEbE42dk9SdEF1bDhmalM4a01FaHlGVXV6ZWNUMHZ6M0h4d2RDMA?oc=5",
-  "published": "2026-12-31T09:27+05:30",
-  "fno": [
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 9
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -972,7 +1097,7 @@
   "published": "2026-12-31T09:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 42
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -1017,7 +1142,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -1037,7 +1162,7 @@
   "published": "2026-12-31T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "CNBC-TV18",
@@ -1162,7 +1287,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -1195,7 +1320,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -1294,7 +1419,7 @@
   "published": "2026-12-31T07:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -1399,7 +1524,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 83
  },
  {
   "source": "Economic Times",
@@ -1440,6 +1565,6 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 25
  }
 ]

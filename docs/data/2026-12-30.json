@@ -52,12 +52,12 @@
   "published": "2026-12-30T22:51+05:30",
   "fno": [
    {
-    "symbol": "PATANJALI",
-    "name": "Patanjali Foods Limited"
-   },
-   {
     "symbol": "CUPID",
     "name": "Cupid Limited"
+   },
+   {
+    "symbol": "PATANJALI",
+    "name": "Patanjali Foods Limited"
    }
   ],
   "read_body": false,
@@ -91,7 +91,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "Moneycontrol",
@@ -125,7 +125,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -238,7 +238,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 64
  },
  {
   "source": "Economic Times",
@@ -248,7 +248,7 @@
   "published": "2026-12-30T19:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -263,7 +263,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 70
  },
  {
   "source": "CNBC-TV18",
@@ -343,7 +343,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 39
  },
  {
   "source": "CNBC-TV18",
@@ -378,7 +378,7 @@
    }
   ],
   "read_body": false,
-  "rank": 67
+  "rank": 64
  },
  {
   "source": "Zee Business",
@@ -403,7 +403,7 @@
   "published": "2026-12-30T17:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -418,7 +418,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -443,7 +443,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 77
  },
  {
   "source": "Economic Times",
@@ -458,7 +458,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -573,7 +573,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -583,7 +583,7 @@
   "published": "2026-12-30T15:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -627,7 +627,7 @@
   "published": "2026-12-30T15:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "Moneycontrol",
@@ -637,7 +637,7 @@
   "published": "2026-12-30T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -697,7 +697,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -726,7 +726,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -816,7 +816,7 @@
   "published": "2026-12-30T13:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -890,7 +890,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Moneycontrol",
@@ -919,7 +919,7 @@
   "published": "2026-12-30T13:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -934,7 +934,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Economic Times",
@@ -974,7 +974,7 @@
   "published": "2026-12-30T13:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "CNBC-TV18",
@@ -1009,7 +1009,7 @@
   "published": "2026-12-30T12:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -1039,7 +1039,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 85
  },
  {
   "source": "Moneycontrol",
@@ -1164,7 +1164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "CNBC-TV18",
@@ -1189,7 +1189,7 @@
   "published": "2026-12-30T11:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -1224,7 +1224,7 @@
   "published": "2026-12-30T10:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -1254,7 +1254,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 36
  },
  {
   "source": "Zee Business",
@@ -1284,7 +1284,7 @@
   "published": "2026-12-30T10:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "NDTV Profit",
@@ -1338,7 +1338,7 @@
    }
   ],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -1348,7 +1348,7 @@
   "published": "2026-12-30T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -1358,7 +1358,7 @@
   "published": "2026-12-30T09:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 22
+  "rank": 23
  },
  {
   "source": "Zee Business",
@@ -1368,7 +1368,7 @@
   "published": "2026-12-30T09:01+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Business Standard",
@@ -1388,7 +1388,7 @@
   "published": "2026-12-30T08:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -1402,12 +1402,12 @@
     "name": "Eicher Motors Ltd"
    },
    {
-    "symbol": "RELIANCE",
-    "name": "Reliance Industries Ltd"
-   },
-   {
     "symbol": "TCS",
     "name": "Tata Consultancy Serv Lt"
+   },
+   {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd"
    }
   ],
   "read_body": false,
@@ -1481,7 +1481,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 63
  },
  {
   "source": "Economic Times",
@@ -1500,7 +1500,7 @@
    }
   ],
   "read_body": false,
-  "rank": 66
+  "rank": 63
  },
  {
   "source": "Business Standard",
@@ -1510,7 +1510,7 @@
   "published": "2026-12-30T07:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Business Standard",
@@ -1530,16 +1530,16 @@
   "published": "2026-12-30T07:47+05:30",
   "fno": [
    {
-    "symbol": "LICI",
-    "name": "Life Insura Corp Of India"
-   },
-   {
     "symbol": "IRFC",
     "name": "Indian Railway Fin Corp L"
    },
    {
     "symbol": "JIOFIN",
     "name": "Jio Fin Services Ltd"
+   },
+   {
+    "symbol": "LICI",
+    "name": "Life Insura Corp Of India"
    },
    {
     "symbol": "RBLBANK",
@@ -1572,7 +1572,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "NDTV Profit",
@@ -1587,7 +1587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 85
  },
  {
   "source": "CNBC-TV18",
@@ -1602,7 +1602,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "CNBC-TV18",
@@ -1612,7 +1612,7 @@
   "published": "2026-12-30T07:36+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1692,7 +1692,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -1762,7 +1762,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -1772,7 +1772,7 @@
   "published": "2026-12-30T00:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1782,12 +1782,12 @@
   "published": "2026-12-30T00:00+05:30",
   "fno": [
    {
-    "symbol": "SBIN",
-    "name": "State Bank Of India"
-   },
-   {
     "symbol": "BANKINDIA",
     "name": "Bank Of India"
+   },
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
    },
    {
     "symbol": "WAAREEENER",
