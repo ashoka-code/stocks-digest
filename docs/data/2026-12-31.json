@@ -102,7 +102,7 @@
   "published": "2026-12-31T21:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "NDTV Profit",
@@ -162,7 +162,7 @@
   "published": "2026-12-31T20:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 40
+  "rank": 41
  },
  {
   "source": "CNBC-TV18",
@@ -305,7 +305,7 @@
   "published": "2026-12-31T17:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 64
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -320,7 +320,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 58
  },
  {
   "source": "Economic Times",
@@ -345,7 +345,7 @@
    }
   ],
   "read_body": false,
-  "rank": 74
+  "rank": 70
  },
  {
   "source": "Economic Times",
@@ -380,7 +380,7 @@
   "published": "2026-12-31T17:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -405,7 +405,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -450,7 +450,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 96
  },
  {
   "source": "Moneycontrol",
@@ -500,7 +500,7 @@
   "published": "2026-12-31T16:33+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 84
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -627,12 +627,27 @@
  {
   "source": "Moneycontrol",
   "kind": "news",
+  "title": "TD Power Systems Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW5ycTVRMS03eThpRE4wSFFTb0FMaFBmUDV1VktPZmhlazNCNUZXNUZETUREZndmaHdRdHo1eHE2LWI5dUlRMUN4ckFMbHFIaXBJS21aeGs5eWdWcVNNb1lXQjAxY3RiLWlyWTVxb1hWQWRrbXBvZHUwTVdHTTExLXZNaVlDOE52bHFDOVc1TEk1bG8?oc=5",
+  "published": "2026-12-31T15:41+05:30",
+  "fno": [
+   {
+    "symbol": "TDPOWERSYS",
+    "name": "Td Power Systems Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 91
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
   "title": "> Location Details > > Location Details of - BSE: , NSE:",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnlRSHcwNFQ5ZlhLUUQ0QU83al9MZFNidlpXM25MQ1ItUEJVWVVFWmM5VnBBNWt6QXV4QklzWE9lN05WQ0FhWGxNRmo3SUpDZjZLLU53UnBhYkc2V2FhdGhWOFNCS2FvNlYtd3N1QjVtV2Y3VjN5SFNLenl2SmJoTG91RV9ySmc?oc=5",
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 59
+  "rank": 62
  },
  {
   "source": "CNBC-TV18",
@@ -652,7 +667,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 52
+  "rank": 55
  },
  {
   "source": "Moneycontrol",
@@ -662,7 +677,7 @@
   "published": "2026-12-31T15:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -687,7 +702,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -702,7 +717,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 97
  },
  {
   "source": "CNBC-TV18",
@@ -752,7 +767,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 92
  },
  {
   "source": "CNBC-TV18",
@@ -870,7 +885,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 89
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -1008,7 +1023,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -1033,7 +1048,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -1043,7 +1058,7 @@
   "published": "2026-12-31T12:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -1053,7 +1068,7 @@
   "published": "2026-12-31T11:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 76
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -1072,22 +1087,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "NBCC (India) Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
-  "published": "2026-12-31T11:45+05:30",
-  "fno": [
-   {
-    "symbol": "NBCC",
-    "name": "Nbcc (India) Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 35
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -1133,7 +1133,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -1217,7 +1217,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 52
  },
  {
   "source": "Economic Times",
@@ -1267,7 +1267,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 37
  },
  {
   "source": "Economic Times",
@@ -1297,7 +1297,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1308,6 +1308,16 @@
   "fno": [],
   "read_body": false,
   "rank": 2
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUDNRLXkwU3A0QlNIdS1FWTFRQnBpaFV2emtzb0E2U0lvOWlRb2xSS0NzXzJrVFd3Um9jRUx5dS1jMkRwSjBOVmF2LUFzWFNSdkJIZklIVHZMaXNqcjFwaUFzSnQxYVRjaEJrS2Q3SVVjdU95d19PUkRSS3F6VDRuZ0xHMkJzb0RPWGFyM3piQlF0MnlCNGxxbEx1V2NLNFBNQW10SlFvQVBCVFgwSWFfMmRFY1lRbXlNYU13YWV1OULSAcgBQVVfeXFMUDQtNi1fNkpoUlZyYU5iQTBkM0ZzLVRWVmdNcHl0S25CM1ZCLXpNU1c3VXpkWEEtTjEzaXprWGt6b3Yya0hQS24ta1BDVVkxLWhRSzg5Z2x1ZHpFWG5XMGJWaVhBM1ZkV1g5TWJ2Mnl0SnBRQmNVVm9HXzVUYlZFZHZJZWV5T3pHRTFQR3hHWE5sXzQ3eWNuN1oxclZKR08zcTVNRURWaGk4TkZ5RWZzaE5mRUtISGttS1otM2RyVDFtYVhBM0xOQmU?oc=5",
+  "published": "2026-12-31T09:32+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -1357,7 +1367,7 @@
   "published": "2026-12-31T09:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 40
  },
  {
   "source": "CNBC-TV18",
@@ -1387,7 +1397,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "NDTV Profit",
@@ -1402,7 +1412,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -1534,7 +1544,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -1590,7 +1600,7 @@
    }
   ],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -1754,7 +1764,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 77
  },
  {
   "source": "NDTV Profit",
@@ -1785,6 +1795,6 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  }
 ]
