@@ -1,5 +1,38 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Technical View: Nifty must hold 25,200 to sustain rebound; break above 25,600 key to recovery, say...",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc1d3eGhPUGdFbHIxbkdtRTF5RW52VHlZS0NEVm83aEc5d1Jyc1UzN1E2LWtpSGxCM1JZMEVqcFV2czQtMG9aMzZGeDlJQXRFSThISTk3Q1pIYXN3QnoyeVVqMUh6Umk0MU5wVVpqN2xuN2hTWFRja3ZxcDN1d1NFOHByN0Z1MmxodUpfMzdzSjRicDhsYlg3ZzBYcXpLaDdfWU5KQVUxTEJuVmRIZGo1UHgtUV9HRTRqS2plSjlRYWZXbUU3U1d2dVo3UlhEN0h1Q0F4TjVranQtRFdkTmVqS3llY0hjQ3c4c2JoaWhTWnEtYVRVX0tXNlhuTmtFZ9IBgwJBVV95cUxQUmR6RlUyR3EyQkFnVXJsRTYyWTFsMU5DYk9lQ2xqdWo2SjVOdFBSOENSMC1WVGI2c1J3T1NzZHJoMkJ4OEpwbzNMNUJhNW1PN20yWXZubHMtcDVGY3JjMnBxOS1RcXJEa2NvZlIyQzV5eEVfaGRscjhxaVk5RXlKcDNoMjVuVTRBenkxQnBsQXBkeDFLVmxjQ0pUMDhSZEowX094YjJwTElRRzItZ2Y2R3h3RWpnRTBiOVFKMWR3SjJkVVNnbXhfaDdOUDgyZTlhN3NLVldOU09kYzMxa0pndkdNZzdUUFl5ZDRYWDVwMDJwWlRWOW10WUI0YldkbTFzbDVF?oc=5",
+  "published": "2027-01-01T16:55+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 7
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Frida",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNUnhVaXV2VVpfeE9UOVJoTnlyd3dOWHpZXy1saUM5a2Z4bk5TTkJzM0ltRFFyNncyNGI4N01RVS00cnNsV09kQ1JYb0tjTFpkSWFKdldJQ1VxS2x2M3BfbDJRMHpkR2tZeFVWYnl2dWtlRkxqbEh1WTRCS2dDTERRSnRKV1hKMlpMcU1CTElZZ2xtclFVRGl0QTdLLTJUOFRJeEQ4YUpxMHJpWkpLZ3N0bjBpYktfNUo1X2ZBOE92UEVBZjZwdlVfSkZzY3MyVVVERGVxUU92Y3BCbnc4dmVHZEhGMm52dGQzbm5uVTQ4dmRSYTVteVFQbHVyN3lUVVF2UGxTVjJNRllIbjk4MkdVakJSNXVPQdIBjwJBVV95cUxOUEluYjhMUzNCMHpYVXNhN2xJTDJRMlRCMXlkS0s5a0pPYjh4SEQ3ZDhsSzVfTDdoODJEMWdEMWF3aUN1MFBQNHJYN3dIMVhyVUxSY25qU0s5b1M0MkVKUXY5RHVqVnZCNTNJWnhGVEdCRVViUU1pelZFMWVPN2pTaU5mN19EaGhSWWgtcFVhcE13SUlMWm9TRkxwLVNhaXo2VHJhRE9ONmRkcDBiV01YTGhNX1JyYXd4VE9veWI4MzBCdEJsSXg1bnNOVnk2eVp5TEdVMV9hMTAxaUtOSXp4eUVoc0twSFZWSDl6NzFxcHoxempNODVpdlpGLTdjUU1UVUZLaE1COVFiS01ab1p3?oc=5",
+  "published": "2027-01-01T16:42+05:30",
+  "fno": [
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   },
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   },
+   {
+    "symbol": "NESTLEIND",
+    "name": "Nestle India Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 4
+ },
+ {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Sensex, Nifty fall for third straight week as markets begin 2027 on a weak note",
@@ -7,7 +40,7 @@
   "published": "2027-01-01T15:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -17,7 +50,7 @@
   "published": "2027-01-01T15:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -61,7 +94,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 35
  },
  {
   "source": "Business Standard",
@@ -76,7 +109,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 24
  },
  {
   "source": "Zee Business",
@@ -116,7 +149,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  },
  {
   "source": "CNBC-TV18",
@@ -126,7 +159,7 @@
   "published": "2027-01-01T13:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -141,7 +174,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 52
  },
  {
   "source": "Zee Business",
@@ -185,7 +218,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  },
  {
   "source": "Zee Business",
@@ -210,7 +243,7 @@
   "published": "2027-01-01T12:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -220,7 +253,7 @@
   "published": "2027-01-01T12:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -235,7 +268,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -265,7 +298,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 85
  },
  {
   "source": "Business Standard",
@@ -280,7 +313,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -315,7 +348,7 @@
   "published": "2027-01-01T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -353,6 +386,16 @@
   "rank": 2
  },
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex rises 350 pts from day\u2019s low, Nifty ends above 25,250: 3 key reasons behind market paring losses",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUnFJSzQxb3JyTDh6TjAzTFUyLUk0S2NGTGdoMEptc0ljaUtqLXRwMUZoMkhnSHVCaHBaQkFYWEd4VGFHR1gwTWx6YzRZM0FETU4ybFdjZUh4dF9uRFpEeG9ZXzQtam01bVBpaE9DMVNtRlB6T2NndUdpa3hGM3IwRHFyTWZtU05iNnA2YnhLT0hzOTNhd3Q0NjhfeHltQmpZRzZrajJESWlKODRjVjNuN0tVdjNaMHNBMEVEd1ZvOGpielRjdEJhVFlmQTlKYmdVbmVCMWFlbXVnZWJPS2l4NUg3NkxBM0M0dmN0QldIU1NaQdIB9wFBVV95cUxOWFpkenNPUFdRQzI4X1ZvNS1mZEdxN2R2NFlmZnJfMXBKaF9Wc0xHeTFsWVpJMm5hMW1wTjBEOS1EYk5ram5oX2lJZjZqd3pNcC0wOElqX3o5RGpLRXhaSlFDWGZOYVo2TE9JNDhPUjBQcTMwLWhydV9lUWdpcWk3aFBIMU5IQUlTeWxUWk1qTVNTckpNMURCWTVaVm5JWi1wVUNDUEVXWnRveEFVTkdmWktXcE1XM0dmbzFBeGdrcnM4SGtDYmxvVWtTWUpYQzhEUTdQdFktRXdZS3NhVjFIcW02T2RGUTNDX1RHQ1BSbXV4M1c4djdJ?oc=5",
+  "published": "2027-01-01T10:29+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
@@ -375,7 +418,7 @@
   "published": "2027-01-01T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -420,7 +463,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 41
  },
  {
   "source": "Business Standard",
@@ -435,7 +478,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -485,7 +528,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 84
  },
  {
   "source": "Economic Times",
@@ -505,7 +548,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 80
+  "rank": 72
  },
  {
   "source": "Economic Times",
@@ -535,7 +578,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 41
  },
  {
   "source": "Economic Times",
@@ -550,7 +593,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -561,6 +604,16 @@
   "fno": [],
   "read_body": false,
   "rank": 3
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Sensex falls 250 pts from day's high, Nifty below 25,250: Rising crude oil prices among key factors...",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWXF4Q1U3eWdrbkt4b2V5NTA2WkRIV0liQnZCZHdQdFNoNk1LeFdqTkhYSzN4aE14OW9qdDNXd3AtUzBkSWMza0pqNGFuTzRtRlB5RV9taTNnZ3pDZDQ0Qk1ERnJidzhodVBXZTBCdXhURThUem10ZVo0RnVZT0VLS29hLUZOX05fQ25XZXdwTldRYmVwbmNvVVJlRG03XzlPTjViOWFYU00yeGk4N2xuMHpyWVZSTTRoUU8wXzFsc2VScDJWc2hNUWdZOWFPZDFKMGdpTUk0R0VxN0xHaFAtRDl0TjZlSkY0R1ozRTR6N002eFA1Q1VFYUJvRnHSAYICQVVfeXFMTmNDQ2ppSnZadUpkQXlTeURoeWEwM3cyWFZvemIzSmpWZHpnenZJeWc2c3RRWVJmTzdfeG9YOGdBOFRVdnBsc1lUdUdvYTRiT280Q3N6ZDBzMUpFcW52eFBUWG1nOUxiZV9YYi1ockhUVVNzUzk4Yjd6aHFSWVpaTGdZT01nZW9YYnhGaGEtdTZsM3BCX28tUzlwSlFOd3dCdUY4Z2hzaGllVjVROVRWeUNxQkgzZE0zRjNBbkdhR1JUYWpndWlsYWZ3Z1h6c2dvSkFyMXNIeDVlQ2VxWndyQWFuRHgyNDd3eG5FMVFhVm9iU0NscVcwbHZ0aU9aa1FIOWJR?oc=5",
+  "published": "2027-01-01T09:34+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -622,7 +675,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 87
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -632,7 +685,7 @@
   "published": "2027-01-01T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -667,7 +720,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -714,7 +767,7 @@
   "published": "2027-01-01T08:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -734,7 +787,7 @@
   "published": "2027-01-01T07:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -761,7 +814,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -879,6 +932,21 @@
   "rank": 11
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3%",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+  "published": "2027-01-01T07:27+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 11
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year\u2019s Day?",
@@ -886,7 +954,7 @@
   "published": "2027-01-01T07:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -929,7 +997,7 @@
   "published": "2027-01-01T06:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -954,7 +1022,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -1009,7 +1077,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 84
  },
  {
   "source": "Business Standard",
@@ -1081,6 +1149,6 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 44
  }
 ]
