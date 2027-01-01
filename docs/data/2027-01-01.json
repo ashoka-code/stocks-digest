@@ -1,5 +1,25 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Sensex Today | Stock Market LIVE Updates: Nifty hopes to start 2027 on a high, aim 25,500",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaEtjc1FhRHNZc0F5UTAxLUZIQXdhaXRsU002MUk4TzRjb3V2a3N0TEs3ODI2MTJXNEJzUzFGT2tHWjVQUXJoNkdXSnlFcGN3b3dUNkhaYmNpaG9qWWsxaUlpSU00a0RPbFh2Q3lxVEJpWHJMVzJJT2xtMnZTTzdab0hNdVYtWDQxeXRoeHRwS096aWdNakFUZ29EUWxESHpKaTNid2x6ZnFkWFo3ZG1PWUlaOTBMaHQwZEJ5WkQxN2RvdGp6OGdCSGhzWExGQ0toUzR3WVZWQmlJUkhCejgtNjBRR3VpaEdxamZvUTRfTkRxSHpDN19HMGktMURKZVpUcUg4UkZFdGFVY0RCWVU00gGPAkFVX3lxTE1oS2NzUWFEc1lzQXlRMDEtRkhBd2FpdGxTTTYxSThPNGNvdXZrc3RMSzc4MjYxMlc0QnNTMUZPa0daNVBRcmg2R1dKeUVwY3dvd1Q2SFpiY2lob2pZazFpSWlJTTRrRE9sWHZDeXFUQmlYckxXMklPbG0ydlNPN1pvSE11Vi1YNDF5dGh4dHBLT3ppZ01qQVRnb0RRbERIekppM2J3bHpmcWRYWjdkbU9ZSVo5MExodDBkQnlaRDE3ZG90ano4Z0JIaHNYTEZDS2hTNHdZVlZCaUlSSEJ6OC02MFFHdWloR3FqZm9RNF9ORHFIekM3X0cwaS0xREplWlRxSDhSRkV0YVVjREJZVTQ?oc=5",
+  "published": "2027-01-01T06:32+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 6
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSUdldW54UldWY19DWlZyT1JyN3NyZm1rR0ZibHgyQXV5WkJWZEpJSjQtRlhpQnhua1NKdFdiSjgwc3dXajBKLWFId0poVng4amF4S1FmS2dUSWlsNTlORkVxYy03TTc1T1h6cmpQZDhnSmpkQVppT2tuUWlXcmZqUFpCQV8xU2t5SGRZQldZT1EwcmxGdlVDdlkzZWpXWVMxazRZVndtODBEMm1KQmJpdHBDUGNCQzV6eDAzNnBZeDJ4ck1HSHBPUlRRWGEwVUZyb1FGQmRxVVhXTEJSalBFYm05NUxUbk5CYTNZMGpsQTBWLTdVdWI0?oc=5",
+  "published": "2027-01-01T05:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 60
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "nifty-market-update",
@@ -18,16 +38,6 @@
   "fno": [],
   "read_body": false,
   "rank": 1
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMmxJMGJYRzNqR09TSnpzTVNUaDgzRzMzeUNWUHZFaUZER2JKaEIzOF9lRTg0dlIzc1EydkVUa3VFS1E3eEQ2dk15OXdEMlNEdlpZbHU2b3JPTENxYWRwSG56X2VnbkV6YjZaLTM3RXJYYmZidUJHUml3a3l0NkZCRzNab0N0c1M1OHJadWFLSFZZMHM2NUR1NzBPUThtVXU1bW5OUTZGY1A2REdfMWlFTHI2TmcwaUxVVDNRTEVFekIyWXRJRVF5TjgzREI3RTltN3ZBbXpELVZGcXFmcm83S0FVcmlEQ0dUVzVjR0pwZkhwbVo2bDJHb3JYRHQ?oc=5",
-  "published": "2027-01-01T03:01+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 66
  },
  {
   "source": "Zee Business",
@@ -72,6 +82,16 @@
   "published": "2027-01-01T00:13+05:30",
   "fno": [],
   "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Share Market Today | Latest Stock Market News, Sensex Today and Nifty Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjUxSm9GdUtvUS1KM0MyY0FvU1h5empoOFVvZTltWFZLeE13T0pCR0cwNHF5OWMxOFczaTdiTU9FS3UzY0dHQ3V2Mm0tbXk2NWRZTnQ5U0JBMTJYM3RRamRhS3JXVTlsa1l2VFFNT0RhWHhiUGswOGJWb1loak90NnNJUW1NVFNCcDlnQ3hRRWN3WEZfNC1CTUFDa25oSUpTMHpMd2gzSDgxdw?oc=5",
+  "published": "2027-01-01T00:09+05:30",
+  "fno": [],
+  "read_body": false,
   "rank": 3
  },
  {
@@ -99,6 +119,6 @@
    }
   ],
   "read_body": false,
-  "rank": 72
+  "rank": 80
  }
 ]
