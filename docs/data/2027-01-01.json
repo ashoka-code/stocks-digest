@@ -1,5 +1,30 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2RkQ1VJbEdDdGhZZk1zWVlqU2hid2RQUjMyUkRERXBsRXhfMVgzeXJiUVlQZlVTMDBITFVWQlI1UGE1MHR4N1RFNzZhUENoOFh5c0tnN09Ya3RjN1ZFNTFYZXJscjJMTEVGYzZIcjdRLTV0dUN4bFhQVjJKZTJlSXlqeF9vRW1sSFF2Vy1hTFdKX0dFbnJOQU95bU1jU19JQWdIU0lBWUMtQjl4d3JZcnFxdk9BTEFFT3Npc081TXJvRHdLUGt4SmRVN0RyQndfZmfSAdcBQVVfeXFMUE5QT0ZLZGl1WVd3REFQSXN6Wk45UTFmdklxelJ3TTdoU3FqVVlqcnlkczh2OHVPS3JrNnR3SXNCRG1TdHNtVjV5aUdYMC10bG45UXA1bUhLRWV3TkIyRDdiVGRYV09XQ0NzaC16RkFia01YQUpTa3lFQkVrOWpEUGVvX3lkMW1vMkx5S0JKT1g1M0lOR1FOcEZDYmFwV2Y3WS0yME5OcEVMQkNMTF9oRkNpWXlGUUk5ejlqZjVDUUkyUXhiTW94X1I2UWRuc0FXZFZiR1RaQXc?oc=5",
+  "published": "2027-01-01T22:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 25
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Godrej Properties Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY1BIdUdDeTg4d0ItamlwS0JQaGR2ck51S3ZIcUF3Vkk1NWhnamtiMnlQUUlMTE9wQjB2amRHTmJtSC1POGY3X1dDRFpUYk9XSm5kY2xscWpNOEhsSHh5bjl0UkZqS1hCUlQ2YUN4Vmx0ZHdaVXNtY1JxaTNJTVRzd2g0VnUzdnRUTnpoVWlacWMxWWRvVy01N3F0cGF5Ni1BU3RFeVFYRVFmSFhD?oc=5",
+  "published": "2027-01-01T22:45+05:30",
+  "fno": [
+   {
+    "symbol": "GODREJPROP",
+    "name": "Godrej Properties Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 71
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
@@ -80,7 +105,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 91
  },
  {
   "source": "CNBC-TV18",
@@ -110,7 +135,7 @@
   "published": "2027-01-01T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 60
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -120,7 +145,17 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 76
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWERONWZwaUw2Z1BlVFRsWjd5TVl2RUZkNXJXV0JYTERwZko0b193Zk1pWjBXQkxLQ0ZQVGlXdjRtUXlfSnZqNXA0clV4aEcyNEQzaU1nLUZ2VEMyVWQ4MWZTU3RCeXc0RVhOUmlORGMydkkydklkcFVwZmx2X01iNU1UclN0b3FOV1ZSNldSNXQ?oc=5",
+  "published": "2027-01-01T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 43
  },
  {
   "source": "Zee Business",
@@ -159,7 +194,7 @@
   "published": "2027-01-01T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -174,7 +209,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Business Standard",
@@ -189,7 +224,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -204,7 +239,7 @@
    }
   ],
   "read_body": false,
-  "rank": 91
+  "rank": 36
  },
  {
   "source": "Zee Business",
@@ -244,7 +279,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 87
  },
  {
   "source": "CNBC-TV18",
@@ -269,7 +304,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -279,7 +314,7 @@
   "published": "2027-01-01T13:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -294,7 +329,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "Zee Business",
@@ -328,7 +363,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 64
  },
  {
   "source": "Zee Business",
@@ -378,7 +413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 34
  },
  {
   "source": "CNBC-TV18",
@@ -408,7 +443,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 24
  },
  {
   "source": "Economic Times",
@@ -469,11 +504,11 @@
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Nifty can climb 13% in 2027 if earnings deliver, says Bernstein",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEVieDdWcFJTOWM3N0VNdkdLdW1IbjU2c05PTHVwOEZsMFFBbk93VnF1Zkw4VU50b1ViYlI4aWM3THRuMUVRdVZfeFdJdkJvaXJSaTdHQ0tMOTB6VlJyZEtVSURVVDhNQWV5QmNFZkY1T1U5MkJhVF9Nd3JVbnVVNGt3R1VDNjNWUW1ENEVPZ1htemNoMFRRbC0xT3l0bGJzT2hET3h3RUtESk9rbVZoaEJZM1NsN2VsNmc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEVieDdWcFJTOWM3N0VNdkdLdW1IbjU2c05PTHVwOEZsMFFBbk93VnF1Zkw4VU50b1ViYlI4aWM3THRuMUVRdVZfeFdJdkJvaXJSaTdHQ0tMOTB6VlJyZEtVSURVVDhNQWV5QmNFZkY1T1U5MkJhVF9Nd3JVbnVVNGt3R1VDNjNWUW1ENEVPZ1htemNoMFRRbC0xT3l0bGJzT2hET3h3RUtESk9rbVZoaEJZM1NsN2VsNmfSAb8BQVVfeXFMTjZCWkhBRGE4UHZJMU81OGZ3SHUwS291bVBXS2w5dHZQTUhDVU9sc3NKWGlXWjZDNmVnS2o1cTh2LS1MSUpYOHg0d3ZOVWJ5NV9GZW85UlZ0MXhKd18xNGlnb04ycElCNzR6c0dUXy1BMmZ5SVJkVjVnTGdPYmRnQnNXRVZpX0FtR3dQcVV4S0pwS0dfZGw5bjJ4cUwwZkpETEZpeWp3Sy1xY2ltd1ExeEpVVVpNNUh4ZjhRX1pOQXM?oc=5",
   "published": "2027-01-01T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -598,7 +633,7 @@
    }
   ],
   "read_body": false,
-  "rank": 41
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -613,7 +648,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 33
  },
  {
   "source": "Economic Times",
@@ -663,7 +698,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 84
  },
  {
   "source": "Economic Times",
@@ -683,7 +718,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  },
  {
   "source": "Economic Times",
@@ -713,7 +748,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 50
  },
  {
   "source": "NDTV Profit",
@@ -728,7 +763,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 99
  },
  {
   "source": "NDTV Profit",
@@ -767,7 +802,7 @@
   "published": "2027-01-01T09:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 7
  },
  {
   "source": "Zee Business",
@@ -848,7 +883,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 55
+  "rank": 54
  },
  {
   "source": "Zee Business",
@@ -883,7 +918,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -893,7 +928,26 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 7
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "watch",
+  "title": "Stocks To Watch: Allahabad Bank, Corporation Bank, L&T, Mindtree, PNB, UCO Bank",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenVXM3hyQS1PSjIxOTUyUDFPZUVNQUlRVHh6NHc5ZGxLT3FHOEdWMXBKUGRvNDlGUmlsNGdUcXlSbjRNTURjQVVOcFlfeGgtNDhRSXMwZlZ4aG1aa0NxbTdackQ1a3c3OGZ2d2UtS1JrdG93QkNrN2JCcnRkckR3eF9sMjdMRlhHSU5rV2FuNWFSV1pmRGQ0XzZEbTFuQ3Ftd2ZweVk1LVRZeDYzeHdBbS1SR0RMVGc?oc=5",
+  "published": "2027-01-01T08:18+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 97
  },
  {
   "source": "Economic Times",
@@ -960,7 +1014,7 @@
   "published": "2027-01-01T07:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -987,7 +1041,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 27
  },
  {
   "source": "Economic Times",
@@ -1127,7 +1181,7 @@
   "published": "2027-01-01T07:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -1183,31 +1237,6 @@
   "rank": 0
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "INDUS TOWERS Ltd.",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHdiUElUbGt3T2YtaVpTX1NqcXVmQlI3eUFQazZ0QThnYTdMajRUc2xBOFJ2QzRWVGtWZHhFc1liOE1kYzFWeE13Ti1obHpiaWFTX2xOVGxQaktfbkJ1dlBXVENMY1pkWnlHZnpFSUMzR0pac21teHFZSVRKZkVubG9ieUJqNFl3eml4YXNBQk85dTZXRnVHMXotblE?oc=5",
-  "published": "2027-01-01T05:57+05:30",
-  "fno": [
-   {
-    "symbol": "INDUSTOWER",
-    "name": "Indus Towers Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 17
- },
- {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSUdldW54UldWY19DWlZyT1JyN3NyZm1rR0ZibHgyQXV5WkJWZEpJSjQtRlhpQnhua1NKdFdiSjgwc3dXajBKLWFId0poVng4amF4S1FmS2dUSWlsNTlORkVxYy03TTc1T1h6cmpQZDhnSmpkQVppT2tuUWlXcmZqUFpCQV8xU2t5SGRZQldZT1EwcmxGdlVDdlkzZWpXWVMxazRZVndtODBEMm1KQmJpdHBDUGNCQzV6eDAzNnBZeDJ4ck1HSHBPUlRRWGEwVUZyb1FGQmRxVVhXTEJSalBFYm05NUxUbk5CYTNZMGpsQTBWLTdVdWI0?oc=5",
-  "published": "2027-01-01T05:48+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 83
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "nifty-market-update",
@@ -1250,7 +1279,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 81
  },
  {
   "source": "Business Standard",
@@ -1275,7 +1304,7 @@
   "published": "2027-01-01T00:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -1322,6 +1351,6 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 45
  }
 ]
