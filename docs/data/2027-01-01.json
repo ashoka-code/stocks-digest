@@ -1,5 +1,55 @@
 [
  {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "NSE to introduce corporate bond index futures on Bharat Bond Index",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdHY0STVDZ09hckJIMm4xdnR4QWxIZWMxbldMWjlqdFdEQ01zUmdiUzNPeE9xSC1CeTVGMm5EVTZDRWFJZmJLckRBT2hwWkJqZjN5S0hmUUZqX0laZHNiMXp3bUx6MkRXaWtoZFdNcE1SRlRpX0tZMnFfeDhtQkx0S2Z0ZXpHRnFxZkRFbzVwRmR3djVmc1NqNmlXT040aklIOWhMTHFXdzNUem9mTWVwMEFVOHp5dzFjcGlFVHZBcFplUzJJSmlRS3MzdU5BODh1cmhnMnE5MNIB3AFBVV95cUxOS09YOFdvWm1tb21hZEZBN0pnNWE0c19oUnMzSks3SWhKdFdQamtpZVNaNGw5TDNqUlJTemlDZlNBWjRJMmtlT09aOU9TdVB4X0xIVnJ4MHA0V3pWTWJnU2pnN05yNzBXVXhEX3pNQmtWUk96dmcxbGdKeWdJdGRsZUFZbGJ1TU1EeTJzYkI4WWFtRV9mMmJ5bDNqQzhFTXplNTFwQTM0UXZpX0Jyd185ckxGWXNXSk9CcGdWTmh1Tng2eUJkVVBsNXVBcXBJZVg4cnhWZ3FOUUtxSGlY?oc=5",
+  "published": "2027-01-01T13:44+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "BSE gains options premium market share from NSE in December; check turnover trends, revised charges",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb3QxQk1rSml4TDBpSGNUcGRVeUJ5a09SYW8yTmhkY3lPSkE0eFNPbXVHZnZ4MkdYWW9RdUZBZ1c0NG4za0FHeXd3N0ZzVFZoa244UnNBMzVtQzFuUHp0eXltSXJBVlJnUUVyVkNXN2VqWkx2NGEwU281ZkFsTkl1aHJleDRUaXBnUTZ5N0J0ZXUtT3RNSmNLVkNqa3QwbGx6Uks0SUlOUW1IbVhJRFI3UjBSN2E4WUpoQ2hOSk93Mk9RODdOMU9pWHBXM2xQMVpSR0dfa013UEt1Qm02czZ2NGQ3T1lwTDUwalJ0ckRTaUxXZk5C0gH6AUFVX3lxTE43V1JxV1NZeDBwbm5zU3A3WXZKRmVfUVhjSGNpVEphYUNNcUZXU041SVE4X0ZaX0lVcHZ1S19TOGVaaXgxOUxENTBsc2xGY3hrR3RSWERpeloxNExYTjk5R0hnM0NzMFVna1ViUW9kNEFPUi1RLTEtd25pMnVPVzh2ZEl3WTFCdFh4RlZrTE5fX1owUF9SaXFLUU05eXV0NzZqbFVWQkdWR2VKSWJTSWFiUHR5MVkxQnlKdExtSXZScFR1T1NYVkxpdEpMbVo3S2RDa3NQOWE5aUp6LWNKWUpBNDNiMy14WnhHSllPbG9CRFBoTkYwbUptTHc?oc=5",
+  "published": "2027-01-01T13:22+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Eicher Motors shares spurt 5%, hit new peak on best-ever monthly sales",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkJDRGZVaVpSdFVVd2ZUeXhOdm8yWjk5SF9zcGIyMXdYSXFCUzhWRlJrWHJRQTBITUxiTHhaam9BbWVhdGc3bXVLdnA5di1xMG1zUXNGbTR5NkVlNkpNR1AxU1QzX0xVdUFzRmZvVEM3NVh6Tjc2dm9PVndEcjlpbk9sMXo0REdBbFp2VkoxSGkwMl9sNXB4TXozREFWNDVNVVdRVWtDUklwdHMtRFotUmZWOHE3WDlRS3FkQktzNjRwbUdudXg4YlpqVkFFS1dW0gHWAUFVX3lxTFA3WktHOHhLZzVESC1CXzA5bE5feFFiTHNsN0pacVJzazdYeTVLOXdKdHhEZTFCNFZKVVppbGV4WUdhWko2NHhWckFpSEgwdlFPcmNzaXRuWDAzcTFPX2YzTUp1ZXZuS0ZZRm95blJlaTExbk11dFZMak00dzdXVGlFZXdmVF9NQllzeHFoelkwTlpxZjlHYzl1bTZuOUx5ZTNqVmJDNWlLYnRaVS0zbG5nc0hZeUFiMmtzd3p3cktSRTV4SVR0X1lVT21yT0VKWkg2NUVRSkE?oc=5",
+  "published": "2027-01-01T13:09+05:30",
+  "fno": [
+   {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 54
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "ICICI Bank customers get relief as iMobile, internet banking services fully restored",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSG1LM1RIUV9QbWRMRkxPbUt0QUxKdHo1aFJZT1cyZUdBNXRPYTBVWnJTQ05sX0lSODJwSWpYRTNiSE9OVnhfVU8zRFpmUWZzbk9FaGljQ05ueE53cEZXcGRhaU1mQUVaVlR3aURiTkJqQ0hERmpTeWxsNk5GMUo1Wk9uMVBBQmk4TTM2Y2p4V1pac0ZodzhxakNmMG1qTFp6SVFRdFZFWnpWMmZOVmU5X3N4NXBwSTQxMGxaR25WS0xOUC00cDFJS0NYdGdOaTB4UWhlR2duS1ppQUk?oc=5",
+  "published": "2027-01-01T12:38+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 97
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Auto stocks: Eicher Motors jumps 4%, M&M gains on strong December sales; HSBC flags slower growth in...",
@@ -16,7 +66,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 59
  },
  {
   "source": "Zee Business",
@@ -31,7 +81,7 @@
    }
   ],
   "read_body": false,
-  "rank": 59
+  "rank": 52
  },
  {
   "source": "Zee Business",
@@ -41,7 +91,7 @@
   "published": "2027-01-01T12:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -51,7 +101,7 @@
   "published": "2027-01-01T12:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -66,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "CNBC-TV18",
@@ -96,7 +146,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -121,7 +171,7 @@
   "published": "2027-01-01T11:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +181,7 @@
   "published": "2027-01-01T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -151,7 +201,7 @@
   "published": "2027-01-01T10:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -176,7 +226,7 @@
   "published": "2027-01-01T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -221,7 +271,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -236,7 +286,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -251,7 +301,7 @@
    }
   ],
   "read_body": false,
-  "rank": 13
+  "rank": 15
  },
  {
   "source": "Business Standard",
@@ -266,7 +316,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 86
  },
  {
   "source": "Economic Times",
@@ -286,7 +336,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 92
  },
  {
   "source": "Economic Times",
@@ -304,6 +354,21 @@
   "rank": 5
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "'Leave My Money In HDFC Bank Or...': Zerodha's Nikhil Kamath On A Fortune With No Heirs",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTm4tUU5mMm9nR0JCTnVHSkNaQWZHRkFieXZfaEI2Y1NoeW5KMmVEWENpUFNMcnNJckpxRjNfRUt2b2c1Mi1nSzIyYlF2NXhIdF9WMkNmYkFvQzViVUZsSm9ULWIxQ3pJMHkxeWtFXy1jMVg0VTRMaDlrSjV3Uy14MHhkYlY2YV92MkI1MkotSE12NVdYaXRSRkVNT0swWkZwV3ZkS01ublVyX0pUMmFkT3dXS25KcFnSAb8BQVVfeXFMUHJNeF9JSWtMVnhKdnZOSHFCUzRoUmE2MTJsR1NfbW5HQldMX3ptQnctU0NETlduMkVyeHJHa0diN1c2QmhXdnlzSHRmT0o1WEFnWXp1ZWJ2dTQ1S1JDRHVlQW43akRSd2N3OEQ3d2haNC0yVXdCZTBObXZmWFBqNzZ5c2g1Y044Q1paWUVfd1RqN2d2ZDhscnRxS3RXUU1VYk1Rajk3WEl4Ui1aemtMRjVZdE1hbldkMVpLUjBpSjA?oc=5",
+  "published": "2027-01-01T09:56+05:30",
+  "fno": [
+   {
+    "symbol": "HDFCBANK",
+    "name": "Hdfc Bank Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 59
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "Indian Bank expects 14-16% credit growth in FY27, corporate lending set to accelerate",
@@ -316,7 +381,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 54
  },
  {
   "source": "Economic Times",
@@ -331,7 +396,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 91
  },
  {
   "source": "Moneycontrol",
@@ -341,7 +406,7 @@
   "published": "2027-01-01T09:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -351,7 +416,7 @@
   "published": "2027-01-01T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -419,7 +484,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Zee Business",
@@ -456,7 +521,7 @@
   "published": "2027-01-01T08:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -476,7 +541,7 @@
   "published": "2027-01-01T07:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Business Standard",
@@ -503,7 +568,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -563,12 +628,22 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 95
  },
  {
   "source": "Economic Times",
   "kind": "news",
   "title": "Stock Market Live Updates: Sensex erases all losses, rebounds 500 pts from day's low; Nifty reclaims 25,300",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+  "published": "2027-01-01T07:27+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex falls over 50 pts, Nifty below 25,300; PSU bank stocks decline",
   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
   "published": "2027-01-01T07:27+05:30",
   "fno": [],
@@ -583,7 +658,7 @@
   "published": "2027-01-01T07:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -626,7 +701,7 @@
   "published": "2027-01-01T06:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -651,7 +726,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -661,7 +736,7 @@
   "published": "2027-01-01T05:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 82
  },
  {
   "source": "Zee Business",
@@ -691,7 +766,7 @@
   "published": "2027-01-01T02:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -706,7 +781,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -736,7 +811,7 @@
   "published": "2027-01-01T00:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 50
  },
  {
   "source": "NDTV Profit",
@@ -763,6 +838,6 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 38
  }
 ]
