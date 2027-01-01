@@ -1,5 +1,49 @@
 [
  {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Swiggy shares slide over 8%, Delhivery falls 7%; what's dragging these stocks?",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0oxVEpic3Z1TnBkS1pfQkZoRy1saUI4dlZGSE1jMXZ0eHdTQ05VdzhTbVpUbDU3ekpDMjltN0pJVlhxNVZ2d2NXY3RtZExlOVJIWGhkUkNlN3o3OHNveHJXaFZoaXFVaEFLZzZ1UF9EeDc1LWtiOU9DTmk5TXpqUWhoS25HVmh3Mi1VOEhoNlZnbEtIeDRrdVB5V3J4RDhSZGhzQ0x4bnlaNGlEYk9tZHNISS1SNVVUWFpVaVV3UQ?oc=5",
+  "published": "2027-01-01T15:13+05:30",
+  "fno": [
+   {
+    "symbol": "DELHIVERY",
+    "name": "Delhivery Limited"
+   },
+   {
+    "symbol": "SWIGGY",
+    "name": "Swiggy Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 52
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Live: Nifty logs 3rd weekly decline; auto stocks shine on Dec sales | Closing Bell",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUmhSaWtSWTJFTWowVFQ0RFh3M3JvTU5KUlBVRHc5UVNkQWxjZTJndTBycXdWOTUyY3otMjV1azRWcnppakh4R3RjQTF1amdvZV9QeWl1YUI0Z2szY3ZlUEdtMzVnamtsT3g1WlFTbEpqUFR3ZVFDWUNpUG9FRE5Xd1hPTXY0azZFMHJaQW53ZDM4T3lhb3JSOVBlRVIzM1J3TWpzZHgyU0J2VUF3dTFsOVpyc05tV0lmbmphbS1mMTktRE84c1I2YlowMXZaY2pDMjlINVJBWTZfaGpIdm1aSXZodnpZZ9IB6wFBVV95cUxQcGg5ZlZXZVYzb2RrMV85SHJSbFZ6Z0E5WjNIQXFPeVNsU3hGZVVjLUd6ZjRLVUdodkR3ZTNYRWFQdzh0WTJDNVUwLUUwU1VjN243dTZpLUV5YmZvTzVCNk9PaDlMQ3dIa3V2WVJyaGdXZE9kU3J1Rk9HZE5lMDRiNTVYQ1Y5NGZ5VzI1bGNWYjdJNmNzYWVMUlllWlR0Z05hOFg3QnlKdDhQSlhWSjVGdXRLMWctQXF0MDZabHVOTFJQam5ZSk5ISHZkVHc3dm1GTEtpV2I3N0tON2U5NktEYkVpSkhVY200WGdz?oc=5",
+  "published": "2027-01-01T15:03+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Eternal, Urban Company, Honasa shares rally up to 5%, scale fresh highs",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN3VVcHlFZUFiQlhQYmV0SHNERjNfZUdvbVpFUks3TTZBblR5Xy1YdDlMVDR2OF81N3BMbHdSNTFqeFBJN3E0U2U3Y1dTazFCZUdLYjhoYUNiTkI4UGtodGZVY0hhUFZTMjNyY2ZkVVRCMk14VGlsRENGUEN3N3pJQzRzaVFCcXJNQzNZaXRNU0JJNXdEZldTejlXNnVWZk9ldmd3RXBER3pjREVsb3RaTFhLWW5aZk9RaW5hRUliamJURFBpSjdScHJNNUbSAdIBQVVfeXFMTjJ5ZDJDQjMxVm51c1pkNG5HWHI5bTFDanhvWlhya0hubHBhYkxYY0NULWdSSjluMk5BbkFHQmJ6Y2VqbnRpYzNjb0VPWm5QTE9ud1lkT1BKR3I1TzdLdDd6dEtWY1dacnlNVkhsVlFZYWxSUWhkbm9naFFlbkJwOElBdDN1ejVvaFZsNmFSUEtwQWpUUW1RTzVmbWZUTXYzbHlobHk5VlI3U2RqaVdZdEhiTEdLQ2NpSk5ZemV3cVRacGR2bFA0MVpUQlk2aEh1TF93?oc=5",
+  "published": "2027-01-01T14:58+05:30",
+  "fno": [
+   {
+    "symbol": "ETERNAL",
+    "name": "Eternal Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 37
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "KPI Green jumps 8% on order win from NTPC, BCCL; still 45% below 52-wk high",
@@ -12,7 +56,22 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 24
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "stock of the day buy force motors futures target 27900-jan",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHdrV2RSYk5Wc2dhVkY2eE1BOTQtc1Nfd1FSazhibFlwWE1PRkFRVUk4RUNPdE9SQ29seWdHbnZzV2RlVkJVTVJ6azA2WUhkaEU0cmwwN0wydmsyckxqN0J2ZmpCaFJSNWRmdENNNzQ5VzFYZlRRMjJkVmttX08tNEhQTUoyZUdtaTEwYUxBTmhuU1k3aGxBMVZWX1c1VlZiMWs2YnFUNllxeGtCU2twNnNpaDU?oc=5",
+  "published": "2027-01-01T14:30+05:30",
+  "fno": [
+   {
+    "symbol": "FORCEMOT",
+    "name": "Force Motors Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 48
  },
  {
   "source": "Business Standard",
@@ -37,7 +96,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 85
  },
  {
   "source": "CNBC-TV18",
@@ -62,7 +121,17 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 54
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "fno data nifty 25500 hurdle midcap smallcap it index jan 01",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1h1OXdNMWFSelZkV2htUGo3UHgwUnpsS2NxdWNyWjZSbFdXd25iVVBvRTE3NlYxRW1UdVJUcC1tNFBsQkJ2cllYa1hhUmdxNmZZRGpET2wyUFFPWHoxa05zem82V2lRSkdOdDZ2YmJyY2hIbVQwUDBqb1NXZUVpTkx5dWllY09takY5UkJnMFJLaWs0b3dzdndJa3FqUExSdll1am9TSUhwSEJHVGVSLUdWSFlZQQ?oc=5",
+  "published": "2027-01-01T13:09+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -96,7 +165,7 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 62
  },
  {
   "source": "Zee Business",
@@ -111,7 +180,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -121,7 +190,7 @@
   "published": "2027-01-01T12:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -131,7 +200,7 @@
   "published": "2027-01-01T12:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -146,7 +215,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 27
  },
  {
   "source": "CNBC-TV18",
@@ -191,7 +260,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 16
  },
  {
   "source": "Moneycontrol",
@@ -222,11 +291,11 @@
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Nifty can climb 13% in 2027 if earnings deliver, says Bernstein",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEVieDdWcFJTOWM3N0VNdkdLdW1IbjU2c05PTHVwOEZsMFFBbk93VnF1Zkw4VU50b1ViYlI4aWM3THRuMUVRdVZfeFdJdkJvaXJSaTdHQ0tMOTB6VlJyZEtVSURVVDhNQWV5QmNFZkY1T1U5MkJhVF9Nd3JVbnVVNGt3R1VDNjNWUW1ENEVPZ1htemNoMFRRbC0xT3l0bGJzT2hET3h3RUtESk9rbVZoaEJZM1NsN2VsNmfSAb8BQVVfeXFMTjZCWkhBRGE4UHZJMU81OGZ3SHUwS291bVBXS2w5dHZQTUhDVU9sc3NKWGlXWjZDNmVnS2o1cTh2LS1MSUpYOHg0d3ZOVWJ5NV9GZW85UlZ0MXhKd18xNGlnb04ycElCNzR6c0dUXy1BMmZ5SVJkVjVnTGdPYmRnQnNXRVZpX0FtR3dQcVV4S0pwS0dfZGw5bjJ4cUwwZkpETEZpeWp3Sy1xY2ltd1ExeEpVVVpNNUh4ZjhRX1pOQXM?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEVieDdWcFJTOWM3N0VNdkdLdW1IbjU2c05PTHVwOEZsMFFBbk93VnF1Zkw4VU50b1ViYlI4aWM3THRuMUVRdVZfeFdJdkJvaXJSaTdHQ0tMOTB6VlJyZEtVSURVVDhNQWV5QmNFZkY1T1U5MkJhVF9Nd3JVbnVVNGt3R1VDNjNWUW1ENEVPZ1htemNoMFRRbC0xT3l0bGJzT2hET3h3RUtESk9rbVZoaEJZM1NsN2VsNmc?oc=5",
   "published": "2027-01-01T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -261,7 +330,7 @@
   "published": "2027-01-01T10:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -286,7 +355,7 @@
   "published": "2027-01-01T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -331,7 +400,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -364,6 +433,16 @@
   "rank": 15
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+22550 | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raHJWc0ZrMk1BdjlwVm44dWxxc1N0QU9qWE0xUGV4Y1BFRGF0ZVNCaEpjNHFCMjNiZGhMaHpLZ0dEV1pXeEVLRFJoOWdtQzlvdGVwMWI5SWlYekxJTndUVVQzWll2cGp3?oc=5",
+  "published": "2027-01-01T10:11+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "IOCL to BPCL: OMC stocks fall up to 3% as crude prices climb back above $90",
@@ -376,7 +455,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 88
  },
  {
   "source": "Economic Times",
@@ -396,7 +475,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 88
+  "rank": 83
  },
  {
   "source": "Economic Times",
@@ -426,7 +505,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 55
  },
  {
   "source": "Economic Times",
@@ -441,7 +520,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -451,7 +530,7 @@
   "published": "2027-01-01T09:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Zee Business",
@@ -461,7 +540,7 @@
   "published": "2027-01-01T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "NDTV Profit",
@@ -489,12 +568,31 @@
  {
   "source": "NDTV Profit",
   "kind": "news",
+  "title": "Stock Market Today: Sensex, Nifty Trade Flat Amid Volatility; Eicher, Nestle, Axis Bank Lead; Cupid Recovers",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUlwRDQzdFAtazdidUJSbHRmckVLelJFLWc0VmY2RUpHLTBDMlE2Wm82NlB0aWtDUkZJSXBoLVBicmZPMWRNMVQyeGN6YzVsbWhidnp1RHZWanFVX3BWOHJJQ0J4QWVYTTQxcmdOdmxRcmltV29EdWY0U2ZWWUFtLXhnV1ZFbmg3N002b2pyS3duRmZFMjY3YVBpZS15MDVacTdzZGo0WnVtcEI4b2liS3lQT1Z6eGF1SFZtWUg1QktZemxsdXFrb3NObGRzSzlHdUdUUnZlM09Fb0M1c1JOXzdDZDRxM2JLQi0wX3hCRdIB9wFBVV95cUxQUnhCbkVrTDdhX2E3MzlaZEpoNkVPcEJRbE1YU0RzWDhKWWdnVnBocmhWbElvM2RMTkxyNG9JVEoweVJvVWF1aG9CZkVjUHVRdVpCaDZsYzFXSnUxMnZGLVN4eWwxellNdDRqVTNiU1RqNGZqMFVjQzhVa3FXVXpRZGlycXNtWW1TR0F1ZjdKUVhiQ05lQTI0d19MbkplQldiTW5lWTJSZzMwVTlzRmNjYmJNWkxqcHZ4LU92Sjk4UVJaU19zajVzVlg5UUp3MFVnV3hMMlRFRi04WFZSSzVkOEtFbUh6enZYZy1veGVIVXpURTY3ZzZn?oc=5",
+  "published": "2027-01-01T09:15+05:30",
+  "fno": [
+   {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Limited"
+   },
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 2
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
   "title": "Share Market Updates: Nifty, Sensex Touch Record Highs Amid Broad-Based Gains",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb2g3TVdseFJzOEhvbm9qZnJjNDU5ZDFWRzZ3R2lvRXJUYVprV1doT3V3SjJCMHYydkdwNzJqZWNubEhnZWVXdHJEME1WX2I1alBnS3RSSzR5SEd4ZTR2Wmc1UmlBYU85Um5IQmZRR3JOdEl1bUFJT3ROY0otamNYSFpxa1pzRFZFb2ttUVkyRm5VVm41TFhuWURvQ3VJbE5XZ09veGtuTW5Mc0JWRHFORk5VN0V2cVNEQndsa252NndLQ2hHc3M0eTd3X293ektZLUt4MHJWbXdRV0lWYlVXUmgyYw?oc=5",
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 96
+  "rank": 90
  },
  {
   "source": "Zee Business",
@@ -504,7 +602,7 @@
   "published": "2027-01-01T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Economic Times",
@@ -529,7 +627,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -539,7 +637,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -586,7 +684,7 @@
   "published": "2027-01-01T08:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -606,7 +704,7 @@
   "published": "2027-01-01T07:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Business Standard",
@@ -633,7 +731,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -726,6 +824,16 @@
   "rank": 11
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates: Sensex trades choppy, Nifty above 25,300; PSU bank stocks decline",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+  "published": "2027-01-01T07:27+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year\u2019s Day?",
@@ -733,7 +841,7 @@
   "published": "2027-01-01T07:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -766,7 +874,7 @@
   "published": "2027-01-01T06:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 35
  },
  {
   "source": "CNBC-TV18",
@@ -801,7 +909,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -811,7 +919,7 @@
   "published": "2027-01-01T05:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 86
  },
  {
   "source": "Zee Business",
@@ -821,7 +929,7 @@
   "published": "2027-01-01T04:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "NDTV Profit",
@@ -841,7 +949,7 @@
   "published": "2027-01-01T02:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Economic Times",
@@ -901,7 +1009,7 @@
   "published": "2027-01-01T00:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 51
  },
  {
   "source": "NDTV Profit",
@@ -928,6 +1036,6 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  }
 ]
