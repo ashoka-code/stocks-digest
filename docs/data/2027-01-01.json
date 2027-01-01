@@ -2,6 +2,26 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+  "published": "2027-01-01T18:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "How Nifty, Sensex and 12 other indices performed in 2026",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+  "published": "2027-01-01T18:59+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month",
   "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms",
   "published": "2027-01-01T17:33+05:30",
@@ -12,7 +32,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -60,7 +80,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 88
  },
  {
   "source": "CNBC-TV18",
@@ -90,7 +110,7 @@
   "published": "2027-01-01T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 53
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -109,7 +129,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -129,7 +149,7 @@
   "published": "2027-01-01T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 24
  },
  {
   "source": "Business Standard",
@@ -144,7 +164,7 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 15
  },
  {
   "source": "Business Standard",
@@ -159,7 +179,22 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 28
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "'Systems Secure, Functioning Normally': Bank Of Maharashtra After Mantralaya Employees Accounts Show Zero Balance",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdnJHRl96M2xpWkQ0MmItYjMxd09VU2lZYW9DTHNCRnpCamJaWWJpSjZobzByUFNXREJVSmtfTHQ3Qk5fRzRtdTV4aVZZZHNJTWhXbnJ0SFJZY2RUdkZYRVdiMm1qc3N6c1pRRHg4a2V1dGdJWU0zblA2Z3N6dEwxVW5pcTJodlNlNzRnbEcxa0hKNXVZRF9KWU1kbzRnampScHIxVEYtY2ZKYmFVTDdqUUhnWG4yNWVVM0d2ai1oZDAwVGJwbm0ta1Nrakxwa1lRVHZxaFFkZmFfdU5wRGZubmM0NkVvZw?oc=5",
+  "published": "2027-01-01T14:33+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 41
  },
  {
   "source": "Zee Business",
@@ -199,7 +234,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 89
  },
  {
   "source": "CNBC-TV18",
@@ -249,7 +284,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 86
  },
  {
   "source": "Zee Business",
@@ -283,7 +318,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 61
  },
  {
   "source": "Zee Business",
@@ -298,7 +333,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "Zee Business",
@@ -333,7 +368,7 @@
    }
   ],
   "read_body": false,
-  "rank": 29
+  "rank": 32
  },
  {
   "source": "CNBC-TV18",
@@ -378,7 +413,7 @@
    }
   ],
   "read_body": false,
-  "rank": 87
+  "rank": 89
  },
  {
   "source": "Business Standard",
@@ -393,7 +428,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -428,7 +463,7 @@
   "published": "2027-01-01T10:58+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -498,7 +533,7 @@
    }
   ],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -553,7 +588,7 @@
    }
   ],
   "read_body": false,
-  "rank": 40
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -568,7 +603,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 30
  },
  {
   "source": "Economic Times",
@@ -618,7 +653,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -638,7 +673,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 65
+  "rank": 59
  },
  {
   "source": "Economic Times",
@@ -653,7 +688,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -687,7 +722,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 62
  },
  {
   "source": "Economic Times",
@@ -702,7 +737,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -803,7 +838,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 73
+  "rank": 67
  },
  {
   "source": "Zee Business",
@@ -813,7 +848,7 @@
   "published": "2027-01-01T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -828,7 +863,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -838,7 +873,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Zee Business",
@@ -848,7 +883,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Economic Times",
@@ -942,7 +977,7 @@
    }
   ],
   "read_body": false,
-  "rank": 23
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -1072,7 +1107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -1160,7 +1195,7 @@
   "published": "2027-01-01T05:48+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 83
  },
  {
   "source": "Zee Business",
@@ -1205,7 +1240,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "Business Standard",
@@ -1250,7 +1285,7 @@
   "published": "2027-01-01T00:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1277,6 +1312,6 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 52
  }
 ]
