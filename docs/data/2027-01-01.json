@@ -7,7 +7,7 @@
   "published": "2027-01-01T22:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "Moneycontrol",
@@ -82,7 +82,7 @@
   "published": "2027-01-01T16:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -150,7 +150,7 @@
   "published": "2027-01-01T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 66
+  "rank": 71
  },
  {
   "source": "Moneycontrol",
@@ -160,7 +160,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 81
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -170,7 +170,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -180,7 +180,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -199,7 +199,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Moneycontrol",
@@ -219,7 +219,7 @@
   "published": "2027-01-01T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -264,7 +264,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 92
  },
  {
   "source": "Zee Business",
@@ -304,7 +304,7 @@
    }
   ],
   "read_body": false,
-  "rank": 89
+  "rank": 90
  },
  {
   "source": "CNBC-TV18",
@@ -354,7 +354,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 69
  },
  {
   "source": "Zee Business",
@@ -388,7 +388,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 64
  },
  {
   "source": "Zee Business",
@@ -403,7 +403,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -468,7 +468,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -483,7 +483,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 76
  },
  {
   "source": "Business Standard",
@@ -578,7 +578,7 @@
   "published": "2027-01-01T10:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Economic Times",
@@ -613,7 +613,7 @@
   "published": "2027-01-01T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -723,7 +723,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 74
  },
  {
   "source": "Economic Times",
@@ -743,7 +743,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 49
  },
  {
   "source": "Economic Times",
@@ -773,7 +773,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "NDTV Profit",
@@ -837,7 +837,7 @@
   "published": "2027-01-01T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -908,7 +908,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -918,7 +918,7 @@
   "published": "2027-01-01T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -1019,7 +1019,7 @@
   "published": "2027-01-01T08:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 1
  },
  {
   "source": "Business Standard",
@@ -1066,7 +1066,22 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "From 'Sell' To 'Hold': Yes Bank Gets Investec Upgrade As SMBC Deal May Double Net Worth; Target Price Raised 67%",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZWhCMXdmVXk2TWM4eE41VTJIOHpUSklPZTJUU0NkYTBNRXdwR3RsYXZFQnZQUmlxT3BNVWRTVG13VnFGSkFQMFRNWWk2cHV1TjJ5LXJaVXRaVEtCNnNQLW1FRHZad0V4RU9hNGpxcVc0bm54QklLcDZXQTVpbFUzNzBfVVc4RGFybmZJNWZNbkRPMW1LUnRKcWNIdTcwYUJKb3AzZnBuQVhMb0x2bW04OHNxMElWSGtIRHdqeV9ubkxSamlZMkRyWW9IM1QzSUdqdU5sOFNPaUwwU05JcTRMZFEyWnpNd2pHU2FGclFjNXRIYkpmanZvdDNVU2NvNkpLT2hxZGVNcXpzTjVtbXVvb19ZUFVNM3Y3OG1zYlNqQdIBpwJBVV95cUxQeHU4ZnMzampiSkhmT29vQkpWMmpqbzA4elVodHp6aG5ESGNQMENYbEVVTlJlRkNOalB4Nkt1T3Q5OHQ2TTJ2U3JJZ0xzaG1EQWJKSzhuX0JueVVhV3pkTElGYXV0RFVWRWlkV19MdEFJOEx5MVNBOUxPaUxPQUg2cXdtckQtRE1pQmtRSHNJX1BWQXM5RW9ldUYwdGhVMElDSmxCMllUN05qWVBudVZHUzJJa2hVRG5jam1yMzk3WWdHS2tvb0dndng3Tk03V1lEVEUzVDItdjJKd09sNl9ya01XNWRDWjFxWmRlRjlLRjZfdUNJWGJCbkhYc1dSRmVFLU15eTJiYlJPdnBnZHJGT3B5YkZHNzk5emZYRFRMT2xOXzJaVmlr?oc=5",
+  "published": "2027-01-01T07:38+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1184,6 +1199,21 @@
   "rank": 13
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Titan, Kalyan Jewellers: UBS Sees 15-17% Store Growth in Q3 Earnings, Says Q4 May Trigger A Jewellery Stock Re-Rating",
+  "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMGlsbFAwNko4Y3dkcXFBa1ZoTkZ5cGJ2UFM2U0JfdW05a1YxdHlhU0JBNmI2a2R0Uk4wRTlaRXFxSjJCVjV0bzlzV0lQYUpUWG1BU19UZExQcUx6V3RhZGczNUhiVTltdUxFT3NMZDJVbFpoTEI4ZEpMenpXaFBpYUt0SFVSMEpMSWFHQ0VsTy05MnRhblJPMDMzUG4zQzVCRnBFZVRPVXlkbVRxNUtCS2FQTDhXX2RmUnFid2Z3eDhvRERjcHpYRDhHVkp2WkluRC1aMDI2VXZaaUJUUS0yNVZPUHRNZ2ZxLU5ZRVkybEZpVnZ5blB6Zy14dEs5ajQwQ05SQnRTVmpGSUFKaThTQkFYQkRqaFBua09ic245SdIBpwJBVV95cUxQNnRHdUNkblJ4ejJmZUItaFk5ZlFXTzA2VFVUR3B2TmxYdkh5NUZHWF8yaTVXaHVBZFA5eXlZR2dxWlBzalRiTlpHUnYyQ1FBZWwtM0FHa3N2MHo5aE1GN3lBM1BhVEFpTzBsdWFyeUNNTVd0V0hrcVNZMVNRdWJNQjN3Y0hMR21qTXFxZXhtNkdtX3pRZU1zY1g5YWp4ajM2TktnRjhhbWpiOHp0WEx6Vl9rdTFuaW5tQV9tM1l2MzlCWnFGeVRoUFZrSnlNTzVDZ2hJblg0N0JOSG1YRm5NZkNDT2Zub0xUbk9ZdlBUYjJLX0pyQ0o4SE00ek1jNjRhVjdscXFxU1lmRl9nWUVpRzhIWWZ4WGwwUFBIWm1zelhlMGFDcWFV?oc=5",
+  "published": "2027-01-01T07:03+05:30",
+  "fno": [
+   {
+    "symbol": "TITAN",
+    "name": "Titan Company Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 12
+ },
+ {
   "source": "Moneycontrol",
   "kind": "watch",
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen...",
@@ -1244,7 +1274,7 @@
   "published": "2027-01-01T04:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "NDTV Profit",
@@ -1279,7 +1309,7 @@
    }
   ],
   "read_body": false,
-  "rank": 79
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -1304,7 +1334,7 @@
   "published": "2027-01-01T00:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -1351,6 +1381,6 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 41
  }
 ]

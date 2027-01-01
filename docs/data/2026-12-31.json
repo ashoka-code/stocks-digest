@@ -37,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 85
  },
  {
   "source": "NDTV Profit",
@@ -92,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -162,7 +162,7 @@
   "published": "2026-12-31T20:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -207,7 +207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 57
+  "rank": 56
  },
  {
   "source": "NDTV Profit",
@@ -222,7 +222,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 51
  },
  {
   "source": "CNBC-TV18",
@@ -281,7 +281,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -310,7 +310,7 @@
   "published": "2026-12-31T18:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Business Standard",
@@ -335,7 +335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 45
  },
  {
   "source": "Economic Times",
@@ -360,7 +360,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 30
  },
  {
   "source": "Economic Times",
@@ -395,7 +395,7 @@
   "published": "2026-12-31T17:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -420,7 +420,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -450,7 +450,7 @@
   "published": "2026-12-31T17:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -508,6 +508,25 @@
   "rank": 19
  },
  {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "From Laurus Labs\u2019 140% Rally To Swiggy\u2019s 48% Crash: The Midcap Winners And Losers Of 2026",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGFmeHl0LWczdmRwd3o3b0g5akVmOGVteVdhUlFiQ1B1TlZmUUp0OEpoc3lUZmVwbnlTS3oyWDlISldKTG5UU0RXYjNManpxZVRKZGZEbFVYU1BzZUFKdVNuSE96SFA1dGdhVGw3QlBBb0ZaVVpDa2V0NnlsWTJHeFlkZVhiSVloUEt3ek9YSnZ0OEUtWVpidXF6cVI4NXVlVU03YjBNcDI3cHFGUE1QN2VwYVpDeUxGLWx4QVZzZVAwaVBTdmdCc9IB0AFBVV95cUxPVDZ6NUQ3NWpKZUVCNW8tZ2dGTm03c1hwV2g0cHBsSkJRenljc0VaOE1yaHZtd1FITklRRm5vTHA1WnZnT3BudWhPVWI1TFhrdG40TWFaZWZxYlhDUW5RVExTNkU2UmZTSVNxVmVuZGJ3aW1rS2dNdkl1M1hNNW1RcVBqXzVGN1JuWTdYXzY4c09RQXZHMUdNczZyaVdTbVZJQnhKRzNjUnNZNHZrSUtvV2FDUlNUWHBfRXFoVWRabVNMOTdXamt4eVNxZ0VaVGE3?oc=5",
+  "published": "2026-12-31T16:40+05:30",
+  "fno": [
+   {
+    "symbol": "LAURUSLABS",
+    "name": "Laurus Labs Limited"
+   },
+   {
+    "symbol": "SWIGGY",
+    "name": "Swiggy Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 13
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Nifty's 2026 ride was shaped by these top10 events",
@@ -525,7 +544,7 @@
   "published": "2026-12-31T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 9
  },
  {
   "source": "Economic Times",
@@ -665,16 +684,6 @@
   "rank": 97
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "> Location Details > > Location Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFBnWjkyZHRfNEg1YU9YYjQ3Z3ljQWUtaklhNW5yQjF5THdNNkU4X3dUNVpOSFpYMFZjXzlUVVZoa19uV2tWQmk0UFlnbWFFbDVxUG5UeHM3SHkwLXVfQm00bGd5ckh1ekxyQmJ6cUNxQk1vTHI3Zno4cnFTM0E5enZqVWdXTWVPRGZrdw?oc=5",
-  "published": "2026-12-31T15:26+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 25
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Stock Crash: Cupid shares extend losses with another 30% fall after biggest drop on record",
@@ -688,6 +697,16 @@
   ],
   "read_body": false,
   "rank": 19
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjY2YzM2LWZBaXhCRTFfMXRBcWM0WjRhcUd0NlBZY3djMFlKdExieWhYYlZ1VGRtam56clFKOVFScEpYRFFDV2g5TU1CVWxmWWVkeGFUM1JuZWwyTEVkYUlsT1lpZnBkQjJaNDYyb0pjSGJob25jdjJyWUcxTmMzemp2SVFJRmVi?oc=5",
+  "published": "2026-12-31T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 39
  },
  {
   "source": "CNBC-TV18",
@@ -717,7 +736,7 @@
   "published": "2026-12-31T15:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -732,7 +751,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -757,7 +776,7 @@
    }
   ],
   "read_body": false,
-  "rank": 50
+  "rank": 51
  },
  {
   "source": "CNBC-TV18",
@@ -807,7 +826,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 55
  },
  {
   "source": "CNBC-TV18",
@@ -861,7 +880,7 @@
   "published": "2026-12-31T13:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 14
  },
  {
   "source": "Business Standard",
@@ -910,12 +929,27 @@
  {
   "source": "Zee Business",
   "kind": "news",
+  "title": "LIC MF ELSS Tax Saver Fund(G)-Direct Plan Mutual Fund Nav, SIP, Returns, Ratio & Performance",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYV84SDV1M25DU0JaMXliNWMyNTJHOWNIaWZPZXI3b3RLWDdTamJod0NSRzBRMXY0NTAySERYR203R2lMdXFRWkdOVzRrUGNFMU9oTUpCcEtEdlQzSE1hY0pHRGk5UXk1Y2pENHdsRHQtWFJ0QUhkOC1mVnp1N09SWHFWQ0xZQXFiRXc?oc=5",
+  "published": "2026-12-31T13:30+05:30",
+  "fno": [
+   {
+    "symbol": "LICI",
+    "name": "Life Insura Corp Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 97
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
   "title": "prediction-bank-nifty-prediction",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOE9sRU1Od1RYaW90ZC1EdXRMMU1oaVFDT25ueDVyMlM1Z3ZyRG5iNFVDNUJ1NUpZLU9zYzRUQWpBZUw3TzhoSkI2ck9sTEQ2WHVQRVhKY2JZZnhIS1QzQlhNMVpuNVEzWFJaZHJrb2dDZWtwRkg3bUJPUjBBTkg1RQ?oc=5",
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "NDTV Profit",
@@ -930,7 +964,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 99
  },
  {
   "source": "Business Standard",
@@ -949,7 +983,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 83
  },
  {
   "source": "Zee Business",
@@ -1008,7 +1042,7 @@
   "published": "2026-12-31T12:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -1038,7 +1072,7 @@
    }
   ],
   "read_body": false,
-  "rank": 64
+  "rank": 63
  },
  {
   "source": "Business Standard",
@@ -1063,7 +1097,7 @@
   "published": "2026-12-31T12:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 32
+  "rank": 33
  },
  {
   "source": "Zee Business",
@@ -1073,7 +1107,7 @@
   "published": "2026-12-31T12:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -1136,7 +1170,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 35
  },
  {
   "source": "Zee Business",
@@ -1241,7 +1275,7 @@
    }
   ],
   "read_body": false,
-  "rank": 99
+  "rank": 97
  },
  {
   "source": "CNBC-TV18",
@@ -1266,7 +1300,7 @@
   "published": "2026-12-31T10:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -1301,7 +1335,26 @@
   "published": "2026-12-31T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdENYRHAxOW1rVloydTVaWEdzS3ZISzdrSVhhWlhYdWZJTE15WnFRTTIwZzg2dnpwRG1MTFFPQkh3NHhDcWkxVEkxaGhtOENNQ2hjaXowNE56RVhZTjJOTW52TXY5a00zclhtblNHRzFJaTJERmJLWmMydjRuVmlWbE1HOEd5WWpPR3R1WUlnMzFjaThuSkRmeXhCZkFQeVpPeHp4MVdQVVFLbjd6QndmY054TjNndG5fWlpPT0dmTGxJLU92dUxVeERkNXF5TC1TMmhTWVQxVdIB3wFBVV95cUxPZTdla2FXNjgzWFJweVl5YVFWeG9vbzhDeTR6X0o3MXVkbFBibnRVNHZrM3JHTmEtbVU4U2pmMDdmdUt4Z2lucVZ5YldVOF82UTlZVzJ3bDBVeGpwcktxUEN6U1Jockx4RWptTmpUb1c1M1VYSmI2RldDakhWYXBXVUVTandzbTY1NU9STU94NC05ZFpIQk1YS3AtX2twajJTUXNMRDRONkE1TGtqREEtWU9EdVV5aUc5Ym5ldUMxRG5vUGlUd01PNEoyVmxtZ0dESkwtYkdRV1pCb2dNeTM4?oc=5",
+  "published": "2026-12-31T09:54+05:30",
+  "fno": [
+   {
+    "symbol": "BLUESTARCO",
+    "name": "Blue Star Limited"
+   },
+   {
+    "symbol": "VOLTAS",
+    "name": "Voltas Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 27
  },
  {
   "source": "Business Standard",
@@ -1316,7 +1369,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 67
  },
  {
   "source": "NDTV Profit",
@@ -1331,7 +1384,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 40
  },
  {
   "source": "Economic Times",
@@ -1361,7 +1414,7 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -1431,7 +1484,7 @@
   "published": "2026-12-31T09:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 45
+  "rank": 48
  },
  {
   "source": "CNBC-TV18",
@@ -1536,7 +1589,7 @@
   "published": "2026-12-31T08:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 19
  },
  {
   "source": "Zee Business",
@@ -1577,7 +1630,7 @@
   "published": "2026-12-31T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "Business Standard",
@@ -1608,7 +1661,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 29
  },
  {
   "source": "NDTV Profit",
@@ -1631,7 +1684,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 14
  },
  {
   "source": "Zee Business",
@@ -1779,7 +1832,7 @@
   "published": "2026-12-31T06:51+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "CNBC-TV18",
@@ -1818,7 +1871,7 @@
    }
   ],
   "read_body": false,
-  "rank": 83
+  "rank": 86
  },
  {
   "source": "NDTV Profit",
