@@ -2,12 +2,146 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "Patanjali Foods among 3 stocks that closed above VWAP",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-3-stocks-that-closed-above-vwap/slideshow/137214810.cms",
+  "published": "2027-01-01T08:46+05:30",
+  "fno": [
+   {
+    "symbol": "PATANJALI",
+    "name": "Patanjali Foods Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "GIFT Nifty down 150 pts, Sensex, Nifty may open on a weak note; Brent crude surges 7%, Wall Street slides",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhLWVAwV28tOFB0bEFnaXFZYjA4TEVzZE83WVVnajhRcXZmT3VHZVRGR2xxc0NQTkE5a1dFNlpkMHFtN1NtaUJ4M2tfTzBiRGZqUGFoMGFGZjhzTTFxaW9GcUVpUzZwdzNjWW9NRWVCS2dCb2RNejlNVDAzM2Y4X01tQnBRaFhqVUdFSWp2eXpUY01NUmlZRjlpSFg4ZzJnblBEMFR5a1BlY0ZITmxmdE9aVzBwcVM4UXFSdGp6NDI1d2ZJMkllUmRBUGNWcHVTNGJZWXg5WkdZQlVQRWQzM0hHNktZNXlTeVFicHp6RGh5Y25yRldFVNIB_gFBVV95cUxNYkdvaG1uc3h2bFduN0J0UDNvNW84SEJlNy1jbDJFYjV0TW1kMll5QlZINkp6TGJvVG9feE9VNjFyaTc5Yk1NQklRNENpUWFaRldsQ2JJZEwxRXlXYUdhS05KMWYzQTJsemE2SHE2M3lKNl9VcjhNSklJVXNybFZwVUVjaWs0RlZJVUZxaDRrWm1lcm9fa2VoLV9aWFVHQ2VaZGpyYVdweXlTRHJnZG5aMGNmeml6M0hLQm9icklUelpYaEo2Q1BIUmc5VzhoVmk1M1dsazdBMlNWVnY1MnR3ZzQ3YmFCeFZnVmxObVhoa2I0STlYYzhORUs4YmNQZw?oc=5",
+  "published": "2027-01-01T08:25+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 3
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Nifty 50 Today, January 1: Will 25,500 prove to be a major hurdle? Anil Singhvi decodes F&O data",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSDNEV2l3NkxMNmx5WTc4a1dzazI5bjA1VWNSTXByQWE3ZVR4QkJveld6dlR2QmduSkhXbURtanFNdWlUeUYwWlhFVEJIS0dsMXRaZFR1LVZFaHhNU1Z0NnlMTk50aGNQSWNlVEMwY3BxSnQyTDFWcUVwcG9VSjc4OHJEOTA2OGxVNkdkVGRFWXltWHAzc0xjQl81bFdTMGFZTExsTE1veGtkTS04RjVwOXZuWU1rRUY1TDBVbGxMeWZISDdRVEl3MEFxdlFZNlFhTGNTNA?oc=5",
+  "published": "2027-01-01T08:25+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
+  "source": "Zee Business",
+  "kind": "watch",
+  "title": "Stocks to Watch Today (Jan 1, 2027): NCC, L&T, RVNL, Vedanta Aluminum, Lupin and more",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQamYzRDc3TWJtSV8zY2gzdlY0TTV4amt6MU9JbGN1eWxWUUlqNVNIUFpnN1M0VjRHcjBMaTNVMWF0M2NwNkIxYW9iQ1oxNVduUnl2US1hSzN5RGg2NFlKdFhCLVhoZHNSaUpaQ3FiSDl5dDBDNWkwdmEzUzRObHN2SnVRaVRzOE50Z0VCWndUY1hONUQyZTU5ZWNlVDROdzdTcEpzSVR1UWtmOEhvYTB3LXZXTUk4cDhnU3FxamZEdDM?oc=5",
+  "published": "2027-01-01T08:14+05:30",
+  "fno": [
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   },
+   {
+    "symbol": "LUPIN",
+    "name": "Lupin Limited"
+   },
+   {
+    "symbol": "RVNL",
+    "name": "Rail Vikas Nigam Limited"
+   },
+   {
+    "symbol": "VEDL",
+    "name": "Vedanta Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Trading Plan: Can Nifty 50 defend 25,300 and Bank Nifty hold above 62,460 on first trading day of 2027?",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVTZFN0NZalJfcTRjZVNMUUZjZ0tiLW5HbzUtSTNaSXAzclJFcThnaGtWNG4yZjRDVXZSZlBqWWlmaGhkN0hrVDdtZUhqTGNJd29aRTZqQi04VklQa3VoNW5CdUlKV3JPWHRJV2F4Rjhhb282SDhWbmdLVmJyclVPV3dKYUdaakxid0pHMnYzaUs4Y2NsQmZPcDB2b0RMZ2VMN2QwMnNyTHg2YVdqM1Bjd2hzYmZDOHRUYWtDQWZCaWV4LUlSbnpyQU5mY2tKcnNFV1FFMDIxTEhZdHdOUy1nSEdzOWRqQVVoUlZsOUlkUkJjS0hsZlNJQzlB0gH_AUFVX3lxTFBYNUFQWWZzLWRsY1k1b1l3cTdSa0lMZEdwNUV1VWI0RnBqUmVkMUhRTkJLSy0wSWRvbVhlZW5iZkh2Y0o2YnZ2cGtwWkpHSE1aa0dhUjlSUGhYRlR0R0s1cHY2djFsdTZQTnJrekhjS2hDTVJxeW42bEVlVGswWFdfRGZCSTgwcktYalhrbElIaDNHbmVnOTd0Y2lnbFFrd1lHS1BZN3FCWnNpaWI2dG5kOHFPRTNIc3I1c0NSWklsZmxGRk9BTmhhRzRFbTZjY3llLWR4TDgzQ3d4ME1rOFA0ZkFpQjd4OWFZcXhFbXN0czVIOTlOUkc3RzhZdjlvbw?oc=5",
+  "published": "2027-01-01T08:04+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Stock Market LIVE: GIFT Nifty drops 100 pts; Brent tops $90 as Trump weighs new attack on Iran",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUlI0dXR5RDZGdl9SdC1TZ1FwanNoeE9UOFM0alR2UHFaSEJZM3dZcTVpdVdDVHZ1c0pIZWFkMmE2UkxEQzNKVWJKQjl4NjNPbDVRbC11Qm4wYTE2amU5Z3Y4VEQtUHhiS1RIZlVYeU1pMTV4SU1Lb0luWWVEZlJ2UF91LTZ5aE12ZDgzZHZtYXVjbGduV2o0V2JHRHZEb1RVRlYyOVAzVHpEalczakpEUGNDRER2ekJiUXUyenppSTdKT3BZdmc2MGZkQzQ0T00wbFRteDFiQUxFTkJPTnpILWpaeWtRcm9RV2JjSTlKVWc2cUNiM1ZWMTNnS2RETThRdm5oeGZn0gGLAkFVX3lxTFB2OVNGb1Z0VlRKRldiZmZ2ek9qQmZUbFFIWnd2ZE1zRWFONDNGNG9KeHNhbUFyYTZqVElsSkw4YUZSRHpLZjcwa1hyd1FzdEhodDVSNTlRVGMzc3BvSElRU3dDN1J0U01xOVNWZnBaLWc5TldSMzlKS3RSNEdRWmNUMC1JUlVDQVFvRG5TaTdDVWNaaE1pME4ySjVKU0lKN1ZubVZnT3k2bGR4TjhoTl9fd2w2M2RiUjNndEVrb21kODNXUXotMWlIQnZ3c0dUWHpFd2wxaTVLQ2xoVDFMSTBqNGQyUkRJeGFIUnJ3TGRlMWVxN2t2SjVWaTZFNkw3d3V5eFJBMVVCTGpxTQ?oc=5",
+  "published": "2027-01-01T08:01+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Business Standard",
+  "kind": "news",
+  "title": "Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDdMUWxHYXFTTjdhbGdtMlU5VWx0ZlU5Uzc1a0h5N004V01FZTFZS3RJYXhCdzVaUWdiLWd4QUFlZHlZei13TVlMaXFham50V01NcjZGR2pqTWlBWWo4MXc2azk1bkpiVVBiUlRmMnEzTVpTSmk1eFB0TVhvRURDRkpSWHM5eHFWamYtWUxCZ3NNLUVEY202QXh3RTJuTENRNHRscWF1RUNQaU84X2NzTUUzZHEzTmxrYTJuT1lRcHdTTEl2NEx1VjlvcEs0UnJRdDBN0gHYAUFVX3lxTE1EN2JKMzhzczBPUVo1d29DbFM2T29Oc1pYcFFhTEtZQzlqaWlCaUFiRUxoOWN3OHQwdllFZ1JqU01RM1VPOWEtUmJqWHcyRk9GQnVvYm0yS3pkbHRtTjVVTDBBbnVyM3J1QkZmZWtmQ2t3Vlp3R0JQRlRtb1NxS1dsbnh4ZFAyMmdxY2FkTDMxVHoyVmhIbW5zX2JMVXQyOWgxWkFHUktpdjBxWjF0VW9lRFhSQlprX011S21WLWVHTHIzc25rd1J4elVBSEItQ3dpb2hVMnZoTA?oc=5",
+  "published": "2027-01-01T07:57+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 8
+ },
+ {
+  "source": "Business Standard",
+  "kind": "watch",
+  "title": "Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L&T, HDFC Life, Axis Bank",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGk2RnlfTjFrSjNpY1RkYi1mU2hhTFFpZ2wwVkN4bS1jaURGTHdhWTJmSHBsRjVhTV8tNWEwRlpaSi12Zk1hZUpGdi1EWnJwZ0JnSEtHWnZsbU0zQjNmYVMyUnNjcV8zUTdaREVPVjlTUVM5eG1PT3ZQWWpWTGRCLUl6bnhISGRlVnl1VF9fYXZUd04wVEV2clhNci1TRzhTOEZJc2drRFNXWmZrN2E4aEJPTmlPYnEyREE4aHYwa3ljWUd3bGxDWGtDdVM2ejBK0gHWAUFVX3lxTE9VRTFlM3NoVndkdDhWQm5NTnkzd2lmMnEyaGlLcmFEbHVCb01yc21vUXBDN1lTZ1V0U1ktYzQ1VWM1bWNRMGpzT2ZvTzFaU3pQQlNxaUxRU01qZGpiZUFaOWlNQS1LNnBiTHhZLVMyZGk4WkNzY003QU9iemVtTElpWVJpNVVXaFlYcXQzTEp5TWMtVWdZNTJpRlJCRU95XzNKYjhtTlJXYUhQSTdrUFdXR1NlNUZGcHZlSUIwdVdOeENQUXdBUGVwVzBMRy1KNi1ZTDJzdGc?oc=5",
+  "published": "2027-01-01T07:54+05:30",
+  "fno": [
+   {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Limited"
+   },
+   {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd."
+   },
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   },
+   {
+    "symbol": "LUPIN",
+    "name": "Lupin Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 15
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Dalal Street likely to open lower as GIFT Nifty signals weak start",
   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
   "published": "2027-01-01T07:27+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 2
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Asian Paints Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWHVpSDl2YXJHZGllZXEycGJDRkFyLU5MSlFGdVBZUXl0V1hHQTNSSG5iMmpvb2p1NlBSTEM5ZFVpQVJDN1hlQ3dVQ19RQmY0YU9nTUp5MmV0QlI5NzVraEo5bDNQbWI2bFpGT000MXVwUUtESTRvVjlaTDFpdXJTYXlNZDhxbFpvU0tF?oc=5",
+  "published": "2027-01-01T07:27+05:30",
+  "fno": [
+   {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 46
  },
  {
   "source": "Moneycontrol",
@@ -40,7 +174,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 0
  },
  {
   "source": "CNBC-TV18",
@@ -65,7 +199,17 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 19
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSUdldW54UldWY19DWlZyT1JyN3NyZm1rR0ZibHgyQXV5WkJWZEpJSjQtRlhpQnhua1NKdFdiSjgwc3dXajBKLWFId0poVng4amF4S1FmS2dUSWlsNTlORkVxYy03TTc1T1h6cmpQZDhnSmpkQVppT2tuUWlXcmZqUFpCQV8xU2t5SGRZQldZT1EwcmxGdlVDdlkzZWpXWVMxazRZVndtODBEMm1KQmJpdHBDUGNCQzV6eDAzNnBZeDJ4ck1HSHBPUlRRWGEwVUZyb1FGQmRxVVhXTEJSalBFYm05NUxUbk5CYTNZMGpsQTBWLTdVdWI0?oc=5",
+  "published": "2027-01-01T05:48+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 65
  },
  {
   "source": "Zee Business",
@@ -75,7 +219,7 @@
   "published": "2027-01-01T04:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "NDTV Profit",
@@ -88,16 +232,6 @@
   "rank": 9
  },
  {
-  "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Share/Stock Market News - Latest NSE, BSE, Business News, Stock/Share Tips, Sensex Nifty, Commodity, Global Market News & Analysis",
-  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMmxJMGJYRzNqR09TSnpzTVNUaDgzRzMzeUNWUHZFaUZER2JKaEIzOF9lRTg0dlIzc1EydkVUa3VFS1E3eEQ2dk15OXdEMlNEdlpZbHU2b3JPTENxYWRwSG56X2VnbkV6YjZaLTM3RXJYYmZidUJHUml3a3l0NkZCRzNab0N0c1M1OHJadWFLSFZZMHM2NUR1NzBPUThtVXU1bW5OUTZGY1A2REdfMWlFTHI2TmcwaUxVVDNRTEVFekIyWXRJRVF5TjgzREI3RTltN3ZBbXpELVZGcXFmcm83S0FVcmlEQ0dUVzVjR0pwZkhwbVo2bDJHb3JYRHQ?oc=5",
-  "published": "2027-01-01T03:01+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 67
- },
- {
   "source": "Zee Business",
   "kind": "news",
   "title": "Nifty close",
@@ -105,7 +239,7 @@
   "published": "2027-01-01T02:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "Business Standard",
@@ -120,7 +254,7 @@
    }
   ],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -150,7 +284,7 @@
   "published": "2027-01-01T00:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -177,6 +311,6 @@
    }
   ],
   "read_body": false,
-  "rank": 33
+  "rank": 42
  }
 ]
