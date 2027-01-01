@@ -1,5 +1,25 @@
 [
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Sensex, Nifty fall for third straight week as markets begin 2027 on a weak note",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNnRPaDZOaEhSbGhvNEpSdjlYQXVIek9yQW8tZnd2UXIxWjYtcWQyY19lWkJTNWtEV09iWFNhZk5rTUNuNUlWMVN0UGlibG4zUU9YMGZJa3d6bmloaTFKYi0tb2kyYy1ONTN5NEpSU0UtWVJsTG4yYXBDTVQ0V1I1VFE2OUl2STFocFlnVmdnUU1VVDdWMkdHNDlHa0tjMmlGWU9PQ2VKZmdwb3FHTmE0dVZiQXQ0Vy05Q2hLRjJWT1TSAcYBQVVfeXFMTnQtc2dBdXdlb1FScmxkbVBGTTNabW44MjBRX3BoX0V6UzhXV0cwcEYzYWlxTkJadTlRMFczaE0yQktJMFVOelVlZHVyUWNURlR5VTByOFItUzZTcHVETExJOEVLLW9FeXpjRFRpWnpMZFZXdkVhZGl4S0c3dTdCMFF4a2NRVm9yczM4eE5zX0hSbDJ2aFBvLVlzM0Jua29TT2JzLU8telVwWTJNeEt6Wk4ydkxEUkY0b1ZReGxCTHNaT0hiZGdB?oc=5",
+  "published": "2027-01-01T15:54+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "Closing Bell: Sensex, Nifty fail to cheer New Year; IT, PSU bank and realty stocks drag",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzJzalFJYUJqdURoSWI1QUtXalJ3V19rNm1lanUtU2ZHc1F3a3BMYmdWbTVDNXJ0X1pKcjNhbjJmWWMtTGRxTjJNdzdUcENDdFo3MVh2TF9LRkcyUnp2NDZXeFNmQTJzQks1SnA1V1ZlMFBlZHpraE5XQjl6eG9EYjdVSVRzQUx3cXpidTdqUjVZZFdBOC1KMlBRMkZDRmxNb3o5QXJCUk5WbW03SXFlc0JuZElzTzU3YUowcVNNeUcwQ21BczVsZkdn?oc=5",
+  "published": "2027-01-01T15:46+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 2
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Swiggy shares slide over 8%, Delhivery falls 7%; what's dragging these stocks?",
@@ -16,7 +36,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 51
  },
  {
   "source": "Moneycontrol",
@@ -41,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 38
  },
  {
   "source": "Business Standard",
@@ -56,7 +76,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Zee Business",
@@ -71,7 +91,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 42
  },
  {
   "source": "Business Standard",
@@ -96,7 +116,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 81
  },
  {
   "source": "CNBC-TV18",
@@ -121,7 +141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -131,7 +151,7 @@
   "published": "2027-01-01T13:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Zee Business",
@@ -165,7 +185,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 63
  },
  {
   "source": "Zee Business",
@@ -180,7 +200,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 52
  },
  {
   "source": "Zee Business",
@@ -190,7 +210,7 @@
   "published": "2027-01-01T12:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Moneycontrol",
@@ -200,7 +220,7 @@
   "published": "2027-01-01T12:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Business Standard",
@@ -215,7 +235,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 28
  },
  {
   "source": "CNBC-TV18",
@@ -245,7 +265,7 @@
    }
   ],
   "read_body": false,
-  "rank": 90
+  "rank": 87
  },
  {
   "source": "Business Standard",
@@ -260,7 +280,7 @@
    }
   ],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -355,7 +375,7 @@
   "published": "2027-01-01T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Moneycontrol",
@@ -400,7 +420,7 @@
    }
   ],
   "read_body": false,
-  "rank": 42
+  "rank": 43
  },
  {
   "source": "Business Standard",
@@ -415,7 +435,17 @@
    }
   ],
   "read_body": false,
-  "rank": 22
+  "rank": 23
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "nifty psu bank index returns",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zODhjUGtxblg5OWNvU1pXd2RPRDdHVmVMcEtQVDFjNWVWYkk3eWZ2eDBnLVhaU3lVaUJ2dndsN1lyWmowcnlrMXNwMzk4Y3dqdlUzYTlmaWhpMFM5ZG9fbzB1T1hpckpRZVRsTEI0QjlGbV9Id3BPQmxJcUVUc1k?oc=5",
+  "published": "2027-01-01T10:15+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -455,7 +485,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 89
  },
  {
   "source": "Economic Times",
@@ -475,7 +505,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 83
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -540,7 +570,7 @@
   "published": "2027-01-01T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -592,7 +622,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 87
  },
  {
   "source": "Zee Business",
@@ -602,7 +632,7 @@
   "published": "2027-01-01T09:05+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Economic Times",
@@ -637,7 +667,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -704,7 +734,7 @@
   "published": "2027-01-01T07:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 13
  },
  {
   "source": "Business Standard",
@@ -731,7 +761,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -834,6 +864,21 @@
   "rank": 11
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Stock Market Live Updates | Closing Bell: Sensex ends marginally lower, Nifty near 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3%",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+  "published": "2027-01-01T07:27+05:30",
+  "fno": [
+   {
+    "symbol": "SBIN",
+    "name": "State Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 11
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year\u2019s Day?",
@@ -884,7 +929,7 @@
   "published": "2027-01-01T06:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -929,7 +974,7 @@
   "published": "2027-01-01T04:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -949,7 +994,7 @@
   "published": "2027-01-01T02:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 22
  },
  {
   "source": "Economic Times",
@@ -999,7 +1044,7 @@
   "published": "2027-01-01T00:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -1009,7 +1054,7 @@
   "published": "2027-01-01T00:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 51
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1036,6 +1081,6 @@
    }
   ],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  }
 ]

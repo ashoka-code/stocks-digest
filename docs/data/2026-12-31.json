@@ -22,7 +22,7 @@
   "published": "2026-12-31T23:02+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "NDTV Profit",
@@ -52,7 +52,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 81
  },
  {
   "source": "Economic Times",
@@ -92,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -207,7 +207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 54
  },
  {
   "source": "NDTV Profit",
@@ -222,7 +222,7 @@
    }
   ],
   "read_body": false,
-  "rank": 71
+  "rank": 69
  },
  {
   "source": "CNBC-TV18",
@@ -232,7 +232,7 @@
   "published": "2026-12-31T19:17+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -320,7 +320,7 @@
   "published": "2026-12-31T17:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Economic Times",
@@ -360,7 +360,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 60
  },
  {
   "source": "Economic Times",
@@ -450,7 +450,7 @@
   "published": "2026-12-31T17:08+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -587,7 +587,7 @@
    }
   ],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Zee Business",
@@ -597,7 +597,7 @@
   "published": "2026-12-31T15:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 15
  },
  {
   "source": "Moneycontrol",
@@ -622,7 +622,7 @@
   "published": "2026-12-31T15:43+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 18
  },
  {
   "source": "NDTV Profit",
@@ -662,7 +662,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 92
+  "rank": 93
  },
  {
   "source": "CNBC-TV18",
@@ -672,7 +672,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -697,6 +697,21 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "Six arrested in Rs 92.54-crore Bank of Maharashtra fraud case; court grants 5-day police custody",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYm5LUWV0cnNMVVJCYzNnZ2MteVd1VFRLLWtyME53Zlp2UVFYWC1oeGVLWmNFa0E4bkVwSjlVRm5NaGhUVnAybVVJbzg5ZHNrMGRqODk5RFQtZ2FyUm51bmk4RXlIZ1VQY0ZCYlo2TmREa2V2M1VNakh6WE9RV0Z6VDBCWFBFa0pzNnVyQ2ZOODk5Zmk3WEx6T3d6WTlCVl9MYnlGaUFYMWRCUnVrX1lhQXI1cF9vWVpqazZIaWdLSkJWYTA4ZklBSFlMZEw1YUVhTVJfYXBDYTU1akF0ODl5TFBzYVRMZ9IB6wFBVV95cUxOWHpReFdRcHFsQzI0N1VXMUZ0Vzg4dnd0enNSanVVWE5ZVWVrLW1FS2pwVWU0c24xUVNYSGRUaVRPLU90OXJwYVV3dW05eHRIaFI1S1p5djRYcFEzYUo0TzNFRi1oMkh6YlpLajIyU1UwcXgyQmJCWVZFRWQ4V2cwSFZhTUlrWC1hcjdiU0g2bUFNUV9xeWpXa0tOd3pTZU5KMlpvYmVMa1ZtdTE4VFB0NjFLeW83WVFveTE2Q2owR0I0RGRTYzZsUkhWd3pVM256SFdYYTd0OHRMcHRCZEJrRlZxSnlZSU9hUTRJ?oc=5",
+  "published": "2026-12-31T15:00+05:30",
+  "fno": [
+   {
+    "symbol": "MAHABANK",
+    "name": "Bank Of Maharashtra"
+   }
+  ],
+  "read_body": false,
+  "rank": 89
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Nifty+50+opening+level | Tag | cfo",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRkpNLW1ELWdzVjQyMlZkTGZ6MFJBVF9lYWY4aWVLZEdETVF4b3RmaEt6YWhSc2dMZ2tjT2Q2blVTVG9IWVhnalJFZGI2Q2R1bk5PLWNLaGFFajA5R1NiRHUwZWN4Y09fMVE5U0VTVDk4ckJsV2c?oc=5",
   "published": "2026-12-31T14:58+05:30",
@@ -717,22 +732,7 @@
    }
   ],
   "read_body": false,
-  "rank": 38
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "Six arrested in Rs 92.54-crore Bank of Maharashtra fraud case; court grants 5-day police custody",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYm5LUWV0cnNMVVJCYzNnZ2MteVd1VFRLLWtyME53Zlp2UVFYWC1oeGVLWmNFa0E4bkVwSjlVRm5NaGhUVnAybVVJbzg5ZHNrMGRqODk5RFQtZ2FyUm51bmk4RXlIZ1VQY0ZCYlo2TmREa2V2M1VNakh6WE9RV0Z6VDBCWFBFa0pzNnVyQ2ZOODk5Zmk3WEx6T3d6WTlCVl9MYnlGaUFYMWRCUnVrX1lhQXI1cF9vWVpqazZIaWdLSkJWYTA4ZklBSFlMZEw1YUVhTVJfYXBDYTU1akF0ODl5TFBzYVRMZ9IB6wFBVV95cUxOWHpReFdRcHFsQzI0N1VXMUZ0Vzg4dnd0enNSanVVWE5ZVWVrLW1FS2pwVWU0c24xUVNYSGRUaVRPLU90OXJwYVV3dW05eHRIaFI1S1p5djRYcFEzYUo0TzNFRi1oMkh6YlpLajIyU1UwcXgyQmJCWVZFRWQ4V2cwSFZhTUlrWC1hcjdiU0g2bUFNUV9xeWpXa0tOd3pTZU5KMlpvYmVMa1ZtdTE4VFB0NjFLeW83WVFveTE2Q2owR0I0RGRTYzZsUkhWd3pVM256SFdYYTd0OHRMcHRCZEJrRlZxSnlZSU9hUTRJ?oc=5",
-  "published": "2026-12-31T14:52+05:30",
-  "fno": [
-   {
-    "symbol": "MAHABANK",
-    "name": "Bank Of Maharashtra"
-   }
-  ],
-  "read_body": false,
-  "rank": 89
+  "rank": 39
  },
  {
   "source": "CNBC-TV18",
@@ -742,7 +742,7 @@
   "published": "2026-12-31T14:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "CNBC-TV18",
@@ -782,7 +782,7 @@
    }
   ],
   "read_body": false,
-  "rank": 46
+  "rank": 47
  },
  {
   "source": "CNBC-TV18",
@@ -855,7 +855,7 @@
    }
   ],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -880,7 +880,7 @@
   "published": "2026-12-31T13:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 6
  },
  {
   "source": "Zee Business",
@@ -890,7 +890,7 @@
   "published": "2026-12-31T13:19+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -905,7 +905,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -924,7 +924,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 96
  },
  {
   "source": "Zee Business",
@@ -954,7 +954,7 @@
   "published": "2026-12-31T12:59+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -1013,7 +1013,7 @@
    }
   ],
   "read_body": false,
-  "rank": 62
+  "rank": 61
  },
  {
   "source": "Business Standard",
@@ -1028,7 +1028,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -1053,7 +1053,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 79
  },
  {
   "source": "Zee Business",
@@ -1063,7 +1063,7 @@
   "published": "2026-12-31T12:12+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -1172,7 +1172,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -1182,7 +1182,7 @@
   "published": "2026-12-31T11:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -1336,7 +1336,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "NDTV Profit",
@@ -1381,7 +1381,7 @@
   "published": "2026-12-31T09:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "NDTV Profit",
@@ -1406,7 +1406,7 @@
   "published": "2026-12-31T09:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 36
+  "rank": 38
  },
  {
   "source": "CNBC-TV18",
@@ -1471,7 +1471,7 @@
   "published": "2026-12-31T08:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 18
+  "rank": 20
  },
  {
   "source": "Zee Business",
@@ -1481,7 +1481,7 @@
   "published": "2026-12-31T08:37+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 33
+  "rank": 34
  },
  {
   "source": "CNBC-TV18",
@@ -1511,7 +1511,7 @@
   "published": "2026-12-31T08:30+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Zee Business",
@@ -1552,7 +1552,7 @@
   "published": "2026-12-31T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -1583,7 +1583,7 @@
    }
   ],
   "read_body": false,
-  "rank": 10
+  "rank": 11
  },
  {
   "source": "NDTV Profit",
@@ -1639,7 +1639,7 @@
    }
   ],
   "read_body": false,
-  "rank": 8
+  "rank": 7
  },
  {
   "source": "Economic Times",
@@ -1834,6 +1834,6 @@
    }
   ],
   "read_body": false,
-  "rank": 58
+  "rank": 56
  }
 ]
