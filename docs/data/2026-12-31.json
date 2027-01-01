@@ -37,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 82
  },
  {
   "source": "NDTV Profit",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "Business Standard",
@@ -162,7 +162,7 @@
   "published": "2026-12-31T20:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "CNBC-TV18",
@@ -207,7 +207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 51
  },
  {
   "source": "NDTV Profit",
@@ -222,7 +222,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  },
  {
   "source": "CNBC-TV18",
@@ -281,7 +281,7 @@
    }
   ],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -335,7 +335,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 44
  },
  {
   "source": "Economic Times",
@@ -360,7 +360,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 26
  },
  {
   "source": "Economic Times",
@@ -420,7 +420,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -665,14 +665,29 @@
   "rank": 97
  },
  {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "Stock Crash: Cupid shares extend losses with another 30% fall after biggest drop on record",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYkM5M2VqSHRfS1JBdmppc2dya1hxY0dDa1RDZ3hrZ1B5RVg4Vm1uUlotTk14M096MFNJdkpQOFJKLUh4Mng2ZmFNSHJ4V3BTQmxYUE5fZWtJMWFQVFlmNFdWeXpFbldva21tQl9hbzZrN05Id2hPRWtQM3Z3TXNfYndUck9DVU5JUGNlNWpXODEyWng1eUxrMUFuNUFoQ3QwVm5QZm94cHRHMERwSTgtOE84S1RoUWFGMFV0ZVJSenZ6ZEZuN2lucFdfdkRxZW5rTkJXN9IB2gFBVV95cUxNTF85UnVUT1pvUHlxTnBzbHlIbGc2OFZjRDFPWUdzVm5lbm1DRUoyMUo3dDZNZ0hFQTlUQ1JvUlBpek5HdjlmWGgzMktMajhKc1IycDRrdEp2X1B2OUdqZHNJWGJYb3Y1VVc4RXA5WmdRZU9PQmJWM0RJTDVuYWNNQXgxcXlSRUNpT3hYQ296VW1rbXUyTGE3QWdtNGpBeTJNaTFERmQyQWoxLXR3SHFZMlg0VGJqTnh2Ym5scGU5NDgtQzdFcWtXeGdvc3hWTzdORDB6VUtod3g0Zw?oc=5",
+  "published": "2026-12-31T15:25+05:30",
+  "fno": [
+   {
+    "symbol": "CUPID",
+    "name": "Cupid Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 19
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "> Location Details > > Location Details of - BSE: , NSE:",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFBnWjkyZHRfNEg1YU9YYjQ3Z3ljQWUtaklhNW5yQjF5THdNNkU4X3dUNVpOSFpYMFZjXzlUVVZoa19uV2tWQmk0UFlnbWFFbDVxUG5UeHM3SHkwLXVfQm00bGd5ckh1ekxyQmJ6cUNxQk1vTHI3Zno4cnFTM0E5enZqVWdXTWVPRGZrdw?oc=5",
-  "published": "2026-12-31T15:26+05:30",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjY2YzM2LWZBaXhCRTFfMXRBcWM0WjRhcUd0NlBZY3djMFlKdExieWhYYlZ1VGRtam56clFKOVFScEpYRFFDV2g5TU1CVWxmWWVkeGFUM1JuZWwyTEVkYUlsT1lpZnBkQjJaNDYyb0pjSGJob25jdjJyWUcxTmMzemp2SVFJRmVi?oc=5",
+  "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 26
+  "rank": 36
  },
  {
   "source": "CNBC-TV18",
@@ -692,7 +707,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 95
+  "rank": 98
  },
  {
   "source": "Moneycontrol",
@@ -717,7 +732,7 @@
    }
   ],
   "read_body": false,
-  "rank": 81
+  "rank": 78
  },
  {
   "source": "Economic Times",
@@ -767,7 +782,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Moneycontrol",
@@ -792,7 +807,7 @@
    }
   ],
   "read_body": false,
-  "rank": 55
+  "rank": 54
  },
  {
   "source": "CNBC-TV18",
@@ -890,7 +905,7 @@
   "published": "2026-12-31T13:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "Zee Business",
@@ -915,7 +930,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 50
  },
  {
   "source": "Business Standard",
@@ -934,7 +949,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 94
  },
  {
   "source": "Zee Business",
@@ -1023,7 +1038,7 @@
    }
   ],
   "read_body": false,
-  "rank": 63
+  "rank": 61
  },
  {
   "source": "Business Standard",
@@ -1038,7 +1053,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -1048,22 +1063,7 @@
   "published": "2026-12-31T12:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 27
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON0pla29RcTVkQWZIN1phZmVkejBEX1IyUnhnTEwyd0tPMUlvTklEMUsydGdqY1MyRTAxLUZhMjFpa2JNSXU3UWVndnA2RmtUd2o5VzFhTTVfUVBpbjc1U2liYWFiZnc1M0p3YzZyS1NmMUtNVkRmWU5XZm5fdVN1OWNsWFFUR3ZQb1BaYWNJbVpSNm1jY3R6c3FpSVgyRW01V1FZb0Q4S1FnYmlfZDY5QXdWWUkySEMzemREUS0yZU9WUnF2cnhrUEZjQnVtUXNjRTFEX3dHMErSAd4BQVVfeXFMTWNPd2dGUUFRM2Q2ZzlwRDNISG1XNVRYSS13V25Fck9KSmtxUkZDMmNIVkVmNUxvUUU0MkNtbEZERE52R0JtMUtGTE1HOWNWbThsVDB1WTJZX3c0NjN0NEFCUlJYdXVHWHhuZHE1ZW05eDRHMjdhVUNQUzRBdmlQR09VSTV4Ni1yeUJhTEVFU0JzSHMyUHplckFHek80M0pHNUZCOXB3UGZwSE15REZ4UEpGVkJhWGZCZlJXaE1iYkM1NW1mdzhvdFU3WGZka3RBY0hEZDBmU19IcmVpY1lB?oc=5",
-  "published": "2026-12-31T12:15+05:30",
-  "fno": [
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 75
+  "rank": 29
  },
  {
   "source": "Zee Business",
@@ -1092,7 +1092,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 87
  },
  {
   "source": "Moneycontrol",
@@ -1136,7 +1136,7 @@
    }
   ],
   "read_body": false,
-  "rank": 25
+  "rank": 26
  },
  {
   "source": "Zee Business",
@@ -1182,7 +1182,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "CNBC-TV18",
@@ -1192,7 +1192,7 @@
   "published": "2026-12-31T11:15+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1227,6 +1227,21 @@
   ],
   "read_body": false,
   "rank": 89
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY093Z0ZRQVEzZDZnOXBEM0hIbVc1VFhJLXdXbkVyT0pKa3FSRkMyY0hWRWY1TG9RRTQyQ21sRkRETnZHQm0xS0ZMTUc5Y1ZtOGxUMHVZMllfdzQ2M3Q0QUJSUlh1dUdYeG5kcTVlbTl4NEcyN2FVQ1BTNEF2aVBHT1VJNXg2LXJ5QmFMRUVTQnNIczJQemVyQUd6TzQzSkc1RkI5cHdQZnBITXlERnhQSkZWQmFYZkJmUldoTWJiQzU1bWZ3OG90VTdYZmRrdEFjSERkMGZTX0hyZWljWUHSAd4BQVVfeXFMTWNPd2dGUUFRM2Q2ZzlwRDNISG1XNVRYSS13V25Fck9KSmtxUkZDMmNIVkVmNUxvUUU0MkNtbEZERE52R0JtMUtGTE1HOWNWbThsVDB1WTJZX3c0NjN0NEFCUlJYdXVHWHhuZHE1ZW05eDRHMjdhVUNQUzRBdmlQR09VSTV4Ni1yeUJhTEVFU0JzSHMyUHplckFHek80M0pHNUZCOXB3UGZwSE15REZ4UEpGVkJhWGZCZlJXaE1iYkM1NW1mdzhvdFU3WGZka3RBY0hEZDBmU19IcmVpY1lB?oc=5",
+  "published": "2026-12-31T11:00+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 99
  },
  {
   "source": "CNBC-TV18",
@@ -1266,7 +1281,7 @@
    }
   ],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "Economic Times",
@@ -1301,7 +1316,7 @@
    }
   ],
   "read_body": false,
-  "rank": 69
+  "rank": 68
  },
  {
   "source": "NDTV Profit",
@@ -1316,7 +1331,7 @@
    }
   ],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -1366,7 +1381,7 @@
   "published": "2026-12-31T09:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -1481,7 +1496,7 @@
   "published": "2026-12-31T08:46+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "Zee Business",
@@ -1501,7 +1516,7 @@
   "published": "2026-12-31T08:35+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "Zee Business",
@@ -1593,7 +1608,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 21
  },
  {
   "source": "NDTV Profit",
@@ -1626,7 +1641,7 @@
   "published": "2026-12-31T07:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -1649,7 +1664,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Economic Times",
@@ -1784,7 +1799,7 @@
   "published": "2026-12-31T06:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 68
  },
  {
   "source": "NDTV Profit",
@@ -1803,7 +1818,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 84
  },
  {
   "source": "NDTV Profit",

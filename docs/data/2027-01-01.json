@@ -67,7 +67,7 @@
   "published": "2027-01-01T16:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 1
  },
  {
   "source": "Economic Times",
@@ -135,7 +135,7 @@
   "published": "2027-01-01T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 61
+  "rank": 64
  },
  {
   "source": "Moneycontrol",
@@ -145,7 +145,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -155,7 +155,17 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 43
+  "rank": 45
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ICICI Prudential Nifty Top 15 Equal Weight ETF",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3FoUXF6ZlF5aC1pU0Q3bGZiQVRnMEhmMTJ2LWVhRmhYSlA3a01TRFJ5YlpRMkQ0c2U0cHV5TWZDN1Y3ekVBV09HcGR5R3JuUUpMMGRneTlVWlBvQkxWNFd3ZDNJYVM3Z01IM3NPSnFXNEhuMTNYdU9TcHd5d251cHZZWnZTakNybjBYSG9ZMGY0QjFTSVBxNDRhaVpTRjZGMnRlTFNwOA?oc=5",
+  "published": "2027-01-01T15:20+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 18
  },
  {
   "source": "Zee Business",
@@ -174,7 +184,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 50
  },
  {
   "source": "Moneycontrol",
@@ -194,7 +204,7 @@
   "published": "2027-01-01T15:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -209,7 +219,7 @@
    }
   ],
   "read_body": false,
-  "rank": 18
+  "rank": 17
  },
  {
   "source": "Business Standard",
@@ -224,7 +234,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 31
  },
  {
   "source": "NDTV Profit",
@@ -239,7 +249,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 86
  },
  {
   "source": "Zee Business",
@@ -279,7 +289,7 @@
    }
   ],
   "read_body": false,
-  "rank": 88
+  "rank": 90
  },
  {
   "source": "CNBC-TV18",
@@ -304,7 +314,7 @@
    }
   ],
   "read_body": false,
-  "rank": 56
+  "rank": 55
  },
  {
   "source": "Zee Business",
@@ -329,7 +339,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 64
  },
  {
   "source": "Zee Business",
@@ -378,7 +388,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 52
  },
  {
   "source": "Zee Business",
@@ -388,7 +398,7 @@
   "published": "2027-01-01T12:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 12
+  "rank": 11
  },
  {
   "source": "Moneycontrol",
@@ -413,7 +423,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "CNBC-TV18",
@@ -473,7 +483,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -588,7 +598,7 @@
   "published": "2027-01-01T10:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -633,7 +643,7 @@
    }
   ],
   "read_body": false,
-  "rank": 47
+  "rank": 46
  },
  {
   "source": "Business Standard",
@@ -648,7 +658,7 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 33
  },
  {
   "source": "Economic Times",
@@ -718,7 +728,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 48
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -748,7 +758,7 @@
    }
   ],
   "read_body": false,
-  "rank": 49
+  "rank": 46
  },
  {
   "source": "NDTV Profit",
@@ -763,7 +773,7 @@
    }
   ],
   "read_body": false,
-  "rank": 98
+  "rank": 99
  },
  {
   "source": "NDTV Profit",
@@ -812,7 +822,7 @@
   "published": "2027-01-01T09:18+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "NDTV Profit",
@@ -883,7 +893,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 54
+  "rank": 53
  },
  {
   "source": "Zee Business",
@@ -994,7 +1004,7 @@
   "published": "2027-01-01T08:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 2
  },
  {
   "source": "Business Standard",
@@ -1175,16 +1185,6 @@
  },
  {
   "source": "Moneycontrol",
-  "kind": "news",
-  "title": "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year\u2019s Day?",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWm1oVkhMX25razVoZDNjODU5OExwU21ycVVHQjExeDI3S00yWjNPeDVGdmRGTXdOUTkzR1BaWWNhdGtkOFFfYno1YWZRNzNldjN0R0V3b0V5Nkd1b1YtY2Zfc0dPeW5FUEI2TUx0eHdLZ010cTJ4bDVVZkFrMXRRWVE3ZEE0RzQzMGlJNWdUa0w3ckw4b0RJUS14RnpiZm9mYzB1dm9PNUkyNy02a1R0TDZDbmtUUkdVNlRibFRLU1I5cmgzRS1lY25qdmwyUjJVNk5NcGI1OTAwcWZoZG0zQ0t4dFZnXzjSAewBQVVfeXFMTl9kN1M2WkxQaEE2NzhTZDhrTjY4RWNtaHN4b091enpJMnZHNDlZVm9ZMXc1cDdnUmh0X01Tal9fZ1ZpUWZYeGo0T3BxNllmaTRWR09wYUxUc0ZUaXJ0NHFobWF1MVRuNExkdGtxYmpHRTV1ODRSRFJCZ2lYTHhxbGpDMG1iWm1BY0NYcThEaTZOOFZKMEFOaWhjUXg1cmxrS2MzVzFSVFJBSTV1bjRjMEdla1YxaEQ4VmVMWUUtNF9adXY1RkVfdnJVdHBfeHRGc05TZkNqejFoelF1azlnUHdjVUJEeFhsSTNpd0k?oc=5",
-  "published": "2027-01-01T07:00+05:30",
-  "fno": [],
-  "read_body": false,
-  "rank": 10
- },
- {
-  "source": "Moneycontrol",
   "kind": "watch",
   "title": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen...",
   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOYlI3LXQ0bHp1R2JvTVFNYmF3d2t3SHVGWEFDODA1S3FOTEw4MHZDMHU5UVRJampkM2xYZjFvV2xaR2Npck5kTDIzajNYYlRXLVd2RVcxSnI2Rm9UTkhEZU1felI1Unc3SEp2U21XSmpzdnh4Y1JaSXViMzZvbU12b2paREtra1NVQTlkRW9QOXh5OThvLXJ4ZUxHaFl4WlE4NXBDcFhHM01GSzZkUlk5bzg2TDJVMndHR0dXVG4ySTZFSVYyU2xfcVRsVlNzSTRaeU5VYVN0WVQ1cnpaZXI2VDhtcFVWQzMxc19PNktNRTk3V1Z1UjI2REFjYjlTWHBlTU9FbENNT0pMelRoY1lNTjdEeTNfQnNCSVV0M0FGWWdGRmpnamY4dnIzeG9MbEVqM2l0cVhMVndOSFJVT3hfVVQ2b9IByAJBVV95cUxQaXJmYVB0UE5ycEY5OWJXSVRiS0hCR3Q4U011SWFjZGhvSVZxZ2o4VDdYNzFUdGEzNkIzemdJVlVuejVSVDdfMkJJTjgycERia2NyTlgyeFRCUXpwSU5zSE9pbkVBNmF0bHFYUGxRRzdCX0dscmt0TTg4a005NEZFNng5SGJEMzB3TEFDeWFpX2RUVFNLMDk1OGtReXBveExCWGxzVlJLbmJ0V3NaY3dPX1lNV1J2aTZHbUw2a2x5UU1CekR2TVR0T1NfMTNvcnFKWlhEaW44am9IMWd3d2xpajF2b1hJSl9ZWEd3NjBVRVRjNVBnNmtBNkZKVXpqOHRfbkplRThxMFZRUGdhZUZOZUlJTlR6UXBRUUl4b1NLTmNXd3FZYzdsVHB0em9qREsxd0lHUkZTR2hJdWtSc1JrcV8tZHZuSDZt?oc=5",
@@ -1234,7 +1234,7 @@
   "published": "2027-01-01T06:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -1264,7 +1264,7 @@
   "published": "2027-01-01T02:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Economic Times",
@@ -1279,7 +1279,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 77
  },
  {
   "source": "Business Standard",
@@ -1351,6 +1351,6 @@
    }
   ],
   "read_body": false,
-  "rank": 44
+  "rank": 41
  }
 ]
