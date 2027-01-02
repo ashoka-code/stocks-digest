@@ -37,7 +37,7 @@
    }
   ],
   "read_body": false,
-  "rank": 85
+  "rank": 88
  },
  {
   "source": "NDTV Profit",
@@ -92,7 +92,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "NDTV Profit",
@@ -137,7 +137,7 @@
    }
   ],
   "read_body": false,
-  "rank": 37
+  "rank": 36
  },
  {
   "source": "Business Standard",
@@ -152,7 +152,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 98
  },
  {
   "source": "Economic Times",
@@ -207,7 +207,7 @@
    }
   ],
   "read_body": false,
-  "rank": 54
+  "rank": 58
  },
  {
   "source": "NDTV Profit",
@@ -310,7 +310,7 @@
   "published": "2026-12-31T18:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 9
  },
  {
   "source": "Business Standard",
@@ -320,7 +320,7 @@
   "published": "2026-12-31T17:56+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -360,7 +360,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "Economic Times",
@@ -370,7 +370,7 @@
   "published": "2026-12-31T17:41+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -420,7 +420,7 @@
   "published": "2026-12-31T17:21+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 15
+  "rank": 16
  },
  {
   "source": "Zee Business",
@@ -490,7 +490,7 @@
   "published": "2026-12-31T16:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Moneycontrol",
@@ -544,7 +544,7 @@
   "published": "2026-12-31T16:22+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 9
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -706,7 +706,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 38
+  "rank": 37
  },
  {
   "source": "CNBC-TV18",
@@ -716,7 +716,7 @@
   "published": "2026-12-31T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "Moneycontrol",
@@ -751,7 +751,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 80
  },
  {
   "source": "Economic Times",
@@ -776,7 +776,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 54
  },
  {
   "source": "CNBC-TV18",
@@ -786,7 +786,7 @@
   "published": "2026-12-31T14:47+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 9
  },
  {
   "source": "CNBC-TV18",
@@ -899,7 +899,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 12
  },
  {
   "source": "Moneycontrol",
@@ -983,7 +983,7 @@
    }
   ],
   "read_body": false,
-  "rank": 82
+  "rank": 84
  },
  {
   "source": "Zee Business",
@@ -1042,7 +1042,7 @@
   "published": "2026-12-31T12:53+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -1072,7 +1072,7 @@
    }
   ],
   "read_body": false,
-  "rank": 61
+  "rank": 63
  },
  {
   "source": "Business Standard",
@@ -1087,7 +1087,7 @@
    }
   ],
   "read_body": false,
-  "rank": 14
+  "rank": 17
  },
  {
   "source": "Moneycontrol",
@@ -1098,6 +1098,21 @@
   "fno": [],
   "read_body": false,
   "rank": 33
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON0pla29RcTVkQWZIN1phZmVkejBEX1IyUnhnTEwyd0tPMUlvTklEMUsydGdqY1MyRTAxLUZhMjFpa2JNSXU3UWVndnA2RmtUd2o5VzFhTTVfUVBpbjc1U2liYWFiZnc1M0p3YzZyS1NmMUtNVkRmWU5XZm5fdVN1OWNsWFFUR3ZQb1BaYWNJbVpSNm1jY3R6c3FpSVgyRW01V1FZb0Q4S1FnYmlfZDY5QXdWWUkySEMzemREUS0yZU9WUnF2cnhrUEZjQnVtUXNjRTFEX3dHMErSAd4BQVVfeXFMTWNPd2dGUUFRM2Q2ZzlwRDNISG1XNVRYSS13V25Fck9KSmtxUkZDMmNIVkVmNUxvUUU0MkNtbEZERE52R0JtMUtGTE1HOWNWbThsVDB1WTJZX3c0NjN0NEFCUlJYdXVHWHhuZHE1ZW05eDRHMjdhVUNQUzRBdmlQR09VSTV4Ni1yeUJhTEVFU0JzSHMyUHplckFHek80M0pHNUZCOXB3UGZwSE15REZ4UEpGVkJhWGZCZlJXaE1iYkM1NW1mdzhvdFU3WGZka3RBY0hEZDBmU19IcmVpY1lB?oc=5",
+  "published": "2026-12-31T12:15+05:30",
+  "fno": [
+   {
+    "symbol": "YESBANK",
+    "name": "Yes Bank Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 71
  },
  {
   "source": "Zee Business",
@@ -1126,7 +1141,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 88
  },
  {
   "source": "Moneycontrol",
@@ -1170,7 +1185,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 34
  },
  {
   "source": "Zee Business",
@@ -1263,21 +1278,6 @@
   "rank": 89
  },
  {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY093Z0ZRQVEzZDZnOXBEM0hIbVc1VFhJLXdXbkVyT0pKa3FSRkMyY0hWRWY1TG9RRTQyQ21sRkRETnZHQm0xS0ZMTUc5Y1ZtOGxUMHVZMllfdzQ2M3Q0QUJSUlh1dUdYeG5kcTVlbTl4NEcyN2FVQ1BTNEF2aVBHT1VJNXg2LXJ5QmFMRUVTQnNIczJQemVyQUd6TzQzSkc1RkI5cHdQZnBITXlERnhQSkZWQmFYZkJmUldoTWJiQzU1bWZ3OG90VTdYZmRrdEFjSERkMGZTX0hyZWljWUHSAd4BQVVfeXFMTWNPd2dGUUFRM2Q2ZzlwRDNISG1XNVRYSS13V25Fck9KSmtxUkZDMmNIVkVmNUxvUUU0MkNtbEZERE52R0JtMUtGTE1HOWNWbThsVDB1WTJZX3c0NjN0NEFCUlJYdXVHWHhuZHE1ZW05eDRHMjdhVUNQUzRBdmlQR09VSTV4Ni1yeUJhTEVFU0JzSHMyUHplckFHek80M0pHNUZCOXB3UGZwSE15REZ4UEpGVkJhWGZCZlJXaE1iYkM1NW1mdzhvdFU3WGZka3RBY0hEZDBmU19IcmVpY1lB?oc=5",
-  "published": "2026-12-31T11:00+05:30",
-  "fno": [
-   {
-    "symbol": "YESBANK",
-    "name": "Yes Bank Limited"
-   }
-  ],
-  "read_body": false,
-  "rank": 97
- },
- {
   "source": "CNBC-TV18",
   "kind": "news",
   "title": "Stock Crash: Cupid shares extend losses with another 20% fall after biggest drop on record",
@@ -1315,7 +1315,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 72
  },
  {
   "source": "Economic Times",
@@ -1335,7 +1335,7 @@
   "published": "2026-12-31T10:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -1369,7 +1369,7 @@
    }
   ],
   "read_body": false,
-  "rank": 65
+  "rank": 67
  },
  {
   "source": "NDTV Profit",
@@ -1484,7 +1484,7 @@
   "published": "2026-12-31T09:13+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 48
  },
  {
   "source": "CNBC-TV18",
@@ -1529,7 +1529,7 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  },
  {
   "source": "Economic Times",
@@ -1630,7 +1630,7 @@
   "published": "2026-12-31T07:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 21
+  "rank": 25
  },
  {
   "source": "Business Standard",
@@ -1661,7 +1661,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 36
  },
  {
   "source": "NDTV Profit",
@@ -1871,7 +1871,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 89
  },
  {
   "source": "NDTV Profit",
@@ -1902,6 +1902,6 @@
    }
   ],
   "read_body": false,
-  "rank": 36
+  "rank": 38
  }
 ]
