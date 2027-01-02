@@ -2,12 +2,31 @@
  {
   "source": "Economic Times",
   "kind": "news",
+  "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+  "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms",
+  "published": "2027-01-02T11:51+05:30",
+  "fno": [
+   {
+    "symbol": "INFY",
+    "name": "Infosys Limited"
+   },
+   {
+    "symbol": "LTM",
+    "name": "Ltm Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
   "title": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
   "published": "2027-01-02T10:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Business Standard",
