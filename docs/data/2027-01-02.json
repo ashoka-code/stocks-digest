@@ -7,7 +7,22 @@
   "published": "2027-01-02T15:49+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 37
+  "rank": 31
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Central Bank of India",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHdBeFRPd2hyMWpRMTEwakd6YWMxQzgyNmcyOWlyUnVUNVZ4YzMzSVdGX1I3TTNPWVRVU2ZoQkVNSjl1UnFFQXhyS3FBazRvbWJ6dHQ1dzJyRTllTHlpd3BUTjhYbXRlcGtkQzVfa0ZLMlVWMGE5M1RVN05kTlBkZl9saUlPNnZSSnd3UDdGQ2Q3am91NGlUdA?oc=5",
+  "published": "2027-01-02T15:36+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   }
+  ],
+  "read_body": false,
+  "rank": 47
  },
  {
   "source": "Moneycontrol",
@@ -27,7 +42,7 @@
   "published": "2027-01-02T13:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 11
  },
  {
   "source": "Economic Times",
@@ -223,7 +238,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 18
  },
  {
   "source": "Moneycontrol",
@@ -303,7 +318,7 @@
   "published": "2027-01-02T02:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Moneycontrol",
@@ -313,7 +328,7 @@
   "published": "2027-01-02T01:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 78
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
