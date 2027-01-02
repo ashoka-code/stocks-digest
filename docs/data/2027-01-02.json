@@ -1,5 +1,15 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "BSE, NSE daily options premium turnover stays 29 percent above July levels despite cooling VIX: Nuvama",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSURSYUY0TnB4cWZRYzNUajJjdFBWZldrQ1h4SjktR0Y0SEpVQ21jNzdzSzNxSzBXZGZUTGd6eDZ0b0l2SU9xN183RXVhRmlDVk1xSmliZW1NSHVoaFA5b2c5N3UzQzVHa0wzUkxwSEhsR2l6VVdxaHNreTg4RGs3c180Wk8xc0hpY3c5WHNTOWlpd1cxLW1uMTFuMXZhcWdrMTVYcUY5VUFEN0ZXYmlhemRXdUE5ME55dVZaMnRIN0RwTmVFZGlWTllRV3ppQi1XY0c0Y1daWXR1Q3JOeVhMSHJIM28yT2xlelo3RmIxZHBacnVTc0dMa9IB_gFBVV95cUxQSTdPbnVSQlAySlVQUzhQb1JyNU1wNEJaLUdjQXNsS3htMWVNNm5JQk9RcWZDb1AyYTZxSk5oc2JPMnJpd2xsdjNCN2xKQXlnTHZSMmJHQVkyd2tkOUZKTTh5cG5Ma0RtajY5ZHgySmdXYkxyYXl5eXctYUFoeVU4V0xIWUxENHhtbE9uV250bWJsMGYzeENFaUpOU3A0cjczNGtWZkR6ZTRZR0JzeGJna2RlZTBNd2tvbHpLUU5iMk5SWl82ZXBYOS1pc21RMm9ZRDVXNnoycnJSekRKSDFzSlEzemVHTHVuMEJyMllnZEotRVFyVExONVJ4SmxDQQ?oc=5",
+  "published": "2027-01-02T14:39+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 4
+ },
+ {
   "source": "Zee Business",
   "kind": "news",
   "title": "Dalal Street This Week: Nifty50 falls for 3rd week as rising crude keeps investors on edge amid thin holiday trade",
@@ -7,17 +17,32 @@
   "published": "2027-01-02T13:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 24
+  "rank": 23
  },
  {
   "source": "Economic Times",
   "kind": "news",
   "title": "Beyond the Nifty: 10 numbers that tell India's stock market story",
-  "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
-  "published": "2027-01-02T12:47+05:30",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkxQZ04yNU5CSzdxYVdfX21WYV9xWHM2ckk3V2hzNEhpQl9qN3dzTjdEaXQ3NklHUTk2dXdBLUo3R05Gal9FOVBWdUhiRG44bmdENE1QNlZIR3MyME9QQTNZLV9US3R1SEI3cWI1dUk4RU9VWV9wMmdBVXVYTHhESWJvWmwwX2hYTzVmdzdpM01DZHVDcTEwQVVNZlg4aTFyR19Ma0Rhbjh4aVM5cW5QMUtjRnJ5Z0p0Ml9jVmdXdGZKOXpRbzRiZWhEVmdFU1R1RFNSWmlFSWNKaGxH?oc=5",
+  "published": "2027-01-02T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "NBCC (India) Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajRRQXFXWTM3N0d2QmtRN3hFRjZXQ0kzZ1lrTlE2c3czVWY1dlYtb180RlB1eEhOYklJZnBfV3dhTHFUNVdFWG4xSmxmSTZ6aXNGUEYwMFZDbFB5UUlta2JxbFZub0prc2haVXMyRGxqRllQVnRPTVpmem41YUxUcDUxOXBwVmh3X0kwbWlsVm1CYjA?oc=5",
+  "published": "2027-01-02T12:46+05:30",
+  "fno": [
+   {
+    "symbol": "NBCC",
+    "name": "Nbcc (India) Limited"
+   }
+  ],
+  "read_body": false,
+  "rank": 34
  },
  {
   "source": "Moneycontrol",
@@ -36,7 +61,7 @@
    }
   ],
   "read_body": false,
-  "rank": 32
+  "rank": 31
  },
  {
   "source": "Economic Times",
@@ -65,7 +90,7 @@
   "published": "2027-01-02T11:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 7
  },
  {
   "source": "NDTV Profit",
@@ -115,7 +140,7 @@
   "published": "2027-01-02T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 14
  },
  {
   "source": "Economic Times",
@@ -140,7 +165,7 @@
    }
   ],
   "read_body": false,
-  "rank": 78
+  "rank": 80
  },
  {
   "source": "Moneycontrol",
@@ -155,7 +180,7 @@
    }
   ],
   "read_body": false,
-  "rank": 20
+  "rank": 19
  },
  {
   "source": "Moneycontrol",
@@ -235,7 +260,7 @@
   "published": "2027-01-02T02:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -245,7 +270,7 @@
   "published": "2027-01-02T01:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
