@@ -7,7 +7,7 @@
   "published": "2027-01-02T14:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Zee Business",
@@ -27,7 +27,7 @@
   "published": "2027-01-02T13:07+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Moneycontrol",
@@ -42,7 +42,7 @@
    }
   ],
   "read_body": false,
-  "rank": 35
+  "rank": 32
  },
  {
   "source": "CNBC-TV18",
@@ -65,7 +65,7 @@
    }
   ],
   "read_body": false,
-  "rank": 95
+  "rank": 94
  },
  {
   "source": "Moneycontrol",
@@ -84,7 +84,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "Economic Times",
@@ -113,7 +113,7 @@
   "published": "2027-01-02T11:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 8
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -173,7 +173,7 @@
   "published": "2027-01-02T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 13
+  "rank": 12
  },
  {
   "source": "Economic Times",
@@ -198,7 +198,7 @@
    }
   ],
   "read_body": false,
-  "rank": 84
+  "rank": 79
  },
  {
   "source": "Moneycontrol",
@@ -268,7 +268,7 @@
   "published": "2027-01-02T04:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 62
+  "rank": 59
  },
  {
   "source": "Moneycontrol",
@@ -293,7 +293,7 @@
   "published": "2027-01-02T02:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 9
  },
  {
   "source": "Moneycontrol",
@@ -303,7 +303,7 @@
   "published": "2027-01-02T01:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 77
+  "rank": 75
  },
  {
   "source": "Moneycontrol",
@@ -333,6 +333,6 @@
    }
   ],
   "read_body": false,
-  "rank": 11
+  "rank": 10
  }
 ]
