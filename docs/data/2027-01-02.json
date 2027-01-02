@@ -1,5 +1,24 @@
 [
  {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Siemens Energy India Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0xnamhpYnhYdHA5TlpiTU9Oa282OFZfd1FLazU2c09rMThfUUhIU082V2NDWHppVG5LNVYzQ21fOWlBZFZodVRuZzlXUVZHZXEzZGUzczNPRVh5U1AxN2ZNWUZ0WVctU05vY1JDalhHRWF5TFc2ZmtydEViMnVEM2hHYnZPTWFZaVo3MmtycGRiRmdybWg4Snhn?oc=5",
+  "published": "2027-01-02T12:05+05:30",
+  "fno": [
+   {
+    "symbol": "ENRIN",
+    "name": "Siemens Energy India Ltd"
+   },
+   {
+    "symbol": "SIEMENS",
+    "name": "Siemens Ltd"
+   }
+  ],
+  "read_body": false,
+  "rank": 32
+ },
+ {
   "source": "Economic Times",
   "kind": "news",
   "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
@@ -16,7 +35,27 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 2
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "Motilal Oswal Nifty Midcap 100 ETF Capital Structure: Equity, Debt, and Shareholding Pattern - Moneycontrol",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2UtUjhqaGYwMnlmR0c5UVpCd29za3RIQTl2SUtycjJocFdlWGFuX1VjajBwNUtWZnd4ejJma0V5S0RCaXV4VXNvWDNqWEJER3JNcHNweVBJaGdLZzdvUVlQMEVlWWkyYkE5N3NCRkEwNGIweGpaaVJpN1BmZnlBRjlVRGNSVUppX1RXWlg5b0s0QjZoTXF4cQ?oc=5",
+  "published": "2027-01-02T11:32+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 5
+ },
+ {
+  "source": "NDTV Profit",
+  "kind": "news",
+  "title": "US-Iran War: Sensex, Nifty Crashed 11% When The Conflict Began In 2026. Will History Repeat In 2027?",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNEU2LTR5QnR4ZHNIV2dvWVBEcklianp4a0N6SXlxaXhiaGJPaEpNODlNWkl5V1Q5TldtLU1BNmRrQUhIUXNvdng2c1dhQ281SnNJd2VFZ1BmWVYwZVZsWkUzdm1QN0ozYzVkd3ZoaUkySkNGRzlURjhvSmhLZ19GRmdYbE9Dc3FxQ3N1VXlreWVJeE0yR05uMkNRRWpXRjljRFNJNktGVnkzVzViNTBCU2JaZVVCRi1RNm5ZbVNzLURwS1dEZFlDNDFjX0NPQ3pvcElkemV30gHeAUFVX3lxTE83SWNvZFlRYVZXMi1jaDhTREJDOU9FNVdjbjNNZUlrOTNFTVROMU4yZ2EtbU9tTGhqUjdhVS1CM0M4RzJMNURSVEZrUG9HUko5dFNoaGZCSHRUb3FKUzVmeXZhNnRVS3dPYUc1MlBJaTN6Vzk3VjNLV0NpM29tZGlrTlJNbngyZFBheTJxcWpIbWlCYm9JWlp0Vjl6My1WbDJ2V1FjV3I4dnI2MU9vWVNWRXdrWm1IUmp4M2JCUDM0bUhOeFNxTjV6MlMxbE1KY2VVOHRWRFBIRUk0ZDN0dw?oc=5",
+  "published": "2027-01-02T11:04+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -26,7 +65,7 @@
   "published": "2027-01-02T10:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -34,6 +73,36 @@
   "title": "Tata Nifty 50 ETF, ETFs Fund, Tata Mutual Fund, Aum(Rs Cr) - 275.71",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdEF1QXo5MXV0VUZVY08xUjNWUDUtLTJCejUtaTNXUGVTUUUwQkp2enRqUWdjQ2VUd1BVOFhYS0x0WnBjenBwVW85WE54T0k0ZUdBby1DeWllWGhZRGxxUm96QXVWajlZOXJNQ29oel9rMUpUTmxsRXNSTF81dTE2UFFpVQ?oc=5",
   "published": "2027-01-02T10:40+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
+  "source": "Zee Business",
+  "kind": "news",
+  "title": "nifty-live-update",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVVgwV1Y3dGVsVGlkaUo4QlRXWWNqQjJ4M0VidkFWeVFRdm5QcHJvOHJwLThUX1Qta2xhd3FiS0NYdmlUQUhnbi1KVmpNSlhGbzduVEZZdG1UR2V0aGRnQlBWM0hvT0tmMG95Qw?oc=5",
+  "published": "2027-01-02T10:33+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 1
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "> Location Details > > Location Details of - BSE: , NSE:",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHlNdktBWTZQNEdaWTZUYjRUOVcwa1lXeDBTNTh5eGNuNkg4UTFHbzh4bGJ0WmFXcFk3aWhOdXpndGJqSlJOSGl5R1h0ekJwcDdwQ3JwOVJtWEZwUDAtRHpzSzVwUFJqMFFUc2Zrbnl2cUlpNVd5TU56NE45TUU2VmtSZC1DaEl4UmY3bl9XUEpHMWluM0lVdG9oa0RmOVVNV3c?oc=5",
+  "published": "2027-01-02T09:52+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 11
+ },
+ {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nifty+gainers | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MbERpN0FqckVERjczV2RaQmRBc2ppUG1Cc19EZy1MaS1NN2NvMWNwenpjdUhybW1qYWVpTXhqR0lKaEs1ZmdrQTZKcEpRT0JiSmVocktpbGxOdmJFcHBpSXBELVE3WFlySGJz?oc=5",
+  "published": "2027-01-02T08:58+05:30",
   "fno": [],
   "read_body": false,
   "rank": 0
@@ -51,7 +120,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 76
  },
  {
   "source": "Moneycontrol",
@@ -66,7 +135,7 @@
    }
   ],
   "read_body": false,
-  "rank": 21
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -121,7 +190,7 @@
   "published": "2027-01-02T04:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 69
+  "rank": 67
  },
  {
   "source": "Moneycontrol",
@@ -146,7 +215,7 @@
   "published": "2027-01-02T02:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 7
  },
  {
   "source": "Moneycontrol",
@@ -156,7 +225,7 @@
   "published": "2027-01-02T01:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 72
+  "rank": 74
  },
  {
   "source": "Moneycontrol",
