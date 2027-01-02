@@ -7,7 +7,7 @@
   "published": "2027-01-02T14:39+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 0
  },
  {
   "source": "Zee Business",
@@ -17,7 +17,7 @@
   "published": "2027-01-02T13:28+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 23
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -42,7 +42,30 @@
    }
   ],
   "read_body": false,
-  "rank": 34
+  "rank": 35
+ },
+ {
+  "source": "CNBC-TV18",
+  "kind": "news",
+  "title": "PNB, Bank of India, Indian Bank revise MCLR rates; check new lending rates",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUlY1cUZzdnJYSzlOeFZEeWtKb2FnelVqZkpia19LdHNBbTVMbzhkZlBmZURHM2RUdnBHX3A1WGRtOGhMaUtzNnJVSjAtbGZXQW1ZaldxVHZ6QmRPU2Q4cFFHa2pHbm56WUhrU1EzMGl1b1dpS2hfbWVZVWE2Zm5KZWs2bHBrQkdCVGxBbko1WGgyVU92ZERSSWFtRU41Z1hLd3BXMHMyU2d4cDNaTUd5azVYOGxtZG9HVFBWS0lvaElxMnJpcXgtbGln0gHPAUFVX3lxTE5HRkM0SlNlWkw4Q25wVWNUb19qbndNVGNheVltYTF0UWhjODgwUVR0QURrdjJkR3FLQVM4R1RoU0Q2ZUdfVDE0S0RYNXlMSlM5MnB3OHBIQzh0WG0wUTBJdU5zdHZ3RUxhNndnRUh2Zm1ScnpERGQ4WjhLM3NUQzd4OENPX256dUFJNVZHdUsxNGI4bWRfZi1RZHRBWnRnbXZNWDJWTXBoYllHVlF1MmNBNlJfdEJEVGR1eW1UVnhSRzRWaktvemZZZG9XcjZCcw?oc=5",
+  "published": "2027-01-02T12:06+05:30",
+  "fno": [
+   {
+    "symbol": "BANKINDIA",
+    "name": "Bank Of India"
+   },
+   {
+    "symbol": "INDIANB",
+    "name": "Indian Bank"
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank"
+   }
+  ],
+  "read_body": false,
+  "rank": 95
  },
  {
   "source": "Moneycontrol",
@@ -80,7 +103,7 @@
    }
   ],
   "read_body": false,
-  "rank": 3
+  "rank": 4
  },
  {
   "source": "Moneycontrol",
@@ -90,7 +113,7 @@
   "published": "2027-01-02T11:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 8
  },
  {
   "source": "NDTV Profit",
@@ -110,7 +133,7 @@
   "published": "2027-01-02T10:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 5
  },
  {
   "source": "Business Standard",
@@ -133,6 +156,16 @@
   "rank": 8
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Sebi+nse+notice | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQlQyclJ3TWJINE4ybEtUdU1nWGFBMDRsZEJlRTFfa201R2RxLUVfSUMxRG03Sm02aFBlMV9wNGtheGtpdXd2OGc1dXlaYXVYZ3VLQVdmS2lsdVNJTE40Umh3X2RUbmN1QUZGTWN3?oc=5",
+  "published": "2027-01-02T10:26+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Moneycontrol",
   "kind": "news",
   "title": "> Location Details > > Location Details of - BSE: , NSE:",
@@ -140,7 +173,7 @@
   "published": "2027-01-02T09:52+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 14
+  "rank": 13
  },
  {
   "source": "Economic Times",
@@ -165,7 +198,7 @@
    }
   ],
   "read_body": false,
-  "rank": 80
+  "rank": 84
  },
  {
   "source": "Moneycontrol",
@@ -180,7 +213,7 @@
    }
   ],
   "read_body": false,
-  "rank": 19
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -235,7 +268,7 @@
   "published": "2027-01-02T04:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 63
+  "rank": 62
  },
  {
   "source": "Moneycontrol",
@@ -270,7 +303,7 @@
   "published": "2027-01-02T01:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 74
+  "rank": 77
  },
  {
   "source": "Moneycontrol",
@@ -286,5 +319,20 @@
   ],
   "read_body": false,
   "rank": 14
+ },
+ {
+  "source": "Moneycontrol",
+  "kind": "news",
+  "title": "ICICI Bank Ltd.",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5",
+  "published": "2027-01-02T00:32+05:30",
+  "fno": [
+   {
+    "symbol": "ICICIBANK",
+    "name": "Icici Bank Ltd."
+   }
+  ],
+  "read_body": false,
+  "rank": 11
  }
 ]
