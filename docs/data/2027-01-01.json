@@ -7,7 +7,7 @@
   "published": "2027-01-01T22:54+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 25
+  "rank": 20
  },
  {
   "source": "Moneycontrol",
@@ -47,7 +47,7 @@
    }
   ],
   "read_body": false,
-  "rank": 94
+  "rank": 95
  },
  {
   "source": "Economic Times",
@@ -77,7 +77,7 @@
   "published": "2027-01-01T18:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 39
+  "rank": 38
  },
  {
   "source": "Economic Times",
@@ -107,7 +107,7 @@
    }
   ],
   "read_body": false,
-  "rank": 43
+  "rank": 44
  },
  {
   "source": "Moneycontrol",
@@ -117,7 +117,7 @@
   "published": "2027-01-01T16:55+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 3
+  "rank": 2
  },
  {
   "source": "Economic Times",
@@ -185,7 +185,7 @@
   "published": "2027-01-01T15:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 75
+  "rank": 73
  },
  {
   "source": "Moneycontrol",
@@ -195,7 +195,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 85
+  "rank": 82
  },
  {
   "source": "Moneycontrol",
@@ -205,7 +205,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 90
+  "rank": 86
  },
  {
   "source": "Moneycontrol",
@@ -215,7 +215,7 @@
   "published": "2027-01-01T15:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 16
+  "rank": 15
  },
  {
   "source": "Zee Business",
@@ -234,7 +234,7 @@
    }
   ],
   "read_body": false,
-  "rank": 52
+  "rank": 53
  },
  {
   "source": "Moneycontrol",
@@ -244,7 +244,7 @@
   "published": "2027-01-01T15:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 1
  },
  {
   "source": "Moneycontrol",
@@ -269,7 +269,7 @@
    }
   ],
   "read_body": false,
-  "rank": 17
+  "rank": 16
  },
  {
   "source": "Business Standard",
@@ -284,7 +284,7 @@
    }
   ],
   "read_body": false,
-  "rank": 28
+  "rank": 27
  },
  {
   "source": "NDTV Profit",
@@ -327,6 +327,16 @@
   "rank": 1
  },
  {
+  "source": "Economic Times",
+  "kind": "news",
+  "title": "Nse+shareholders | Tag | bfsi",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qZmZ6UlFfa3FvblJmRV9QWURJcERyaXhxcnd5NXlpV3g2OEVDaVNTb2d2bUJ0UFphZ0lJQXlJWDRtaXozSXdaRFktX2lzZEFDd19KZ0EweG5uLW1pWm9IUk1wQ1FyZ3k2cXd2ZDQ5NA?oc=5",
+  "published": "2027-01-01T13:30+05:30",
+  "fno": [],
+  "read_body": false,
+  "rank": 0
+ },
+ {
   "source": "Business Standard",
   "kind": "news",
   "title": "Force Motors posts 28 pc increase in December sales at 3,782 units",
@@ -339,7 +349,7 @@
    }
   ],
   "read_body": false,
-  "rank": 86
+  "rank": 80
  },
  {
   "source": "CNBC-TV18",
@@ -364,7 +374,7 @@
    }
   ],
   "read_body": false,
-  "rank": 51
+  "rank": 50
  },
  {
   "source": "Zee Business",
@@ -389,7 +399,7 @@
    }
   ],
   "read_body": false,
-  "rank": 70
+  "rank": 65
  },
  {
   "source": "Zee Business",
@@ -423,7 +433,7 @@
    }
   ],
   "read_body": false,
-  "rank": 60
+  "rank": 57
  },
  {
   "source": "Zee Business",
@@ -438,7 +448,7 @@
    }
   ],
   "read_body": false,
-  "rank": 53
+  "rank": 54
  },
  {
   "source": "Zee Business",
@@ -448,7 +458,7 @@
   "published": "2027-01-01T12:11+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "Moneycontrol",
@@ -458,7 +468,7 @@
   "published": "2027-01-01T12:00+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 5
+  "rank": 4
  },
  {
   "source": "Business Standard",
@@ -473,7 +483,7 @@
    }
   ],
   "read_body": false,
-  "rank": 31
+  "rank": 30
  },
  {
   "source": "CNBC-TV18",
@@ -503,7 +513,7 @@
    }
   ],
   "read_body": false,
-  "rank": 27
+  "rank": 25
  },
  {
   "source": "Economic Times",
@@ -518,7 +528,7 @@
    }
   ],
   "read_body": false,
-  "rank": 77
+  "rank": 76
  },
  {
   "source": "Business Standard",
@@ -533,7 +543,7 @@
    }
   ],
   "read_body": false,
-  "rank": 15
+  "rank": 14
  },
  {
   "source": "Moneycontrol",
@@ -558,7 +568,7 @@
   "published": "2027-01-01T11:06+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 3
  },
  {
   "source": "Moneycontrol",
@@ -613,7 +623,7 @@
   "published": "2027-01-01T10:29+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "Economic Times",
@@ -693,7 +703,7 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 44
  },
  {
   "source": "Business Standard",
@@ -708,7 +718,7 @@
    }
   ],
   "read_body": false,
-  "rank": 30
+  "rank": 29
  },
  {
   "source": "Economic Times",
@@ -758,7 +768,7 @@
    }
   ],
   "read_body": false,
-  "rank": 68
+  "rank": 70
  },
  {
   "source": "Economic Times",
@@ -778,7 +788,7 @@
   "published": "2027-01-01T10:03+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 49
+  "rank": 47
  },
  {
   "source": "Economic Times",
@@ -862,7 +872,7 @@
   "published": "2027-01-01T09:34+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "Zee Business",
@@ -933,7 +943,7 @@
    }
   ],
   "read_body": false,
-  "rank": 1
+  "rank": 0
  },
  {
   "source": "NDTV Profit",
@@ -943,7 +953,7 @@
   "published": "2027-01-01T09:14+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 56
+  "rank": 54
  },
  {
   "source": "Zee Business",
@@ -978,7 +988,7 @@
   "published": "2027-01-01T08:25+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 4
+  "rank": 8
  },
  {
   "source": "Zee Business",
@@ -1007,7 +1017,7 @@
    }
   ],
   "read_body": false,
-  "rank": 92
+  "rank": 88
  },
  {
   "source": "Economic Times",
@@ -1054,7 +1064,7 @@
   "published": "2027-01-01T08:04+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 2
+  "rank": 3
  },
  {
   "source": "Business Standard",
@@ -1074,7 +1084,7 @@
   "published": "2027-01-01T07:57+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 10
+  "rank": 8
  },
  {
   "source": "Business Standard",
@@ -1101,7 +1111,7 @@
    }
   ],
   "read_body": false,
-  "rank": 26
+  "rank": 25
  },
  {
   "source": "NDTV Profit",
@@ -1279,7 +1289,7 @@
   "published": "2027-01-01T06:50+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 35
+  "rank": 34
  },
  {
   "source": "NDTV Profit",
@@ -1309,7 +1319,7 @@
   "published": "2027-01-01T06:32+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 0
+  "rank": 2
  },
  {
   "source": "Zee Business",
@@ -1319,7 +1329,7 @@
   "published": "2027-01-01T04:24+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 17
+  "rank": 15
  },
  {
   "source": "NDTV Profit",
@@ -1339,22 +1349,7 @@
   "published": "2027-01-01T02:20+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 19
- },
- {
-  "source": "Economic Times",
-  "kind": "news",
-  "title": "ICICI Bank customers face digital banking disruptions, app and login issues reported",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUJBdnlxR0JlU3RVSTJLU2RSVmh5Y3oyQTBTR1hWbnNLd1BhS1lwbzFKYmpjaTU1cUVVeE5LTTB1U29tWGJXTFF2M1FOYTJ5RGRfa2JDWWQ1cVRfMTFPUlk0TnhpMXV0UHFzci1sWWhvd3FfTjBfREdzeW9YWFVuNU92U3BZaHduWGlrRkhWeTJHZWRvYjlQa3BOUUJacU1pdnFRWWpQMHdoYTRadFd5RXRQQXd1eTFXOUEtd1RUbU15UC1Yd21WaGhrN1dsOHFHZ2o3U1pR0gHbAUFVX3lxTE1iajA3WHNvOTRqR09rZ3VqbEVOdFdqcUszQUprMTNwOEtaN1RwY216UmFwU0wwRDhYTGxRZjRCS3R1VV9EdWsyYXppbkhfQlFOTUVkZHZsZlh6UEY2Z01WVHNZNUMyQ2RZWkMzRlQ5Ym9EZ3JlbDc5b1kxRGVyZTdQbDZmaTc3Mk5OSVREZ2l6ZVB6OVpvMzU0bTE1eDYtTldXUXlZeGlCazk4Qkp5cnBDdGRTdE1yZjVwZFJtdXBOVUdWS2tMZnQtXzI4UlRaVElpMUU2VXFtMUVDSQ?oc=5",
-  "published": "2027-01-01T01:45+05:30",
-  "fno": [
-   {
-    "symbol": "ICICIBANK",
-    "name": "Icici Bank Ltd."
-   }
-  ],
-  "read_body": false,
-  "rank": 79
+  "rank": 17
  },
  {
   "source": "Business Standard",
@@ -1369,7 +1364,7 @@
    }
   ],
   "read_body": false,
-  "rank": 6
+  "rank": 5
  },
  {
   "source": "NDTV Profit",
@@ -1392,7 +1387,7 @@
    }
   ],
   "read_body": false,
-  "rank": 97
+  "rank": 93
  },
  {
   "source": "Zee Business",
@@ -1412,7 +1407,7 @@
   "published": "2027-01-01T00:09+05:30",
   "fno": [],
   "read_body": false,
-  "rank": 7
+  "rank": 6
  },
  {
   "source": "NDTV Profit",
@@ -1439,6 +1434,6 @@
    }
   ],
   "read_body": false,
-  "rank": 45
+  "rank": 43
  }
 ]
